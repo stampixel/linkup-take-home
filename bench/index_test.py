@@ -12,6 +12,7 @@ import httpx
 from linkup_agent.config import load_env
 from linkup_agent.linkup import LinkupClient
 
+from .exa_search import ExaSearch
 from .match import value_in
 
 from .spend import SEARCH_PRICE, ExaSpend
@@ -33,8 +34,25 @@ def found(gold, text: str) -> bool:
     return False
 
 
-def _check(task: Task, text: str) -> dict[str, bool]:
-    return {p: found(task.gold[p], text) for p in task.paths() if task.gold[p] is not None}
+def _found_path(gold, text: str) -> bool:
+    """Lists of rows count as found when every row's name (its first field) is in the results."""
+    if isinstance(gold, list) and gold and isinstance(gold[0], dict):
+        return all(found(next(iter(row.values())), text) for row in gold)
+    return found(gold, text)
+
+
+def list_share(gold, text: str) -> float | None:
+    if isinstance(gold, list) and gold and isinstance(gold[0], dict):
+        return sum(found(next(iter(row.values())), text) for row in gold) / len(gold)
+    return None
+
+
+def queries_for(task: Task) -> list[tuple[str, list[str]]]:
+    """(query, the graded paths it should answer). Row tasks with a template ask once per row."""
+    paths = [p for p in task.paths() if task.gold[p] is not None]
+    if task.data and task.index_template:
+        return [(task.index_template.format(**row), [p for p in paths if p.startswith(f"rows[{i}].")]) for i, row in enumerate(task.data)]
+    return [(task.index_query or task.query, paths)]
 
 
 async def index_task(task: Task, store: Store, *, linkup=None, exa_http: httpx.AsyncClient | None = None, exa_key: str | None = None,
@@ -45,40 +63,42 @@ async def index_task(task: Task, store: Store, *, linkup=None, exa_http: httpx.A
     if linkup is None or exa_key is None:
         load_env()
     linkup = linkup or LinkupClient(api_key=os.environ["LINKUP_API_KEY"])
-    exa_key = exa_key or os.environ["EXA_API_KEY"]
-    spend = spend or ExaSpend()
-    query = task.index_query or task.query
-    out: dict = {"task_id": task.id, "query": query, "engines": {}}
-
-    response = await linkup.search(query, depth="standard", max_results=RESULTS)
-    text = "\n".join(f"{h.name}\n{h.content}" for h in response.hits)
-    out["engines"]["linkup"] = {"found": _check(task, text), "seconds": round(response.seconds, 3), "chars": len(text), "cost": response.cost,
-                                "urls": [h.url for h in response.hits], "error": response.error}
-
-    rid = await spend.reserve(SEARCH_PRICE["lite"], task.id, "search:lite")
     own = exa_http is None
     exa_http = exa_http or httpx.AsyncClient()
-    start = time.monotonic()
+    exa = ExaSearch(exa_http, exa_key or os.environ["EXA_API_KEY"], spend or ExaSpend(), label=task.id)
+    queries = queries_for(task)
+    out: dict = {"task_id": task.id, "queries": [q for q, _ in queries], "engines": {}}
+    engines = {"linkup": {"found": {}, "share": {}, "seconds": [], "chars": 0, "cost": 0.0, "urls": [], "errors": []},
+               "exa": {"found": {}, "share": {}, "seconds": [], "chars": 0, "cost": 0.0, "urls": [], "errors": []}}
     try:
-        r = await exa_http.post("https://api.exa.ai/search", headers={"x-api-key": exa_key, "content-type": "application/json"}, timeout=60,
-                                json={"query": query, "type": "lite", "numResults": RESULTS, "contents": {"highlights": True}})
-        seconds = time.monotonic() - start
-        body = r.json() if r.status_code == 200 else {}
-        error = None if r.status_code == 200 else f"HTTP {r.status_code}: {r.text[:200]}"
-    except httpx.HTTPError as exc:
-        body, seconds, error = {}, time.monotonic() - start, f"{type(exc).__name__}: {exc}"
-    except BaseException:
-        spend.settle(rid, None, SEARCH_PRICE["lite"])
-        raise
+        for query, paths in queries:
+            response = await linkup.search(query, depth="standard", max_results=RESULTS)
+            texts = {"linkup": "\n".join(f"{h.name}\n{h.content}" for h in response.hits)}
+            engines["linkup"]["seconds"].append(response.seconds)
+            engines["linkup"]["cost"] += response.cost
+            engines["linkup"]["urls"] += [h.url for h in response.hits]
+            if response.error:
+                engines["linkup"]["errors"].append(response.error)
+            got = await exa.one(query, RESULTS)
+            texts["exa"] = "\n".join(f"{x.get('title') or ''}\n" + "\n".join(x.get("highlights") or []) for x in got["results"])
+            engines["exa"]["seconds"].append(got["seconds"])
+            engines["exa"]["cost"] += got["cost"]
+            engines["exa"]["urls"] += [x.get("url") for x in got["results"]]
+            if got["error"]:
+                engines["exa"]["errors"].append(got["error"])
+            for name, text in texts.items():
+                engines[name]["chars"] += len(text)
+                for p in paths:
+                    engines[name]["found"][p] = _found_path(task.gold[p], text)
+                    share = list_share(task.gold[p], text)
+                    if share is not None:
+                        engines[name]["share"][p] = round(share, 3)
     finally:
         if own:
             await exa_http.aclose()
-    results = body.get("results") or []
-    text = "\n".join(f"{x.get('title') or ''}\n" + "\n".join(x.get("highlights") or []) for x in results)
-    cost = float((body.get("costDollars") or {}).get("total", 0.0))
-    spend.settle(rid, body.get("requestId"), cost if body else (0.0 if error and error.startswith("HTTP 4") else SEARCH_PRICE["lite"]))
-    out["engines"]["exa"] = {"found": _check(task, text), "seconds": round(seconds, 3), "chars": len(text), "cost": cost,
-                             "urls": [x.get("url") for x in results], "error": error}
+    for name, e in engines.items():
+        out["engines"][name] = {"found": e["found"], "share": e["share"], "seconds": round(sum(e["seconds"]) / max(len(e["seconds"]), 1), 3),
+                                "chars": e["chars"], "cost": round(e["cost"], 6), "urls": e["urls"], "error": "; ".join(e["errors"]) or None}
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(out, indent=1, ensure_ascii=False))
     return out

@@ -165,9 +165,10 @@ def test_linkup_harness_crash_is_not_stored(tmp_path, monkeypatch):
 
 
 def test_index_test_reserves_before_searching(tmp_path):
-    from bench import index_test
-    src = open(index_test.__file__).read()
+    from bench import exa_search, index_test
+    src = open(exa_search.__file__).read()
     assert "spend.reserve(" in src and "spend.settle(" in src and "spend.require(" not in src
+    assert "ExaSearch(" in open(index_test.__file__).read() and "spend.require(" not in open(index_test.__file__).read()
 
 
 def test_report_shows_missing_runs(tmp_path):

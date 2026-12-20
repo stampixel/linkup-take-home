@@ -71,9 +71,10 @@ def _run_id(events: list[dict]) -> str | None:
 
 
 async def run_exa(task: Task, effort: str, store: Store, *, http: httpx.AsyncClient | None = None, spend: ExaSpend | None = None,
-                  api_key: str | None = None, force: bool = False) -> RunRecord:
-    if store.has("exa", effort, task.id) and not force:
-        return store.load("exa", effort, task.id)
+                  api_key: str | None = None, force: bool = False, system: str = "exa") -> RunRecord:
+    """`system` is the label the run is stored under (exa, or exa-r2 / exa-r3 for repeat runs)."""
+    if store.has(system, effort, task.id) and not force:
+        return store.load(system, effort, task.id)
     spend = spend or ExaSpend()
     price = AGENT_PRICE[effort]
     if api_key is None:
@@ -127,14 +128,14 @@ async def run_exa(task: Task, effort: str, store: Store, *, http: httpx.AsyncCli
     cost = ((run or {}).get("costDollars") or {}).get("total")
     if status == "completed":
         out = run.get("output") or {}
-        record = RunRecord("exa", effort, task.id, "completed", out.get("structured"), out.get("text") or "", from_exa(run),
+        record = RunRecord(system, effort, task.id, "completed", out.get("structured"), out.get("text") or "", from_exa(run),
                            float(cost if cost is not None else price), seconds, None, None, run.get("stopReason"), {"run_id": run_id, "usage": run.get("usage")})
     else:
         message = error or json.dumps((run or {}).get("error") or {"status": status or "no final event before the deadline"})
-        record = RunRecord("exa", effort, task.id, "failed", None, "", {}, float(cost) if cost is not None else price, seconds, None, message,
+        record = RunRecord(system, effort, task.id, "failed", None, "", {}, float(cost) if cost is not None else price, seconds, None, message,
                            (run or {}).get("stopReason"), {"run_id": run_id})
     spend.settle(rid, run_id, record.cost)
-    events_path = store.path("exa", effort, task.id).with_suffix(".events.json")
+    events_path = store.path(system, effort, task.id).with_suffix(".events.json")
     events_path.parent.mkdir(parents=True, exist_ok=True)
     events_path.write_text(json.dumps(events, indent=1, ensure_ascii=False))
     record.extra["events_path"] = str(events_path)

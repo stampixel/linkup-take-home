@@ -6,7 +6,10 @@ import argparse
 import asyncio
 import json
 import pathlib
+import re
 import sys
+
+from linkup_agent.config import Features
 
 from .citations import Fetcher, check_citations
 from .judge import Judge
@@ -14,6 +17,7 @@ from .report import report
 from .run_baseline import run_baseline
 from .run_exa import run_exa
 from .run_linkup import run_linkup
+from .run_swap import run_swap
 from .score import score_task
 from .spend import AGENT_PRICE, SEARCH_PRICE, ExaSpend, SpendError
 from .store import Store
@@ -23,6 +27,13 @@ from .tasks import load_tasks
 def _parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="bench")
     sub = p.add_subparsers(dest="command", required=True)
+    g = sub.add_parser("gold", help="re-open every answer's source and check the stored quote states it")
+    g.add_argument("--tasks", required=True)
+    g.add_argument("--only", help="comma-separated task ids")
+    g.add_argument("--fresh", action="store_true", help="ignore cached pages (use on run day)")
+    s = sub.add_parser("subsets", help="draw the high, feature-off and repeat subsets (seed 7)")
+    s.add_argument("--tasks", required=True)
+    s.add_argument("--out", default="tasks/subsets.json")
     for name in ("run", "index", "score", "report"):
         c = sub.add_parser(name)
         c.add_argument("--tasks", default="tasks/dev.jsonl")
@@ -30,7 +41,8 @@ def _parser() -> argparse.ArgumentParser:
         c.add_argument("--limit", type=int)
         c.add_argument("--only", help="comma-separated task ids")
         if name == "run":
-            c.add_argument("--system", required=True, choices=["linkup", "exa", "baseline"])
+            c.add_argument("--system", required=True, help="linkup, exa, baseline, swap, linkup-no-checks|official|packing, linkup-rN, exa-rN")
+            c.add_argument("--subset", choices=["high", "feature_off", "repeats"], help="only the tasks in tasks/subsets.json under this name")
             c.add_argument("--effort", default="low", help="comma-separated: low,medium")
             c.add_argument("--concurrency", type=int, default=3)
         if name in ("run", "index"):
@@ -41,12 +53,81 @@ def _parser() -> argparse.ArgumentParser:
     return p
 
 
+FEATURE_SYSTEMS = {"linkup-no-checks": Features(checks=False), "linkup-no-official": Features(official=False),
+                   "linkup-no-packing": Features(packing=False)}
+
+
+def system_plan(name: str):
+    """(base runner, storage label, feature switches) for a --system name."""
+    if name in FEATURE_SYSTEMS:
+        return "linkup", name, FEATURE_SYSTEMS[name]
+    if re.fullmatch(r"(linkup|exa)-r\d+", name):
+        return name.split("-r")[0], name, None
+    if name in ("linkup", "exa", "baseline", "swap"):
+        return name, name, None
+    raise SystemExit(f"unknown system {name!r}")
+
+
+def expected_ids(system: str, effort: str, tasks, subsets: dict | None) -> set[str]:
+    """Which tasks a (system, effort) is meant to cover, so deliberate subsets are not counted as missing runs."""
+    ids = {t.id for t in tasks}
+    if not subsets:
+        return ids
+    if system in FEATURE_SYSTEMS:
+        return ids & set(subsets["feature_off"])
+    if re.fullmatch(r"(linkup|exa)-r\d+", system):
+        return ids & set(subsets["repeats"])
+    if effort == "high":
+        return ids & set(subsets["high"])
+    return ids
+
+
+def _subsets_for(tasks_path: str) -> dict | None:
+    f = pathlib.Path(tasks_path).with_name("subsets.json")
+    return json.loads(f.read_text()) if f.is_file() and pathlib.Path(tasks_path).name == "headline.jsonl" else None
+
+
 def _tasks(args):
     tasks = load_tasks(args.tasks)
+    if getattr(args, "subset", None):
+        wanted = set(json.loads(pathlib.Path(args.tasks).with_name("subsets.json").read_text())[args.subset])
+        tasks = [t for t in tasks if t.id in wanted]
     if args.only:
         wanted = set(args.only.split(","))
         tasks = [t for t in tasks if t.id in wanted]
     return tasks[: args.limit] if args.limit else tasks
+
+
+def _gold(args) -> int:
+    from .gold import GoldFetcher, check_task
+    raw = [json.loads(line) for line in pathlib.Path(args.tasks).read_text().splitlines() if line.strip()]
+    if args.only:
+        raw = [t for t in raw if t["id"] in set(args.only.split(","))]
+    load_tasks(args.tasks)  # the file must also be a valid task file
+
+    async def go():
+        fetch = GoldFetcher(fresh=args.fresh)
+        out = []
+        for t in raw:
+            out += await check_task(t, fetch)
+        await fetch.http.aclose()
+        return out
+
+    results = asyncio.run(go())
+    bad = [r for r in results if r["status"] != "ok"]
+    for r in bad:
+        print(f"{r['task']:18} {r['path']:34} {r['status']:28} {r['url'] or ''}")
+    print(f"{len(results) - len(bad)} of {len(results)} answers confirmed by their source; {len(bad)} to fix")
+    return 1 if bad else 0
+
+
+def _subsets(args) -> int:
+    from .gold import draw_subsets
+    raw = [json.loads(line) for line in pathlib.Path(args.tasks).read_text().splitlines() if line.strip()]
+    subsets = draw_subsets(raw)
+    pathlib.Path(args.out).write_text(json.dumps(subsets, indent=1) + "\n")
+    print({k: len(v) for k, v in subsets.items()}, "->", args.out)
+    return 0
 
 
 async def _gather(jobs, concurrency: int):
@@ -61,22 +142,28 @@ async def _gather(jobs, concurrency: int):
 
 def main(argv: list[str] | None = None) -> int:
     args = _parser().parse_args(argv)
+    if args.command == "gold":
+        return _gold(args)
+    if args.command == "subsets":
+        return _subsets(args)
     store = Store(args.results)
     tasks = _tasks(args)
     if args.command == "run":
-        efforts = list(dict.fromkeys(args.effort.split(","))) if args.system != "baseline" else ["none"]
-        todo = [(t, e) for e in efforts for t in tasks if args.force or not store.has(args.system, e, t.id)]
+        base, label, features = system_plan(args.system)
+        efforts = list(dict.fromkeys(args.effort.split(","))) if base != "baseline" else ["none"]
+        todo = [(t, e) for e in efforts for t in tasks if args.force or not store.has(label, e, t.id)]
         if args.dry_run:
-            price = sum(AGENT_PRICE[e] for _, e in todo) if args.system == "exa" else 0.0
+            price = sum(AGENT_PRICE[e] for _, e in todo) if base == "exa" else len(todo) * 10 * SEARCH_PRICE["lite"] if base == "swap" else 0.0
             try:
                 spent = f"${ExaSpend().total():.3f}"
             except SpendError as exc:
                 spent = f"unknown ({exc})"
             print(f"would run {len(todo)} {args.system} tasks ({', '.join(efforts)}); Exa spend ${price:.3f}; already spent {spent}")
             return 0
-        runner = {"linkup": lambda t, e: run_linkup(t, e, store, force=args.force),
-                  "exa": lambda t, e: run_exa(t, e, store, force=args.force),
-                  "baseline": lambda t, e: run_baseline(t, store, force=args.force)}[args.system]
+        runner = {"linkup": lambda t, e: run_linkup(t, e, store, force=args.force, system=label, features=features),
+                  "exa": lambda t, e: run_exa(t, e, store, force=args.force, system=label),
+                  "swap": lambda t, e: run_swap(t, e, store, force=args.force),
+                  "baseline": lambda t, e: run_baseline(t, store, force=args.force)}[base]
         records = asyncio.run(_gather([(lambda t=t, e=e: runner(t, e)) for t, e in todo], args.concurrency))
         failed = 0
         for (t, e), r in zip(todo, records):
@@ -89,7 +176,9 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "index":
         from .index_test import index_task
         if args.dry_run:
-            print(f"would run {len(tasks)} index queries; Exa spend ${len(tasks) * SEARCH_PRICE['lite']:.3f}")
+            from .index_test import queries_for
+            n = sum(len(queries_for(t)) for t in tasks if args.force or not (store.root / "index" / f"{t.id}.json").is_file())
+            print(f"would run {n} index queries; Exa spend ${n * SEARCH_PRICE['lite']:.3f}")
             return 0
         for t in tasks:
             out = asyncio.run(index_task(t, store, force=args.force))
@@ -99,10 +188,12 @@ def main(argv: list[str] | None = None) -> int:
     from .records import RunRecord
     by_task = {t.id: t for t in tasks}
     records = [r for r in store.load_all() if r.task_id in by_task]
+    subsets = _subsets_for(args.tasks)
     for system, effort in sorted({(r.system, r.effort) for r in records}):
         have = {r.task_id for r in records if (r.system, r.effort) == (system, effort)}
+        wanted = expected_ids(system, effort, tasks, subsets)
         for t in tasks:
-            if t.id not in have:  # a missing run scores zero instead of silently shrinking the average
+            if t.id in wanted and t.id not in have:  # a missing run scores zero instead of silently shrinking the average
                 records.append(RunRecord(system, effort, t.id, "failed", None, "", {}, 0.0, 0.0, None, "missing", None, {"missing": True}))
     scores: dict = {}
     for r in records:

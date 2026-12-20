@@ -15,6 +15,14 @@ SONNET = "claude-sonnet-5-5"
 
 
 @dataclass(frozen=True)
+class Features:
+    """Switches for the benchmark's feature-off runs. All on is the normal agent."""
+    checks: bool = True    # stale and conflict checks: evidence against a value, "former" and future wording, departure searches
+    official: bool = True  # official sources: domain-limited searches and the official flag on evidence
+    packing: bool = True   # many questions in one search ("Run separate web searches for: a; b")
+
+
+@dataclass(frozen=True)
 class Effort:
     name: str
     cost_cap: float  # dollars, list price, model cost included

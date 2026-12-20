@@ -20,7 +20,7 @@ from dataclasses import dataclass, field
 
 import jsonschema
 
-from .config import EFFORTS, Effort, SEARCH_PRICE, load_env
+from .config import EFFORTS, Effort, Features, SEARCH_PRICE, load_env
 from .ledger import Evidence, Ledger, Slot, Verdict, is_official, parse_number, same_row, same_value
 from .linkup import LinkupClient, SearchHit
 from .llm import AnthropicModel, ModelClient, ModelError, ModelReply, price
@@ -92,6 +92,7 @@ class _State:
     deep_used: int = 0
     checker_done: bool = False
     lists: dict[str, ListSpec] = field(default_factory=dict)  # marker -> list being built
+    features: Features = field(default_factory=Features)
     held: float = 0.0  # extraction cost held for searches bought but not yet read
     round_lists: dict = field(default_factory=dict)  # marker -> {"tried": bool, "added": int} for the current round
     list_locks: dict = field(default_factory=dict)  # marker -> lock, so one list's discovery calls see each other's rows
@@ -202,12 +203,30 @@ async def _do_fetch(state: _State, linkup, spec: FetchSpec, reserved: float) -> 
     return [SearchHit(seen.name if seen else spec.url, spec.url, response.markdown, seen.published if seen else None)]
 
 
+PACK_PREFIX = "run separate web searches for:"
+
+
+def split_packed(spec: SearchSpec) -> list[SearchSpec]:
+    """A many-part search as one search per part (used when the packing feature is off)."""
+    q = spec.query.strip()
+    if not q.lower().startswith(PACK_PREFIX):
+        return [spec]
+    parts = [p.strip() for p in q[len(PACK_PREFIX):].split(";") if p.strip()]
+    return [SearchSpec(p, spec.depth, list(spec.slot_ids), spec.include_domains, spec.from_date) for p in parts] or [spec]
+
+
 async def _run_actions(state: _State, linkup, model: ModelClient, worker: str, query: str, ledger: Ledger, actions: list, today: dt.date) -> None:
     """Buy searches and page reads (only if their reading is affordable too), run them in parallel, then extract evidence."""
     if state.time_left() <= MIN_TIME_TO_START:
         state.trace.event("skipped", step="actions", why="time", count=len(actions))
         state.stop = state.stop or "time"
         return
+    if not state.features.packing:
+        actions = [part for a in actions for part in (split_packed(a) if isinstance(a, SearchSpec) else [a])]
+    if not state.features.official:
+        for a in actions:
+            if isinstance(a, SearchSpec):
+                a.include_domains = None
     jobs = []
     for action in actions:
         if isinstance(action, SearchSpec):
@@ -297,6 +316,9 @@ async def _run_actions(state: _State, linkup, model: ModelClient, worker: str, q
                     if i is None:
                         state.trace.event("skipped", step="discover", name=c["name"], why="duplicate or list full")
                     else:
+                        if not state.features.official:
+                            for e in ledger.evidence.get(f"{spec.path}[{i}].{spec.name_field}", []):
+                                e.official = False
                         added.append(c["name"])
                         new_slots += [s for s in ledger.slots if s.row == i and s.id.startswith(f"{spec.path}[{i}].") and not s.id.endswith(f".{spec.name_field}")]
                 state.round_lists[marker]["added"] += len(added)
@@ -316,7 +338,10 @@ async def _run_actions(state: _State, linkup, model: ModelClient, worker: str, q
         if got is None:
             return
         candidates, _ = got
-        kept, dropped = to_evidence(candidates, hits, slots + _qualifies_of(ledger, slots), today, limit=limit)
+        kept, dropped = to_evidence(candidates, hits, slots + _qualifies_of(ledger, slots), today, limit=limit, checks=state.features.checks)
+        if not state.features.official:
+            for e in kept:
+                e.official = False
         added = [e for e in kept if ledger.add(e)]
         state.trace.event("evidence", source=getattr(action, "query", None) or action.url, added=[_ev(e) for e in added],
                           dropped=[{k: d.get(k) for k in ("slot_id", "result_index", "value", "stance", "quote", "why")} for d in dropped])
@@ -630,6 +655,7 @@ async def run(
     model: ModelClient | None = None,
     trace_dir: str | os.PathLike = "runs",
     today: dt.date | None = None,
+    features: Features | None = None,
 ) -> RunResult:
     if effort not in EFFORTS:
         raise ValueError(f"effort must be one of {sorted(EFFORTS)}")
@@ -646,7 +672,7 @@ async def run(
     secrets = [getattr(linkup, "api_key", None), os.environ.get("LINKUP_API_KEY"), os.environ.get("ANTHROPIC_API_KEY")]
     trace = Trace(run_dir, secrets=[s for s in secrets if isinstance(s, str)])
     started = time.monotonic()
-    state = _State(config, started + config.time_cap, trace)
+    state = _State(config, started + config.time_cap, trace, features=features or Features())
     trace.event("start", query=query, effort=effort, schema=output_schema, rows=rows, today=today)
 
     def finish(result: RunResult) -> RunResult:
@@ -660,6 +686,11 @@ async def run(
     if planned is None:
         return finish(RunResult(run_id, query, effort, "failed", "", None, [], [], "error", state.linkup_cost, state.model_cost, state.usage,
                                 time.monotonic() - started, str(run_dir), error="planning failed"))
+    if not state.features.official:
+        for s in planned.slots:
+            s.official_domains = []
+        for spec in planned.lists:
+            spec.official_domains = []
     ledger = Ledger(planned.slots)
     state.lists = {spec.marker: spec for spec in planned.lists}
     trace.event("plan", slots=[s.__dict__ for s in planned.slots], searches=[s.__dict__ for s in planned.searches], unsupported=planned.unsupported)
@@ -702,7 +733,7 @@ async def run(
         more = [SearchSpec(f"{query}. Find more items not in this list: {', '.join(spec.rows)}" if spec.rows else query, "standard", [spec.marker])
                 for spec in discovery][: max(0, searches_left)]
         searches_left -= len(more)
-        forced = more + departure_searches(state, open_slots, verdicts, limit=searches_left)
+        forced = more + (departure_searches(state, open_slots, verdicts, limit=searches_left) if state.features.checks else [])
         searches_left -= len(forced) - len(more)
         if forced:
             trace.event("departure_check", searches=[f.__dict__ for f in forced])

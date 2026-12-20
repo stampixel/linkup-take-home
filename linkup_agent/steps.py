@@ -404,7 +404,8 @@ def _mentions_subject(slot: Slot, hit: SearchHit, quote: str) -> bool:
     return any(t in where for t in tokens) or bool(acronym and re.search(rf"\b{acronym}\b", where))
 
 
-def to_evidence(candidates: list[dict], hits: list[SearchHit], slots: list[Slot], today: dt.date, limit: int = MAX_HIT_CHARS) -> tuple[list[Evidence], list[dict]]:
+def to_evidence(candidates: list[dict], hits: list[SearchHit], slots: list[Slot], today: dt.date, limit: int = MAX_HIT_CHARS,
+                checks: bool = True) -> tuple[list[Evidence], list[dict]]:
     """Turn model candidates into checked evidence. Returns (kept, dropped with a reason)."""
     by_id = {s.id: s for s in slots}
     kept: list[Evidence] = []
@@ -444,6 +445,9 @@ def to_evidence(candidates: list[dict], hits: list[SearchHit], slots: list[Slot]
             dropped.append({**c, "why": "subject not mentioned"})
             continue
         stance = c.get("stance") if c.get("stance") in ("supports", "rules_out") else "supports"
+        if not checks and stance == "rules_out":
+            dropped.append({**c, "why": "checks off: evidence against a value is ignored"})
+            continue
         if slot.kind == "date":
             value_date = as_date(value)
             if _ANNOUNCED.search(fold(f"{slot.id} {slot.question}")):
@@ -467,7 +471,7 @@ def to_evidence(candidates: list[dict], hits: list[SearchHit], slots: list[Slot]
         elif not value_in(value, f"{hit.name} {quote}", slot.kind):
             dropped.append({**c, "why": "value not in quote"})
             continue
-        if slot.kind == "role" and stance == "supports":
+        if checks and slot.kind == "role" and stance == "supports":
             name = re.escape(normalize(value).split()[0]) if normalize(value) else ""
             if name and re.search(_FORMER + r"[^.;]{0,40}" + name, normalize(quote)):
                 stance = "rules_out"  # "former Stripe CTO Rahul Patil" does not support Patil as the current CTO
@@ -477,8 +481,8 @@ def to_evidence(candidates: list[dict], hits: list[SearchHit], slots: list[Slot]
         effective = _iso(c.get("effective_date"))
         if effective and effective not in dates_in(normalize(strip_dateline(quote))):
             effective = None  # only keep a start date the quote itself states
-        future = [d for d in dates_in(normalize(strip_dateline(quote))) if d > today]
-        future_marker = _FUTURE.search(normalize(quote))
+        future = [d for d in dates_in(normalize(strip_dateline(quote))) if d > today] if checks else []
+        future_marker = _FUTURE.search(normalize(quote)) if checks else None
         if slot.kind == "role" and stance == "supports" and (future or future_marker):
             # Future wording describes the person named before it ("X will take office..."), not one named after it
             # ("...immediately after Y's term ends"). Only the first kind makes this value's start a future one.

@@ -30,6 +30,7 @@ class Task:
     ungraded: list[str] = field(default_factory=list)
     index_query: str | None = None
     notes: str = ""
+    index_template: str | None = None  # row tasks: a one-row search question with {field} placeholders
 
     def paths(self) -> list[str]:
         """Graded paths: every gold path that is not ungraded and not copied from input rows."""
@@ -84,6 +85,7 @@ def load_tasks(path: str | pathlib.Path) -> list[Task]:
         task = Task(
             id=raw["id"], set=raw["set"], group=raw["group"], query=raw["query"], output_schema=raw.get("output_schema"),
             gold=raw["gold"], data=raw.get("data"), ungraded=raw.get("ungraded", []), index_query=raw.get("index_query"), notes=raw.get("notes", ""),
+            index_template=raw.get("index_template"),
         )
         rows = len(task.data or [])
         for p in list(task.gold) + task.ungraded:
