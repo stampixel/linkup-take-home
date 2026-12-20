@@ -16,15 +16,107 @@ def _pct(x) -> str:
     return "–" if x is None else f"{100 * x:.0f}%"
 
 
+PREDICTED = {"people": "Linkup", "registry": "Linkup", "filings": "Exa", "lists": "Exa", "enrich": "Even", "traps": "Even"}
+MAIN = ("baseline", "exa", "linkup")
+
+
+def _mean(scores, key, ids=None) -> float | None:
+    vals = [s.score for s in scores.get(key, []) if ids is None or s.task_id in ids]
+    return st.mean(vals) if vals else None
+
+
+def _f(x) -> str:
+    return "–" if x is None else f"{x:.2f}"
+
+
+def extra_sections(tasks, records, scores, causes, subsets) -> list[str]:
+    lines: list[str] = []
+    by_key = defaultdict(list)
+    for r in records:
+        by_key[(r.system, r.effort)].append(r)
+    # Accepted measures
+    lines += ["", "**Accepted measures** (definitions and sources in `research/benchmarks.md`):", "",
+              "| System | Effort | Correct when it answered | F-score | Net score | Wrong when it did not know | Cost per score point |", "| - | - | - | - | - | - | - |"]
+    for system in ("exa", "linkup"):
+        for effort in ("low", "medium", "high"):
+            if (system, effort) in scores:
+                s = summarize(scores[(system, effort)], by_key[(system, effort)])
+                cpp = "–" if s["cost_per_point"] is None else f"${s['cost_per_point']:.3f}"
+                lines.append(f"| {system} | {effort} | {_pct(s['attempted_accuracy'])} | {s['f_score']:.2f} | {s['net_score']:+.0f} | {_pct(s['hallucination_rate'])} | {cpp} |")
+    # By group
+    groups = [g for g in PREDICTED if any(t.group == g for t in tasks)] + sorted({t.group for t in tasks} - set(PREDICTED))
+    if len(groups) > 1:
+        lines += ["", "**By group** (mean task score; the prediction was written before any run):", "",
+                  "| Group | Predicted edge | Linkup low | Exa low | Linkup medium | Exa medium | Ahead at low | Ahead at medium |", "| - | - | - | - | - | - | - | - |"]
+        for g in groups:
+            ids = {t.id for t in tasks if t.group == g}
+            v = {(s, e): _mean(scores, (s, e), ids) for s in ("linkup", "exa") for e in ("low", "medium")}
+
+            def ahead(e):
+                a, b = v[("linkup", e)], v[("exa", e)]
+                if a is None or b is None:
+                    return "–"
+                return "Linkup" if a - b > 0.02 else "Exa" if b - a > 0.02 else "Even"
+            lines.append(f"| {g} | {PREDICTED.get(g, '–')} | {_f(v[('linkup', 'low')])} | {_f(v[('exa', 'low')])} | {_f(v[('linkup', 'medium')])} | "
+                         f"{_f(v[('exa', 'medium')])} | {ahead('low')} | {ahead('medium')} |")
+    # Repeats
+    reps = sorted({k[0] for k in scores if "-r" in k[0]})
+    if reps:
+        lines += ["", "**Repeat runs** (the same task run three times at low; how far the task score moved):", ""]
+        for base in ("linkup", "exa"):
+            runs = [(base, "low")] + [(r, "low") for r in reps if r.startswith(base + "-r")]
+            if len(runs) < 2:
+                continue
+            ids = set.intersection(*[{s.task_id for s in scores.get(k, [])} for k in runs[1:]])
+            spreads = []
+            for i in sorted(ids):
+                vals = [s.score for k in runs for s in scores.get(k, []) if s.task_id == i]
+                spreads.append(max(vals) - min(vals))
+            changed = sum(x > 1e-9 for x in spreads)
+            lines.append(f"- {base}: {changed} of {len(spreads)} tasks changed score between runs; mean spread {st.mean(spreads) if spreads else 0:.2f}, largest {max(spreads) if spreads else 0:.2f}")
+    # Swap
+    if ("swap", "low") in scores:
+        a = {s.task_id: s.score for s in scores[("swap", "low")]}
+        b = {s.task_id: s.score for s in scores.get(("linkup", "low"), [])}
+        e = {s.task_id: s.score for s in scores.get(("exa", "low"), [])}
+        shared = set(a) & set(b)
+        mean, lo, hi = paired(a, b) if shared else (0.0, 0.0, 0.0)
+        lines += ["", "**Search swap** (our agent with Exa's search in place of Linkup's, low effort; a system check, not an index comparison):", "",
+                  f"- our agent on Linkup search {_f(st.mean(b[i] for i in shared) if shared else None)}, the same agent on Exa search {_f(st.mean(a[i] for i in shared) if shared else None)}, "
+                  f"Exa Agent {_f(st.mean(e[i] for i in shared if i in e) if any(i in e for i in shared) else None)}",
+                  f"- swap minus ours: {mean:+.2f} [{lo:+.2f}, {hi:+.2f}] over {len(shared)} tasks"]
+    # Feature-off
+    offs = sorted(k[0] for k in scores if k[0].startswith("linkup-no-") and k[1] == "medium")
+    if offs:
+        full = {s.task_id: s.score for s in scores.get(("linkup", "medium"), [])}
+        lines += ["", "**One feature off** (medium effort, same tasks; a negative difference means the feature helps):", "",
+                  "| Version | Tasks | Score | Full agent on the same tasks | Difference (95% interval) | Cost / task |", "| - | - | - | - | - | - |"]
+        for name in offs:
+            a = {s.task_id: s.score for s in scores[(name, "medium")]}
+            shared = set(a) & set(full)
+            mean, lo, hi = paired(a, full) if shared else (0.0, 0.0, 0.0)
+            cost = st.mean(r.cost for r in by_key[(name, "medium")]) if by_key[(name, "medium")] else 0.0
+            lines.append(f"| {name} | {len(shared)} | {_f(st.mean(a[i] for i in shared) if shared else None)} | {_f(st.mean(full[i] for i in shared) if shared else None)} | "
+                         f"{mean:+.2f} [{lo:+.2f}, {hi:+.2f}] | ${cost:.3f} |")
+    # Causes
+    if causes:
+        lines += ["", "**Why fields were lost** (fields where the two agents' marks differ; ours observed from the trace, Exa's inferred):", "",
+                  "| System | Retrieval | Reading | Reasoning | Harness |", "| - | - | - | - | - |"]
+        for system in ("exa", "linkup"):
+            mine = [c for c in causes if c["system"] == system]
+            lines.append(f"| {system} | " + " | ".join(str(sum(c["cause"] == k for c in mine)) for k in ("retrieval", "reading", "reasoning", "harness")) + " |")
+    return lines
+
+
 def report(tasks: list[Task], records: list[RunRecord], scores: dict[tuple[str, str], list[TaskScore]], index: list[dict],
-           citations: dict[str, str]) -> str:
+           citations: dict[str, str], causes: list[dict] | None = None, subsets: dict | None = None) -> str:
     lines = [f"# Results ({len(tasks)} tasks: " + ", ".join(f"{k} {v}" for k, v in sorted(_count(t.set for t in tasks).items())) + ")", ""]
     lines += ["| System | Effort | Tasks | Task score | Correct | Wrong | Unanswered | Marked high | High but wrong | Citations supported | Cost / task | p50 s | p95 s | Failed | Missing |",
               "| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |"]
     groups: dict[tuple[str, str], list[RunRecord]] = defaultdict(list)
     for r in records:
         groups[(r.system, r.effort)].append(r)
-    keys = sorted(groups, key=lambda k: (EFFORT_ORDER.index(k[1]) if k[1] in EFFORT_ORDER else 9, k[0]))
+    keys = sorted(groups, key=lambda k: (k[0] not in MAIN, EFFORT_ORDER.index(k[1]) if k[1] in EFFORT_ORDER else 9, k[0]))
     for system, effort in keys:
         s = summarize(scores.get((system, effort), []), groups[(system, effort)])
         cites = [v for k, v in citations.items() if k.startswith(f"{system}|{effort}|")]
@@ -48,7 +140,8 @@ def report(tasks: list[Task], records: list[RunRecord], scores: dict[tuple[str, 
             hits = [v for r in rows for v in r["found"].values()]
             lines.append(f"| {engine} | {sum(hits)}/{len(hits)} | {st.median(r['seconds'] for r in rows):.2f} | {st.median(r['chars'] for r in rows):.0f} | "
                          f"${st.mean(r['cost'] for r in rows):.4f} |")
-    lines += ["", "**Per task** (c correct, w wrong, u unanswered):", "", "| Task | " + " | ".join(f"{s} {e}" for s, e in keys) + " |",
+    lines += extra_sections(tasks, records, scores, causes, subsets)
+    lines += ["", "**Per task** (c correct, w wrong, u unanswered, l list score):", "", "| Task | " + " | ".join(f"{s} {e}" for s, e in keys) + " |",
               "| - |" + " - |" * len(keys)]
     for t in tasks:
         cells = []

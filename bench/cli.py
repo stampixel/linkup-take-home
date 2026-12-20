@@ -130,6 +130,39 @@ def _subsets(args) -> int:
     return 0
 
 
+def _lost(mark: str, other: str) -> bool:
+    """This side did worse on the field than the other side."""
+    if mark.startswith("list ") and other.startswith("list "):
+        return float(mark.split()[1]) < float(other.split()[1])
+    return mark != "correct"
+
+
+async def _causes(store, by_task, records, scores, index) -> list[dict]:
+    """One cause for each side that lost a field on which the two agents' marks differ."""
+    from .causes import disagreements, exa_cause, linkup_cause
+    from .index_test import _found_path
+    rec = {(r.system, r.effort, r.task_id): r for r in records}
+    idx = {i["task_id"]: i for i in index}
+    fetcher = Fetcher(store.root / "pages")
+    out = []
+    for d in disagreements(scores):
+        task = by_task[d["task"]]
+        gold = task.gold[d["path"]]
+        for system, other in (("linkup", "exa"), ("exa", "linkup")):
+            if not _lost(d[system], d[other]):
+                continue
+            record = rec[(system, d["effort"], d["task"])]
+            if system == "linkup":
+                c = linkup_cause(task, d["path"], record, record.extra.get("trace"))
+            else:
+                in_index = bool(((idx.get(task.id) or {}).get("engines", {}).get("exa", {}).get("found") or {}).get(d["path"], False))
+                urls = [u for p, f in record.fields.items() if p == d["path"] or p.startswith(d["path"] + "[") for u in f.citations[:3]]
+                pages = [await fetcher.get(u) for u in dict.fromkeys(urls)][:6] if gold is not None else []
+                c = exa_cause(task, d["path"], record, index_found=in_index, cited_page_has=any(p and _found_path(gold, p) for p in pages))
+            out.append({"effort": d["effort"], "task": d["task"], "group": task.group, "path": d["path"], "system": system, "mark": d[system], **c})
+    return out
+
+
 async def _gather(jobs, concurrency: int):
     sem = asyncio.Semaphore(concurrency)
 
@@ -212,7 +245,9 @@ def main(argv: list[str] | None = None) -> int:
             cache.write_text(json.dumps(citations, indent=1))
         citations = {k: v for k, v in citations.items() if k in wanted}  # only verdicts for the answers being reported
     index = [json.loads(p.read_text()) for p in sorted((store.root / "index").glob("*.json")) if p.stem in by_task]
-    text = report(tasks, records, scores, index, citations)
+    causes = asyncio.run(_causes(store, by_task, records, scores, index))
+    (store.root / "causes.json").write_text(json.dumps(causes, indent=1, ensure_ascii=False))
+    text = report(tasks, records, scores, index, citations, causes=causes, subsets=subsets)
     (store.root / "report.md").write_text(text)
     print(text)
     print(f"judge cost this run ${judge.cost:.4f}", file=sys.stderr)
