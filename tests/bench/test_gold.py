@@ -105,3 +105,29 @@ def test_gold_command_reports_failures_and_exit_code(tmp_path, capsys, monkeypat
     f.write_text(json.dumps(line) + "\n")
     assert cli.main(["gold", "--tasks", str(f)]) == 1
     assert "quote missing" in capsys.readouterr().out
+
+
+def test_unreachable_source_with_a_recorded_second_check_is_reported_separately():
+    s = src("Total net sales 114,477", url="https://www.sec.gov/Archives/x.htm")
+    s["verified_by"] = "SEC XBRL: full year 478,834 minus nine months 364,357"
+    out = run(task({"revenue_usd": 114477000000}, {"revenue_usd": s}), {})
+    assert out[0]["status"] == "ok (verified another way)"
+    out = run(task({"revenue_usd": 114477000000}, {"revenue_usd": src("Total net sales 114,477", url="https://www.sec.gov/Archives/x.htm")}), {})
+    assert out[0]["status"] == "unreachable"
+
+
+def test_sec_data_api_gets_a_declared_client_name_not_a_browser_one():
+    from bench.gold import user_agent_for
+    assert "Mozilla" not in user_agent_for("https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/NetIncomeLoss.json")
+    assert "Mozilla" in user_agent_for("https://www.prnewswire.com/news-releases/x.html")
+
+
+def test_pdf_sources_are_read_as_text(tmp_path, monkeypatch):
+    import httpx
+    from bench import gold
+
+    monkeypatch.setattr(gold, "pdf_text", lambda data: "Die Gesellschaft hat ihren Sitz in Taufkirchen, Landkreis München." if data.startswith(b"%PDF") else "")
+    transport = httpx.MockTransport(lambda request: httpx.Response(200, content=b"%PDF-1.7 fake", headers={"content-type": "application/pdf"}))
+    fetch = gold.GoldFetcher(cache_dir=tmp_path, http=httpx.AsyncClient(transport=transport))
+    text = asyncio.run(fetch("https://x.example/satzung.pdf"))
+    assert "Sitz in Taufkirchen" in text

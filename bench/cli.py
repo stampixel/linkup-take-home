@@ -114,10 +114,12 @@ def _gold(args) -> int:
         return out
 
     results = asyncio.run(go())
-    bad = [r for r in results if r["status"] != "ok"]
+    bad = [r for r in results if not r["status"].startswith("ok")]
+    other = [r for r in results if r["status"] == "ok (verified another way)"]
     for r in bad:
         print(f"{r['task']:18} {r['path']:34} {r['status']:28} {r['url'] or ''}")
-    print(f"{len(results) - len(bad)} of {len(results)} answers confirmed by their source; {len(bad)} to fix")
+    extra = f" ({len(other)} of them by a recorded second check, their page being closed to plain HTTP)" if other else ""
+    print(f"{len(results) - len(bad)} of {len(results)} answers confirmed by their source{extra}; {len(bad)} to fix")
     return 1 if bad else 0
 
 

@@ -21,6 +21,11 @@ from .match import close, compact, dates_in, fold, numbers, value_in
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 _SLASH = re.compile(r"\b(\d{1,2})[/.](\d{1,2})[/.](\d{4})\b")
 GROUPS = ["people", "registry", "filings", "lists", "enrich", "traps"]
+DECLARED_CLIENT = "research-benchmark-checker"  # SEC's data API refuses browser names and asks clients to name themselves
+
+
+def user_agent_for(url: str) -> str:
+    return DECLARED_CLIENT if "//data.sec.gov/" in url else UA
 
 
 def page_text(raw: str, content_type: str = "") -> str:
@@ -28,6 +33,17 @@ def page_text(raw: str, content_type: str = "") -> str:
         return raw
     raw = re.sub(r"(?s)<(script|style|noscript)[^>]*>.*?</\1>", " ", raw)
     return html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", raw)))
+
+
+def pdf_text(data: bytes) -> str:
+    """The text of a PDF, read in memory (articles of association and annual reports are often only published this way)."""
+    import io
+
+    from pypdf import PdfReader
+    try:
+        return "\n".join(page.extract_text() or "" for page in PdfReader(io.BytesIO(data)).pages)
+    except Exception:
+        return ""
 
 
 class GoldFetcher:
@@ -49,8 +65,10 @@ class GoldFetcher:
             return self.memo[url]
         text = None
         try:
-            r = await self.http.get(url)
-            if r.status_code == 200 and "pdf" not in r.headers.get("content-type", ""):
+            r = await self.http.get(url, headers={"user-agent": user_agent_for(url)})
+            if r.status_code == 200 and ("pdf" in r.headers.get("content-type", "") or r.content[:5] == b"%PDF-"):
+                text = pdf_text(r.content) or None
+            elif r.status_code == 200:
                 text = page_text(r.text, r.headers.get("content-type", ""))
         except httpx.HTTPError:
             text = None
@@ -115,7 +133,8 @@ async def check_task(task: dict, fetch) -> list[dict]:
             continue
         page = await fetch(source["url"])
         if not page:
-            status = "unreachable"
+            # A page plain HTTP cannot open may still count, but only with a recorded second check, and it is reported apart.
+            status = "ok (verified another way)" if source.get("verified_by") else "unreachable"
         elif not quote_on_page(source["quote"], page):
             status = "quote missing"
         elif isinstance(value, list) and value and isinstance(value[0], dict):
