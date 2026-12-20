@@ -1,0 +1,142 @@
+{
+ "id": "20261220-170709-786901",
+ "query": "List every Python 3.15 release published so far (3.15.0 and its bugfix releases, not alphas, betas or release candidates), with the release date of each.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The checks found no page that confirms the full list of published Python 3.15 final releases or their dates, so that question has no answer. Unofficial sources suggest 3.15.0 with bugfix releases 3.15.1 (dated 2026-10-21), 3.15.2 (dated 2026-10-26), and 3.15.3 (dated 2026-12-08), but each is supported by only one unofficial source at medium confidence, and no release date or qualifying answer was confirmed for 3.15.0 itself.",
+  "structured": {
+   "releases": [
+    {
+     "version": "3.15.1",
+     "release_date": "2026-10-21"
+    },
+    {
+     "version": "3.15.2",
+     "release_date": "2026-10-26"
+    },
+    {
+     "version": "3.15.3",
+     "release_date": "2026-12-08"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "releases",
+    "citations": [],
+    "confidence": null,
+    "note": "no page supported a value",
+    "checked": [
+     "https://blog.python.org/2026/10/python-3150-rc3/",
+     "https://test.python.org/downloads/release/python-3150rc3/",
+     "https://peps.python.org/pep-0790/",
+     "https://www.python.org/downloads/release/python-3151/",
+     "https://test.python.org/downloads/release/python-3151/",
+     "https://test.python.org/downloads/release/python-3152/",
+     "https://www.python.org/downloads/release/python-3152/",
+     "https://peps.pythonlang.cn/pep-0790/"
+    ]
+   },
+   {
+    "field": "releases[0].version",
+    "citations": [
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": null,
+      "quote": "- 3.15.1: Wednesday, 2026-10-21"
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[0].release_date",
+    "citations": [
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": "2026-10-21",
+      "quote": "- 3.15.1: Wednesday, 2026-10-21"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[1].version",
+    "citations": [
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": null,
+      "quote": "- 3.15.2: Monday, 2026-10-26"
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[1].release_date",
+    "citations": [
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": "2026-10-21",
+      "quote": "- 3.15.2: Monday, 2026-10-26"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[2].version",
+    "citations": [
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": null,
+      "quote": "- 3.15.3: Tuesday, 2026-12-08"
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[2].release_date",
+    "citations": [
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": "2026-10-21",
+      "quote": "- 3.15.3: Tuesday, 2026-12-08"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   }
+  ],
+  "unfilled": [
+   "releases"
+  ]
+ },
+ "stopReason": "budget",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.021708,
+  "linkup": 0.017,
+  "model": 0.004708
+ },
+ "usage": {
+  "searches": 3,
+  "fetches": 2,
+  "rounds": 2,
+  "modelCalls": 7,
+  "inputTokens": 28356,
+  "outputTokens": 3745
+ },
+ "seconds": 20.83,
+ "trace": "results/linkup/low/traces/20261220-170709-786901",
+ "error": null
+}

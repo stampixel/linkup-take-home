@@ -1,0 +1,284 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_651a0e1d627b43acadf6de20a740fa2e",
+   "status": "queued",
+   "createdAt": "2026-12-20T21:28:00.989Z"
+  },
+  "t": 0.396
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_651a0e1d627b43acadf6de20a740fa2e",
+   "status": "running"
+  },
+  "t": 0.396
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_651a0e1d627b43acadf6de20a740fa2e_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "09148d6b-a2c1-4703-a40b-40bd5a7d011f",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_651a0e1d627b43acadf6de20a740fa2e",
+   "output_index": 0
+  },
+  "t": 4.405
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_651a0e1d627b43acadf6de20a740fa2e_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_651a0e1d627b43acadf6de20a740fa2e",
+   "output_index": 0
+  },
+  "t": 4.405
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ecb.europa.eu/ecb/decisions/html/cvlagarde.en.html",
+    "title": "Christine Lagarde",
+    "callId": "09148d6b-a2c1-4703-a40b-40bd5a7d011f"
+   }
+  },
+  "t": 4.405
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+    "title": "Executive Board members’ terms of office",
+    "callId": "09148d6b-a2c1-4703-a40b-40bd5a7d011f"
+   }
+  },
+  "t": 4.405
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ecb.europa.eu/press/pr/date/2019/html/ecb.pr191101~8f1889db97.en.html",
+    "title": "New President of the European Central Bank",
+    "callId": "09148d6b-a2c1-4703-a40b-40bd5a7d011f"
+   }
+  },
+  "t": 4.405
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ecb.europa.eu/ecb/access_to_documents/document/declarations/shared/pdf/ecb.dr.dec20260417_declarations_of_interest.en.pdf",
+    "title": "Governing Council - Declarations of Interests",
+    "callId": "09148d6b-a2c1-4703-a40b-40bd5a7d011f"
+   }
+  },
+  "t": 4.405
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+    "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+    "callId": "09148d6b-a2c1-4703-a40b-40bd5a7d011f"
+   }
+  },
+  "t": 4.405
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32019D1740",
+    "title": "European Council Decision (EU) 2019/1740 of 18 October 2019 appointing the President of the European Central Bank",
+    "callId": "09148d6b-a2c1-4703-a40b-40bd5a7d011f"
+   }
+  },
+  "t": 4.405
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2019/10/18/christine-lagarde-appointed-president-of-the-european-central-bank/",
+    "title": "Christine Lagarde appointed President of the European Central Bank - Consilium",
+    "callId": "09148d6b-a2c1-4703-a40b-40bd5a7d011f"
+   }
+  },
+  "t": 4.405
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ecb.europa.eu/press/pr/date/2011/html/pr111101.en.html",
+    "title": "Change of presidency of the European Central Bank",
+    "callId": "09148d6b-a2c1-4703-a40b-40bd5a7d011f"
+   }
+  },
+  "t": 4.405
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for the ECB president's tenure start date",
+   "tool": "search",
+   "callId": "09148d6b-a2c1-4703-a40b-40bd5a7d011f"
+  },
+  "t": 4.405
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_651a0e1d627b43acadf6de20a740fa2e_1",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "e80d9461-04bb-4893-9760-d89a40994375",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_651a0e1d627b43acadf6de20a740fa2e",
+   "output_index": 1
+  },
+  "t": 7.152
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_651a0e1d627b43acadf6de20a740fa2e_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_651a0e1d627b43acadf6de20a740fa2e",
+   "output_index": 1
+  },
+  "t": 7.152
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+    "title": "Executive Board members’ terms of office",
+    "callId": "e80d9461-04bb-4893-9760-d89a40994375"
+   }
+  },
+  "t": 7.152
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+    "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+    "callId": "e80d9461-04bb-4893-9760-d89a40994375"
+   }
+  },
+  "t": 7.152
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting contents on ECB presidential transitions",
+   "tool": "contents",
+   "callId": "e80d9461-04bb-4893-9760-d89a40994375"
+  },
+  "t": 7.152
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_651a0e1d627b43acadf6de20a740fa2e",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "As of 20 December 2026, Christine Lagarde is President of the European Central Bank; she took office on 1 November 2019.",
+    "grounding": [
+     {
+      "field": "structured.name",
+      "citations": [
+       {
+        "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+        "title": "Executive Board members’ terms of office"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.since",
+      "citations": [
+       {
+        "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+        "title": "Executive Board members’ terms of office"
+       },
+       {
+        "url": "https://www.ecb.europa.eu/press/pr/date/2019/html/ecb.pr191101~8f1889db97.en.html",
+        "title": "New President of the European Central Bank"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "name": "Christine Lagarde",
+     "since": "2019-11-01"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "Who is the President of the European Central Bank, and since when?",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "properties": {
+      "name": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "since": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "Date they took office, YYYY-MM-DD"
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-20T21:28:00.989Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-20T21:28:08.682Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 8.158
+ }
+]

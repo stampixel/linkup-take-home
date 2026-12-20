@@ -1,0 +1,60 @@
+{
+ "id": "20261220-163334-2b3078",
+ "query": "Where does Michael Mills, formerly Chief Revenue Officer of Ivanti, work now, and what is his job title?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Michael Mills, formerly Chief Revenue Officer of Ivanti, now works at ESO Solutions, Inc. His current job title is CRO.",
+  "structured": {
+   "employer": "ESO Solutions, Inc.",
+   "title": "CRO"
+  },
+  "grounding": [
+   {
+    "field": "employer",
+    "citations": [
+     {
+      "url": "https://www.technologue.in/news/90d184a1bc/eso-names-new-operations-and-revenue-leaders-deepening-its-ems-and-healthcare-expertise",
+      "title": "ESO Names New Operations and Revenue Leaders, Deepening Its EMS and Healthcare Expertise | Technologue",
+      "published": "2026-12-17",
+      "quote": "today announced two additions to its leadership team: Michael Mills as chief revenue officer and Kathrynne Johns as deputy chief operating officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "title",
+    "citations": [
+     {
+      "url": "https://www.financialcontent.com/article/gnwcq-2026-12-17-eso-names-new-operations-and-revenue-leaders-deepening-its-ems-and-healthcare-expertise",
+      "title": "ESO Names New Operations and Revenue Leaders, Deepening Its EMS and Healthcare Expertise | FinancialContent",
+      "published": "2026-12-17",
+      "quote": "ESO welcomes Michael Mills as CRO and Kathrynne Johns as deputy COO"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: chief revenue officer"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.023694,
+  "linkup": 0.011,
+  "model": 0.012694
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 1,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 21261,
+  "outputTokens": 1660
+ },
+ "seconds": 12.1,
+ "trace": "results/linkup/medium/traces/20261220-163334-2b3078",
+ "error": null
+}

@@ -1,0 +1,60 @@
+{
+ "id": "20261220-170817-e55553",
+ "query": "Where does Michael Mills, formerly Chief Revenue Officer of Ivanti, work now, and what is his job title?",
+ "effort": "high",
+ "status": "completed",
+ "output": {
+  "text": "Michael Mills, formerly Chief Revenue Officer of Ivanti, now works at ESO Solutions, Inc. The job title is unconfirmed: sources suggest chief revenue officer, but they disagree and neither the date nor whether the title is official settles it, so this answer is low confidence.",
+  "structured": {
+   "employer": "ESO Solutions, Inc.",
+   "title": "chief revenue officer"
+  },
+  "grounding": [
+   {
+    "field": "employer",
+    "citations": [
+     {
+      "url": "https://www.technologue.in/news/90d184a1bc/eso-names-new-operations-and-revenue-leaders-deepening-its-ems-and-healthcare-expertise",
+      "title": "ESO Names New Operations and Revenue Leaders, Deepening Its EMS and Healthcare Expertise | Technologue",
+      "published": "2026-12-17",
+      "quote": "As CRO, Mills joins ESO after nearly 10 years at Ivanti, a $1 billion enterprise IT and security software company, where he most recently served as CRO and previously as chief experience officer running global customer success, enablement and customer experience."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "title",
+    "citations": [
+     {
+      "url": "https://www.technologue.in/news/90d184a1bc/eso-names-new-operations-and-revenue-leaders-deepening-its-ems-and-healthcare-expertise",
+      "title": "ESO Names New Operations and Revenue Leaders, Deepening Its EMS and Healthcare Expertise | Technologue",
+      "published": "2026-12-17",
+      "quote": "ESO Solutions, Inc. (“ESO”), a leading data services and software provider for fire departments, EMS, hospitals, and government agencies, today announced two additions to its leadership team: Michael Mills as chief revenue officer and Kathrynne Johns as deputy chief operating officer."
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: CRO"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.105131,
+  "linkup": 0.044,
+  "model": 0.061131
+ },
+ "usage": {
+  "searches": 7,
+  "fetches": 9,
+  "rounds": 8,
+  "modelCalls": 25,
+  "inputTokens": 105345,
+  "outputTokens": 6128
+ },
+ "seconds": 41.32,
+ "trace": "results/linkup/high/traces/20261220-170817-e55553",
+ "error": null
+}

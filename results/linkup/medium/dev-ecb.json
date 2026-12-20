@@ -1,0 +1,51 @@
+{
+ "system": "linkup",
+ "effort": "medium",
+ "task_id": "dev-ecb",
+ "status": "completed",
+ "structured": {
+  "name": "Christine Lagarde",
+  "since": null
+ },
+ "text": "The current President of the European Central Bank is Christine Lagarde, and the sources confirm she has not been replaced. However, the exact date she took office could not be determined, because no page supported a specific value for it, so the 'since when' part of the question has no verified answer.",
+ "fields": {
+  "name": {
+   "value": "Christine Lagarde",
+   "confidence": "high",
+   "citations": [
+    "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+    "https://nl.wikipedia.org/wiki/Christine_Lagarde"
+   ],
+   "granularity": "field"
+  },
+  "since": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  }
+ },
+ "cost": 0.069912,
+ "seconds": 32.08,
+ "raw_path": "results/linkup/medium/dev-ecb.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup/medium/traces/20261220-173501-103401",
+  "schema_valid": true,
+  "usage": {
+   "searches": 5,
+   "fetches": 7,
+   "rounds": 4,
+   "modelCalls": 17,
+   "inputTokens": 83792,
+   "outputTokens": 7617
+  },
+  "cost_split": {
+   "total": 0.069912,
+   "linkup": 0.032,
+   "model": 0.037912
+  },
+  "agent_status": "completed"
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "20261220-160944-8b51b9",
+ "query": "Quelle est l'adresse du siège social de Mistral AI selon le registre des entreprises français ?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Selon le registre des entreprises français, le siège social de Mistral AI est situé au 15 rue des Halles, 75001 Paris. Le numéro SIREN associé à la société est 952418325.",
+  "structured": {
+   "address": "15 rue des Halles, 75001 Paris",
+   "siren": "952418325"
+  },
+  "grounding": [
+   {
+    "field": "address",
+    "citations": [
+     {
+      "url": "https://www.infogreffe.fr/entreprise/596bbc8b-fb64-4e22-98fb-9606567e92f1",
+      "title": "Mistral AI (952418325) à Paris - SASh | Infogreffe",
+      "published": null,
+      "quote": "15 rue des Halles, 75001 Paris · 8211Z Services administratifs combinés de bureau"
+     },
+     {
+      "url": "https://mistral.ai/fr/legal/",
+      "title": "Mentions légales | Mistral",
+      "published": null,
+      "quote": "dont le siège social est situé au 15 RUE DES HALLES, 75001 PARIS, FRANCE."
+     },
+     {
+      "url": "https://leguichetdesformalites.fr/entreprise/952418325-mistral-ai",
+      "title": "MISTRAL AI (75001 Paris) : dirigeants, SIREN et documents",
+      "published": null,
+      "quote": "Le siège social de MISTRAL AI est domicilié au 15 RUE des Halles 75001 Paris."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "siren",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/etablissement/95241832500025",
+      "title": "Siège social - MISTRAL AI à 75001 PARIS - SIRET 952 418 325 00025 | L’Annuaire des Entreprises",
+      "published": null,
+      "quote": "Cet établissement est le siège social de : MISTRAL AI · Unité légale ‣ 952 418 325 en activité"
+     },
+     {
+      "url": "https://leguichetdesformalites.fr/entreprise/952418325-mistral-ai",
+      "title": "MISTRAL AI (75001 Paris) : dirigeants, SIREN et documents",
+      "published": null,
+      "quote": "MISTRAL AI est identifiée par les numéros suivants : SIREN 952418325, SIRET du siège 95241832500025, numéro de TVA intracommunautaire FR95952418325."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006974,
+  "linkup": 0.005,
+  "model": 0.001974
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 11530,
+  "outputTokens": 1641
+ },
+ "seconds": 10.23,
+ "trace": "runs/20261220-160944-8b51b9",
+ "error": null
+}

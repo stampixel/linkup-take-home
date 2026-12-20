@@ -1,0 +1,148 @@
+{
+ "id": "20261220-165725-045a4f",
+ "query": "List every Python 3.15 release published so far (3.15.0 and its bugfix releases, not alphas, betas or release candidates), with the release date of each.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Python 3.15.0 was released on 2026-10-09, and its status as a final release is confirmed by the checked facts with medium-to-low confidence in the version label. Python 3.15.1 has a confirmed release date of 2026-10-21, but its version label rests on one unofficial source at medium confidence. Python 3.15.2 is confirmed as a version label, but its release date of 2026-10-25 is unconfirmed: sources disagree and neither the date nor its officialness is settled, so it is uncertain. No other Python 3.15 bugfix releases were found, so the list is 3.15.0 (2026-10-09), 3.15.1 (2026-10-21), and 3.15.2 (date uncertain).",
+  "structured": {
+   "releases": [
+    {
+     "version": "Python 3.15.1",
+     "release_date": "2026-10-21"
+    },
+    {
+     "version": "Python 3.15.2",
+     "release_date": "2026-10-25"
+    },
+    {
+     "version": "Python 3.15.0",
+     "release_date": "2026-10-09"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "releases[0].version",
+    "citations": [
+     {
+      "url": "https://www.python.org/downloads/release/python-3151/",
+      "title": "Python Release Python 3.15.1 | Python.org",
+      "published": "2026-10-21",
+      "quote": "Python 3.15.1 is an expedited security release and the first maintenance release of 3.15, containing around 330 bugfixes, build improvements and documentation changes from 117 contributors since 3.15.0."
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[0].release_date",
+    "citations": [
+     {
+      "url": "https://www.python.org/downloads/release/python-3151/",
+      "title": "Python Release Python 3.15.1 | Python.org",
+      "published": "2026-10-21",
+      "quote": "**Release date:** Oct. 21, 2026"
+     },
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": "2025-05-07",
+      "quote": "3.15.1: Wednesday, 2026-10-21"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "releases[1].version",
+    "citations": [
+     {
+      "url": "https://test.python.org/downloads/release/python-3152/",
+      "title": "Python Release Python 3.15.2 | Python.org",
+      "published": "2026-10-25",
+      "quote": "# Python 3.15.2"
+     },
+     {
+      "url": "https://www.python.org/downloads/release/python-3151/",
+      "title": "Python Release Python 3.15.1 | Python.org",
+      "published": null,
+      "quote": "[Python 3.15.2](https://www.python.org/downloads/release/python-3152/)."
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (low)"
+   },
+   {
+    "field": "releases[1].release_date",
+    "citations": [
+     {
+      "url": "https://test.python.org/downloads/release/python-3152/",
+      "title": "Python Release Python 3.15.2 | Python.org",
+      "published": "2026-10-25",
+      "quote": "**Release date:** Oct. 25, 2026"
+     },
+     {
+      "url": "https://www.python.org/doc/versions/",
+      "title": "Python documentation by version | Python.org",
+      "published": "2026-10-25",
+      "quote": "Python 3.15: Python 3.15.2, released on 25 October 2026 · Python 3.15.1, released on 21 October 2026 · Python 3.15.0, released on 9 October 2026"
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: 2026-10-26"
+   },
+   {
+    "field": "releases[2].version",
+    "citations": [
+     {
+      "url": "https://www.python.org/downloads/release/python-3150/",
+      "title": "Python Release Python 3.15.0 | Python.org",
+      "published": "2026-10-09",
+      "quote": "## This is the stable release of Python 3.15.0"
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (low)"
+   },
+   {
+    "field": "releases[2].release_date",
+    "citations": [
+     {
+      "url": "https://test.python.org/downloads/release/python-3150/",
+      "title": "Python Release Python 3.15.0 | Python.org",
+      "published": "2026-10-09",
+      "quote": "**Release date:** Oct. 9, 2026"
+     },
+     {
+      "url": "https://docs.python.org/3/whatsnew/3.15.html",
+      "title": "What’s new in Python 3.15 — Python 3.15.3 documentation",
+      "published": "2026-10-09",
+      "quote": "Python 3.15 was released on 9 October 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.076415,
+  "linkup": 0.038,
+  "model": 0.038415
+ },
+ "usage": {
+  "searches": 6,
+  "fetches": 8,
+  "rounds": 4,
+  "modelCalls": 21,
+  "inputTokens": 104300,
+  "outputTokens": 10445
+ },
+ "seconds": 40.3,
+ "trace": "results/linkup/medium/traces/20261220-165725-045a4f",
+ "error": null
+}

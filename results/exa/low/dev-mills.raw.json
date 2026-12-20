@@ -1,0 +1,88 @@
+{
+ "id": "agent_run_fec4ae1b62d340f5bfd625da03a37156",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Michael Mills, formerly Chief Revenue Officer of Ivanti, now works at ESO Solutions, Inc. as Chief Revenue Officer, per a Dec. 17, 2026 leadership announcement.",
+  "grounding": [
+   {
+    "field": "structured.employer",
+    "citations": [
+     {
+      "url": "https://markets.businessinsider.com/news-release/2026/12/17/3423548/0/en/eso-names-new-operations-and-revenue-leaders-deepening-its-ems-and-healthcare-expertise-kp07bb",
+      "title": "ESO Names New Operations and Revenue Leaders, Deepening Its EMS and Healthcare Expertise"
+     },
+     {
+      "url": "https://www.streetinsider.com/Globe+Newswire/ESO+Names+New+Operations+and+Revenue+Leaders%2C+Deepening+Its+EMS+and+Healthcare+Expertise/27488205.html",
+      "title": "ESO Names New Operations and Revenue Leaders, Deepening Its EMS and Healthcare Expertise"
+     },
+     {
+      "url": "https://menafn.com/1112132541/ESO-Names-New-Operations-And-Revenue-Leaders-Deepening-Its-EMS-And-Healthcare-Expertise",
+      "title": "ESO Names New Operations And Revenue Leaders, Deepening Its EMS And Healthcare Expertise"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.title",
+    "citations": [
+     {
+      "url": "https://markets.businessinsider.com/news-release/2026/12/17/3423548/0/en/eso-names-new-operations-and-revenue-leaders-deepening-its-ems-and-healthcare-expertise-kp07bb",
+      "title": "ESO Names New Operations and Revenue Leaders, Deepening Its EMS and Healthcare Expertise"
+     },
+     {
+      "url": "https://www.streetinsider.com/Globe+Newswire/ESO+Names+New+Operations+and+Revenue+Leaders%2C+Deepening+Its+EMS+and+Healthcare+Expertise/27488205.html",
+      "title": "ESO Names New Operations and Revenue Leaders, Deepening Its EMS and Healthcare Expertise"
+     },
+     {
+      "url": "https://menafn.com/1112132541/ESO-Names-New-Operations-And-Revenue-Leaders-Deepening-Its-EMS-And-Healthcare-Expertise",
+      "title": "ESO Names New Operations And Revenue Leaders, Deepening Its EMS And Healthcare Expertise"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "title": "Chief Revenue Officer",
+   "employer": "ESO Solutions, Inc."
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Where does Michael Mills, formerly Chief Revenue Officer of Ivanti, work now, and what is his job title?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "properties": {
+    "title": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "employer": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-20T21:27:42.372Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T21:27:44.925Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

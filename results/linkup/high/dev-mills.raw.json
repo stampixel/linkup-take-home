@@ -1,0 +1,60 @@
+{
+ "id": "20261220-173536-a2267b",
+ "query": "Where does Michael Mills, formerly Chief Revenue Officer of Ivanti, work now, and what is his job title?",
+ "effort": "high",
+ "status": "completed",
+ "output": {
+  "text": "Michael Mills, formerly Chief Revenue Officer of Ivanti, now works at ESO Solutions, Inc. His current job title is CRO (Chief Revenue Officer).",
+  "structured": {
+   "employer": "ESO Solutions, Inc.",
+   "title": "CRO"
+  },
+  "grounding": [
+   {
+    "field": "employer",
+    "citations": [
+     {
+      "url": "https://menafn.com/1112132541/ESO-Names-New-Operations-And-Revenue-Leaders-Deepening-Its-EMS-And-Healthcare-Expertise",
+      "title": "ESO Names New Operations And Revenue Leaders, Deepening Its EMS And Healthcare Expertise",
+      "published": "2026-12-17",
+      "quote": "today announced two additions to its leadership team: Michael Mills as chief revenue officer and Kathrynne Johns as deputy chief operating officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "title",
+    "citations": [
+     {
+      "url": "https://menafn.com/1112132541/ESO-Names-New-Operations-And-Revenue-Leaders-Deepening-Its-EMS-And-Healthcare-Expertise",
+      "title": "ESO Names New Operations And Revenue Leaders, Deepening Its EMS And Healthcare Expertise",
+      "published": "2026-12-17",
+      "quote": "ESO welcomes Michael Mills as CRO and Kathrynne Johns as deputy COO · AUSTIN, Texas, Dec. 17, 2026 (GLOBE NEWSWIRE) -- ESO Solutions, Inc."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Chief Revenue Officer"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.041201,
+  "linkup": 0.018,
+  "model": 0.023201
+ },
+ "usage": {
+  "searches": 3,
+  "fetches": 3,
+  "rounds": 4,
+  "modelCalls": 11,
+  "inputTokens": 45069,
+  "outputTokens": 3264
+ },
+ "seconds": 23.0,
+ "trace": "results/linkup/high/traces/20261220-173536-a2267b",
+ "error": null
+}

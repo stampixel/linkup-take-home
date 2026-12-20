@@ -1,0 +1,92 @@
+{
+ "id": "20261220-162946-c2ccc3",
+ "query": "What did Salesforce agree to pay to acquire Braze, and when was the deal announced?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Salesforce agreed to pay a total of 5.66 billion US dollars, or 47.50 US dollars per share, to acquire Braze. The announcement date is uncertain: the only support found is one unofficial source giving 2026-10-19, a medium-confidence result that could not be verified against an official source.",
+  "structured": {
+   "enterprise_value_usd": 5660000000.0,
+   "price_per_share_usd": 47.5,
+   "announced": "2026-10-19"
+  },
+  "grounding": [
+   {
+    "field": "enterprise_value_usd",
+    "citations": [
+     {
+      "url": "https://www.salesforce.com/news/press-releases/2026/10/20/salesforce-signs-definitive-agreement-to-acquire-braze/",
+      "title": "Salesforce Signs Definitive Agreement to Acquire Braze - Salesforce",
+      "published": "2026-10-20",
+      "quote": "for approximately $5.66 billion in enterprise value."
+     },
+     {
+      "url": "https://journalarta.com/en/2026/10/20/salesforce-announces-5-66-billion-braze-deal/",
+      "title": "Salesforce announces $5.66 billion Braze deal",
+      "published": "2026-10-20",
+      "quote": "Salesforce has agreed to buy customer-engagement platform Braze for $5.66 billion, with Braze shareholders set to receive $47.50 per share in cash."
+     },
+     {
+      "url": "https://tech.theworldinsiders.com/news/salesforce-agrees-to-buy-braze-for-about-us-5-66-billion/n239",
+      "title": "Salesforce agrees to buy Braze for about US$5.66 billion",
+      "published": "2026-10-20",
+      "quote": "Salesforce has reached an agreement to acquire customer messaging software company Braze in a transaction valued at about US$5.66 billion, including debt, the companies announced."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "price_per_share_usd",
+    "citations": [
+     {
+      "url": "https://www.salesforce.com/news/press-releases/2026/10/20/salesforce-signs-definitive-agreement-to-acquire-braze/",
+      "title": "Salesforce Signs Definitive Agreement to Acquire Braze - Salesforce",
+      "published": "2026-10-20",
+      "quote": "Under the terms of the agreement, holders of Braze Class A common stock will receive $47.50 in cash per share."
+     },
+     {
+      "url": "https://journalarta.com/en/2026/10/20/salesforce-announces-5-66-billion-braze-deal/",
+      "title": "Salesforce announces $5.66 billion Braze deal",
+      "published": "2026-10-20",
+      "quote": "Salesforce has agreed to buy customer-engagement platform Braze for $5.66 billion, with Braze shareholders set to receive $47.50 per share in cash."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "announced",
+    "citations": [
+     {
+      "url": "https://trophy.so/blog/salesforce-braze-acquisition",
+      "title": "Salesforce Braze Acquisition: What Braze Customers Should Do",
+      "published": "2026-12-10",
+      "quote": "Salesforce signed an agreement to buy Braze on 19 October 2026 and announced it the next day."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source; other values seen: 2026-10-20"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.050096,
+  "linkup": 0.021,
+  "model": 0.029096
+ },
+ "usage": {
+  "searches": 3,
+  "fetches": 6,
+  "rounds": 4,
+  "modelCalls": 14,
+  "inputTokens": 63431,
+  "outputTokens": 3342
+ },
+ "seconds": 20.98,
+ "trace": "results/linkup/medium/traces/20261220-162946-c2ccc3",
+ "error": null
+}

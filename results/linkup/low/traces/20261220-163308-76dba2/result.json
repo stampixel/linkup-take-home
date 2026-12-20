@@ -1,0 +1,60 @@
+{
+ "id": "20261220-163308-76dba2",
+ "query": "Where does Joey Humke work now, and what is his job title?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Joey Humke works at Submittable, and his current job title is Chief Revenue Officer. Both facts were confirmed against their sources.",
+  "structured": {
+   "employer": "Submittable",
+   "title": "Chief Revenue Officer"
+  },
+  "grounding": [
+   {
+    "field": "employer",
+    "citations": [
+     {
+      "url": "https://markets.businessinsider.com/news-release/2026/12/14/3420732/0/en/submittable-names-joey-humke-chief-revenue-officer-to-lead-its-next-chapter-of-growth-jo4q54",
+      "title": "Submittable Names Joey Humke Chief Revenue Officer to Lead Its Next Chapter of Growth",
+      "published": "2026-12-14",
+      "quote": "Submittable, the platform that powers more than $6 billion in grants, scholarships and corporate giving each year, today named Joey Humke as Chief Revenue Officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "title",
+    "citations": [
+     {
+      "url": "https://markets.businessinsider.com/news-release/2026/12/14/3420732/0/en/submittable-names-joey-humke-chief-revenue-officer-to-lead-its-next-chapter-of-growth-jo4q54",
+      "title": "Submittable Names Joey Humke Chief Revenue Officer to Lead Its Next Chapter of Growth",
+      "published": "2026-12-14",
+      "quote": "Submittable, the platform that powers more than $6 billion in grants, scholarships and corporate giving each year, today named Joey Humke as Chief Revenue Officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Chief Revenue Officer"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006657,
+  "linkup": 0.005,
+  "model": 0.001657
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 10822,
+  "outputTokens": 1150
+ },
+ "seconds": 8.22,
+ "trace": "results/linkup/low/traces/20261220-163308-76dba2",
+ "error": null
+}

@@ -1,0 +1,9 @@
+[
+ {"id":"apple_plain","q":"Apple fiscal 2026 10-K total net sales"},
+ {"id":"apple_prefer","q":"Find Apple's fiscal 2026 total net sales in the official 10-K. Prefer sec.gov and apple.com."},
+ {"id":"apple_domains","q":"Apple fiscal 2026 total net sales 10-K","includeDomains":["sec.gov","apple.com"]},
+ {"id":"ecb_domains","q":"Christine Lagarde President of the ECB term of office start date","includeDomains":["ecb.europa.eu","consilium.europa.eu"]},
+ {"id":"msft_domains","q":"Microsoft fiscal year 2026 operating income and revenue annual results","includeDomains":["microsoft.com","sec.gov"]},
+ {"id":"fetch_plain","fetch":"https://www.python.org/downloads/"},
+ {"id":"fetch_schema","fetch":"https://www.globenewswire.com/news-release/2026/12/17/3423548/0/en/eso-names-new-operations-and-revenue-leaders-deepening-its-ems-and-healthcare-expertise.html","schema":{"type":"object","properties":{"new_cro_name":{"type":"string"},"previous_employer":{"type":"string"},"announcement_date":{"type":"string","description":"Date the press release was issued"},"effective_start_date":{"type":"string","description":"Date the person starts the role. Only if the page states it explicitly, never the release date"}}}}
+]

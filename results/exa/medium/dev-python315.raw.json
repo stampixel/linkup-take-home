@@ -1,0 +1,122 @@
+{
+ "id": "agent_run_7f3d2e633752451387028b31b83c2d56",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Python 3.15 stable and bugfix releases published by 2026-12-20, with official release dates.",
+  "grounding": [
+   {
+    "field": "structured.releases[0]",
+    "citations": [
+     {
+      "url": "https://www.python.org/downloads/release/python-3150/",
+      "title": "Python Release Python 3.15.0 | Python.org"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.releases[1]",
+    "citations": [
+     {
+      "url": "https://www.python.org/downloads/release/python-3151/",
+      "title": "Python Release Python 3.15.1 | Python.org"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.releases[2]",
+    "citations": [
+     {
+      "url": "https://www.python.org/downloads/release/python-3152/",
+      "title": "Python Release Python 3.15.2 | Python.org"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.releases[3]",
+    "citations": [
+     {
+      "url": "https://www.python.org/downloads/release/python-3153/",
+      "title": "Python Release Python 3.15.3 | Python.org"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "releases": [
+    {
+     "version": "3.15.0",
+     "release_date": "2026-10-09"
+    },
+    {
+     "version": "3.15.1",
+     "release_date": "2026-10-21"
+    },
+    {
+     "version": "3.15.2",
+     "release_date": "2026-10-25"
+    },
+    {
+     "version": "3.15.3",
+     "release_date": "2026-12-08"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "List every Python 3.15 release published so far (3.15.0 and its bugfix releases, not alphas, betas or release candidates), with the release date of each.",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "releases"
+   ],
+   "properties": {
+    "releases": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "version",
+       "release_date"
+      ],
+      "properties": {
+       "version": {
+        "type": "string",
+        "description": "e.g. 3.15.1"
+       },
+       "release_date": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "YYYY-MM-DD"
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-20T21:54:49.213Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T21:55:08.573Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

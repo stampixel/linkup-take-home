@@ -1,0 +1,90 @@
+{
+ "id": "agent_run_a53f167092f6490698a6a767f447fa7e",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Salesforce agreed to acquire Braze for approximately $5.66 billion in enterprise value, with Braze shareholders receiving $47.50 in cash per share. The deal was announced on October 20, 2026.",
+  "grounding": [
+   {
+    "field": "structured.enterprise_value_usd",
+    "citations": [
+     {
+      "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Signs-Definitive-Agreement-to-Acquire-Braze/default.aspx",
+      "title": "Salesforce Signs Definitive Agreement to Acquire Braze"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.price_per_share_usd",
+    "citations": [
+     {
+      "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Signs-Definitive-Agreement-to-Acquire-Braze/default.aspx",
+      "title": "Salesforce Signs Definitive Agreement to Acquire Braze"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.announced",
+    "citations": [
+     {
+      "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Signs-Definitive-Agreement-to-Acquire-Braze/default.aspx",
+      "title": "Salesforce Signs Definitive Agreement to Acquire Braze"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "announced": "2026-10-20",
+   "price_per_share_usd": 47.5,
+   "enterprise_value_usd": 5660000000
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What did Salesforce agree to pay to acquire Braze, and when was the deal announced?",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "properties": {
+    "announced": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "YYYY-MM-DD"
+    },
+    "price_per_share_usd": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "enterprise_value_usd": {
+     "type": [
+      "number",
+      "null"
+     ]
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-20T21:28:04.002Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T21:28:12.597Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

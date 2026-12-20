@@ -1,0 +1,66 @@
+{
+ "id": "20261220-172927-bea846",
+ "query": "Who is the President of the European Central Bank, and since when?",
+ "effort": "high",
+ "status": "completed",
+ "output": {
+  "text": "The President of the European Central Bank is Christine Lagarde, who took office on 2019-11-01. She has not been replaced according to the confirmed findings.",
+  "structured": {
+   "name": "Christine Lagarde",
+   "since": "2019-11-01"
+  },
+  "grounding": [
+   {
+    "field": "name",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+      "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+      "published": "2026-12-14",
+      "quote": "Once appointed, Pablo Hernández de Cos will start his term as President on 8 February 2027, immediately after the current President, Christine Lagarde, steps down."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Pablo Hernández de Cos"
+   },
+   {
+    "field": "since",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.nl.html",
+      "title": "Executive Board members’ terms of office",
+      "published": "2026-07-07",
+      "quote": "| [Christine Lagarde](/ecb/decisions/html/cvlagarde.en.html) | President | 1.11.2019 | 7.2.2027 |"
+     },
+     {
+      "url": "https://newikis.com/simple/President_of_the_European_Central_Bank",
+      "title": "President of the European Central Bank - Newikis",
+      "published": "2011-11-01",
+      "quote": "(born 1956) [France](/simple/France \"France\") 1 November 2019 *Incumbent*"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.082895,
+  "linkup": 0.038,
+  "model": 0.044895
+ },
+ "usage": {
+  "searches": 6,
+  "fetches": 8,
+  "rounds": 6,
+  "modelCalls": 21,
+  "inputTokens": 85107,
+  "outputTokens": 10900
+ },
+ "seconds": 44.98,
+ "trace": "results/linkup/high/traces/20261220-172927-bea846",
+ "error": null
+}

@@ -1,0 +1,74 @@
+{
+ "results": [
+  {
+   "name": "PEP 790 – Python 3.15 发布计划 | peps.python.org - Python 增强提案",
+   "url": "https://peps.pythonlang.cn/pep-0790/",
+   "content": "# PEP 790 – Python 3.15 发布计划\n### [3.15.0 计划](#schedule)  \n以下日期采用 17 个月的开发周期，从而实现功能版本之间 12 个月的发布节奏，如 [PEP 602](https://peps.pythonlang.cn/pep-0602) 所定义。\n- 3.15 开发开始：2025 年 5 月 7 日，星期三\n- 3.15.0 alpha 1：2025 年 10 月 14 日，星期二  \n预期  \n- 3.15.0 alpha 2：2025 年 11 月 18 日，星期二\n- 3.15.0 alpha 3：2025 年 12 月 16 日，星期二\n- 3.15.0 alpha 4：2026 年 1 月 13 日，星期二\n- 3.15.0 alpha 5：2026 年 2 月 10 日，星期二\n- 3.15.0 alpha 6：2026 年 3 月 10 日，星期二\n- 3.15.0 alpha 7：2026 年 4 月 7 日，星期二\n- 3.15.0 beta 1：2026 年 5 月 5 日，星期二（此后不再添加新功能。）\n- 3.15.0 beta 2：2026 年 5 月 26 日，星期二\n- 3.15.0 beta 3：2026 年 6 月 16 日，星期二\n- 3.15.0 beta 4：2026 年 7 月 14 日，星期二\n- 3.15.0 candidate 1：2026 年 7 月 28 日，星期二\n- 3.15.0 candidate 2：2026 年 9 月 1 日，星期二\n- 3.15.0 final：2026 年 10 月 1 日，星期四  \n后续每两个月发布一次错误修复版本。",
+   "favicon": "https://favicons.linkup.so?domain=peps.pythonlang.cn",
+   "type": "text"
+  },
+  {
+   "name": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+   "url": "https://peps.python.org/pep-0790/",
+   "content": "# PEP 790 – Python 3.15 Release Schedule\nCreated:\n## [Release schedule](#release-schedule)  \n### [3.15.0 schedule](#schedule)  \nThe dates below use a 17-month development period that results in a 12-month release cadence between feature versions, as defined by [PEP 602](https://peps.python.org/pep-0602).\n- 3.15 development begins: Wednesday, 2025-05-07\n- 3.15.0 alpha 1: Tuesday, 2025-10-14\n- 3.15.0 alpha 2: Wednesday, 2025-11-19\n- 3.15.0 alpha 3: Tuesday, 2025-12-16\n- 3.15.0 alpha 4: Tuesday, 2026-01-13\n- 3.15.0 alpha 5: Wednesday, 2026-01-14\n- 3.15.0 alpha 6: Wednesday, 2026-02-11\n- 3.15.0 alpha 7: Tuesday, 2026-03-10\n- 3.15.0 alpha 8: Tuesday, 2026-04-07\n- 3.15.0 beta 1: Thursday, 2026-05-07 (No new features beyond this point.)\n- 3.15.0 beta 2: Tuesday, 2026-06-02\n- 3.15.0 beta 3: Tuesday, 2026-06-23\n- 3.15.0 beta 4: Saturday, 2026-07-18\n- 3.15.0 candidate 1: Tuesday, 2026-08-04\n- 3.15.0 candidate 2: Tuesday, 2026-09-01\n- 3.15.0 candidate 3: Friday, 2026-10-02\n- 3.15.0 final: Friday, 2026-10-09\n### [3.15 lifespan](#lifespan)  \n- Python 3.15 will receive bugfix updates approximately every second month for two years.\n- Around the time of the release of 3.17.0 final, the final 3.15 bugfix update will be released.\n- After that, it is expected that security updates (source only) will be released for the next three years, until five years after the release of 3.15.0 final, so until approximately October 2031.",
+   "favicon": "https://favicons.linkup.so?domain=peps.python.org",
+   "type": "text"
+  },
+  {
+   "name": "Status of Python versions",
+   "url": "https://devguide.python.org/versions/",
+   "content": "Dates shown in *italic* are scheduled and can be adjusted.  \n| Branch | Schedule | Status | First release | End of life | Release manager |\n| 3.15 | [**PEP 790**](https://peps.python.org/pep-0790/) | bugfix | 2026-10-09 | *2031-10* | Hugo van Kemenade |\nPython releases go through five phases, as described in **PEP 602**. Release managers can adjust specific dates as needed.\nBefore the first beta, the next full release can accept new features, bug fixes, and security fixes.\nAfter the first beta, no new features can go in, but feature fixes (including significant changes to new features), bug fixes, and security fixes are accepted for the upcoming feature release.  \nbugfix:  \nOnce a version has been fully released, bug fixes and security fixes are accepted. New binaries are built and released roughly every two months. This phase is also called  \n**maintenance**mode or**stable**release.\nAfter two years (18 months for versions before 3.13), only security fixes are accepted and no more binaries are released.",
+   "favicon": "https://favicons.linkup.so?domain=devguide.python.org",
+   "type": "text"
+  },
+  {
+   "name": "Python Release Python 3.15.0 | Python.org",
+   "url": "https://test.python.org/downloads/release/python-3150/",
+   "content": "# Python 3.15.0  \n[Python 3.15.2](https://www.python.org/downloads/release/python-3152/).  \n**Release date:** Oct. 9, 2026\n### Interpreter improvements  \n- [PEP 810](https://docs.python.org/3/whatsnew/3.15.html#whatsnew315-lazy-imports): Explicit lazy imports for faster startup times\n- [PEP 814](https://docs.python.org/3/whatsnew/3.15.html#whatsnew315-frozendict): Add`frozendict`built-in type\n- [PEP 661](https://docs.python.org/3/whatsnew/3.15.html#whatsnew315-sentinel): Add`sentinel`built-in type\n- [PEP 798](https://docs.python.org/3/whatsnew/3.15.html#whatsnew315-unpacking-in-comprehensions): Unpacking in comprehensions\n- [PEP 686](https://docs.python.org/3/whatsnew/3.15.html#whatsnew315-utf8-default): Python now uses UTF-8 as the default encoding\n- [PEP 829](https://docs.python.org/3/whatsnew/3.15.html#whatsnew315-startup-files): Package startup configuration files\n- The [experimental JIT compiler](https://docs.python.org/3/whatsnew/3.15.html#whatsnew315-jit)has been significantly upgraded, with 7-8% geometric mean performance improvement on x86-64 Linux over the standard interpreter, and 11-12% speedup on AArch64 macOS over the tail-calling interpreter\n- [Improved error messages](https://docs.python.org/3/whatsnew/3.15.html#improved-error-messages)\n- [PEP 790](https://peps.python.org/pep-0790/), 3.15 release schedule",
+   "favicon": "https://favicons.linkup.so?domain=test.python.org",
+   "type": "text"
+  },
+  {
+   "name": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+   "url": "https://peps.python.org/pep-0790/",
+   "content": "# PEP 790 – Python 3.15 Release Schedule\nCreated:  \n26-Apr-2025  \nPython-Version:\n## [Abstract](#abstract)  \nThis document describes the development and release schedule for Python 3.15.\n### [3.15.0 schedule](#schedule)  \nThe dates below use a 17-month development period that results in a 12-month release cadence between feature versions, as defined by [PEP 602](https://peps.python.org/pep-0602).  \nActual:  \n- 3.15 development begins: Wednesday, 2025-05-07\n- 3.15.0 alpha 1: Tuesday, 2025-10-14\n- 3.15.0 alpha 2: Wednesday, 2025-11-19\n- 3.15.0 alpha 3: Tuesday, 2025-12-16\n- 3.15.0 alpha 4: Tuesday, 2026-01-13\n- 3.15.0 alpha 5: Wednesday, 2026-01-14\n- 3.15.0 alpha 6: Wednesday, 2026-02-11\n- 3.15.0 alpha 7: Tuesday, 2026-03-10\n- 3.15.0 alpha 8: Tuesday, 2026-04-07\n- 3.15.0 beta 1: Thursday, 2026-05-07 (No new features beyond this point.)\n- 3.15.0 beta 2: Tuesday, 2026-06-02\n- 3.15.0 beta 3: Tuesday, 2026-06-23\n- 3.15.0 beta 4: Saturday, 2026-07-18\n- 3.15.0 candidate 1: Tuesday, 2026-08-04\n- 3.15.0 candidate 2: Tuesday, 2026-09-01\n- 3.15.0 candidate 3: Friday, 2026-10-02\n- 3.15.0 final: Friday, 2026-10-09",
+   "favicon": "https://favicons.linkup.so?domain=peps.python.org",
+   "type": "text"
+  },
+  {
+   "name": "PEPs API | peps.python.org",
+   "url": "https://peps.python.org/api/",
+   "content": "```\n## release-cycle.json  \nThere is a read-only JSON document of Python releases available at [https://peps.python.org/api/release-cycle.json](https://peps.python.org/api/release-cycle.json).  \nEach feature version is represented as a JSON object, keyed by the minor version number (“X.Y”).\n{\n\"<language version number>\": {\n\"branch\": string,\n\"pep\": integer,\n\"status\": 'feature' | 'prerelease' | 'bugfix' | 'security' | 'end-of-life',\n\"first_release\": string,  // Date formatted as YYYY-MM-DD\n\"end_of_life\": string,  // Date formatted as YYYY-MM-DD\n\"release_manager\": string\n},\n{\n\"3.15\": {\n\"branch\": \"main\",\n\"pep\": 790,\n\"status\": \"feature\",\n\"first_release\": \"2026-10-01\",\n\"end_of_life\": \"2031-10\",\n\"release_manager\": \"Hugo van Kemenade\"\n},\nAn iCalendar file of Python release dates is available at [https://peps.python.org/release-schedule.ics](https://peps.python.org/release-schedule.ics).",
+   "favicon": "https://favicons.linkup.so?domain=peps.python.org",
+   "type": "text"
+  },
+  {
+   "name": "PEP 0 – Index of Python Enhancement Proposals (PEPs) | peps.python.org",
+   "url": "https://peps.python.org/pep-0000/",
+   "content": "| IA | [790](../pep-0790/ \"PEP 790 – Python 3.15 Release Schedule\") | [Python 3.15 Release Schedule](../pep-0790/ \"PEP 790 – Python 3.15 Release Schedule\") | Hugo van Kemenade | [3.15](../pep-0790/ \"PEP 790 – Python 3.15 Release Schedule\") |\n| SF | [799](../pep-0799/ \"PEP 799 – A dedicated profiling package for organizing Python profiling tools\") | [A dedicated profiling package for organizing Python profiling tools](../pep-0799/ \"PEP 799 – A dedicated profiling package for organizing Python profiling tools\") | Pablo Galindo Salgado, László Kiss Kollár | [3.15](../pep-0790/ \"PEP 790 – Python 3.15 Release Schedule\") |\n| SF | [800](../pep-0800/ \"PEP 800 – Disjoint bases in the type system\") | [Disjoint bases in the type system](../pep-0800/ \"PEP 800 – Disjoint bases in the type system\") | Jelle Zijlstra | [3.15](../pep-0790/ \"PEP 790 – Python 3.15 Release Schedule\") |\n| SF | [803](../pep-0803/ \"PEP 803 – “abi3t”: Stable ABI for Free-Threaded Builds\") | [“abi3t”: Stable ABI for Free-Threaded Builds](../pep-0803/ \"PEP 803 – “abi3t”: Stable ABI for Free-Threaded Builds\") | Petr Viktorin, Nathan Goldbaum | [3.15](../pep-0790/ \"PEP 790 – Python 3.15 Release Schedule\") |",
+   "favicon": "https://favicons.linkup.so?domain=peps.python.org",
+   "type": "text"
+  },
+  {
+   "name": "Status of Python versions",
+   "url": "https://devguide.python.org/versions/",
+   "content": "The `main` branch is currently the future Python 3.16, and is the only branch that accepts new features. The latest release for each Python version can be found on the [download page](https://www.python.org/downloads/).\nDates shown in *italic* are scheduled and can be adjusted.  \n| Branch | Schedule | Status | First release | End of life | Release manager |\n| 3.15 | [**PEP 790**](https://peps.python.org/pep-0790/) | bugfix | 2026-10-09 | *2031-10* | Hugo van Kemenade |",
+   "favicon": "https://favicons.linkup.so?domain=devguide.python.org",
+   "type": "text"
+  },
+  {
+   "name": "Development Cycle - Python Developer's Guide",
+   "url": "https://devguide.python.org/devcycle/",
+   "content": "Each release of Python is tagged in the source repo with a tag of the form vX.Y.ZTN, where X is the major version, Y is the minor version, Z is the micro version, T is the…\nThese releases have a micro version number greater than zero. The only changes allowed to occur in a maintenance branch without debate are bug fixes. Also, a general rule for maintenance branches is that compatibility must not be broken at any point between sibling micro releases (3.5.1, 3.5.2, etc.).\nTo clarify terminology, Python uses a major.minor.micro nomenclature for production-ready releases. So for Python 3.1.2 final, that is a major version of 3, a minor version of 1, and a micro version of 2.\nAt some point during the life-cycle of a release, a new maintenance branch is created to host all bug fixing activity for further micro versions in a feature version (3.8.1, 3.8.2, etc.).\nEach release of Python is tagged in the source repo with a tag of the form vX.Y.ZTN, where X is the major version, Y is the minor version, Z is the micro version, T is the release level (a for alpha releases, b for beta, rc release candidate, and null for final releases), and N is the release serial number. Some examples of release tags: v3.7.0a1, v3.6.3, v2.7.14rc1.",
+   "favicon": "https://favicons.linkup.so?domain=devguide.python.org",
+   "type": "text"
+  },
+  {
+   "name": "Development cycle",
+   "url": "https://devguide.python.org/developer-workflow/development-cycle/",
+   "content": "To clarify terminology, Python uses a `major.minor.micro` nomenclature for production-ready releases.\n- new  \n*major versions*are exceptional; they only come when strongly incompatible changes are deemed necessary, and are planned very long in advance;\n- new  \n*minor versions*are feature releases; they get released annually, from the current[in-development](#indevbranch)branch;\n- new  \n*micro versions*are bugfix releases; they get released roughly every 2 months; they are prepared in[maintenance](#maintbranch)branches.  \nWe also publish non-final versions which get an additional qualifier: [Alpha](#alpha), [Beta](#beta), [release candidate](#rc). These versions are aimed at testing by advanced users, not production use.  \nEach release of Python is tagged in the source repo with a tag of the form `vX.Y.ZTN`, where `X` is the major version, `Y` is the minor version, `Z` is the micro version, `T` is the release level (`a` for alpha releases, `b` for beta, `rc` release candidate, and *null* for final releases), and `N` is the release serial number.\nThe [Status of Python versions](https://devguide.python.org/versions/#versions) page contains list of active and end-of-life branches.  \nThe latest release for each Python version can be found on the [download page](https://www.python.org/downloads/).\n| Hugo van Kemenade | Python 3.14 and 3.15 Release Manager | hugovk |",
+   "favicon": "https://favicons.linkup.so?domain=devguide.python.org",
+   "type": "text"
+  }
+ ]
+}

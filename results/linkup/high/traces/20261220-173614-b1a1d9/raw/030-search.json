@@ -1,0 +1,84 @@
+{
+ "results": [
+  {
+   "name": "Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18 are out - Core Development - Discussions on Python.org",
+   "url": "https://discuss.python.org/t/python-3-15-2-3-14-10-3-13-18-3-12-16-and-3-11-18-are-out/109678",
+   "content": "Here are expedited security releases of Python 3.15, 3.14, 3.13, 3.12 and 3.11.  \nThey address [the compromised eMudhra intermediate CA keys](https://discuss.python.org/t/information-for-python-users-regarding-emudhra-emsign-ca-certificate-security-incident/109576). These keys are now blocked by the `ssl` module as a last resort against their use. Normal uses of `pip`, including to upgrade `pip` itself, are now safe from attacks based on those compromised keys, even if `pip` hasn’t been updated yet.  \n- Python 3.15.2 and 3.14.10 come with binary installers.\n- Python 3.13.18, 3.12.16 and 3.11.18 are source-only security releases.\nThis fix was already included in Python 3.15.0 and 3.14.9.  \n- [gh-157579](https://github.com/python/cpython/issues/157579): Fix race condition in the cleanup of`tempfile.TemporaryDirectory`  \nFor the full details, see the [3.15.2 changelog](https://docs.python.org/release/3.15.2/whatsnew/changelog.html), [3.14.10 changelog](https://docs.python.org/release/3.14.10/whatsnew/changelog.html), [3.13.18 changelog](https://docs.python.org/release/3.13.18/whatsnew/changelog.html), [3.12.16 changelog](https://docs.python.org/release/3.12.16/whatsnew/changelog.html) and [3.11.18 changelog](https://docs.python.org/release/3.11.18/whatsnew/changelog.html).",
+   "favicon": "https://favicons.linkup.so?domain=discuss.python.org",
+   "publishedAt": "2026-10-26",
+   "type": "text"
+  },
+  {
+   "name": "Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18 are out | Python Insider",
+   "url": "https://blog.python.org/2026/10/python-3152-31410-31318-31216-31118/",
+   "content": "# Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18 are out  \nHere are expedited security releases of Python 3.15, 3.14, 3.13, 3.12 and 3.11.  \nThey address [the compromised eMudhra intermediate CA keys](https://discuss.python.org/t/information-for-python-users-regarding-emudhra-emsign-ca-certificate-security-incident/109576). These keys are now blocked by the `ssl` module as a last resort against their use. Normal uses of `pip`, including to upgrade `pip` itself, are now safe from attacks based on those compromised keys, even if `pip` hasn’t been updated yet.  \nPython 3.15.2 and 3.14.10 come with binary installers. Python 3.13.18, 3.12.16 and 3.11.18 are source-only security releases.\nThis fix was already included in Python 3.15.0 and 3.14.9.  \n- [gh-157579](https://github.com/python/cpython/issues/157579): Fix race condition in the cleanup of`tempfile.TemporaryDirectory`  \nFor the full details, see the [3.15.2 changelog](https://docs.python.org/release/3.15.2/whatsnew/changelog.html), [3.14.10 changelog](https://docs.python.org/release/3.14.10/whatsnew/changelog.html), [3.13.18 changelog](https://docs.python.org/release/3.13.18/whatsnew/changelog.html), [3.12.16 changelog](https://docs.python.org/release/3.12.16/whatsnew/changelog.html) and [3.11.18 changelog](https://docs.python.org/release/3.11.18/whatsnew/changelog.html).",
+   "favicon": "https://favicons.linkup.so?domain=blog.python.org",
+   "publishedAt": "2026-10-26",
+   "type": "text"
+  },
+  {
+   "name": "Variables referencing Lazily Imported modules load the modules - Python Help - Discussions on Python.org",
+   "url": "https://discuss.python.org/t/variables-referencing-lazily-imported-modules-load-the-modules/109948",
+   "content": ">>> print(sys.version)\n3.15.2 (main, Nov  5 2026, 19:26:30) [GCC 15.2.0]\nOther examples, each done with a new REPL session in Docker `python:3.15-alpine` (3.15.2 currently).",
+   "favicon": "https://favicons.linkup.so?domain=discuss.python.org",
+   "publishedAt": "2026-11-08",
+   "type": "text"
+  },
+  {
+   "name": "Python 3.15.1, 3.14.9 and 3.13.17 are out | Python Insider",
+   "url": "https://blog.python.org/2026/10/python-3151-3149-31317/",
+   "content": "# Python 3.15.1, 3.14.9 and 3.13.17 are out  \nHere are expedited security releases of Python 3.15 and 3.14, and a special security release of 3.13.  \nThey all upgrade the bundled pip to version 26.2.2, which includes certifi 2026.10.19 to address the [eMudhra / emSign CA certificate security incident](https://emudhra.we-have-a-problem.com/).\nFor all existing virtual environments on your system, please upgrade pip and uv to the latest versions.\npython -m pip install \"pip @ https://files.pythonhosted.org/packages/3f/06/3e4420302363fbb71be3c7f35ce042f54bfca330e3e66b3a2e3c4cca579f/pip-26.2.2-py3-none-any.whl#sha256=fd7f4dfa8190e014013b9f08f3e973f4e4c26ffd179a204895533a7254813a70\"\nAdditionally, the macOS installer for this release is built with a pre-release of Tk, fixing [a possible hang on macOS 27.0](https://github.com/python/cpython/issues/158053) in applications using `tkinter`, like `IDLE`, in older releases.",
+   "favicon": "https://favicons.linkup.so?domain=blog.python.org",
+   "publishedAt": "2026-10-21",
+   "type": "text"
+  },
+  {
+   "name": "Formalizing CPython in Lean: findings from a machine-checked model, and how you&#39;d like them - Core Development - Discussions on Python.org",
+   "url": "https://discuss.python.org/t/formalizing-cpython-in-lean-findings-from-a-machine-checked-model-and-how-youd-like-them/109978",
+   "content": "Hi all,  \nSince late October I’ve been building a model of CPython 3.15.2 in Lean 4, a proof assistant.\nThat has produced 418 reports that reproduce on 3.15.2.\n- Write-up: [Formalizing CPython](https://broyojo.com/python-formalization/)\n- Code, models and all bug records: [GitHub - Broyojo/python-formalization: Formalizing CPython 3.15.2 in Lean 4; bugs found along the way · GitHub](https://github.com/Broyojo/python-formalization)",
+   "favicon": "https://favicons.linkup.so?domain=discuss.python.org",
+   "publishedAt": "2026-11-09",
+   "type": "text"
+  },
+  {
+   "name": "About None value not stored to _ in interactive mode - Python Help - Discussions on Python.org",
+   "url": "https://discuss.python.org/t/about-none-value-not-stored-to-in-interactive-mode/109745",
+   "content": "*“In interactive mode, if the value is not None, it is converted to a string \\[…] and the resulting string is written to standard output on a line by itself”* (source: [7. Simple statements — Python 3.15.2 documentation](https://docs.python.org/3/reference/simple_stmts.html#expression-statements)).",
+   "favicon": "https://favicons.linkup.so?domain=discuss.python.org",
+   "publishedAt": "2026-10-29",
+   "type": "text"
+  },
+  {
+   "name": "Why are the CPython tests shipped as part of the stdlib? - Core Development - Discussions on Python.org",
+   "url": "https://discuss.python.org/t/why-are-the-cpython-tests-shipped-as-part-of-the-stdlib/110269",
+   "content": "My pyenv-created 3.15.2 Python installation uses 314Mb of disk space, and the lib/python3.15/test directory is 175Mb, or 55% of the total.",
+   "favicon": "https://favicons.linkup.so?domain=discuss.python.org",
+   "publishedAt": "2026-11-24",
+   "type": "text"
+  },
+  {
+   "name": "Possible to remove Windows context menu &gt; New &gt; Python Script entry? - Python Help - Discussions on Python.org",
+   "url": "https://discuss.python.org/t/possible-to-remove-windows-context-menu-new-python-script-entry/109932",
+   "content": "Running Windows 11 with Python Install Manager 26.4.msix (updated to Python 3.15.2), is it possible to remove the Windows context menu &gt; New &gt; Python Script entry, if so, how?",
+   "favicon": "https://favicons.linkup.so?domain=discuss.python.org",
+   "publishedAt": "2026-11-07",
+   "type": "text"
+  },
+  {
+   "name": "Python 3.15: following tradition, let's have a surprise rc3! - Core Development - Discussions on Python.org",
+   "url": "https://discuss.python.org/t/python-3-15-following-tradition-lets-have-a-surprise-rc3/109313?u=hugovk",
+   "content": "Following recent tradition, I’m going to add a surprise third release candidate for Python 3.15.0! We got some last-minute lazy-import release blockers, and it makes sense to include them in 3.15.0 final. It also makes sense to give a bit of time to test them properly, so today’s planned 3.15.0 final is postponed, and I’m going to release a 3.15.0rc3 tomorrow, assuming everything is in place.",
+   "favicon": "https://favicons.linkup.so?domain=discuss.python.org",
+   "publishedAt": "2026-10-01",
+   "type": "text"
+  },
+  {
+   "name": "Tachyon, --async-aware issues on macOS? - Async-SIG - Discussions on Python.org",
+   "url": "https://discuss.python.org/t/tachyon-async-aware-issues-on-macos/110289",
+   "content": "- Run on Python 3.15.0 and 3.15.2",
+   "favicon": "https://favicons.linkup.so?domain=discuss.python.org",
+   "publishedAt": "2026-11-25",
+   "type": "text"
+  }
+ ]
+}

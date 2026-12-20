@@ -1,0 +1,76 @@
+{
+ "results": [
+  {
+   "name": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+   "url": "https://peps.python.org/pep-0790/",
+   "content": "# PEP 790 – Python 3.15 Release Schedule\n### [Bugfix releases](#bugfix-releases)  \nActual:  \n- 3.15.1: Wednesday, 2026-10-21\n- 3.15.2: Monday, 2026-10-26\n- 3.15.3: Tuesday, 2026-12-08\n- Python 3.15 will receive bugfix updates approximately every second month for two years.\n- Around the time of the release of 3.17.0 final, the final 3.15 bugfix update will be released.\n- After that, it is expected that security updates (source only) will be released for the next three years, until five years after the release of 3.15.0 final, so until approximately October 2031.",
+   "favicon": "https://favicons.linkup.so?domain=peps.python.org",
+   "type": "text"
+  },
+  {
+   "name": "Python Release Python 3.15.1 | Python.org",
+   "url": "https://www.python.org/downloads/release/python-3151/",
+   "content": "Release date: Oct. 21, 2026 · Python 3.15.1 is an expedited security release and the first maintenance release of 3.15, containing around…\nThe official home of the Python Programming Language\nFor more details on the changes to Python 3.15, see What’s new in Python 3.15. ... The installer we offer for Windows is being replaced by our new install manager, which can be installed from the Windows Store or from its download page. See our documentation for more information. The JSON file available for download contains the list of all the installable packages available as part of this release, including file URLs and hashes, but is not required to install the latest release.\nThe traditional installer will remain available throughout the 3.14 and 3.15 releases.\nSome of the major new features and changes in Python 3.15 are:",
+   "favicon": "https://favicons.linkup.so?domain=www.python.org",
+   "type": "text"
+  },
+  {
+   "name": "Python Source Releases for Source release",
+   "url": "https://www.python.org/downloads/source/",
+   "content": "Stable Releases: Python 3.15.1 - Oct. 21, 2026 · Download Gzipped source tarball · Download XZ compressed source tarball · Python 3.15.0 - Oct. 9, 2026\nPython 3.15.0 - Oct. 9, 2026 ... Python 3.11.17 - Oct. 1, 2026\nPython 3.10.22 - Oct. 1, 2026 ... Python 3.12.15 - Sept.\nPython 3.13.15 - Aug. 5, 2026 ... Python 3.14.7 - Aug. 5, 2026 ... Python 3.13.12 - Feb. 3, 2026 ... Python 3.14.3 - Feb. 3, 2026 ... Python 3.14.2 - Dec. 5, 2025 ... Python 3.13.11 - Dec. 5, 2025 ... Python 3.14.1 - Dec.\nPython 3.12.7 - Oct. 1, 2024 ... Python 3.11.10 - Sept. 7, 2024 ... Python 3.10.15 - Sept.",
+   "favicon": "https://favicons.linkup.so?domain=www.python.org",
+   "type": "text"
+  },
+  {
+   "name": "Python 3.15.1, 3.14.9 and 3.13.17 are out - Core Development - Discussions on Python.org",
+   "url": "https://discuss.python.org/t/python-3-15-1-3-14-9-and-3-13-17-are-out/109595",
+   "content": "…the bundled pip to version 26.2.2, which includes certifi 2026.10.19 to address the eMudhra / emSign CA certificate security incident.\nHere are expedited security releases of Python 3.15 and 3.14, and a special security release of 3.13. Python 3.15.1 Python 3.14.9 Python 3.13.17 They all upgrade the bundled pip to version 26.2.2, which includes certi…\nIf you cannot immediately upgrade to this release, you can upgrade certificates for a Python 3.15 macOS installation and pip itself via:\nWe don’t normally update pip for security releases like Python 3.13 because of backward compatibility concerns, but since 3.13 only just entered security-only mode, doing a special release with installers seemed prudent. See the Discourse announcement for more information. For all existing virtual environments on your system, please upgrade pip and uv to the latest versions. ... python -m pip install \"pip @ https://files.pythonhosted.org/packages/3f/06/3e4420302363fbb71be3c7f35ce042f54bfca330e3e66b3a2e3c4cca579f/pip-26.2.2-py3-none-any.whl#sha256=fd7f4dfa8190e014013b9f08f3e973f4e4c26ffd179a204895533a7254813a70\"\nThey are source-only releases, and there is no pip release that doesn’t include new features as well as the security fix. If you are building 3.11 or 3.12 from source, and you want to upgrade the bundled pip, all you need to do is replace the pip wheel and change the pip version in ensurepip\\__init__.py.",
+   "favicon": "https://favicons.linkup.so?domain=discuss.python.org",
+   "publishedAt": "2026-10-21",
+   "type": "text"
+  },
+  {
+   "name": "Python 3.15.1, 3.14.9 and 3.13.17 are out | Python Insider",
+   "url": "https://blog.python.org/2026/10/python-3151-3149-31317/",
+   "content": "Python 3.15.1 · Python 3.14.9 · Python 3.13.17 · Three certified security releases for 3.15, 3.14 and 3.13.\nHere are expedited security releases of Python 3.15 and 3.14, and a special security release of 3.13.\nIf you cannot immediately upgrade to this release, you can upgrade certificates for a Python 3.15 macOS installation and pip itself via:\nWe don’t normally update pip for security releases like Python 3.13 because of backward compatibility concerns, but since 3.13 only just entered security-only mode, doing a special release with installers seemed prudent. See the Discourse announcement for more information. For all existing virtual environments on your system, please upgrade pip and uv to the latest versions. ... python -m pip install \"pip @ https://files.pythonhosted.org/packages/3f/06/3e4420302363fbb71be3c7f35ce042f54bfca330e3e66b3a2e3c4cca579f/pip-26.2.2-py3-none-any.whl#sha256=fd7f4dfa8190e014013b9f08f3e973f4e4c26ffd179a204895533a7254813a70\"\n/Library/Frameworks/Python.framework/Versions/3.15/bin/python3.15 -m pip install \"pip @ https://files.pythonhosted.org/packages/3f/06/3e4420302363fbb71be3c7f35ce042f54bfca330e3e66b3a2e3c4cca579f/pip-26.2.2-py3-none-any.whl#sha256=fd7f4dfa8190e014013b9f08f3e973f4e4c26ffd179a204895533a7254813a70\" /Library/Frameworks/Python.framework/Versions/3.15/bin/python3.15 -m pip install --upgrade certifi /Library/Frameworks/PythonT.framework/Versions/3.15/bin/python3.15t -m pip install \"pip @ https://files.pythonhosted.org/packages/3f/06/3e4420302363fbb71be3c7f35ce042f54bfca330e3e66b3a2e3c4cca579f/pip-26.2.2-py3-none-any.whl#sha256=fd7f4dfa8190e014013b9f08f3e973f4e4c26ffd179a204895533a7254813a70\"",
+   "favicon": "https://favicons.linkup.so?domain=blog.python.org",
+   "type": "text"
+  },
+  {
+   "name": "Python documentation by version | Python.org",
+   "url": "https://www.python.org/doc/versions/",
+   "content": "Python 3.15: Python 3.15.2, released on 25 October 2026 · Python 3.15.1, released on 21 October 2026 · Python 3.15.0, released on 9 October 2026\nPython 3.10.22, released on 1 October 2026 · Python 3.10.21, released on 12 August 2026 · Python 3.10.20, released on 3 March 2026 · Python 3.10.19, released on 9 October 2025 · Python 3.10.18, released on 3 June 2025 · Python 3.10.17, released on 8 April 2025 · Python 3.10.16, released on 3 December 2024 · Python 3.10.15, released on 7 September 2024 ·",
+   "favicon": "https://favicons.linkup.so?domain=www.python.org",
+   "type": "text"
+  },
+  {
+   "name": "Download Python | Python.org",
+   "url": "https://www.python.org/downloads/",
+   "content": "Looking for a specific release? Python 3.15.1 Oct. 21, 2026 Download Release notes\nPython 3.14.1 Dec. 2, 2025 Download Release notes · Python 3.14.0 Oct. 7, 2025 Download Release notes · Python 3.13.18 Oct. 25, 2026 Download Release notes · Python 3.13.17 Oct.\nPython 3.13.1 Dec. 3, 2024 Download Release notes · Python 3.13.0 Oct. 7, 2024 Download Release notes · Python 3.12.16 Oct. 25, 2026 Download Release notes · Python 3.12.15 Sept.\nPython 3.11.17 Oct.\nPython 3.9.9 Nov. 15, 2021 Download Release notes · Python 3.9.8 Nov. 5, 2021 Download Release notes · Python 3.9.7 Aug. 30, 2021 Download Release notes ...\n19, 2021 Download Release notes · Python 3.9.1 Dec.",
+   "favicon": "https://favicons.linkup.so?domain=www.python.org",
+   "type": "text"
+  },
+  {
+   "name": "What’s new in Python 3.15 — Python 3.15.3 documentation",
+   "url": "https://docs.python.org/3/whatsnew/3.15.html",
+   "content": "This article explains the new features in Python 3.15, compared to 3.14. Python 3.15 was released on 9 October 2026.\nPython 3.15 is the latest stable release of the Python programming language, with a mix of changes to the language, the implementation, and the standard library.\nTo understand the complete implementation and design rationale for a change, refer to the PEP for a particular new feature; but note that PEPs usually are not kept up-to-date once a feature has been fully implemented. See Porting to Python 3.15 for guidance on upgrading from earlier versions of Python.\nThis approach provides virtually zero overhead while achieving sampling rates of up to 1,000,000 Hz, making it the fastest sampling profiler available for Python (at the time of its contribution) and ideal for debugging performance issues in production environments.\nThe array.typecodes type changed from str to tuple to support type codes longer than 1 character (Zf and Zd).",
+   "favicon": "https://favicons.linkup.so?domain=docs.python.org",
+   "type": "text"
+  },
+  {
+   "name": "Status of Python versions",
+   "url": "https://devguide.python.org/versions/",
+   "content": "3.15 · PEP 790 · bugfix · 2026-10-09 · 2031-10 · Hugo van Kemenade\nThe main branch is currently the future Python 3.16, and is the only branch that accepts new features. The latest release for each Python version can be found on the download page. (See below for a chart with older versions. Another useful visualization is endoflife.date/python.)\nOnce a version has been fully released, bug fixes and security fixes are accepted. New binaries are built and released roughly every two months. This phase is also called maintenance mode or stable release. ... After two years (18 months for versions before 3.13), only security fixes are accepted and no more binaries are released.\nPython releases go through five phases, as described in PEP 602. Release managers can adjust specific dates as needed. ... Before the first beta, the next full release can accept new features, bug fixes, and security fixes.",
+   "favicon": "https://favicons.linkup.so?domain=devguide.python.org",
+   "type": "text"
+  },
+  {
+   "name": "Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18 are out | Python Insider",
+   "url": "https://blog.python.org/2026/10/python-3152-31410-31318-31216-31118/",
+   "content": "# Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18 are out  \nHere are expedited security releases of Python 3.15, 3.14, 3.13, 3.12 and 3.11.  \nThey address [the compromised eMudhra intermediate CA keys](https://discuss.python.org/t/information-for-python-users-regarding-emudhra-emsign-ca-certificate-security-incident/109576). These keys are now blocked by the `ssl` module as a last resort against their use. Normal uses of `pip`, including to upgrade `pip` itself, are now safe from attacks based on those compromised keys, even if `pip` hasn’t been updated yet.  \nPython 3.15.2 and 3.14.10 come with binary installers. Python 3.13.18, 3.12.16 and 3.11.18 are source-only security releases.\n### Python 3.13.18 and 3.12.16  \nThis fix was already included in Python 3.15.0 and 3.14.9.  \n- [gh-157579](https://github.com/python/cpython/issues/157579): Fix race condition in the cleanup of`tempfile.TemporaryDirectory`  \nFor the full details, see the [3.15.2 changelog](https://docs.python.org/release/3.15.2/whatsnew/changelog.html), [3.14.10 changelog](https://docs.python.org/release/3.14.10/whatsnew/changelog.html), [3.13.18 changelog](https://docs.python.org/release/3.13.18/whatsnew/changelog.html), [3.12.16 changelog](https://docs.python.org/release/3.12.16/whatsnew/changelog.html) and [3.11.18 changelog](https://docs.python.org/release/3.11.18/whatsnew/changelog.html).",
+   "favicon": "https://favicons.linkup.so?domain=blog.python.org",
+   "publishedAt": "2026-10-26",
+   "type": "text"
+  }
+ ]
+}

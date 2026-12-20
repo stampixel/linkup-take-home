@@ -1,0 +1,84 @@
+{
+ "id": "20261220-155546-1d7167",
+ "query": "Quelle est l'adresse du siège social de Mistral AI selon le registre des entreprises français ?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Selon le registre des entreprises français, le siège social de Mistral AI est situé au 15 RUE des Halles, 75001 Paris (confiance élevée, trois sources indépendantes, source officielle). Son numéro SIREN est 952418325, également confirmé par trois sources officielles et indépendantes.",
+  "structured": {
+   "address": "15 RUE des Halles 75001 Paris",
+   "siren": "952418325"
+  },
+  "grounding": [
+   {
+    "field": "address",
+    "citations": [
+     {
+      "url": "https://mistral.ai/fr/legal/",
+      "title": "Mentions légales | Mistral",
+      "published": null,
+      "quote": "Mistral, société par actions simplifiée au capital de 15 000 EUR, immatriculée au Registre du Commerce et des Sociétés (R.C.S.) de Paris sous le numéro 952 418 325, dont le siège social est situé au 15 RUE DES HALLES, 75001 PARIS, FRANCE."
+     },
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/mistral-ai-952418325",
+      "title": "Société MISTRAL AI à 75001 PARIS - SIREN 952 418 325 | L’Annuaire des Entreprises",
+      "published": null,
+      "quote": "Son siège social est domicilié au 15 RUE DES HALLES 75001 PARIS."
+     },
+     {
+      "url": "https://leguichetdesformalites.fr/entreprise/952418325-mistral-ai",
+      "title": "MISTRAL AI (75001 Paris) : dirigeants, SIREN et documents",
+      "published": null,
+      "quote": "Le siège social de MISTRAL AI est domicilié au 15 RUE des Halles 75001 Paris."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "siren",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/mistral-ai-952418325",
+      "title": "Société MISTRAL AI à 75001 PARIS - SIREN 952 418 325 | L’Annuaire des Entreprises",
+      "published": null,
+      "quote": "Son domaine d'activité est : services administratifs combinés de bureau."
+     },
+     {
+      "url": "https://entreprises.lefigaro.fr/mistral-ai-75/entreprise-952418325",
+      "title": "MISTRAL AI (75001) : siret, siren, TVA, adresse...",
+      "published": null,
+      "quote": "Numéro Siren : 952418325"
+     },
+     {
+      "url": "https://rubypayeur.com/societe/mistral-ai-952418325",
+      "title": "Société MISTRAL AI à PARIS - SIREN : 952418325",
+      "published": null,
+      "quote": "SIREN 952418325 Copier dans le presse-papiers"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006813,
+  "linkup": 0.005,
+  "model": 0.001813
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 11124,
+  "outputTokens": 1401
+ },
+ "seconds": 8.14,
+ "trace": "runs/20261220-155546-1d7167",
+ "error": null
+}

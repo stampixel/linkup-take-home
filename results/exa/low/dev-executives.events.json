@@ -1,0 +1,591 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_8bd01105852144e2a044abbbf2a63f9a",
+   "status": "queued",
+   "createdAt": "2026-12-20T21:27:45.190Z"
+  },
+  "t": 0.265
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_8bd01105852144e2a044abbbf2a63f9a",
+   "status": "running"
+  },
+  "t": 0.265
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_8bd01105852144e2a044abbbf2a63f9a_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "c4a0f3ad-2fd1-4b8d-8b59-52412cac01df",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_8bd01105852144e2a044abbbf2a63f9a",
+   "output_index": 0
+  },
+  "t": 4.14
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_8bd01105852144e2a044abbbf2a63f9a_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_8bd01105852144e2a044abbbf2a63f9a",
+   "output_index": 0
+  },
+  "t": 4.141
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_8bd01105852144e2a044abbbf2a63f9a_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "bb8c99c4-b3c8-4bb3-b5d8-dde4ad1355fe",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_8bd01105852144e2a044abbbf2a63f9a",
+   "output_index": 1
+  },
+  "t": 4.141
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_8bd01105852144e2a044abbbf2a63f9a_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_8bd01105852144e2a044abbbf2a63f9a",
+   "output_index": 1
+  },
+  "t": 4.141
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.snowflake.com/en/news/press-releases/cfo-floering/",
+    "title": "Snowflake Appoints Brad Floering as Chief Financial Officer",
+    "callId": "c4a0f3ad-2fd1-4b8d-8b59-52412cac01df"
+   }
+  },
+  "t": 4.142
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1640147/000162828026076732/snow-20261127.htm",
+    "title": "Snowflake Inc. Form 8-K filed December 2, 2026",
+    "callId": "c4a0f3ad-2fd1-4b8d-8b59-52412cac01df"
+   }
+  },
+  "t": 4.142
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://fortune.com/2026/12/03/snowflake-names-new-cfo-while-boosting-forecast-on-45-revenue-growth/",
+    "title": "Snowflake names new CFO while boosting forecast on 45% product revenue growth | Fortune",
+    "callId": "c4a0f3ad-2fd1-4b8d-8b59-52412cac01df"
+   }
+  },
+  "t": 4.142
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.snowflake.com/en/company/overview/leadership-and-board/",
+    "title": "Get to Know Snowflake's Leadership Team | Snowflake",
+    "callId": "c4a0f3ad-2fd1-4b8d-8b59-52412cac01df"
+   }
+  },
+  "t": 4.142
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.rttnews.com/3719939/snowflake-q3-loss-narrows-as-revenue-jumps-43-names-new-cfo-expands-microsoft-deal.aspx",
+    "title": "Snowflake Q3 Loss Narrows As Revenue Jumps 43%, Names New CFO; Expands Microsoft Deal",
+    "callId": "c4a0f3ad-2fd1-4b8d-8b59-52412cac01df"
+   }
+  },
+  "t": 4.142
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://otrecord.news/news/snowflake-floering-cfo-robins-9200000082/",
+    "title": "Snowflake Names Brad Floering CFO as Brian Robins Steps Down | On the record",
+    "callId": "c4a0f3ad-2fd1-4b8d-8b59-52412cac01df"
+   }
+  },
+  "t": 4.142
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://theaisoftwarereport.com/snowflake-promotes-brad-floering-to-cfo-after-nearly-a-decade-on-its-finance-team/",
+    "title": "Snowflake Promotes Brad Floering to CFO After Nearly a Decade on Its Finance Team - The AI & Software Report",
+    "callId": "c4a0f3ad-2fd1-4b8d-8b59-52412cac01df"
+   }
+  },
+  "t": 4.142
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://ceoeconomy.com/article/nyse-snow-snowflake-names-brad-floering-cfo-as-brian-robins-departs-wi",
+    "title": "Snowflake names Brad Floering CFO as Brian Robins departs, with $20 million in new equity awards",
+    "callId": "c4a0f3ad-2fd1-4b8d-8b59-52412cac01df"
+   }
+  },
+  "t": 4.142
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.investordatadigest.com/news/snowflake-raises-fiscal-2027-product-revenue-outlook-names-new-cfo-as-q3-revenue-jumps-43-percent-dec-2026",
+    "title": "IDD — Snowflake Raises Fiscal 2027 Product Revenue Outlook, Names New CFO as Q3 Revenue Jumps 43%",
+    "callId": "c4a0f3ad-2fd1-4b8d-8b59-52412cac01df"
+   }
+  },
+  "t": 4.142
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://businessmodelanalyst.com/snowflake-new-cfo-sales-outrun-contracts/",
+    "title": "Snowflake's New CFO Inherits Sales That Outrun Its Contracts",
+    "callId": "c4a0f3ad-2fd1-4b8d-8b59-52412cac01df"
+   }
+  },
+  "t": 4.142
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "c4a0f3ad-2fd1-4b8d-8b59-52412cac01df"
+  },
+  "t": 4.142
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.globenewswire.com/news-release/2026/12/14/3420732/0/en/submittable-names-joey-humke-chief-revenue-officer-to-lead-its-next-chapter-of-growth.html",
+    "title": "Submittable Names Joey Humke Chief Revenue Officer to Lead",
+    "callId": "bb8c99c4-b3c8-4bb3-b5d8-dde4ad1355fe"
+   }
+  },
+  "t": 4.142
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538265956880502784",
+    "title": "I'm thrilled to welcome Joey Humke to Submittable as our Chief Revenue Officer! | Ben Chodor",
+    "callId": "bb8c99c4-b3c8-4bb3-b5d8-dde4ad1355fe"
+   }
+  },
+  "t": 4.142
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.submittable.com/about",
+    "title": "About Us | Submittable",
+    "callId": "bb8c99c4-b3c8-4bb3-b5d8-dde4ad1355fe"
+   }
+  },
+  "t": 4.142
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.crunchbase.com/person/joey-humke",
+    "title": "Joey Humke - Chief Revenue Officer @ Submittable - Crunchbase Person Profile",
+    "callId": "bb8c99c4-b3c8-4bb3-b5d8-dde4ad1355fe"
+   }
+  },
+  "t": 4.142
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.crunchbase.com/organization/submishmash",
+    "title": "Submittable - Crunchbase Company Profile & Funding",
+    "callId": "bb8c99c4-b3c8-4bb3-b5d8-dde4ad1355fe"
+   }
+  },
+  "t": 4.142
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://crofirst.com/technology-and-innovation/submittable-appoints-joey-humke-as-chief-revenue-officer/",
+    "title": "Submittable Names Joey Humke Chief Revenue Officer",
+    "callId": "bb8c99c4-b3c8-4bb3-b5d8-dde4ad1355fe"
+   }
+  },
+  "t": 4.142
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.theofficialboard.com/news/submittable",
+    "title": "Submittable updates: news & description",
+    "callId": "bb8c99c4-b3c8-4bb3-b5d8-dde4ad1355fe"
+   }
+  },
+  "t": 4.142
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://rocketreach.co/brady-meltzer-email_3416622",
+    "title": "Brady Meltzer Email & Phone Number | Submittable Chief Revenue Officer Contact Information",
+    "callId": "bb8c99c4-b3c8-4bb3-b5d8-dde4ad1355fe"
+   }
+  },
+  "t": 4.142
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://people.equilar.com/bio/person/brady-meltzer-submittable-holdings-inc/48844067",
+    "title": "Brady Meltzer - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+    "callId": "bb8c99c4-b3c8-4bb3-b5d8-dde4ad1355fe"
+   }
+  },
+  "t": 4.142
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://cosign.co/bradymeltzer",
+    "title": "Brady Meltzer — Chief Revenue Officer at Submittable | Cosign",
+    "callId": "bb8c99c4-b3c8-4bb3-b5d8-dde4ad1355fe"
+   }
+  },
+  "t": 4.142
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "bb8c99c4-b3c8-4bb3-b5d8-dde4ad1355fe"
+  },
+  "t": 4.142
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for CFO and CRO leadership appointments",
+   "tool": "search",
+   "callId": "c4a0f3ad-2fd1-4b8d-8b59-52412cac01df"
+  },
+  "t": 4.142
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_8bd01105852144e2a044abbbf2a63f9a_2",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "fb99b4c3-1ff9-4845-aff1-bcbad56210ca",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_8bd01105852144e2a044abbbf2a63f9a",
+   "output_index": 2
+  },
+  "t": 6.142
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_8bd01105852144e2a044abbbf2a63f9a_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_8bd01105852144e2a044abbbf2a63f9a",
+   "output_index": 2
+  },
+  "t": 6.142
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423548/0/en/eso-names-new-operations-and-revenue-leaders-deepening-its-ems-and-healthcare-expertise.html",
+    "title": "ESO Names New Operations and Revenue Leaders, Deepening Its",
+    "callId": "fb99b4c3-1ff9-4845-aff1-bcbad56210ca"
+   }
+  },
+  "t": 6.142
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.globenewswire.com/news-release/2026/12/14/3420732/0/en/submittable-names-joey-humke-chief-revenue-officer-to-lead-its-next-chapter-of-growth.html",
+    "title": "Submittable Names Joey Humke Chief Revenue Officer to Lead",
+    "callId": "fb99b4c3-1ff9-4845-aff1-bcbad56210ca"
+   }
+  },
+  "t": 6.142
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_8bd01105852144e2a044abbbf2a63f9a",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "The current holders and start dates are:\n\n- **Snowflake — Chief Financial Officer:** Brad Floering, effective **2026-12-01**\n- **Corcept Therapeutics — Chief Financial Officer:** Joshua Murray, effective **2026-12-14**\n- **Concentrix — Chief Financial Officer:** Chinnu Susan Varghese, effective **2026-12-01**\n- **Transit Technologies — Chief Revenue Officer:** Justin Cates, effective **2026-12-01**\n- **Submittable — Chief Revenue Officer:** Joey Humke, announced and started **2026-12-14**\n- **ESO Solutions — Chief Revenue Officer:** Michael Mills, announced and started **2026-12-17**",
+    "grounding": [
+     {
+      "field": "structured.rows[0]",
+      "citations": [
+       {
+        "url": "https://www.snowflake.com/en/news/press-releases/cfo-floering/",
+        "title": "Snowflake Appoints Brad Floering as Chief Financial Officer"
+       },
+       {
+        "url": "https://www.sec.gov/Archives/edgar/data/1640147/000162828026076732/snow-20261127.htm",
+        "title": "Snowflake Inc. Form 8-K filed December 2, 2026"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[1]",
+      "citations": [
+       {
+        "url": "https://ir.corcept.com/news-releases/news-release-details/corcept-appoints-joshua-murray-chief-financial-officer/",
+        "title": "Corcept Appoints Joshua Murray as Chief Financial Officer – Corcept Therapeutics, Incorporated"
+       },
+       {
+        "url": "https://ir.corcept.com/node/18431/html",
+        "title": "SEC Filing – Corcept Therapeutics, Incorporated"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[2]",
+      "citations": [
+       {
+        "url": "https://www.sec.gov/Archives/edgar/data/1803599/000180359926000164/cnxc-20261201.htm",
+        "title": "Concentrix Corp Form 8-K filed December 3, 2026"
+       },
+       {
+        "url": "https://www.sec.gov/Archives/edgar/data/1803599/000180359926000160/cnxc-20261103.htm",
+        "title": "Concentrix Corp Form 8-K filed November 3, 2026"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[3]",
+      "citations": [
+       {
+        "url": "https://www.prnewswire.com/news-releases/transit-technologies-names-justin-cates-chief-revenue-officer-302959527.html",
+        "title": "Transit Technologies Names Justin Cates Chief Revenue Officer"
+       },
+       {
+        "url": "https://www.crunchbase.com/person/justin-cates-e2ac",
+        "title": "Justin Cates - Chief Revenue Officer @ Transit Technologies - Crunchbase Person Profile"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[4]",
+      "citations": [
+       {
+        "url": "https://www.globenewswire.com/news-release/2026/12/14/3420732/0/en/submittable-names-joey-humke-chief-revenue-officer-to-lead-its-next-chapter-of-growth.html",
+        "title": "Submittable Names Joey Humke Chief Revenue Officer to Lead"
+       },
+       {
+        "url": "https://www.crunchbase.com/person/joey-humke",
+        "title": "Joey Humke - Chief Revenue Officer @ Submittable - Crunchbase Person Profile"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[5]",
+      "citations": [
+       {
+        "url": "https://www.eso.com/news/press-releases/eso-names-new-operations-and-revenue-leaders-deepening-its-ems-and-healthcare-expertise/",
+        "title": "ESO Names New Operations and Revenue Leaders, Deepening Its EMS and Healthcare Expertise - ESO"
+       },
+       {
+        "url": "https://www.caplight.com/company/eso",
+        "title": "ESO Solutions Valuation & Funding History | Caplight"
+       },
+       {
+        "url": "https://www.globenewswire.com/news-release/2026/12/17/3423548/0/en/eso-names-new-operations-and-revenue-leaders-deepening-its-ems-and-healthcare-expertise.html",
+        "title": "ESO Names New Operations and Revenue Leaders, Deepening Its"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "rows": [
+      {
+       "role": "Chief Financial Officer",
+       "company": "Snowflake",
+       "start_date": "2026-12-01",
+       "current_holder": "Brad Floering"
+      },
+      {
+       "role": "Chief Financial Officer",
+       "company": "Corcept Therapeutics",
+       "start_date": "2026-12-14",
+       "current_holder": "Joshua Murray"
+      },
+      {
+       "role": "Chief Financial Officer",
+       "company": "Concentrix",
+       "start_date": "2026-12-01",
+       "current_holder": "Chinnu Susan Varghese"
+      },
+      {
+       "role": "Chief Revenue Officer",
+       "company": "Transit Technologies",
+       "start_date": "2026-12-01",
+       "current_holder": "Justin Cates"
+      },
+      {
+       "role": "Chief Revenue Officer",
+       "company": "Submittable",
+       "start_date": "2026-12-14",
+       "current_holder": "Joey Humke"
+      },
+      {
+       "role": "Chief Revenue Officer",
+       "company": "ESO Solutions",
+       "start_date": "2026-12-17",
+       "current_holder": "Michael Mills"
+      }
+     ]
+    }
+   },
+   "status": "completed",
+   "request": {
+    "input": {
+     "data": [
+      {
+       "role": "Chief Financial Officer",
+       "company": "Snowflake"
+      },
+      {
+       "role": "Chief Financial Officer",
+       "company": "Corcept Therapeutics"
+      },
+      {
+       "role": "Chief Financial Officer",
+       "company": "Concentrix"
+      },
+      {
+       "role": "Chief Revenue Officer",
+       "company": "Transit Technologies"
+      },
+      {
+       "role": "Chief Revenue Officer",
+       "company": "Submittable"
+      },
+      {
+       "role": "Chief Revenue Officer",
+       "company": "ESO Solutions"
+      }
+     ]
+    },
+    "query": "For each company, find who currently holds the given role and the date they took it.",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "properties": {
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "role": {
+          "type": "string"
+         },
+         "company": {
+          "type": "string"
+         },
+         "start_date": {
+          "type": [
+           "string",
+           "null"
+          ],
+          "description": "Date the person took the role, YYYY-MM-DD"
+         },
+         "current_holder": {
+          "type": [
+           "string",
+           "null"
+          ]
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-20T21:27:45.190Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-20T21:27:51.941Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 7.145
+ }
+]

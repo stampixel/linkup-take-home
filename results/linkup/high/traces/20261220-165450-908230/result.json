@@ -1,0 +1,60 @@
+{
+ "id": "20261220-165450-908230",
+ "query": "Where does Michael Mills, formerly Chief Revenue Officer of Ivanti, work now, and what is his job title?",
+ "effort": "high",
+ "status": "completed",
+ "output": {
+  "text": "Michael Mills, formerly Chief Revenue Officer of Ivanti, now works at ESO Solutions, Inc. His current job title there is chief revenue officer.",
+  "structured": {
+   "employer": "ESO Solutions, Inc.",
+   "title": "chief revenue officer"
+  },
+  "grounding": [
+   {
+    "field": "employer",
+    "citations": [
+     {
+      "url": "https://menafn.com/1112132541/ESO-Names-New-Operations-And-Revenue-Leaders-Deepening-Its-EMS-And-Healthcare-Expertise",
+      "title": "ESO Names New Operations And Revenue Leaders, Deepening Its EMS And Healthcare Expertise",
+      "published": "2026-12-17",
+      "quote": "ESO Solutions, Inc. (“ESO”), a leading data services and software provider for fire departments, EMS, hospitals, and government agencies, today announced two additions to its leadership team: Michael Mills as chief revenue officer and Kathrynne Johns as deputy chief operating officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "title",
+    "citations": [
+     {
+      "url": "https://menafn.com/1112132541/ESO-Names-New-Operations-And-Revenue-Leaders-Deepening-Its-EMS-And-Healthcare-Expertise",
+      "title": "ESO Names New Operations And Revenue Leaders, Deepening Its EMS And Healthcare Expertise",
+      "published": "2026-12-17",
+      "quote": "today announced two additions to its leadership team: Michael Mills as chief revenue officer and Kathrynne Johns as deputy chief operating officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: CRO"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.051274,
+  "linkup": 0.024,
+  "model": 0.027274
+ },
+ "usage": {
+  "searches": 4,
+  "fetches": 4,
+  "rounds": 4,
+  "modelCalls": 13,
+  "inputTokens": 55673,
+  "outputTokens": 5120
+ },
+ "seconds": 27.74,
+ "trace": "results/linkup/high/traces/20261220-165450-908230",
+ "error": null
+}

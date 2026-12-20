@@ -1,0 +1,171 @@
+{
+ "id": "agent_run_ca543d3fb5c843519981a9e39b5e86fd",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 60,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 2
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "",
+  "grounding": [
+   {
+    "field": "structured.members[0]",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/index.en.html"
+     },
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.members[1]",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/index.en.html"
+     },
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.members[2]",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/index.en.html"
+     },
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.members[3]",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/index.en.html"
+     },
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.members[4]",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/index.en.html"
+     },
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.members[5]",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/index.en.html"
+     },
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "members": [
+    {
+     "name": "Christine Lagarde",
+     "position": "President",
+     "term_start": "2019-11-01"
+    },
+    {
+     "name": "Boris Vujčić",
+     "position": "Vice-President",
+     "term_start": "2026-06-01"
+    },
+    {
+     "name": "Piero Cipollone",
+     "position": "Executive Board member",
+     "term_start": "2023-11-01"
+    },
+    {
+     "name": "Frank Elderson",
+     "position": "Executive Board member",
+     "term_start": "2020-12-15"
+    },
+    {
+     "name": "Philip R. Lane",
+     "position": "Executive Board member",
+     "term_start": "2019-06-01"
+    },
+    {
+     "name": "Isabel Schnabel",
+     "position": "Executive Board member",
+     "term_start": "2020-01-01"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Who are the current members of the ECB Executive Board? Give each member's name, position and the start date of their current term.",
+  "effort": "high",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "members"
+   ],
+   "properties": {
+    "members": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "name",
+       "position",
+       "term_start"
+      ],
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "position": {
+        "type": "string"
+       },
+       "term_start": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "YYYY-MM-DD"
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-20T21:55:06.966Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T21:55:17.512Z",
+ "costDollars": {
+  "total": 0.5,
+  "emails": 0,
+  "search": 0.3,
+  "agentCompute": 0.2,
+  "phoneNumbers": 0
+ }
+}

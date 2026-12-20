@@ -1,0 +1,362 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_4579424675fd486f87dcda5b0302b8a1",
+   "status": "queued",
+   "createdAt": "2026-12-20T21:21:57.217Z"
+  },
+  "t": 0.66
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_4579424675fd486f87dcda5b0302b8a1",
+   "status": "running"
+  },
+  "t": 0.66
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_4579424675fd486f87dcda5b0302b8a1_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "491fc9e7-8435-422c-a4c2-09505450c0ac",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_4579424675fd486f87dcda5b0302b8a1",
+   "output_index": 0
+  },
+  "t": 4.01
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_4579424675fd486f87dcda5b0302b8a1_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_4579424675fd486f87dcda5b0302b8a1",
+   "output_index": 0
+  },
+  "t": 4.01
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.anthropic.com/news/rahul-patil-joins-anthropic",
+    "title": "Rahul Patil joins as Chief Technology Officer \\ Anthropic",
+    "callId": "491fc9e7-8435-422c-a4c2-09505450c0ac"
+   }
+  },
+  "t": 4.01
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://stripe.com/newsroom/information",
+    "title": "Stripe Newsroom | Information and assets",
+    "callId": "491fc9e7-8435-422c-a4c2-09505450c0ac"
+   }
+  },
+  "t": 4.01
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/rahul-patil-a0944836",
+    "title": "Rahul Patil",
+    "callId": "491fc9e7-8435-422c-a4c2-09505450c0ac"
+   }
+  },
+  "t": 4.01
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.financemagnates.com/executives/stripe-promotes-rahul-patil-to-chief-technology-officer-david-singleton-departs/",
+    "title": "Stripe Promotes Rahul Patil to Chief Technology Officer, David Singleton Departs",
+    "callId": "491fc9e7-8435-422c-a4c2-09505450c0ac"
+   }
+  },
+  "t": 4.01
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/davidpsingleton_congratulations-rahul-patil-on-your-new-role-activity-7234234758325526529-5Pzl",
+    "title": "Congratulations Rahul Patil on your new role as CTO of Stripe! | David Singleton",
+    "callId": "491fc9e7-8435-422c-a4c2-09505450c0ac"
+   }
+  },
+  "t": 4.01
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://instant.expert/experts/stripe-executives",
+    "title": "10 Stripe executives | Instant Expert",
+    "callId": "491fc9e7-8435-422c-a4c2-09505450c0ac"
+   }
+  },
+  "t": 4.01
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://leaders.fru.dev/companies/stripe",
+    "title": "Stripe leadership: CEO, CTO, data and AI chiefs | Leaders",
+    "callId": "491fc9e7-8435-422c-a4c2-09505450c0ac"
+   }
+  },
+  "t": 4.01
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://a16z.com/stripe-the-apis-of-the-future/",
+    "title": "Stripe & the APIs of the Future | Andreessen Horowitz",
+    "callId": "491fc9e7-8435-422c-a4c2-09505450c0ac"
+   }
+  },
+  "t": 4.01
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.autumn.ai/resources/anthropic/people/rahul-patil",
+    "title": "Rahul Patil: CTO at Anthropic | Autumn",
+    "callId": "491fc9e7-8435-422c-a4c2-09505450c0ac"
+   }
+  },
+  "t": 4.01
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.signalhire.com/companies/stripe/management",
+    "title": "Stripe Top Management | Leadership Team Contacts | SignalHire",
+    "callId": "491fc9e7-8435-422c-a4c2-09505450c0ac"
+   }
+  },
+  "t": 4.01
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Stripe\u2019s current CTO identity",
+   "tool": "search",
+   "callId": "491fc9e7-8435-422c-a4c2-09505450c0ac"
+  },
+  "t": 4.01
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_4579424675fd486f87dcda5b0302b8a1_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "488a7ba2-af53-4c8e-8e9c-68038e7cb522",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_4579424675fd486f87dcda5b0302b8a1",
+   "output_index": 1
+  },
+  "t": 4.01
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_4579424675fd486f87dcda5b0302b8a1_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_4579424675fd486f87dcda5b0302b8a1",
+   "output_index": 1
+  },
+  "t": 4.01
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://angld.ai/company-hiring/stripe",
+    "title": "Stripe Org Chart and 181 Engineering Jobs, Analyzed | angld.ai",
+    "callId": "488a7ba2-af53-4c8e-8e9c-68038e7cb522"
+   }
+  },
+  "t": 4.01
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://telosi.io/vr/stripe",
+    "title": "Is Stripe a good company to work for in 2026? A verified read | Telosi",
+    "callId": "488a7ba2-af53-4c8e-8e9c-68038e7cb522"
+   }
+  },
+  "t": 4.01
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.anthropic.com/news/rahul-patil-joins-anthropic",
+    "title": "Rahul Patil joins as Chief Technology Officer \\ Anthropic",
+    "callId": "488a7ba2-af53-4c8e-8e9c-68038e7cb522"
+   }
+  },
+  "t": 4.01
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/rahul-patil-a0944836",
+    "title": "Rahul Patil",
+    "callId": "488a7ba2-af53-4c8e-8e9c-68038e7cb522"
+   }
+  },
+  "t": 4.01
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://leaders.fru.dev/companies/stripe",
+    "title": "Stripe leadership: CEO, CTO, data and AI chiefs | Leaders",
+    "callId": "488a7ba2-af53-4c8e-8e9c-68038e7cb522"
+   }
+  },
+  "t": 4.01
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://techcrunch.com/2025/10/02/anthropic-hires-new-cto-with-focus-on-ai-infrastructure/",
+    "title": "Anthropic hires new CTO with focus on AI infrastructure | TechCrunch",
+    "callId": "488a7ba2-af53-4c8e-8e9c-68038e7cb522"
+   }
+  },
+  "t": 4.01
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://a16z.com/stripe-the-apis-of-the-future/",
+    "title": "Stripe & the APIs of the Future | Andreessen Horowitz",
+    "callId": "488a7ba2-af53-4c8e-8e9c-68038e7cb522"
+   }
+  },
+  "t": 4.01
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://hraness.com/stripe/events/executives-rahul-patil-leaves-for-anthropic",
+    "title": "Rahul Patil leaves Stripe to become Anthropic's chief technology officer (October 7, 2025) | Stripe History",
+    "callId": "488a7ba2-af53-4c8e-8e9c-68038e7cb522"
+   }
+  },
+  "t": 4.01
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.thehindubusinessline.com/info-tech/cto-rahul-patil-brings-bengaluru-roots-to-the-heart-of-anthropics-ai-push/article70637643.ece",
+    "title": "CTO Rahul Patil brings Bengaluru roots to the heart of Anthropic\u2019s AI push - The HinduBusinessLine",
+    "callId": "488a7ba2-af53-4c8e-8e9c-68038e7cb522"
+   }
+  },
+  "t": 4.01
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/davidpsingleton_congratulations-rahul-patil-on-your-new-role-activity-7234234758325526529-5Pzl",
+    "title": "Congratulations Rahul Patil on your new role as CTO of Stripe! | David Singleton",
+    "callId": "488a7ba2-af53-4c8e-8e9c-68038e7cb522"
+   }
+  },
+  "t": 4.01
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "488a7ba2-af53-4c8e-8e9c-68038e7cb522"
+  },
+  "t": 4.01
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_4579424675fd486f87dcda5b0302b8a1",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "As of December 2026, Stripe does not have a publicly named CTO. Rahul Patil served as Stripe\u2019s CTO from August 2024 until leaving for Anthropic in late 2025, and no successor has been announced.",
+    "grounding": [],
+    "structured": {
+     "name": null
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "Who is the CTO of Stripe?",
+    "effort": "minimal",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "name"
+     ],
+     "properties": {
+      "name": {
+       "type": [
+        "string",
+        "null"
+       ]
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-20T21:21:57.217Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-20T21:22:01.118Z",
+   "costDollars": {
+    "total": 0.012,
+    "emails": 0,
+    "search": 0.012,
+    "agentCompute": 0,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 4.68
+ }
+]

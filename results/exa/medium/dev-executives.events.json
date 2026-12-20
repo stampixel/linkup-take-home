@@ -1,0 +1,2232 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_f5e0fc7a8ba241eb88684adc2ab1f02e",
+   "status": "queued",
+   "createdAt": "2026-12-20T21:27:57.977Z"
+  },
+  "t": 0.255
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_f5e0fc7a8ba241eb88684adc2ab1f02e",
+   "status": "running"
+  },
+  "t": 0.255
+ },
+ {
+  "event": "agent_run.list_items.schema",
+  "data": {
+   "schema": {
+    "type": "object",
+    "required": [
+     "company"
+    ],
+    "properties": {
+     "role": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "company": {
+      "type": "string"
+     },
+     "start_date": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "Date the person took the role, YYYY-MM-DD"
+     },
+     "current_holder": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    },
+    "additionalProperties": false
+   },
+   "arrayPath": [
+    "rows"
+   ],
+   "schemaVersion": 1
+  },
+  "t": 2.969
+ },
+ {
+  "event": "agent_run.worker.started",
+  "data": {
+   "workerId": "worker-1"
+  },
+  "t": 11.559
+ },
+ {
+  "event": "agent_run.worker.started",
+  "data": {
+   "workerId": "worker-2"
+  },
+  "t": 11.559
+ },
+ {
+  "event": "agent_run.worker.started",
+  "data": {
+   "workerId": "worker-3"
+  },
+  "t": 11.559
+ },
+ {
+  "event": "agent_run.worker.started",
+  "data": {
+   "workerId": "worker-4"
+  },
+  "t": 11.559
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Verifying CFOs and revenue leaders’ appointments in parallel",
+   "tool": "workers",
+   "callId": "761e27a5-5ae3-49ae-a30a-04bd33c950af"
+  },
+  "t": 11.559
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://citytx.com/",
+    "title": "City Therapeutics",
+    "callId": "77741de1-919c-4c38-9fb4-df75e4da0cc8"
+   }
+  },
+  "t": 11.559
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://startontx.com/",
+    "title": "Starton Therapeutics",
+    "callId": "77741de1-919c-4c38-9fb4-df75e4da0cc8"
+   }
+  },
+  "t": 11.559
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://dewpointx.com/",
+    "title": "Dewpoint Therapeutics",
+    "callId": "77741de1-919c-4c38-9fb4-df75e4da0cc8"
+   }
+  },
+  "t": 11.559
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://corxelbio.com/",
+    "title": "CORXEL Pharmaceuticals",
+    "callId": "77741de1-919c-4c38-9fb4-df75e4da0cc8"
+   }
+  },
+  "t": 11.559
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://seaporttx.com/",
+    "title": "Seaport Therapeutics",
+    "callId": "77741de1-919c-4c38-9fb4-df75e4da0cc8"
+   }
+  },
+  "t": 11.559
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://corcept.com/",
+    "title": "Corcept Therapeutics",
+    "callId": "77741de1-919c-4c38-9fb4-df75e4da0cc8"
+   }
+  },
+  "t": 11.559
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://sparrowpharma.com/",
+    "title": "Sparrow Pharmaceuticals, Inc.",
+    "callId": "77741de1-919c-4c38-9fb4-df75e4da0cc8"
+   }
+  },
+  "t": 11.559
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/cormedix-inc-",
+    "title": "CorMedix Therapeutics",
+    "callId": "77741de1-919c-4c38-9fb4-df75e4da0cc8"
+   }
+  },
+  "t": 11.559
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://celecor.com/",
+    "title": "CeleCor Therapeutics",
+    "callId": "77741de1-919c-4c38-9fb4-df75e4da0cc8"
+   }
+  },
+  "t": 11.559
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://sec.gov/edgar.shtml",
+    "title": "EDGAR",
+    "callId": "77741de1-919c-4c38-9fb4-df75e4da0cc8"
+   }
+  },
+  "t": 11.559
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "77741de1-919c-4c38-9fb4-df75e4da0cc8"
+  },
+  "t": 11.559
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.prnewswire.com/news-releases/transit-technologies-names-justin-cates-chief-revenue-officer-302959527.html",
+    "title": "Transit Technologies Names Justin Cates Chief Revenue Officer",
+    "callId": "9b041c35-bef1-4cc5-a03a-ddf0a3a66983"
+   }
+  },
+  "t": 11.559
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/transit-technologies_transittechnologies-leadership-mobility-activity-7535824690423189505-WTmk",
+    "title": "Please join us in welcoming Justin Cates as Chief Revenue Officer at Transit Technologies! | Transit Technologies",
+    "callId": "9b041c35-bef1-4cc5-a03a-ddf0a3a66983"
+   }
+  },
+  "t": 11.561
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.transit-technologies.com/resources",
+    "title": "News & Blogs",
+    "callId": "9b041c35-bef1-4cc5-a03a-ddf0a3a66983"
+   }
+  },
+  "t": 11.561
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://crofirst.com/news/transit-technologies-appoints-justin-cates-as-chief-revenue-officer/",
+    "title": "Transit Technologies Names Justin Cates as CRO",
+    "callId": "9b041c35-bef1-4cc5-a03a-ddf0a3a66983"
+   }
+  },
+  "t": 11.561
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.crunchbase.com/person/justin-cates-e2ac",
+    "title": "Justin Cates - Chief Revenue Officer @ Transit Technologies - Crunchbase Person Profile",
+    "callId": "9b041c35-bef1-4cc5-a03a-ddf0a3a66983"
+   }
+  },
+  "t": 11.561
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.globenewswire.com/news-release/2026/12/14/3420732/0/en/submittable-names-joey-humke-chief-revenue-officer-to-lead-its-next-chapter-of-growth.html",
+    "title": "Submittable Names Joey Humke Chief Revenue Officer to Lead",
+    "callId": "9b041c35-bef1-4cc5-a03a-ddf0a3a66983"
+   }
+  },
+  "t": 11.561
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538265956880502784",
+    "title": "I'm thrilled to welcome Joey Humke to Submittable as our Chief Revenue Officer! | Ben Chodor",
+    "callId": "9b041c35-bef1-4cc5-a03a-ddf0a3a66983"
+   }
+  },
+  "t": 11.561
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.submittable.com/press-and-brand-resources",
+    "title": "Press and Brand Resources | Submittable",
+    "callId": "9b041c35-bef1-4cc5-a03a-ddf0a3a66983"
+   }
+  },
+  "t": 11.561
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.submittable.com/about",
+    "title": "About Us | Submittable",
+    "callId": "9b041c35-bef1-4cc5-a03a-ddf0a3a66983"
+   }
+  },
+  "t": 11.561
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.crunchbase.com/person/joey-humke",
+    "title": "Joey Humke - Chief Revenue Officer @ Submittable - Crunchbase Person Profile",
+    "callId": "9b041c35-bef1-4cc5-a03a-ddf0a3a66983"
+   }
+  },
+  "t": 11.561
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "9b041c35-bef1-4cc5-a03a-ddf0a3a66983"
+  },
+  "t": 11.561
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://transit-technologies.com/",
+    "title": "Transit Technologies",
+    "callId": "65b6f5ad-4d8a-4865-8c53-bb3c0365f4bd"
+   }
+  },
+  "t": 11.561
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://transittechgroup.com/",
+    "title": "Transit Technologies LLC",
+    "callId": "65b6f5ad-4d8a-4865-8c53-bb3c0365f4bd"
+   }
+  },
+  "t": 11.561
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://transact-tech.com/",
+    "title": "TransAct® Technologies",
+    "callId": "65b6f5ad-4d8a-4865-8c53-bb3c0365f4bd"
+   }
+  },
+  "t": 11.561
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://tradingtechnologies.com/",
+    "title": "Trading Technologies",
+    "callId": "65b6f5ad-4d8a-4865-8c53-bb3c0365f4bd"
+   }
+  },
+  "t": 11.561
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://strtechnologies.com/",
+    "title": "STR Technologies",
+    "callId": "65b6f5ad-4d8a-4865-8c53-bb3c0365f4bd"
+   }
+  },
+  "t": 11.561
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.submittable.com/about",
+    "title": "About Us | Submittable",
+    "callId": "65b6f5ad-4d8a-4865-8c53-bb3c0365f4bd"
+   }
+  },
+  "t": 11.561
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.submittable.com/press-and-brand-resources",
+    "title": "Press and Brand Resources | Submittable",
+    "callId": "65b6f5ad-4d8a-4865-8c53-bb3c0365f4bd"
+   }
+  },
+  "t": 11.561
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.submittable.com/blog/transformative-volunteer-event-sko",
+    "title": "How We Ran a Transformative Volunteer Event with Give to Get - Submittable Blog | Submittable",
+    "callId": "65b6f5ad-4d8a-4865-8c53-bb3c0365f4bd"
+   }
+  },
+  "t": 11.562
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://eso.com/",
+    "title": "ESO",
+    "callId": "65b6f5ad-4d8a-4865-8c53-bb3c0365f4bd"
+   }
+  },
+  "t": 11.562
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://essosolutions.com/",
+    "title": "Esso Solutions",
+    "callId": "65b6f5ad-4d8a-4865-8c53-bb3c0365f4bd"
+   }
+  },
+  "t": 11.562
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "65b6f5ad-4d8a-4865-8c53-bb3c0365f4bd"
+  },
+  "t": 11.562
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://concentrix.com/services-solutions/collection-services",
+    "title": "Concentrix Payment Services",
+    "callId": "8277fa03-5bec-4655-8847-df7a3b6bf31b"
+   }
+  },
+  "t": 11.562
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://concentrix.com/",
+    "title": "Concentrix",
+    "callId": "8277fa03-5bec-4655-8847-df7a3b6bf31b"
+   }
+  },
+  "t": 11.562
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://webhelp.com/",
+    "title": "Webhelp",
+    "callId": "8277fa03-5bec-4655-8847-df7a3b6bf31b"
+   }
+  },
+  "t": 11.562
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://elliocx.com/",
+    "title": "ellioCX",
+    "callId": "8277fa03-5bec-4655-8847-df7a3b6bf31b"
+   }
+  },
+  "t": 11.562
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://conduent.com/",
+    "title": "Conduent",
+    "callId": "8277fa03-5bec-4655-8847-df7a3b6bf31b"
+   }
+  },
+  "t": 11.562
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://sec.gov/archives/edgar/data/1851366/000119312521321779/d227772ds1.htm",
+    "title": "Europa Growth Acquisition Company",
+    "callId": "8277fa03-5bec-4655-8847-df7a3b6bf31b"
+   }
+  },
+  "t": 11.562
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://sec.gov/archives/edgar/data/1901203/000093041322001846/c104721_s-1.htm",
+    "title": "Iron Horse",
+    "callId": "8277fa03-5bec-4655-8847-df7a3b6bf31b"
+   }
+  },
+  "t": 11.562
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://sec.gov/archives/edgar/data/1841867/000110465921070010/tm213991-13_424b4.htm",
+    "title": "Aries Acquisition Corp",
+    "callId": "8277fa03-5bec-4655-8847-df7a3b6bf31b"
+   }
+  },
+  "t": 11.562
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://sec.gov/archives/edgar/data/1397403/000114420410031076/v186997_425.htm",
+    "title": "Avion Holdings LLC",
+    "callId": "8277fa03-5bec-4655-8847-df7a3b6bf31b"
+   }
+  },
+  "t": 11.562
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://convergys.com/",
+    "title": "Convergys Intelligent Contact",
+    "callId": "8277fa03-5bec-4655-8847-df7a3b6bf31b"
+   }
+  },
+  "t": 11.562
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "8277fa03-5bec-4655-8847-df7a3b6bf31b"
+  },
+  "t": 11.562
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://concentrix.com/services-solutions/collection-services",
+    "title": "Concentrix Payment Services",
+    "callId": "4aaf5db5-0a90-4043-8f93-fe0f14e42783"
+   }
+  },
+  "t": 11.562
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://concentrix.com/",
+    "title": "Concentrix",
+    "callId": "4aaf5db5-0a90-4043-8f93-fe0f14e42783"
+   }
+  },
+  "t": 11.562
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://webhelp.com/",
+    "title": "Webhelp",
+    "callId": "4aaf5db5-0a90-4043-8f93-fe0f14e42783"
+   }
+  },
+  "t": 11.562
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://weareeverise.com/",
+    "title": "Everise",
+    "callId": "4aaf5db5-0a90-4043-8f93-fe0f14e42783"
+   }
+  },
+  "t": 11.562
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://movate.com/",
+    "title": "Movate",
+    "callId": "4aaf5db5-0a90-4043-8f93-fe0f14e42783"
+   }
+  },
+  "t": 11.562
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://snowflake.com/",
+    "title": "Snowflake",
+    "callId": "ad449b04-101d-4093-8742-e469c1a5e884"
+   }
+  },
+  "t": 11.562
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/snowflake-corp",
+    "title": "Snowflake-Corp",
+    "callId": "ad449b04-101d-4093-8742-e469c1a5e884"
+   }
+  },
+  "t": 11.562
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/26bgg452xcr",
+    "title": "Snowflake France",
+    "callId": "ad449b04-101d-4093-8742-e469c1a5e884"
+   }
+  },
+  "t": 11.562
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/snowflake-espa%C3%B1a",
+    "title": "Snowflake España",
+    "callId": "ad449b04-101d-4093-8742-e469c1a5e884"
+   }
+  },
+  "t": 11.562
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://sigmacomputing.com/",
+    "title": "Sigma",
+    "callId": "ad449b04-101d-4093-8742-e469c1a5e884"
+   }
+  },
+  "t": 11.562
+ },
+ {
+  "event": "agent_run.worker.finished",
+  "data": {
+   "status": "completed",
+   "workerId": "worker-2",
+   "durationMs": 3956,
+   "citationCount": 0
+  },
+  "t": 15.385
+ },
+ {
+  "event": "agent_run.worker.finished",
+  "data": {
+   "status": "completed",
+   "workerId": "worker-3",
+   "durationMs": 6612,
+   "citationCount": 0
+  },
+  "t": 18.094
+ },
+ {
+  "event": "agent_run.worker.finished",
+  "data": {
+   "status": "completed",
+   "workerId": "worker-4",
+   "durationMs": 7358,
+   "citationCount": 0
+  },
+  "t": 18.094
+ },
+ {
+  "event": "agent_run.worker.finished",
+  "data": {
+   "status": "completed",
+   "workerId": "worker-1",
+   "durationMs": 13081,
+   "citationCount": 3
+  },
+  "t": 24.591
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:corcept therapeutics",
+   "item": {
+    "role": "Chief Financial Officer",
+    "company": "Corcept Therapeutics",
+    "start_date": "2026-12-14",
+    "current_holder": "Joshua Murray"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://ir.corcept.com/news-releases/news-release-details/corcept-appoints-joshua-murray-chief-financial-officer/",
+     "title": "Corcept Appoints Joshua Murray as Chief Financial Officer – Corcept Therapeutics, Incorporated"
+    },
+    {
+     "url": "https://corcept.com/about/teams/joshua-murray/",
+     "title": "Joshua Murray - Corcept Therapeutics"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 27.582
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 1
+  },
+  "t": 27.582
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:concentrix",
+   "item": {
+    "role": "Chief Financial Officer",
+    "company": "Concentrix",
+    "start_date": "2026-12-01",
+    "current_holder": "Chinnu S. Varghese"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.concentrix.com/about/press-release/concentrix-announces-chief-financial-officer-succession/",
+     "title": "Concentrix Announces Chief Financial Officer Succession"
+    },
+    {
+     "url": "https://www.concentrix.com/leader/chinnu-varghese/",
+     "title": "Chinnu Varghese, Chief Financial Ofﬁcer - Concentrix"
+    }
+   ],
+   "listItemId": 2,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 27.582
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 2
+  },
+  "t": 27.582
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:snowflake",
+   "item": {
+    "role": "Chief Financial Officer",
+    "company": "Snowflake",
+    "start_date": "2026-12-01",
+    "current_holder": "Brad Floering"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.snowflake.com/en/news/press-releases/cfo-floering/",
+     "title": "Snowflake Appoints Brad Floering as Chief Financial Officer"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1640147/000162828026076732/snow-20261127.htm",
+     "title": "Snowflake Inc. Form 8-K filed December 2, 2026"
+    }
+   ],
+   "listItemId": 3,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 27.582
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 3
+  },
+  "t": 27.582
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:transit technologies",
+   "item": {
+    "role": "Chief Revenue Officer",
+    "company": "Transit Technologies",
+    "start_date": "2026-12-01",
+    "current_holder": "Justin Cates"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/transit-technologies-names-justin-cates-chief-revenue-officer-302959527.html",
+     "title": "Transit Technologies Names Justin Cates Chief Revenue Officer"
+    },
+    {
+     "url": "https://www.transit-technologies.com/resources",
+     "title": "News & Blogs"
+    }
+   ],
+   "listItemId": 4,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 27.582
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 4
+  },
+  "t": 27.582
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:eso",
+   "item": {
+    "role": "Chief Revenue Officer",
+    "company": "ESO",
+    "start_date": null,
+    "current_holder": "Michael Mills"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.eso.com/news/press-releases/eso-names-new-operations-and-revenue-leaders-deepening-its-ems-and-healthcare-expertise/",
+     "title": "ESO Names New Operations and Revenue Leaders, Deepening Its EMS and Healthcare Expertise - ESO"
+    }
+   ],
+   "listItemId": 5,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 27.583
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 5
+  },
+  "t": 27.583
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:submittable",
+   "item": {
+    "role": "Chief Revenue Officer",
+    "company": "Submittable",
+    "start_date": "2026-12-14",
+    "current_holder": "Joey Humke"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.globenewswire.com/news-release/2026/12/14/3420732/0/en/submittable-names-joey-humke-chief-revenue-officer-to-lead-its-next-chapter-of-growth.html",
+     "title": "Submittable Names Joey Humke Chief Revenue Officer to Lead Its Next Chapter of Growth"
+    },
+    {
+     "url": "https://www.submittable.com/about",
+     "title": "About Us | Submittable"
+    }
+   ],
+   "listItemId": 6,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 27.583
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 6
+  },
+  "t": 27.583
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_f5e0fc7a8ba241eb88684adc2ab1f02e_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "f5060a88-d0fb-4549-afea-1ad4544b4d47",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_f5e0fc7a8ba241eb88684adc2ab1f02e",
+   "output_index": 0
+  },
+  "t": 30.29
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_f5e0fc7a8ba241eb88684adc2ab1f02e_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_f5e0fc7a8ba241eb88684adc2ab1f02e",
+   "output_index": 0
+  },
+  "t": 30.29
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching CFO and CRO appointment dates across six companies",
+   "tool": "search",
+   "callId": "f5060a88-d0fb-4549-afea-1ad4544b4d47"
+  },
+  "t": 30.29
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_f5e0fc7a8ba241eb88684adc2ab1f02e_1",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "3ad462b2-5606-4f47-8f87-1db1a8df37e6",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_f5e0fc7a8ba241eb88684adc2ab1f02e",
+   "output_index": 1
+  },
+  "t": 34.456
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_f5e0fc7a8ba241eb88684adc2ab1f02e_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_f5e0fc7a8ba241eb88684adc2ab1f02e",
+   "output_index": 1
+  },
+  "t": 34.456
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting contents on executive leadership appointments",
+   "tool": "contents",
+   "callId": "3ad462b2-5606-4f47-8f87-1db1a8df37e6"
+  },
+  "t": 34.456
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:transit technologies",
+   "item": {
+    "role": "Chief Revenue Officer",
+    "company": "Transit Technologies",
+    "start_date": "2026-12-01",
+    "current_holder": "Justin Cates"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/transit-technologies-names-justin-cates-chief-revenue-officer-302959527.html",
+     "title": "Transit Technologies Names Justin Cates Chief Revenue Officer"
+    }
+   ],
+   "listItemId": 4,
+   "provisional": true,
+   "entityVersion": 2
+  },
+  "t": 45.98
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:submittable",
+   "item": {
+    "role": "Chief Revenue Officer",
+    "company": "Submittable",
+    "start_date": "2026-12-14",
+    "current_holder": "Joey Humke"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.globenewswire.com/news-release/2026/12/14/3420732/0/en/submittable-names-joey-humke-chief-revenue-officer-to-lead-its-next-chapter-of-growth.html",
+     "title": "Submittable Names Joey Humke Chief Revenue Officer to Lead Its Next Chapter of Growth"
+    }
+   ],
+   "listItemId": 6,
+   "provisional": true,
+   "entityVersion": 2
+  },
+  "t": 45.98
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:corcept therapeutics",
+   "item": {
+    "role": "Chief Financial Officer",
+    "company": "Corcept Therapeutics",
+    "start_date": "2026-12-14",
+    "current_holder": "Joshua Murray"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://ir.corcept.com/news-releases/news-release-details/corcept-appoints-joshua-murray-chief-financial-officer/",
+     "title": "Corcept Appoints Joshua Murray as Chief Financial Officer"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": true,
+   "entityVersion": 2
+  },
+  "t": 45.98
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:concentrix",
+   "item": {
+    "role": "Chief Financial Officer",
+    "company": "Concentrix",
+    "start_date": "2026-12-01",
+    "current_holder": "Chinnu S. Varghese"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.concentrix.com/about/press-release/concentrix-announces-chief-financial-officer-succession/",
+     "title": "Concentrix Announces Chief Financial Officer Succession"
+    }
+   ],
+   "listItemId": 2,
+   "provisional": true,
+   "entityVersion": 2
+  },
+  "t": 45.98
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:snowflake",
+   "item": {
+    "role": "Chief Financial Officer",
+    "company": "Snowflake",
+    "start_date": "2026-12-01",
+    "current_holder": "Brad Floering"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.snowflake.com/en/news/press-releases/cfo-floering/",
+     "title": "Snowflake Appoints Brad Floering as Chief Financial Officer"
+    }
+   ],
+   "listItemId": 3,
+   "provisional": true,
+   "entityVersion": 2
+  },
+  "t": 45.98
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:eso",
+   "item": {
+    "role": "Chief Revenue Officer",
+    "company": "ESO",
+    "start_date": null,
+    "current_holder": "Michael Mills"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.eso.com/news/press-releases/eso-names-new-operations-and-revenue-leaders-deepening-its-ems-and-healthcare-expertise/",
+     "title": "ESO Names New Operations and Revenue Leaders, Deepening Its EMS and Healthcare Expertise"
+    }
+   ],
+   "listItemId": 5,
+   "provisional": true,
+   "entityVersion": 2
+  },
+  "t": 45.98
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_f5e0fc7a8ba241eb88684adc2ab1f02e_2",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "f19c52e6-2835-4c35-bffe-28e1b69735e1",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_f5e0fc7a8ba241eb88684adc2ab1f02e",
+   "output_index": 2
+  },
+  "t": 48.0
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_f5e0fc7a8ba241eb88684adc2ab1f02e_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_f5e0fc7a8ba241eb88684adc2ab1f02e",
+   "output_index": 2
+  },
+  "t": 48.0
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching Submittable and ESO revenue leadership appointments",
+   "tool": "search",
+   "callId": "f19c52e6-2835-4c35-bffe-28e1b69735e1"
+  },
+  "t": 48.0
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_f5e0fc7a8ba241eb88684adc2ab1f02e_3",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "a827d9fc-3e37-4c49-90e9-c1f1470cb69b",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_f5e0fc7a8ba241eb88684adc2ab1f02e",
+   "output_index": 3
+  },
+  "t": 52.164
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_f5e0fc7a8ba241eb88684adc2ab1f02e_3",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_f5e0fc7a8ba241eb88684adc2ab1f02e",
+   "output_index": 3
+  },
+  "t": 52.164
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Joey Humke and Michael Mills CRO start dates",
+   "tool": "search",
+   "callId": "a827d9fc-3e37-4c49-90e9-c1f1470cb69b"
+  },
+  "t": 52.164
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_f5e0fc7a8ba241eb88684adc2ab1f02e_4",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "7c786598-064e-4544-b635-0569c9f971b6",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_f5e0fc7a8ba241eb88684adc2ab1f02e",
+   "output_index": 4
+  },
+  "t": 63.634
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_f5e0fc7a8ba241eb88684adc2ab1f02e_4",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_f5e0fc7a8ba241eb88684adc2ab1f02e",
+   "output_index": 4
+  },
+  "t": 63.634
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching Joey Humke and Michael Mills’ CRO appointments",
+   "tool": "search",
+   "callId": "7c786598-064e-4544-b635-0569c9f971b6"
+  },
+  "t": 63.634
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:city therapeutics",
+   "item": {
+    "role": "Chief Financial Officer",
+    "company": "City Therapeutics",
+    "start_date": null,
+    "current_holder": "Keith Regnante"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "City Therapeutics",
+     "workforce": {
+      "total": 98
+     },
+     "financials": {
+      "fundingTotal": 234500000,
+      "fundingLatestRound": {
+       "date": "2026-06-01",
+       "name": "SERIES_B",
+       "amount": 99500000
+      }
+     },
+     "webTraffic": {
+      "visitsMonthly": 5249
+     },
+     "description": "Founded by pioneering executives and scientists in RNAi, City Therapeutics is advancing next-generation engineering of small interfering RNAs (siRNAs) – the “trigger” molecules that mediate RNAi – to improve and expand the reach of RNAi-based medicines. City’s mission is to build the leading next-generation RNAi therapeutics company, unlocking RNAi’s transformative potential to help patients with a wide range of diseases.",
+     "headquarters": {
+      "city": "Cambridge",
+      "country": "United States"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://citytx.com/",
+     "title": "City Therapeutics"
+    }
+   ],
+   "listItemId": 7,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 67.805
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 7
+  },
+  "t": 67.805
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:city therapeutics#2",
+   "item": {
+    "role": "Chief Legal Officer",
+    "company": "City Therapeutics",
+    "start_date": null,
+    "current_holder": "Mary Beth DeLena"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "City Therapeutics",
+     "workforce": {
+      "total": 98
+     },
+     "financials": {
+      "fundingTotal": 234500000,
+      "fundingLatestRound": {
+       "date": "2026-06-01",
+       "name": "SERIES_B",
+       "amount": 99500000
+      }
+     },
+     "webTraffic": {
+      "visitsMonthly": 5249
+     },
+     "description": "Founded by pioneering executives and scientists in RNAi, City Therapeutics is advancing next-generation engineering of small interfering RNAs (siRNAs) – the “trigger” molecules that mediate RNAi – to improve and expand the reach of RNAi-based medicines. City’s mission is to build the leading next-generation RNAi therapeutics company, unlocking RNAi’s transformative potential to help patients with a wide range of diseases.",
+     "headquarters": {
+      "city": "Cambridge",
+      "country": "United States"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://citytx.com/",
+     "title": "City Therapeutics"
+    }
+   ],
+   "listItemId": 8,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 67.805
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 8
+  },
+  "t": 67.805
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:starton therapeutics",
+   "item": {
+    "role": "Chief Financial Officer",
+    "company": "Starton Therapeutics",
+    "start_date": null,
+    "current_holder": "Saleem Elmasri"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "Starton Therapeutics",
+     "workforce": {
+      "total": 11
+     },
+     "financials": {
+      "fundingTotal": 277700007,
+      "fundingLatestRound": {
+       "date": "2024-10-22",
+       "name": "VENTURE",
+       "amount": 2126035
+      }
+     },
+     "webTraffic": {
+      "visitsMonthly": 1375
+     },
+     "description": "Despite significant advances in cancer treatment, many therapies remain limited because the dose needed to effectively kill cancer cells is too close to the amount that is toxic for healthy tissues. Side effects such as severe to life-threatening neutropenia, thrombocytopenia, gastrointestinal issues, fatigue, and increased risk of blood clots often leads to dose reductions and discontinuation. As a result, patients may not be able to stay on therapy long enough to achieve the full benefit.\n\nStarton Therapeutics is a Phase 2 clinical-stage biotechnology platform company that uses proprietary delivery technology to transform best in class therapies to achieve on-label superiority in both efficacy and safety/tolerability. Starton's initial focus is on treating hematologic malignancies with its lead candidate, STAR-LLD, a controlled low-dose formulation of lenalidomide (Revlimid®). \n\nStarton successfully conducted a Phase 1b study in relapsed/refractory MM patients, which resulted in all enrolled patients achieving an objective response (1CR and 5PRs). No patients experienced drug-related anemia, neutropenia, leukopenia, or thrombocytopenia greater than grade 2 in up to 12 cycles of therapy. Starton aims to make STAR-LLD more effective and tolerable for patients, replacing and expanding the use of Revlimid. \n\nThe company is also investigating the use of STAR-LLD in combination with T-cell engager and CAR-T cell therapies for the treatment of lymphoma and multiple myeloma.",
+     "foundedYear": 2017,
+     "headquarters": {
+      "city": "Paramus",
+      "country": "United States"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://startontx.com/",
+     "title": "Starton Therapeutics"
+    }
+   ],
+   "listItemId": 9,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 67.806
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 9
+  },
+  "t": 67.806
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:dewpoint therapeutics",
+   "item": {
+    "role": "Chief Financial Officer",
+    "company": "Dewpoint Therapeutics",
+    "start_date": "2026-12-03",
+    "current_holder": "Richard Bartram"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "Dewpoint Therapeutics",
+     "workforce": {
+      "total": 54
+     },
+     "financials": {
+      "fundingTotal": 349517098,
+      "revenueAnnual": 10000000,
+      "fundingLatestRound": {
+       "date": "2025-10-10",
+       "name": "SERIES_D",
+       "amount": 59099998
+      }
+     },
+     "webTraffic": {
+      "visitsMonthly": 5784
+     },
+     "description": "Dewpoint is the first company to apply an emerging understanding of biomolecular condensates to drug discovery. Dewpoint develops drugs for the vast range of conditions that are regulated by condensates or arise from the dysfunction of condensates. Dewpoint currently has multiple programs across an ambitious pipeline spanning oncology, neurodegeneration, cardiopulmonary, and virology indications, and collaborations with leading global academic and pharmaceutical partners, including Bayer, Novo Nordisk, Evotec and Chemify. Dewpoint scientists work to translate condensate biology into breakthrough treatments for diseases previously considered untreatable. \n\nPlease be aware of the potential for scams and fraudulent recruitment activity from individuals claiming to represent Dewpoint Therapeutics. Dewpoint never conducts its interviewing or recruiting processes via messaging apps, freelance sites, or social media platforms (i.e., Facebook, WhatsApp, Telegram, Signal, etc.) except for LinkedIn Recruiter. All communication originating from the Dewpoint team, including those communications relating to any job opportunities, comes through an official Dewpoint email address ending in “@dewpointx.com, the official Dewpoint LinkedIn account, or from the People & Culture team.” We strongly advise you not to provide any personal information if you receive a suspicious inquiry or job offer through any medium other than these official Dewpoint email addresses. Please be further advised that Dewpoint does not accept unsolicited resumes from external recruitment firms. \n\nIf you suspect any fraudulent activity or misrepresentation in connection with a Dewpoint job opportunity, please report it immediately via our website at https://dewpointx.com/contact/.",
+     "foundedYear": 2018,
+     "headquarters": {
+      "city": "Boston",
+      "country": "United States"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://dewpointx.com/",
+     "title": "Dewpoint Therapeutics"
+    }
+   ],
+   "listItemId": 10,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 67.807
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 10
+  },
+  "t": 67.807
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:corcept therapeutics",
+   "item": {
+    "role": "Chief Financial Officer",
+    "company": "Corcept Therapeutics",
+    "start_date": "2026-12-14",
+    "current_holder": "Joshua Murray"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://ir.corcept.com/news-releases/news-release-details/corcept-appoints-joshua-murray-chief-financial-officer/",
+     "title": "Corcept Appoints Joshua Murray as Chief Financial Officer – Corcept Therapeutics, Incorporated"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": true,
+   "entityVersion": 3
+  },
+  "t": 67.807
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:sparrow pharmaceuticals inc",
+   "item": {
+    "role": "Chief Financial Officer",
+    "company": "Sparrow Pharmaceuticals, Inc.",
+    "start_date": null,
+    "current_holder": "George Eldridge"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "Sparrow Pharmaceuticals, Inc.",
+     "workforce": {
+      "total": 24
+     },
+     "financials": {
+      "fundingTotal": 156275255,
+      "revenueAnnual": 5000000,
+      "fundingLatestRound": {
+       "date": "2025-10-24",
+       "name": "SERIES_B",
+       "amount": 95000000
+      }
+     },
+     "webTraffic": {
+      "visitsMonthly": 1641
+     },
+     "description": "Sparrow Pharmaceuticals is a targeted cardiometabolic therapeutics company delivering improved outcomes for millions of patients who struggle to control their disease with current options for diabetes and related metabolic conditions.\n\nThe Company’s lead candidate, clofutriben, is a first-in-class, once-daily, oral HSD-1 inhibitor initially in development for type 2 diabetes with elevated cortisol. HSD-1 inhibition targets an underlying etiology of treatment resistance across the spectrum of metabolic dysfunction and is complementary to leading antidiabetic agents.\n\nSparrow is led by an experienced team of biotech executives, endocrinologists, and drug development veterans with a shared commitment to precision medicine in metabolic disease.",
+     "foundedYear": 2013,
+     "headquarters": {
+      "city": "Boston",
+      "country": "United States"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://sparrowpharma.com/",
+     "title": "Sparrow Pharmaceuticals, Inc."
+    }
+   ],
+   "listItemId": 11,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 67.807
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 11
+  },
+  "t": 67.807
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:cormedix therapeutics",
+   "item": {
+    "role": "Chief Financial Officer",
+    "company": "CorMedix Therapeutics",
+    "start_date": null,
+    "current_holder": "Susan Blum"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "CorMedix Therapeutics",
+     "workforce": {
+      "total": 194
+     },
+     "financials": {
+      "fundingTotal": 396469973,
+      "revenueAnnual": 311709000,
+      "fundingLatestRound": {
+       "date": "2026-11-01",
+       "name": "POST_IPO_DEBT",
+       "amount": 150000000
+      }
+     },
+     "webTraffic": {
+      "countryRank": 739863,
+      "visitsMonthly": 8482
+     },
+     "description": "CorMedix Therapeutics is a biopharmaceutical company focused on developing and commercializing therapeutic products for the prevention and treatment of infectious and inflammatory diseases. \n\nThe company is focused on developing its lead product DefenCath™, a novel, antibacterial and antifungal solution designed to prevent costly and life-threatening bloodstream infections associated with the use of central venous catheters in patients undergoing chronic hemodialysis. DefenCath has been designated by FDA as Fast Track and as a Qualified Infectious Disease Product (QIDP), and the original New Drug Application (NDA) received priority review in recognition of its potential to address an unmet medical need. \n\nFor more information, visit: www.cormedix.com.",
+     "foundedYear": 2006,
+     "headquarters": {
+      "city": "Berkeley Heights",
+      "country": "United States"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://linkedin.com/company/cormedix-inc-",
+     "title": "CorMedix Therapeutics"
+    }
+   ],
+   "listItemId": 12,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 67.807
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 12
+  },
+  "t": 67.807
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:celecor therapeutics",
+   "item": {
+    "role": "Chief Financial Officer",
+    "company": "CeleCor Therapeutics",
+    "start_date": null,
+    "current_holder": "MariJo Logeman Gleeson"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "CeleCor Therapeutics",
+     "workforce": {
+      "total": 5
+     },
+     "financials": {
+      "fundingTotal": 58356325,
+      "fundingLatestRound": {
+       "date": "2026-07-01",
+       "name": "VENTURE",
+       "amount": 11856325
+      }
+     },
+     "webTraffic": {
+      "visitsMonthly": 2611
+     },
+     "description": "We’re a biotechnology company on a mission to develop therapies that will get patients with a heart attack to the hospital with open coronary arteries. We focus on developing pre-hospital therapies, because early action is crucial to preserve heart muscle. \n\nThe longer a coronary artery is closed, the more severe the damage to the heart. Starting treatment before patients reach the hospital, significantly improves the chances of a positive outcome.\n\nWe’re developing zalunfiban; a prompt, potent, and predictable medication designed for treating patients with a heart attack before they reach the hospital. Zalunfiban has the potential to fulfil a significant unmet medical need in the pre-hospital phase of heart attack care.\n\nWe’re currently running the CeleBrate trial: a pivotal Phase 3 prospective, blinded, randomized, placebo-controlled, international, multicenter, study designed to assess the safety and efficacy of a single subcutaneous injection of zalunfiban in patients with ST-segment elevation myocardial infarction in the pre-hospital setting.",
+     "foundedYear": 2017,
+     "headquarters": {
+      "city": "Del Mar",
+      "country": "United States"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://celecor.com/",
+     "title": "CeleCor Therapeutics"
+    }
+   ],
+   "listItemId": 13,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 67.807
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 13
+  },
+  "t": 67.807
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:snowflake",
+   "item": {
+    "role": "Chief Financial Officer",
+    "company": "Snowflake",
+    "start_date": "2026-12-01",
+    "current_holder": "Brad Floering"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.snowflake.com/en/company/overview/leadership-and-board/",
+     "title": "Snowflake Leadership"
+    },
+    {
+     "url": "https://www.snowflake.com/en/news/press-releases/cfo-floering/",
+     "title": "Snowflake Appoints Brad Floering as Chief Financial Officer"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1640147/000162828026076732/snow-20261127.htm",
+     "title": "Snowflake Inc. Form 8-K"
+    }
+   ],
+   "listItemId": 3,
+   "provisional": false,
+   "entityVersion": 3
+  },
+  "t": 70.93
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:corcept therapeutics",
+   "item": {
+    "role": "Chief Financial Officer",
+    "company": "Corcept Therapeutics",
+    "start_date": "2026-12-14",
+    "current_holder": "Joshua M. Murray"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://corcept.com/about/teams/",
+     "title": "Corcept Leadership & Board of Directors"
+    },
+    {
+     "url": "https://ir.corcept.com/node/18431/html",
+     "title": "Corcept Therapeutics Form 8-K"
+    },
+    {
+     "url": "https://ir.corcept.com/news-releases/news-release-details/corcept-appoints-joshua-murray-chief-financial-officer/",
+     "title": "Corcept Appoints Joshua Murray as Chief Financial Officer"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": false,
+   "entityVersion": 4
+  },
+  "t": 70.933
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:concentrix",
+   "item": {
+    "role": "Chief Financial Officer",
+    "company": "Concentrix",
+    "start_date": "2026-12-01",
+    "current_holder": "Chinnu S. Varghese"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.concentrix.com/leader/chinnu-varghese/",
+     "title": "Chinnu Varghese, Chief Financial Officer"
+    },
+    {
+     "url": "https://www.concentrix.com/about/press-release/concentrix-announces-chief-financial-officer-succession/",
+     "title": "Concentrix Announces Chief Financial Officer Succession"
+    }
+   ],
+   "listItemId": 2,
+   "provisional": false,
+   "entityVersion": 3
+  },
+  "t": 70.933
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:transit technologies",
+   "item": {
+    "role": "Chief Revenue Officer",
+    "company": "Transit Technologies",
+    "start_date": "2026-12-01",
+    "current_holder": "Justin Cates"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.transit-technologies.com/resources",
+     "title": "Transit Technologies News & Blogs"
+    },
+    {
+     "url": "https://www.prnewswire.com/news-releases/transit-technologies-names-justin-cates-chief-revenue-officer-302959527.html",
+     "title": "Transit Technologies Names Justin Cates Chief Revenue Officer"
+    }
+   ],
+   "listItemId": 4,
+   "provisional": false,
+   "entityVersion": 3
+  },
+  "t": 70.933
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:submittable",
+   "item": {
+    "role": "Chief Revenue Officer",
+    "company": "Submittable",
+    "start_date": null,
+    "current_holder": "Joey Humke"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.submittable.com/about",
+     "title": "About Us | Submittable"
+    }
+   ],
+   "listItemId": 6,
+   "provisional": false,
+   "entityVersion": 3
+  },
+  "t": 70.933
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:eso solutions",
+   "item": {
+    "role": "Chief Revenue Officer",
+    "company": "ESO Solutions",
+    "start_date": null,
+    "current_holder": "Michael Mills"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.eso.com/news/press-releases/eso-names-new-operations-and-revenue-leaders-deepening-its-ems-and-healthcare-expertise/",
+     "title": "ESO Names New Operations and Revenue Leaders"
+    }
+   ],
+   "listItemId": 14,
+   "provisional": false,
+   "entityVersion": 1
+  },
+  "t": 70.933
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 14
+  },
+  "t": 70.933
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 5,
+   "entityVersion": 3
+  },
+  "t": 70.933
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 13
+  },
+  "t": 70.933
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 7,
+   "entityVersion": 2
+  },
+  "t": 70.933
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 12
+  },
+  "t": 70.933
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 8,
+   "entityVersion": 2
+  },
+  "t": 70.933
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 11
+  },
+  "t": 70.933
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 9,
+   "entityVersion": 2
+  },
+  "t": 70.933
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 10
+  },
+  "t": 70.933
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 10,
+   "entityVersion": 2
+  },
+  "t": 70.933
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 9
+  },
+  "t": 70.933
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 11,
+   "entityVersion": 2
+  },
+  "t": 70.933
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 8
+  },
+  "t": 70.933
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 12,
+   "entityVersion": 2
+  },
+  "t": 70.933
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 7
+  },
+  "t": 70.933
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 13,
+   "entityVersion": 2
+  },
+  "t": 70.933
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 6
+  },
+  "t": 70.933
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_f5e0fc7a8ba241eb88684adc2ab1f02e",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Current officeholders and explicitly reported effective dates are provided. For Submittable and ESO Solutions, the latest announcements identify the current CROs but do not explicitly state an effective or assumed-role date, so start_date is null.",
+    "grounding": [
+     {
+      "field": "structured.rows[0].current_holder",
+      "citations": [
+       {
+        "url": "https://www.snowflake.com/en/company/overview/leadership-and-board/",
+        "title": "Snowflake Leadership"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[0].start_date",
+      "citations": [
+       {
+        "url": "https://www.snowflake.com/en/news/press-releases/cfo-floering/",
+        "title": "Snowflake Appoints Brad Floering as Chief Financial Officer"
+       },
+       {
+        "url": "https://www.sec.gov/Archives/edgar/data/1640147/000162828026076732/snow-20261127.htm",
+        "title": "Snowflake Inc. Form 8-K"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[1].current_holder",
+      "citations": [
+       {
+        "url": "https://corcept.com/about/teams/",
+        "title": "Corcept Leadership & Board of Directors"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[1].start_date",
+      "citations": [
+       {
+        "url": "https://ir.corcept.com/node/18431/html",
+        "title": "Corcept Therapeutics Form 8-K"
+       },
+       {
+        "url": "https://ir.corcept.com/news-releases/news-release-details/corcept-appoints-joshua-murray-chief-financial-officer/",
+        "title": "Corcept Appoints Joshua Murray as Chief Financial Officer"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[2].current_holder",
+      "citations": [
+       {
+        "url": "https://www.concentrix.com/leader/chinnu-varghese/",
+        "title": "Chinnu Varghese, Chief Financial Officer"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[2].start_date",
+      "citations": [
+       {
+        "url": "https://www.concentrix.com/about/press-release/concentrix-announces-chief-financial-officer-succession/",
+        "title": "Concentrix Announces Chief Financial Officer Succession"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[3].current_holder",
+      "citations": [
+       {
+        "url": "https://www.transit-technologies.com/resources",
+        "title": "Transit Technologies News & Blogs"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[3].start_date",
+      "citations": [
+       {
+        "url": "https://www.prnewswire.com/news-releases/transit-technologies-names-justin-cates-chief-revenue-officer-302959527.html",
+        "title": "Transit Technologies Names Justin Cates Chief Revenue Officer"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[4].current_holder",
+      "citations": [
+       {
+        "url": "https://www.submittable.com/about",
+        "title": "About Us | Submittable"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[5].current_holder",
+      "citations": [
+       {
+        "url": "https://www.eso.com/news/press-releases/eso-names-new-operations-and-revenue-leaders-deepening-its-ems-and-healthcare-expertise/",
+        "title": "ESO Names New Operations and Revenue Leaders"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "rows": [
+      {
+       "role": "Chief Financial Officer",
+       "company": "Snowflake",
+       "start_date": "2026-12-01",
+       "current_holder": "Brad Floering"
+      },
+      {
+       "role": "Chief Financial Officer",
+       "company": "Corcept Therapeutics",
+       "start_date": "2026-12-14",
+       "current_holder": "Joshua M. Murray"
+      },
+      {
+       "role": "Chief Financial Officer",
+       "company": "Concentrix",
+       "start_date": "2026-12-01",
+       "current_holder": "Chinnu S. Varghese"
+      },
+      {
+       "role": "Chief Revenue Officer",
+       "company": "Transit Technologies",
+       "start_date": "2026-12-01",
+       "current_holder": "Justin Cates"
+      },
+      {
+       "role": "Chief Revenue Officer",
+       "company": "Submittable",
+       "start_date": null,
+       "current_holder": "Joey Humke"
+      },
+      {
+       "role": "Chief Revenue Officer",
+       "company": "ESO Solutions",
+       "start_date": null,
+       "current_holder": "Michael Mills"
+      }
+     ]
+    }
+   },
+   "status": "completed",
+   "request": {
+    "input": {
+     "data": [
+      {
+       "role": "Chief Financial Officer",
+       "company": "Snowflake"
+      },
+      {
+       "role": "Chief Financial Officer",
+       "company": "Corcept Therapeutics"
+      },
+      {
+       "role": "Chief Financial Officer",
+       "company": "Concentrix"
+      },
+      {
+       "role": "Chief Revenue Officer",
+       "company": "Transit Technologies"
+      },
+      {
+       "role": "Chief Revenue Officer",
+       "company": "Submittable"
+      },
+      {
+       "role": "Chief Revenue Officer",
+       "company": "ESO Solutions"
+      }
+     ]
+    },
+    "query": "For each company, find who currently holds the given role and the date they took it.",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "properties": {
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "role": {
+          "type": "string"
+         },
+         "company": {
+          "type": "string"
+         },
+         "start_date": {
+          "type": [
+           "string",
+           "null"
+          ],
+          "description": "Date the person took the role, YYYY-MM-DD"
+         },
+         "current_holder": {
+          "type": [
+           "string",
+           "null"
+          ]
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-20T21:27:57.977Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-20T21:29:08.358Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 72.014
+ }
+]

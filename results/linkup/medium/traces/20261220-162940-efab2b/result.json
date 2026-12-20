@@ -1,0 +1,66 @@
+{
+ "id": "20261220-162940-efab2b",
+ "query": "Who is the President of the European Central Bank, and since when?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Confirmed: the current President of the European Central Bank is Pablo Hernandez de Cos. The start date is not settled: a date of 2027-02-08 was reported by one unofficial source with medium confidence, and it could not be verified. Also, that date is after today (2026-12-20), so it cannot be a past start date and should be treated as unreliable.",
+  "structured": {
+   "name": "Pablo Hernandez de Cos",
+   "since": "2027-02-08"
+  },
+  "grounding": [
+   {
+    "field": "name",
+    "citations": [
+     {
+      "url": "https://www.fundssociety.com/en/news/appointments/the-european-council-appoints-pablo-hernandez-de-cos-president-of-the-ecb/",
+      "title": "Pablo Hernandez de Cos Appointed ECB President By Council",
+      "published": "2026-12-18",
+      "quote": "The European Council has appointed Pablo Hernández de Cos as President of the European Central Bank (ECB), succeeding current President Christine Lagarde effective February 8, 2027."
+     },
+     {
+      "url": "https://www.world-today-news.com/pablo-hernandez-de-cos-starts-as-ecb-president-on-8-february-2027/",
+      "title": "Pablo Hernández de Cos starts as ECB President on 8 February 2027 - World Today News",
+      "published": "2026-12-17",
+      "quote": "The European Council formally appointed Pablo Hernández de Cos as President of the European Central Bank on 16 December 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Pablo Hernández de Cos"
+   },
+   {
+    "field": "since",
+    "citations": [
+     {
+      "url": "https://qazinform.com/news/european-council-appoints-pablo-hernndez-de-cos-as-next-ecb-president-dd0d95",
+      "title": "European Council appoints Pablo Hernández de Cos as next ECB President",
+      "published": "2026-12-17",
+      "quote": "The European Council has appointed Pablo Hernández de Cos as the next President of the European Central Bank (ECB), with his term set to begin on February 8, 2027, Qazinform News Agency reports, citing the European Council."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source; other values seen: 2027-02-08"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.074451,
+  "linkup": 0.033,
+  "model": 0.041451
+ },
+ "usage": {
+  "searches": 5,
+  "fetches": 8,
+  "rounds": 4,
+  "modelCalls": 18,
+  "inputTokens": 106111,
+  "outputTokens": 8570
+ },
+ "seconds": 36.75,
+ "trace": "results/linkup/medium/traces/20261220-162940-efab2b",
+ "error": null
+}

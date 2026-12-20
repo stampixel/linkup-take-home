@@ -1,0 +1,60 @@
+{
+ "id": "20261220-173552-1f4e50",
+ "query": "Who is the President of the European Central Bank, and since when?",
+ "effort": "high",
+ "status": "completed",
+ "output": {
+  "text": "The President of the European Central Bank is Christine Lagarde, who took office on 2019-11-01. Her current status as of today (2026-12-20) was confirmed by the checks as her being the current president, with no replacement found.",
+  "structured": {
+   "name": "Christine Lagarde",
+   "since": "2019-11-01"
+  },
+  "grounding": [
+   {
+    "field": "name",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+      "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+      "published": "2026-12-14",
+      "quote": "Once appointed, Pablo Hernández de Cos will start his term as President on 8 February 2027, immediately after the current President, Christine Lagarde, steps down."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Pablo Hernández de Cos"
+   },
+   {
+    "field": "since",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+      "title": "Executive Board members’ terms of office",
+      "published": "2026-07-07",
+      "quote": "| [Christine Lagarde](/ecb/decisions/html/cvlagarde.en.html) | President | 01/11/2019 | 07/02/2027 |"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.052191,
+  "linkup": 0.025,
+  "model": 0.027191
+ },
+ "usage": {
+  "searches": 4,
+  "fetches": 5,
+  "rounds": 4,
+  "modelCalls": 14,
+  "inputTokens": 63595,
+  "outputTokens": 6164
+ },
+ "seconds": 30.25,
+ "trace": "results/linkup/high/traces/20261220-173552-1f4e50",
+ "error": null
+}

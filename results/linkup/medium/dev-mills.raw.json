@@ -1,0 +1,60 @@
+{
+ "id": "20261220-173447-022a94",
+ "query": "Where does Michael Mills, formerly Chief Revenue Officer of Ivanti, work now, and what is his job title?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Michael Mills, formerly Chief Revenue Officer of Ivanti, now works at ESO Solutions, Inc. His current job title there is Chief Revenue Officer.",
+  "structured": {
+   "employer": "ESO Solutions, Inc.",
+   "title": "Chief Revenue Officer"
+  },
+  "grounding": [
+   {
+    "field": "employer",
+    "citations": [
+     {
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423548/0/en/eso-names-new-operations-and-revenue-leaders-deepening-its-ems-and-healthcare-expertise.html",
+      "title": "ESO Names New Operations and Revenue Leaders, Deepening Its EMS and Healthcare Expertise",
+      "published": "2026-12-17",
+      "quote": "AUSTIN, Texas, Dec. 17, 2026 (GLOBE NEWSWIRE) -- ESO Solutions, Inc. (“ESO”), a leading data services and software provider for fire departments, EMS, hospitals, and government agencies, today announced two additions to its leadership team: Michael Mills as chief revenue officer and Kathrynne Johns as deputy chief operating officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "title",
+    "citations": [
+     {
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423548/0/en/eso-names-new-operations-and-revenue-leaders-deepening-its-ems-and-healthcare-expertise.html",
+      "title": "ESO Names New Operations and Revenue Leaders, Deepening Its EMS and Healthcare Expertise",
+      "published": "2026-12-17",
+      "quote": "today announced two additions to its leadership team: Michael Mills as chief revenue officer and Kathrynne Johns as deputy chief operating officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.020694,
+  "linkup": 0.007,
+  "model": 0.013694
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 2,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 21584,
+  "outputTokens": 1978
+ },
+ "seconds": 13.97,
+ "trace": "results/linkup/medium/traces/20261220-173447-022a94",
+ "error": null
+}

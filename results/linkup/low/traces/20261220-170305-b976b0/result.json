@@ -1,0 +1,154 @@
+{
+ "id": "20261220-170305-b976b0",
+ "query": "List every Python 3.15 release published so far (3.15.0 and its bugfix releases, not alphas, betas or release candidates), with the release date of each.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Based on the checked facts, the Python 3.15 final releases found are 3.15.0 (2026-10-09), 3.15.1 (2026-10-21), 3.15.2 (2026-10-26, which conflicts with a listed 25 October 2026 date), and 3.15.3 (2026-12-08). All of these rest on a single unofficial source each (or sources that disagree), so they are unconfirmed and should be checked against the official python.org release pages. The fact-check did not confirm any of these dates or version numbers against an official source, so the list cannot be stated as confirmed.",
+  "structured": {
+   "releases": [
+    {
+     "version": "3.15.1",
+     "release_date": "2026-10-21"
+    },
+    {
+     "version": "3.15.2",
+     "release_date": "2026-10-26"
+    },
+    {
+     "version": "3.15.3",
+     "release_date": "2026-12-08"
+    },
+    {
+     "version": "3.15.0",
+     "release_date": "2026-10-09"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "releases[0].version",
+    "citations": [
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": null,
+      "quote": "- 3.15.1: Wednesday, 2026-10-21"
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[0].release_date",
+    "citations": [
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": "2026-10-21",
+      "quote": "- 3.15.1: Wednesday, 2026-10-21"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[1].version",
+    "citations": [
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": null,
+      "quote": "- 3.15.2: Monday, 2026-10-26"
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[1].release_date",
+    "citations": [
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": "2026-10-21",
+      "quote": "- 3.15.2: Monday, 2026-10-26"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[2].version",
+    "citations": [
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": null,
+      "quote": "- 3.15.3: Tuesday, 2026-12-08"
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[2].release_date",
+    "citations": [
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": "2026-10-21",
+      "quote": "- 3.15.3: Tuesday, 2026-12-08"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[3].version",
+    "citations": [
+     {
+      "url": "https://www.python.org/downloads/release/python-3150/",
+      "title": "Python Release Python 3.15.0 | Python.org",
+      "published": null,
+      "quote": "Python 3.15.0 is the newest major release of the Python programming language, and it contains many new features and optimisations compared to Python 3.14, in 5,643 commits from 1,012 contributors."
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[3].release_date",
+    "citations": [
+     {
+      "url": "https://www.python.org/downloads/release/python-3150/",
+      "title": "Python Release Python 3.15.0 | Python.org",
+      "published": "2026-10-09",
+      "quote": "**Release date:** Oct. 9, 2026"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.014289,
+  "linkup": 0.01,
+  "model": 0.004289
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 23670,
+  "outputTokens": 3843
+ },
+ "seconds": 22.17,
+ "trace": "results/linkup/low/traces/20261220-170305-b976b0",
+ "error": null
+}

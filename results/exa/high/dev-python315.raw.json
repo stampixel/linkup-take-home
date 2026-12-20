@@ -1,0 +1,94 @@
+{
+ "id": "agent_run_cdf2c431a9594199aa6617b24df3954c",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 60,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 2
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "",
+  "grounding": [
+   {
+    "field": "structured.releases",
+    "citations": [
+     {
+      "url": "https://www.python.org/doc/versions/"
+     },
+     {
+      "url": "https://www.python.org/downloads/source/"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "releases": [
+    {
+     "version": "3.15.0",
+     "release_date": "2026-10-09"
+    },
+    {
+     "version": "3.15.1",
+     "release_date": "2026-10-21"
+    },
+    {
+     "version": "3.15.2",
+     "release_date": "2026-10-25"
+    },
+    {
+     "version": "3.15.3",
+     "release_date": "2026-12-08"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "List every Python 3.15 release published so far (3.15.0 and its bugfix releases, not alphas, betas or release candidates), with the release date of each.",
+  "effort": "high",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "releases"
+   ],
+   "properties": {
+    "releases": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "version",
+       "release_date"
+      ],
+      "properties": {
+       "version": {
+        "type": "string",
+        "description": "e.g. 3.15.1"
+       },
+       "release_date": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "YYYY-MM-DD"
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-20T21:54:53.181Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T21:55:06.594Z",
+ "costDollars": {
+  "total": 0.5,
+  "emails": 0,
+  "search": 0.3,
+  "agentCompute": 0.2,
+  "phoneNumbers": 0
+ }
+}

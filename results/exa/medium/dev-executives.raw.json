@@ -1,0 +1,239 @@
+{
+ "id": "agent_run_f5e0fc7a8ba241eb88684adc2ab1f02e",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Current officeholders and explicitly reported effective dates are provided. For Submittable and ESO Solutions, the latest announcements identify the current CROs but do not explicitly state an effective or assumed-role date, so start_date is null.",
+  "grounding": [
+   {
+    "field": "structured.rows[0].current_holder",
+    "citations": [
+     {
+      "url": "https://www.snowflake.com/en/company/overview/leadership-and-board/",
+      "title": "Snowflake Leadership"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[0].start_date",
+    "citations": [
+     {
+      "url": "https://www.snowflake.com/en/news/press-releases/cfo-floering/",
+      "title": "Snowflake Appoints Brad Floering as Chief Financial Officer"
+     },
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/000162828026076732/snow-20261127.htm",
+      "title": "Snowflake Inc. Form 8-K"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].current_holder",
+    "citations": [
+     {
+      "url": "https://corcept.com/about/teams/",
+      "title": "Corcept Leadership & Board of Directors"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].start_date",
+    "citations": [
+     {
+      "url": "https://ir.corcept.com/node/18431/html",
+      "title": "Corcept Therapeutics Form 8-K"
+     },
+     {
+      "url": "https://ir.corcept.com/news-releases/news-release-details/corcept-appoints-joshua-murray-chief-financial-officer/",
+      "title": "Corcept Appoints Joshua Murray as Chief Financial Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].current_holder",
+    "citations": [
+     {
+      "url": "https://www.concentrix.com/leader/chinnu-varghese/",
+      "title": "Chinnu Varghese, Chief Financial Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].start_date",
+    "citations": [
+     {
+      "url": "https://www.concentrix.com/about/press-release/concentrix-announces-chief-financial-officer-succession/",
+      "title": "Concentrix Announces Chief Financial Officer Succession"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].current_holder",
+    "citations": [
+     {
+      "url": "https://www.transit-technologies.com/resources",
+      "title": "Transit Technologies News & Blogs"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].start_date",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/transit-technologies-names-justin-cates-chief-revenue-officer-302959527.html",
+      "title": "Transit Technologies Names Justin Cates Chief Revenue Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[4].current_holder",
+    "citations": [
+     {
+      "url": "https://www.submittable.com/about",
+      "title": "About Us | Submittable"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[5].current_holder",
+    "citations": [
+     {
+      "url": "https://www.eso.com/news/press-releases/eso-names-new-operations-and-revenue-leaders-deepening-its-ems-and-healthcare-expertise/",
+      "title": "ESO Names New Operations and Revenue Leaders"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "role": "Chief Financial Officer",
+     "company": "Snowflake",
+     "start_date": "2026-12-01",
+     "current_holder": "Brad Floering"
+    },
+    {
+     "role": "Chief Financial Officer",
+     "company": "Corcept Therapeutics",
+     "start_date": "2026-12-14",
+     "current_holder": "Joshua M. Murray"
+    },
+    {
+     "role": "Chief Financial Officer",
+     "company": "Concentrix",
+     "start_date": "2026-12-01",
+     "current_holder": "Chinnu S. Varghese"
+    },
+    {
+     "role": "Chief Revenue Officer",
+     "company": "Transit Technologies",
+     "start_date": "2026-12-01",
+     "current_holder": "Justin Cates"
+    },
+    {
+     "role": "Chief Revenue Officer",
+     "company": "Submittable",
+     "start_date": null,
+     "current_holder": "Joey Humke"
+    },
+    {
+     "role": "Chief Revenue Officer",
+     "company": "ESO Solutions",
+     "start_date": null,
+     "current_holder": "Michael Mills"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "role": "Chief Financial Officer",
+     "company": "Snowflake"
+    },
+    {
+     "role": "Chief Financial Officer",
+     "company": "Corcept Therapeutics"
+    },
+    {
+     "role": "Chief Financial Officer",
+     "company": "Concentrix"
+    },
+    {
+     "role": "Chief Revenue Officer",
+     "company": "Transit Technologies"
+    },
+    {
+     "role": "Chief Revenue Officer",
+     "company": "Submittable"
+    },
+    {
+     "role": "Chief Revenue Officer",
+     "company": "ESO Solutions"
+    }
+   ]
+  },
+  "query": "For each company, find who currently holds the given role and the date they took it.",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "role": {
+        "type": "string"
+       },
+       "company": {
+        "type": "string"
+       },
+       "start_date": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "Date the person took the role, YYYY-MM-DD"
+       },
+       "current_holder": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-20T21:27:57.977Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T21:29:08.358Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

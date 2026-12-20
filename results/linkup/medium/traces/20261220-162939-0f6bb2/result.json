@@ -1,0 +1,327 @@
+{
+ "id": "20261220-162939-0f6bb2",
+ "query": "For each company, find who currently holds the given role and the date they took it.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Brad Floering is the current CFO of Snowflake, taking the role on 2026-12-01. Joshua Murray is the current CFO of Corcept Therapeutics, taking the role on 2026-12-14. Chinnu Susan Varghese is the current CFO of Concentrix, taking the role on 2026-12-01. Justin Cates is the current Chief Revenue Officer of Transit Technologies (Transit app), taking the role on 2026-12-01. Joey Humke is the current Chief Revenue Officer of Submittable; his start date is uncertain, as the only source giving 2026-12-14 is one unofficial source with medium confidence. Michael Mills is the current Chief Revenue Officer of ESO Solutions, but no source supported a start date for him, so that question has no answer.",
+  "structured": {
+   "rows": [
+    {
+     "company": "Snowflake",
+     "role": "Chief Financial Officer",
+     "current_holder": "Brad Floering",
+     "start_date": "2026-12-01"
+    },
+    {
+     "company": "Corcept Therapeutics",
+     "role": "Chief Financial Officer",
+     "current_holder": "Joshua Murray",
+     "start_date": "2026-12-14"
+    },
+    {
+     "company": "Concentrix",
+     "role": "Chief Financial Officer",
+     "current_holder": "Chinnu Susan Varghese",
+     "start_date": "2026-12-01"
+    },
+    {
+     "company": "Transit Technologies",
+     "role": "Chief Revenue Officer",
+     "current_holder": "Justin Cates",
+     "start_date": "2026-12-01"
+    },
+    {
+     "company": "Submittable",
+     "role": "Chief Revenue Officer",
+     "current_holder": "Joey Humke",
+     "start_date": "2026-12-14"
+    },
+    {
+     "company": "ESO Solutions",
+     "role": "Chief Revenue Officer",
+     "current_holder": "Michael Mills",
+     "start_date": null
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].role",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].role",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].role",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].role",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[4].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[4].role",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[5].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[5].role",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].current_holder",
+    "citations": [
+     {
+      "url": "https://www.snowflake.com/en/news/press-releases/cfo-floering/",
+      "title": "Snowflake Appoints Brad Floering as Chief Financial Officer",
+      "published": "2026-12-02",
+      "quote": "Brad Floering, a Snowflake leader who has been with the company since 2017, has been appointed as the company’s Chief Financial Officer, effective December 1, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[0].start_date",
+    "citations": [
+     {
+      "url": "https://www.snowflake.com/en/news/press-releases/cfo-floering/",
+      "title": "Snowflake Appoints Brad Floering as Chief Financial Officer",
+      "published": "2026-12-02",
+      "quote": "Brad Floering, a Snowflake leader who has been with the company since 2017, has been appointed as the company’s Chief Financial Officer, effective December 1, 2026."
+     },
+     {
+      "url": "https://www.formdsignal.com/exec-moves/0001628280-26-076732",
+      "title": "Snowflake Inc. (SNOW): CFO Brad Floering appointed — 8-K 2026-12-02 | FormDSignal",
+      "published": "2026-12-02",
+      "quote": "In addition, on December 1, 2026, Brad Floering was appointed by the Company’s Board of Directors (the “ Board ”) to succeed Mr. Robins as the Company’s new Chief Financial Officer and principal financial officer, effective as of December 1, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_holder",
+    "citations": [
+     {
+      "url": "https://ir.corcept.com/news-releases/news-release-details/corcept-appoints-joshua-murray-chief-financial-officer",
+      "title": "Corcept Appoints Joshua Murray as Chief Financial Officer – Corcept Therapeutics, Incorporated",
+      "published": "2026-12-09",
+      "quote": "today announced the appointment of Joshua Murray as Chief Financial Officer (CFO), effective December 14, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].start_date",
+    "citations": [
+     {
+      "url": "https://ir.corcept.com/news-releases/news-release-details/corcept-appoints-joshua-murray-chief-financial-officer",
+      "title": "Corcept Appoints Joshua Murray as Chief Financial Officer – Corcept Therapeutics, Incorporated",
+      "published": "2026-12-09",
+      "quote": "today announced the appointment of Joshua Murray as Chief Financial Officer (CFO), effective December 14, 2026."
+     },
+     {
+      "url": "https://www.formdsignal.com/exec-moves/0001193125-26-492071",
+      "title": "CORCEPT THERAPEUTICS INC (CORT): CFO Joshua M. Murray appointed — 8-K 2026-12-09 | FormDSignal",
+      "published": "2026-12-09",
+      "quote": "On December 3, 2026, the Board of Directors (the “Board”) of Corcept Therapeutics Incorporated (the “Company”) approved the appointment of Joshua M. Murray as the Company’s Chief Financial Officer, effective December 14, 2026 (the “Effective Date”), contingent upon Mr. Murray and the Company reaching mutual agreement regarding the terms of his employment."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_holder",
+    "citations": [
+     {
+      "url": "https://ir.concentrix.com/news/news-details/2026/Concentrix-Announces-Chief-Financial-Officer-Succession/default.aspx",
+      "title": "Concentrix Corporation - Concentrix Announces Chief Financial Officer Succession",
+      "published": "2026-11-03",
+      "quote": "Chinnu S. Varghese will become Chief Financial Officer of Concentrix Corporation effective December 1, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].start_date",
+    "citations": [
+     {
+      "url": "https://ir.concentrix.com/news/news-details/2026/Concentrix-Announces-Chief-Financial-Officer-Succession/default.aspx",
+      "title": "Concentrix Corporation - Concentrix Announces Chief Financial Officer Succession",
+      "published": "2026-11-03",
+      "quote": "announced today that the company has selected Chinnu S. Varghese to become its Chief Financial Officer, effective December 1, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_holder",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/transit-technologies-names-justin-cates-chief-revenue-officer-302959527.html",
+      "title": "Transit Technologies Names Justin Cates Chief Revenue Officer",
+      "published": "2026-12-07",
+      "quote": "[Justin Cates](https://edge.prnewswire.com/c/link/?t=0&l=en&o=4838469-1&h=3696100264&u=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fjustin-cates-17ba5015%2F%3Futm_campaign%3D60890513-%255BTT%255D%2520PAID%2520MEDIA%2520%257C%25202026%2520%257C%2520Justin%2520Cates%2520Press%2520Release%26utm_source%3DPaid%2520Media%26utm_medium%3DPress%2520Release%26utm_term%3DJustin%2520Cates%26utm_content%3DLinkedin&a=Justin+Cates) has joined the company as Chief Revenue Officer, effective December 1, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].start_date",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/transit-technologies-names-justin-cates-chief-revenue-officer-302959527.html",
+      "title": "Transit Technologies Names Justin Cates Chief Revenue Officer",
+      "published": "2026-12-07",
+      "quote": "[Justin Cates](https://edge.prnewswire.com/c/link/?t=0&l=en&o=4838469-1&h=3696100264&u=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fjustin-cates-17ba5015%2F%3Futm_campaign%3D60890513-%255BTT%255D%2520PAID%2520MEDIA%2520%257C%25202026%2520%257C%2520Justin%2520Cates%2520Press%2520Release%26utm_source%3DPaid%2520Media%26utm_medium%3DPress%2520Release%26utm_term%3DJustin%2520Cates%26utm_content%3DLinkedin&a=Justin+Cates) has joined the company as Chief Revenue Officer, effective December 1, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[4].current_holder",
+    "citations": [
+     {
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420732/0/en/submittable-names-joey-humke-chief-revenue-officer-to-lead-its-next-chapter-of-growth.html",
+      "title": "Submittable Names Joey Humke Chief Revenue Officer to Lead Its Next Chapter of Growth",
+      "published": "2026-12-14",
+      "quote": "today named Joey Humke as Chief Revenue Officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[4].start_date",
+    "citations": [
+     {
+      "url": "https://wisevoter.com/world/us/ny/new-york-city/2026/12/14/submittable-names-joey-humke-chief-revenue-officer",
+      "title": "Submittable Names Joey Humke Chief Revenue Officer | Wisevoter",
+      "published": "2026-12-14",
+      "quote": "Submittable named Joey Humke as Chief Revenue Officer on December 14, 2026, the company said."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[5].current_holder",
+    "citations": [
+     {
+      "url": "https://www.technologue.in/news/90d184a1bc/eso-names-new-operations-and-revenue-leaders-deepening-its-ems-and-healthcare-expertise",
+      "title": "ESO Names New Operations and Revenue Leaders, Deepening Its EMS and Healthcare Expertise | Technologue",
+      "published": "2026-12-17",
+      "quote": "ESO welcomes Michael Mills as CRO and Kathrynne Johns as deputy COO*"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[5].start_date",
+    "citations": [],
+    "confidence": null,
+    "note": "no page supported a value",
+    "checked": [
+     "https://www.transit-technologies.com/press/transit-technologies-names-justin-cates-chief-revenue-officer",
+     "https://hireindiancoder.com/press-releases/transit-technologies-names-justin-cates-chief-revenue-officer",
+     "https://lifestyle.capitolhilltimes.com/story/1054279/transit-technologies-names-justin-cates-chief-revenue-officer/",
+     "https://pr.timesenterprise.com/article/Transit-Technologies-Names-Justin-Cates-Chief-Revenue-Officer/6b1707b93db28a20d58c36de",
+     "https://www.prnewswire.com/news-releases/transit-technologies-names-justin-cates-chief-revenue-officer-302959527.html",
+     "https://lifestyle.independent.mk/story/970583/transit-technologies-names-justin-cates-chief-revenue-officer/",
+     "https://finance.yahoo.com/technology/articles/transit-technologies-names-justin-cates-191900591.html",
+     "https://wisevoter.com/world/us/ny/new-york-city/2026/12/14/submittable-names-joey-humke-chief-revenue-officer",
+     "https://www.globenewswire.com/news-release/2026/12/14/3420732/0/en/submittable-names-joey-humke-chief-revenue-officer-to-lead-its-next-chapter-of-growth.html",
+     "https://signalnewsbinghamton.com/press-releases/166515/submittable-names-joey-humke-chief-revenue-officer-to-lead-its-next-chapter-of-growth/",
+     "https://markets.businessinsider.com/news-release/2026/12/14/3420732/0/en/submittable-names-joey-humke-chief-revenue-officer-to-lead-its-next-chapter-of-growth-jo4q54",
+     "https://menafn.com/1112112387/Submittable-Names-Joey-Humke-Chief-Revenue-Officer-To-Lead-Its-Next-Chapter-Of-Growth",
+     "https://www.financialcontent.com/article/gnwcq-2026-12-14-submittable-names-joey-humke-chief-revenue-officer-to-lead-its-next-chapter-of-growth",
+     "https://www.postregister.com/business/submittable-names-joey-humke-chief-revenue-officer-to-lead-its-next-chapter-of-growth/article_fcb85123-f7f7-5d2d-adbc-16a89fd8208a.html",
+     "https://www.technologue.in/news/90d184a1bc/eso-names-new-operations-and-revenue-leaders-deepening-its-ems-and-healthcare-expertise",
+     "https://ohsem.me/2026/12/eso-names-new-operations-and-revenue-leaders-deepening-its-ems-and-healthcare-expertise",
+     "https://www.businesswire.com/news/home/20210826005548/en/Nelly-Pitocco-Joins-ESO-as-Chief-Revenue-Officer",
+     "https://menafn.com/1112132541/ESO-Names-New-Operations-And-Revenue-Leaders-Deepening-Its-EMS-And-Healthcare-Expertise",
+     "https://www.financialcontent.com/article/gnwcq-2026-12-17-eso-names-new-operations-and-revenue-leaders-deepening-its-ems-and-healthcare-expertise",
+     "https://fireandsafetyjournalamericas.com/eso-solutions-names-latest-additions-to-leadership-team/"
+    ]
+   }
+  ],
+  "unfilled": [
+   "rows[5].start_date"
+  ]
+ },
+ "stopReason": "budget",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.076538,
+  "linkup": 0.028,
+  "model": 0.048538
+ },
+ "usage": {
+  "searches": 4,
+  "fetches": 8,
+  "rounds": 3,
+  "modelCalls": 16,
+  "inputTokens": 86216,
+  "outputTokens": 6938
+ },
+ "seconds": 52.14,
+ "trace": "results/linkup/medium/traces/20261220-162939-0f6bb2",
+ "error": null
+}

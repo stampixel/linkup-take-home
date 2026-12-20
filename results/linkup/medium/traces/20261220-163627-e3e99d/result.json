@@ -1,0 +1,77 @@
+{
+ "id": "20261220-163627-e3e99d",
+ "query": "Who is the President of the European Central Bank, and since when?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Christine Lagarde is the President of the European Central Bank, and the checks found no replacement. No page supported a specific start date, so the exact date she took office (YYYY-MM-DD) cannot be given from these sources.",
+  "structured": {
+   "name": "Christine Lagarde",
+   "since": null
+  },
+  "grounding": [
+   {
+    "field": "name",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/",
+      "title": "European Central Bank",
+      "published": "2026-12-19",
+      "quote": "President Christine Lagarde and Vice-President Boris Vujčić explained the Governing Council's latest monetary policy decisions and answered questions from journalists at a press conference."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Pablo Hernández de Cos"
+   },
+   {
+    "field": "since",
+    "citations": [],
+    "confidence": null,
+    "note": "no page supported a value",
+    "checked": [
+     "https://www.ecb.europa.eu/",
+     "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+     "https://www.europesays.com/europe/206884/",
+     "https://lawplayer.com/eu/act/32026D2853",
+     "https://zexprwire.com/pablo-hernandez-de-cos-appointed-next-european-central-bank-president/",
+     "https://thenewsintel.com/pablo-hernandez-de-cos-confirmed-as-next-european-central-bank-president/",
+     "https://uk.news.yahoo.com/eu-appoints-cos-head-european-003800530.html",
+     "https://finance.liga.net/en/bank/news/european-council-appoints-new-ecb-president-to-replace-lagarde",
+     "https://thenewamerican.com/world-news/europe/meet-the-new-european-central-bank-president-hes-worse-than-the-old-one/",
+     "https://gulfnews.com/business/banking/spains-pablo-hernandez-de-cos-confirmed-as-next-ecb-chief-1.500786783",
+     "https://stelq.com/live/ecb-succession-tracking-appointment-of-lagarde-s-successor",
+     "https://gsmglobalnews.com/article/d20261216-ecbdecos2.html",
+     "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261029~abbb6dc64b.en.html",
+     "https://pollar.news/en/event/hernndez-de-cos-named-ecb-president",
+     "https://www.world-today-news.com/pablo-hernandez-de-cos-starts-as-ecb-president-on-8-february-2027/",
+     "https://piqmarkets.com/story/eu-leaders-appoint-de-cos-as-next-ecb-president",
+     "https://www.kiprinform.com/en/news/hernandez-de-cos-appointed-ecb-president-to-succeed-lagarde-on-8-february-2027/",
+     "https://www.okaynews.com/pablo-hernandez-de-cos-ecb-president-february-2027/",
+     "https://www.fxbrokertrust.com/insights/de-cos-appointed-ecb-president-takes-office-february-2027",
+     "https://policyquant.com/news/eu-council-formally-appoints-pablo-hernandez-de-cos-ecb-president-feb-8-2027-2026/"
+    ]
+   }
+  ],
+  "unfilled": [
+   "since"
+  ]
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.055533,
+  "linkup": 0.022,
+  "model": 0.033533
+ },
+ "usage": {
+  "searches": 3,
+  "fetches": 7,
+  "rounds": 4,
+  "modelCalls": 15,
+  "inputTokens": 69049,
+  "outputTokens": 7326
+ },
+ "seconds": 32.22,
+ "trace": "results/linkup/medium/traces/20261220-163627-e3e99d",
+ "error": null
+}

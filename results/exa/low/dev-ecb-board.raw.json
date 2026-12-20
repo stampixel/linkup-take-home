@@ -1,0 +1,117 @@
+{
+ "id": "agent_run_deed1bd0dc7e484f8a909165450998de",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "The current ECB Executive Board has six members: President Christine Lagarde, Vice-President Boris Vujčić, and members Piero Cipollone, Frank Elderson, Philip R. Lane, and Isabel Schnabel. Their current term start dates are 1 November 2019, 1 June 2026, 1 November 2023, 15 December 2020, 1 June 2019, and 1 January 2020, respectively.",
+  "grounding": [
+   {
+    "field": "structured.members",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+      "title": "Executive Board members’ terms of office"
+     },
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/index.en.html",
+      "title": "Executive Board"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Executive_Board_of_the_European_Central_Bank",
+      "title": "Executive Board of the European Central Bank"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "members": [
+    {
+     "name": "Christine Lagarde",
+     "position": "President of the ECB",
+     "term_start": "2019-11-01"
+    },
+    {
+     "name": "Boris Vujčić",
+     "position": "Vice-President of the ECB",
+     "term_start": "2026-06-01"
+    },
+    {
+     "name": "Piero Cipollone",
+     "position": "Member of the Executive Board of the ECB",
+     "term_start": "2023-11-01"
+    },
+    {
+     "name": "Frank Elderson",
+     "position": "Member of the Executive Board of the ECB",
+     "term_start": "2020-12-15"
+    },
+    {
+     "name": "Philip R. Lane",
+     "position": "Member of the Executive Board of the ECB",
+     "term_start": "2019-06-01"
+    },
+    {
+     "name": "Isabel Schnabel",
+     "position": "Member of the Executive Board of the ECB",
+     "term_start": "2020-01-01"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Who are the current members of the ECB Executive Board? Give each member's name, position and the start date of their current term.",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "members"
+   ],
+   "properties": {
+    "members": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "name",
+       "position",
+       "term_start"
+      ],
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "position": {
+        "type": "string"
+       },
+       "term_start": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "YYYY-MM-DD"
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-20T21:54:49.260Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T21:54:52.626Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

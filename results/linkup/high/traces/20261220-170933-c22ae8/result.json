@@ -1,0 +1,340 @@
+{
+ "id": "20261220-170933-c22ae8",
+ "query": "Who are the current members of the ECB Executive Board? Give each member's name, position and the start date of their current term.",
+ "effort": "high",
+ "status": "completed",
+ "output": {
+  "text": "The current ECB Executive Board members, as confirmed, are: Christine Lagarde, President, term start 2019-11-01; Boris Vujčić, Vice-President, term start 2026-06-01; Piero Cipollone, Executive Board member, term start 2023-11-01; Frank Elderson, Executive Board member, term start 2020-12-15; Isabel Schnabel, Executive Board member, term start 2020-01-01; and Philip R. Lane, Executive Board member, term start 2019-06-01.",
+  "structured": {
+   "members": [
+    {
+     "name": "Boris Vujčić",
+     "position": "Vice-President",
+     "term_start": "2026-06-01"
+    },
+    {
+     "name": "Piero Cipollone",
+     "position": "Executive Board member",
+     "term_start": "2023-11-01"
+    },
+    {
+     "name": "Frank Elderson",
+     "position": "Executive Board member",
+     "term_start": "2020-12-15"
+    },
+    {
+     "name": "Isabel Schnabel",
+     "position": "Executive Board member",
+     "term_start": "2020-01-01"
+    },
+    {
+     "name": "Christine Lagarde",
+     "position": "President",
+     "term_start": "2019-11-01"
+    },
+    {
+     "name": "Philip R. Lane",
+     "position": "Executive Board member",
+     "term_start": "2019-06-01"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "members[0].name",
+    "citations": [
+     {
+      "url": "https://edgeconsultancykw.com/european-council-puts-forward-hernandez-de-cos-next-ecb-president/",
+      "title": "European Council Puts Forward Hernández de Cos as Next ECB President | The Edge",
+      "published": "2026-11-27",
+      "quote": "Boris Vujčić has been vice president since 1 June 2026, after the European Council appointed him in March."
+     },
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+      "title": "Executive Board members’ terms of office",
+      "published": null,
+      "quote": "| [Boris Vujčić](/ecb/decisions/html/cvvujcic.en.html) | Vice-President | 01/06/2026 | 31/05/2034 |"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "members[0].position",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+      "title": "Executive Board members’ terms of office",
+      "published": "2026-07-07",
+      "quote": "| [Boris Vujčić](/ecb/decisions/html/cvvujcic.en.html) | Vice-President | 01/06/2026 | 31/05/2034 |"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "members[0].term_start",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+      "title": "Executive Board members’ terms of office",
+      "published": "2026-07-07",
+      "quote": "| [Boris Vujčić](/ecb/decisions/html/cvvujcic.en.html) | Vice-President | 01/06/2026 | 31/05/2034 |"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: 2026-06"
+   },
+   {
+    "field": "members[1].name",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.fr.html",
+      "title": "Executive Board members’ terms of office",
+      "published": "2007-05-25",
+      "quote": "[Piero Cipollone](/ecb/decisions/html/cvcipollone.en.html)"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Executive_Board_of_the_European_Central_Bank",
+      "title": "Executive Board of the European Central Bank",
+      "published": "2019-11-01",
+      "quote": "[Piero Cipollone:\"Piero Cipollone\"](https://en.wikipedia.org/wiki/Piero_Cipollone)"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "members[1].position",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+      "title": "Executive Board members’ terms of office",
+      "published": "2026-07-07",
+      "quote": "| [Piero Cipollone](/ecb/decisions/html/cvcipollone.en.html) | Executive Board member | 01/11/2023 | 31/10/2031 |"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "members[1].term_start",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+      "title": "Executive Board members’ terms of office",
+      "published": "2026-07-07",
+      "quote": "| [Piero Cipollone](/ecb/decisions/html/cvcipollone.en.html) | Executive Board member | 01/11/2023 | 31/10/2031 |"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "members[2].name",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.fr.html",
+      "title": "Executive Board members’ terms of office",
+      "published": "2007-05-25",
+      "quote": "[Frank Elderson](/ecb/decisions/html/cvelderson.en.html)"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Executive_Board_of_the_European_Central_Bank",
+      "title": "Executive Board of the European Central Bank",
+      "published": "2019-11-01",
+      "quote": "[Frank Elderson:\"Frank Elderson\"](https://en.wikipedia.org/wiki/Frank_Elderson)"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "members[2].position",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+      "title": "Executive Board members’ terms of office",
+      "published": "2026-07-07",
+      "quote": "| [Frank Elderson](/ecb/decisions/html/cvelderson.en.html) | Executive Board member | 15/12/2020 | 14/12/2028 |"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "members[2].term_start",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+      "title": "Executive Board members’ terms of office",
+      "published": "2026-07-07",
+      "quote": "| [Frank Elderson](/ecb/decisions/html/cvelderson.en.html) | Executive Board member | 15/12/2020 | 14/12/2028 |"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "members[3].name",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.fr.html",
+      "title": "Executive Board members’ terms of office",
+      "published": "2007-05-25",
+      "quote": "[Isabel Schnabel](/ecb/decisions/html/cvschnabel.en.html)"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Executive_Board_of_the_European_Central_Bank",
+      "title": "Executive Board of the European Central Bank",
+      "published": "2019-11-01",
+      "quote": "[Isabel Schnabel:\"Isabel Schnabel\"](https://en.wikipedia.org/wiki/Isabel_Schnabel)"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "members[3].position",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+      "title": "Executive Board members’ terms of office",
+      "published": "2026-07-07",
+      "quote": "| [Isabel Schnabel](/ecb/decisions/html/cvschnabel.en.html) | Executive Board member | 01/01/2020 | 03/01/2027 |"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "members[3].term_start",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+      "title": "Executive Board members’ terms of office",
+      "published": "2026-07-07",
+      "quote": "| [Isabel Schnabel](/ecb/decisions/html/cvschnabel.en.html) | Executive Board member | 01/01/2020 | 03/01/2027 |"
+     },
+     {
+      "url": "https://edgeconsultancykw.com/boone-brunnermeier-two-candidates-ecb-executive-board/",
+      "title": "France&#039;s Boone and Germany&#039;s Brunnermeier Seek Two ECB Executive Board Seats | The Edge",
+      "published": "2026-11-21",
+      "quote": "Hers began on 1 January 2020 and would have run to 31 December 2027, almost a year after the listed end date."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "members[4].name",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.fr.html",
+      "title": "Executive Board members’ terms of office",
+      "published": "2007-05-25",
+      "quote": "[Christine Lagarde](/ecb/decisions/html/cvlagarde.en.html)"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "members[4].position",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+      "title": "Executive Board members’ terms of office",
+      "published": "2026-07-07",
+      "quote": "| [Christine Lagarde](/ecb/decisions/html/cvlagarde.en.html) | President | 01/11/2019 | 07/02/2027 |"
+     },
+     {
+      "url": "https://gaya.one/en/the-world-today/now/soobsenia-ob-otstavke-kristin-lagard-detali-poka-nedostupny",
+      "title": "Christine Lagarde announces early departur... | Gaya One",
+      "published": "2026-10-30",
+      "quote": "President of the European Central Bank *Christine Lagarde* officially announced that she will leave her post **7 February 2027** — almost nine months before the end of her eight-year mandate (31 October 2027)."
+     },
+     {
+      "url": "https://operativmm.az/en/post/christine-lagarde-to-leave-ecb-presidency-early/84798",
+      "title": "Christine Lagarde to leave ECB presidency early",
+      "published": "2026-10-29",
+      "quote": "European Central Bank (ECB) President Christine Lagarde has announced she will leave her post eight months ahead of schedule."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "members[4].term_start",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+      "title": "Executive Board members’ terms of office",
+      "published": "2026-07-07",
+      "quote": "| [Christine Lagarde](/ecb/decisions/html/cvlagarde.en.html) | President | 01/11/2019 | 07/02/2027 |"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "members[5].name",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261202~515cd68caf.de.html",
+      "title": "Interview with Die Zeit",
+      "published": "2026-12-02",
+      "quote": "## Interview von Philip R. Lane Direktoriumsmitglied der EZB, geführt von Kolja Rudzio am 26 November 2026"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "members[5].position",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+      "title": "Executive Board members’ terms of office",
+      "published": "2026-07-07",
+      "quote": "| [Philip R. Lane](/ecb/decisions/html/cvlane.en.html) | Executive Board member | 01/06/2019 | 31/05/2027 |"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "members[5].term_start",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+      "title": "Executive Board members’ terms of office",
+      "published": "2026-07-07",
+      "quote": "| [Philip R. Lane](/ecb/decisions/html/cvlane.en.html) | Executive Board member | 01/06/2019 | 31/05/2027 |"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.105328,
+  "linkup": 0.043,
+  "model": 0.062328
+ },
+ "usage": {
+  "searches": 7,
+  "fetches": 9,
+  "rounds": 5,
+  "modelCalls": 23,
+  "inputTokens": 142607,
+  "outputTokens": 12839
+ },
+ "seconds": 67.33,
+ "trace": "results/linkup/high/traces/20261220-170933-c22ae8",
+ "error": null
+}

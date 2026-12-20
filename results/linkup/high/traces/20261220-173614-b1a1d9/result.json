@@ -1,0 +1,184 @@
+{
+ "id": "20261220-173614-b1a1d9",
+ "query": "List every Python 3.15 release published so far (3.15.0 and its bugfix releases, not alphas, betas or release candidates), with the release date of each.",
+ "effort": "high",
+ "status": "completed",
+ "output": {
+  "text": "Python 3.15.0 was released on 2026-10-09, 3.15.1 on 2026-10-21, and 3.15.3 on 2026-12-08; all three are confirmed as qualifying releases. The version label for each of these is only medium confidence, since it rests on one unofficial source. A 3.15.2 release is reported, but its date of 2026-10-25 is low confidence because sources disagree, so that date is uncertain even though the release itself qualifies.",
+  "structured": {
+   "releases": [
+    {
+     "version": "3.15.1",
+     "release_date": "2026-10-21"
+    },
+    {
+     "version": "3.15.2",
+     "release_date": "2026-10-25"
+    },
+    {
+     "version": "3.15.3",
+     "release_date": "2026-12-08"
+    },
+    {
+     "version": "3.15.0",
+     "release_date": "2026-10-09"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "releases[0].version",
+    "citations": [
+     {
+      "url": "https://www.python.org/downloads/release/python-3151/",
+      "title": "Python Release Python 3.15.1 | Python.org",
+      "published": "2026-10-21",
+      "quote": "Python 3.15.1 is an expedited security release and the first maintenance release of 3.15, containing around 330 bugfixes, build improvements and documentation changes from 117 contributors since 3.15.0."
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "releases[0].release_date",
+    "citations": [
+     {
+      "url": "https://www.python.org/downloads/source/",
+      "title": "Python Source Releases | Python.org",
+      "published": "2026-12-08",
+      "quote": "-   [Python 3.15.1 - Oct. 21, 2026](/downloads/release/python-3151/)"
+     },
+     {
+      "url": "https://test.python.org/downloads/release/python-3151/",
+      "title": "Python Release Python 3.15.1 | Python.org",
+      "published": "2026-10-21",
+      "quote": "**Release date:** Oct. 21, 2026"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "releases[1].version",
+    "citations": [
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": "2026-10-21",
+      "quote": "- 3.15.2: Monday, 2026-10-26"
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "releases[1].release_date",
+    "citations": [
+     {
+      "url": "https://www.python.org/downloads/source/",
+      "title": "Python Source Releases | Python.org",
+      "published": "2026-12-08",
+      "quote": "-   [Python 3.15.2 - Oct. 25, 2026](/downloads/release/python-3152/)"
+     },
+     {
+      "url": "https://test.python.org/downloads/release/python-3152/",
+      "title": "Python Release Python 3.15.2 | Python.org",
+      "published": "2026-10-25",
+      "quote": "**Release date:** Oct. 25, 2026"
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: 2026-10-26"
+   },
+   {
+    "field": "releases[2].version",
+    "citations": [
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": "2026-10-21",
+      "quote": "- 3.15.3: Tuesday, 2026-12-08"
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "releases[2].release_date",
+    "citations": [
+     {
+      "url": "https://test.python.org/downloads/release/python-3153/",
+      "title": "Python Release Python 3.15.3 | Python.org",
+      "published": "2026-12-08",
+      "quote": "**Release date:** Dec. 8, 2026"
+     },
+     {
+      "url": "https://www.python.org/doc/versions/",
+      "title": "Python documentation by version | Python.org",
+      "published": "2026-12-08",
+      "quote": "Python 3.15.3, released on 8 December 2026 · Python 3.15.2, released on 25 October 2026 · Python 3.15.1, released on 21 October 2026"
+     },
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": "2026-10-21",
+      "quote": "- 3.15.3: Tuesday, 2026-12-08"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "releases[3].version",
+    "citations": [
+     {
+      "url": "https://www.python.org/downloads/release/python-3150/",
+      "title": "Python Release Python 3.15.0 | Python.org",
+      "published": "2026-10-09",
+      "quote": "Python 3.15.0 is the newest major release of the Python programming language, and it contains many new features and optimisations compared to Python 3.14, in 5,643 commits from 1,012 contributors."
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "releases[3].release_date",
+    "citations": [
+     {
+      "url": "https://www.python.org/doc/versions/",
+      "title": "Python documentation by version | Python.org",
+      "published": "2026-10-25",
+      "quote": "Python 3.15.0, released on 9 October 2026"
+     },
+     {
+      "url": "https://test.python.org/downloads/release/python-3150/",
+      "title": "Python Release Python 3.15.0 | Python.org",
+      "published": "2026-10-09",
+      "quote": "**Release date:** Oct. 9, 2026"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.154201,
+  "linkup": 0.076,
+  "model": 0.078201
+ },
+ "usage": {
+  "searches": 11,
+  "fetches": 21,
+  "rounds": 8,
+  "modelCalls": 43,
+  "inputTokens": 234721,
+  "outputTokens": 16528
+ },
+ "seconds": 64.46,
+ "trace": "results/linkup/high/traces/20261220-173614-b1a1d9",
+ "error": null
+}

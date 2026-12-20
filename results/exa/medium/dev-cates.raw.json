@@ -1,0 +1,80 @@
+{
+ "id": "agent_run_3ce01f4883794123aa06660094b5afe3",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Justin Cates joined Transit Technologies as Chief Revenue Officer, effective December 1, 2026, after serving as Chief Revenue Officer at Mitratech.",
+  "grounding": [
+   {
+    "field": "structured.employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/transit-technologies-names-justin-cates-chief-revenue-officer-302959527.html",
+      "title": "Transit Technologies Names Justin Cates Chief Revenue Officer"
+     },
+     {
+      "url": "https://www.transit-technologies.com/resources",
+      "title": "Transit Technologies News & Blogs"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/transit-technologies-names-justin-cates-chief-revenue-officer-302959527.html",
+      "title": "Transit Technologies Names Justin Cates Chief Revenue Officer"
+     },
+     {
+      "url": "https://www.transit-technologies.com/resources",
+      "title": "Transit Technologies News & Blogs"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "title": "Chief Revenue Officer",
+   "employer": "Transit Technologies"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Where does Justin Cates, formerly Chief Revenue Officer of Mitratech, work now, and what is his job title?",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "properties": {
+    "title": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "employer": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-20T21:27:52.349Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T21:28:00.495Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

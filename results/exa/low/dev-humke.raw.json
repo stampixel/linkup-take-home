@@ -1,0 +1,72 @@
+{
+ "id": "agent_run_3c5241a6b7cd4e4e8e6ac2e762538534",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Joey Humke currently works at Hat Creek Consulting as a Fractional Chief Revenue Officer, a role listed as current on his LinkedIn profile.",
+  "grounding": [
+   {
+    "field": "structured.employer",
+    "citations": [
+     {
+      "url": "https://linkedin.com/in/joseph-humke",
+      "title": "Joey Humke"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.title",
+    "citations": [
+     {
+      "url": "https://linkedin.com/in/joseph-humke",
+      "title": "Joey Humke"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "title": "Fractional Chief Revenue Officer",
+   "employer": "Hat Creek Consulting"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Where does Joey Humke work now, and what is his job title?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "properties": {
+    "title": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "employer": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-20T21:27:42.372Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T21:27:44.753Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

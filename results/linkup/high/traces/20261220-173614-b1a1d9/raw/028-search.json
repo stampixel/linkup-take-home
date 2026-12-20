@@ -1,0 +1,74 @@
+{
+ "results": [
+  {
+   "name": "PEP 790 – Python 3.15 发布计划 | peps.python.org - Python 增强提案",
+   "url": "https://peps.pythonlang.cn/pep-0790/",
+   "content": "# PEP 790 – Python 3.15 发布计划\n### [3.15.0 计划](#schedule)  \n以下日期采用 17 个月的开发周期，从而实现功能版本之间 12 个月的发布节奏，如 [PEP 602](https://peps.pythonlang.cn/pep-0602) 所定义。  \n实际  \n- 3.15 开发开始：2025 年 5 月 7 日，星期三\n- 3.15.0 alpha 1：2025 年 10 月 14 日，星期二  \n预期  \n- 3.15.0 alpha 2：2025 年 11 月 18 日，星期二\n- 3.15.0 alpha 3：2025 年 12 月 16 日，星期二\n- 3.15.0 alpha 4：2026 年 1 月 13 日，星期二\n- 3.15.0 alpha 5：2026 年 2 月 10 日，星期二\n- 3.15.0 alpha 6：2026 年 3 月 10 日，星期二\n- 3.15.0 alpha 7：2026 年 4 月 7 日，星期二\n- 3.15.0 beta 1：2026 年 5 月 5 日，星期二（此后不再添加新功能。）\n- 3.15.0 beta 2：2026 年 5 月 26 日，星期二\n- 3.15.0 beta 3：2026 年 6 月 16 日，星期二\n- 3.15.0 beta 4：2026 年 7 月 14 日，星期二\n- 3.15.0 candidate 1：2026 年 7 月 28 日，星期二\n- 3.15.0 candidate 2：2026 年 9 月 1 日，星期二\n- 3.15.0 final：2026 年 10 月 1 日，星期四  \n后续每两个月发布一次错误修复版本。",
+   "favicon": "https://favicons.linkup.so?domain=peps.pythonlang.cn",
+   "type": "text"
+  },
+  {
+   "name": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+   "url": "https://peps.python.org/pep-0790/",
+   "content": "# PEP 790 – Python 3.15 Release Schedule\nCreated:  \n26-Apr-2025\n## [Release schedule](#release-schedule)  \n### [3.15.0 schedule](#schedule)  \nThe dates below use a 17-month development period that results in a 12-month release cadence between feature versions, as defined by [PEP 602](https://peps.python.org/pep-0602).\n- 3.15 development begins: Wednesday, 2025-05-07\n- 3.15.0 alpha 1: Tuesday, 2025-10-14\n- 3.15.0 alpha 2: Wednesday, 2025-11-19\n- 3.15.0 alpha 3: Tuesday, 2025-12-16\n- 3.15.0 alpha 4: Tuesday, 2026-01-13\n- 3.15.0 alpha 5: Wednesday, 2026-01-14\n- 3.15.0 alpha 6: Wednesday, 2026-02-11\n- 3.15.0 alpha 7: Tuesday, 2026-03-10\n- 3.15.0 alpha 8: Tuesday, 2026-04-07\n- 3.15.0 beta 1: Thursday, 2026-05-07 (No new features beyond this point.)\n- 3.15.0 beta 2: Tuesday, 2026-06-02\n- 3.15.0 beta 3: Tuesday, 2026-06-23\n- 3.15.0 beta 4: Saturday, 2026-07-18\n- 3.15.0 candidate 1: Tuesday, 2026-08-04\n- 3.15.0 candidate 2: Tuesday, 2026-09-01\n- 3.15.0 candidate 3: Friday, 2026-10-02\n- 3.15.0 final: Friday, 2026-10-09\n### [3.15 lifespan](#lifespan)  \n- Python 3.15 will receive bugfix updates approximately every second month for two years.\n- Around the time of the release of 3.17.0 final, the final 3.15 bugfix update will be released.\n- After that, it is expected that security updates (source only) will be released for the next three years, until five years after the release of 3.15.0 final, so until approximately October 2031.",
+   "favicon": "https://favicons.linkup.so?domain=peps.python.org",
+   "type": "text"
+  },
+  {
+   "name": "PEP 2026 – Calendar versioning for Python | peps.python.org",
+   "url": "https://peps.python.org/pep-2026/",
+   "content": "Like the current scheme, only the micro version will be incremented for bug fix and security releases, with no change to the major and minor. For example:  \n|  | Current scheme | Proposed 3.YY.micro |\n| Initial release (Oct ’26) | 3.15.0 | 3.26.0 |\n| 1st bugfix release (Dec ’26) | 3.15.1 | 3.26.1 |\n| 2nd bugfix release (Feb ’27) | 3.15.2 | 3.26.2 |\n| Final security release (Oct ’31) | 3.15.17 | 3.26.17 |\n- No change to the 17 months to develop a feature version: alphas, betas and release candidates.\n- No change to the support duration: two years of full support and three years of security fixes.\n- No change to the annual October release cadence.\nThis PEP proposes no change to the annual release cadence as defined in [PEP 602](https://peps.python.org/pep-0602), which lays out [many good reasons for annual releases](https://peps.python.org/pep-0602/#rationale-and-goals) (for example, smaller releases with a predictable release calendar, and syncing with external redistributors).",
+   "favicon": "https://favicons.linkup.so?domain=peps.python.org",
+   "type": "text"
+  },
+  {
+   "name": "Python Release Python 3.15.0 | Python.org",
+   "url": "https://test.python.org/downloads/release/python-3150/",
+   "content": "# Python 3.15.0  \n[Python 3.15.2](https://www.python.org/downloads/release/python-3152/).  \n**Release date:** Oct. 9, 2026\n### Interpreter improvements  \n- [PEP 810](https://docs.python.org/3/whatsnew/3.15.html#whatsnew315-lazy-imports): Explicit lazy imports for faster startup times\n- [PEP 814](https://docs.python.org/3/whatsnew/3.15.html#whatsnew315-frozendict): Add`frozendict`built-in type\n- [PEP 661](https://docs.python.org/3/whatsnew/3.15.html#whatsnew315-sentinel): Add`sentinel`built-in type\n- [PEP 798](https://docs.python.org/3/whatsnew/3.15.html#whatsnew315-unpacking-in-comprehensions): Unpacking in comprehensions\n- [PEP 686](https://docs.python.org/3/whatsnew/3.15.html#whatsnew315-utf8-default): Python now uses UTF-8 as the default encoding\n- [PEP 829](https://docs.python.org/3/whatsnew/3.15.html#whatsnew315-startup-files): Package startup configuration files\n- The [experimental JIT compiler](https://docs.python.org/3/whatsnew/3.15.html#whatsnew315-jit)has been significantly upgraded, with 7-8% geometric mean performance improvement on x86-64 Linux over the standard interpreter, and 11-12% speedup on AArch64 macOS over the tail-calling interpreter\n- [Improved error messages](https://docs.python.org/3/whatsnew/3.15.html#improved-error-messages)\n- [PEP 790](https://peps.python.org/pep-0790/), 3.15 release schedule",
+   "favicon": "https://favicons.linkup.so?domain=test.python.org",
+   "type": "text"
+  },
+  {
+   "name": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+   "url": "https://peps.python.org/pep-0790/",
+   "content": "# PEP 790 – Python 3.15 Release Schedule\nCreated:  \n26-Apr-2025  \nPython-Version:\n## [Abstract](#abstract)  \nThis document describes the development and release schedule for Python 3.15.\n### [3.15.0 schedule](#schedule)  \nThe dates below use a 17-month development period that results in a 12-month release cadence between feature versions, as defined by [PEP 602](https://peps.python.org/pep-0602).  \nActual:  \n- 3.15 development begins: Wednesday, 2025-05-07\n- 3.15.0 alpha 1: Tuesday, 2025-10-14\n- 3.15.0 alpha 2: Wednesday, 2025-11-19\n- 3.15.0 alpha 3: Tuesday, 2025-12-16\n- 3.15.0 alpha 4: Tuesday, 2026-01-13\n- 3.15.0 alpha 5: Wednesday, 2026-01-14\n- 3.15.0 alpha 6: Wednesday, 2026-02-11\n- 3.15.0 alpha 7: Tuesday, 2026-03-10\n- 3.15.0 alpha 8: Tuesday, 2026-04-07\n- 3.15.0 beta 1: Thursday, 2026-05-07 (No new features beyond this point.)\n- 3.15.0 beta 2: Tuesday, 2026-06-02\n- 3.15.0 beta 3: Tuesday, 2026-06-23\n- 3.15.0 beta 4: Saturday, 2026-07-18\n- 3.15.0 candidate 1: Tuesday, 2026-08-04\n- 3.15.0 candidate 2: Tuesday, 2026-09-01\n- 3.15.0 candidate 3: Friday, 2026-10-02\n- 3.15.0 final: Friday, 2026-10-09",
+   "favicon": "https://favicons.linkup.so?domain=peps.python.org",
+   "type": "text"
+  },
+  {
+   "name": "PEPs API | peps.python.org",
+   "url": "https://peps.python.org/api/",
+   "content": "```\n## release-cycle.json  \nThere is a read-only JSON document of Python releases available at [https://peps.python.org/api/release-cycle.json](https://peps.python.org/api/release-cycle.json).  \nEach feature version is represented as a JSON object, keyed by the minor version number (“X.Y”).\n{\n\"<language version number>\": {\n\"branch\": string,\n\"pep\": integer,\n\"status\": 'feature' | 'prerelease' | 'bugfix' | 'security' | 'end-of-life',\n\"first_release\": string,  // Date formatted as YYYY-MM-DD\n\"end_of_life\": string,  // Date formatted as YYYY-MM-DD\n\"release_manager\": string\n},\n{\n\"3.15\": {\n\"branch\": \"main\",\n\"pep\": 790,\n\"status\": \"feature\",\n\"first_release\": \"2026-10-01\",\n\"end_of_life\": \"2031-10\",\n\"release_manager\": \"Hugo van Kemenade\"\n},\nAn iCalendar file of Python release dates is available at [https://peps.python.org/release-schedule.ics](https://peps.python.org/release-schedule.ics).",
+   "favicon": "https://favicons.linkup.so?domain=peps.python.org",
+   "type": "text"
+  },
+  {
+   "name": "PEP 0 – Index of Python Enhancement Proposals (PEPs) | peps.python.org",
+   "url": "https://peps.python.org/pep-0000/",
+   "content": "| IA | [790](../pep-0790/ \"PEP 790 – Python 3.15 Release Schedule\") | [Python 3.15 Release Schedule](../pep-0790/ \"PEP 790 – Python 3.15 Release Schedule\") | Hugo van Kemenade | [3.15](../pep-0790/ \"PEP 790 – Python 3.15 Release Schedule\") |\n| SF | [799](../pep-0799/ \"PEP 799 – A dedicated profiling package for organizing Python profiling tools\") | [A dedicated profiling package for organizing Python profiling tools](../pep-0799/ \"PEP 799 – A dedicated profiling package for organizing Python profiling tools\") | Pablo Galindo Salgado, László Kiss Kollár | [3.15](../pep-0790/ \"PEP 790 – Python 3.15 Release Schedule\") |\n| SF | [800](../pep-0800/ \"PEP 800 – Disjoint bases in the type system\") | [Disjoint bases in the type system](../pep-0800/ \"PEP 800 – Disjoint bases in the type system\") | Jelle Zijlstra | [3.15](../pep-0790/ \"PEP 790 – Python 3.15 Release Schedule\") |\n| SF | [803](../pep-0803/ \"PEP 803 – “abi3t”: Stable ABI for Free-Threaded Builds\") | [“abi3t”: Stable ABI for Free-Threaded Builds](../pep-0803/ \"PEP 803 – “abi3t”: Stable ABI for Free-Threaded Builds\") | Petr Viktorin, Nathan Goldbaum | [3.15](../pep-0790/ \"PEP 790 – Python 3.15 Release Schedule\") |",
+   "favicon": "https://favicons.linkup.so?domain=peps.python.org",
+   "type": "text"
+  },
+  {
+   "name": "Python documentation by version | Python.org",
+   "url": "https://www.python.org/doc/versions/",
+   "content": "Python 3.15: Python 3.15.2, released on 25 October 2026 · Python 3.15.1, released on 21 October 2026 · Python 3.15.0, released on 9 October 2026",
+   "favicon": "https://favicons.linkup.so?domain=www.python.org",
+   "type": "text"
+  },
+  {
+   "name": "Python Releases for Windows | Python.org",
+   "url": "https://www.python.org/downloads/windows/",
+   "content": "Python 3.15.2 - Oct. 25, 2026 · Download using the Python install manager. ... Python 3.13.17 - Oct. 21, 2026 · Note that Python 3.13.17 cannot be used on Windows 7 or earlier. ... Python 3.14.9 - Oct. 21, 2026 · Download using the Python install manager. ... Python 3.15.1 - Oct. 21, 2026 · Download using the Python install manager. ... Python install manager 26.4 - Oct. 9, 2026 ... Python 3.15.0 - Oct.\nNote that Python 3.10.2 cannot be used on Windows 7 or earlier. ...\nPython 3.16.0a3 - Dec. 15, 2026",
+   "favicon": "https://favicons.linkup.so?domain=www.python.org",
+   "type": "text"
+  },
+  {
+   "name": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+   "url": "https://peps.python.org/pep-0790/",
+   "content": "Bugfix releases: 3.15.1: Wednesday, 2026-10-21 · 3.15.2: Monday, 2026-10-26 · 3.15.3: Tuesday, 2026-12-08\nAfter that, it is expected that security updates (source only) will be released for the next three years, until five years after the release of 3.15.0 final, so until approximately October 2031.\nThe dates below use a 17-month development period that results in a 12-month release cadence between feature versions, as defined by PEP 602. ... Provided irregularly on an as-needed basis until October 2031. Python 3.15 will receive bugfix updates approximately every second month for two years. Around the time of the release of 3.17.0 final, the final 3.15 bugfix update will be released.",
+   "favicon": "https://favicons.linkup.so?domain=peps.python.org",
+   "type": "text"
+  }
+ ]
+}

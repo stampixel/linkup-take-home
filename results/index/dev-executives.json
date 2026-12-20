@@ -1,0 +1,66 @@
+{
+ "task_id": "dev-executives",
+ "query": "For each company, find who currently holds the given role and the date they took it.",
+ "engines": {
+  "linkup": {
+   "found": {
+    "rows[0].current_holder": false,
+    "rows[0].start_date": true,
+    "rows[1].current_holder": false,
+    "rows[1].start_date": false,
+    "rows[2].current_holder": false,
+    "rows[2].start_date": true,
+    "rows[3].current_holder": false,
+    "rows[3].start_date": true,
+    "rows[4].current_holder": false,
+    "rows[5].current_holder": false
+   },
+   "seconds": 1.78,
+   "chars": 11577,
+   "cost": 0.005,
+   "urls": [
+    "https://grafa.com/en/news/australia/the-star-names-salomone-cfo-from-1-december",
+    "https://www.sec.gov/Archives/edgar/data/1858206/000149315226056972/ex10-1.htm",
+    "https://investor.gm.com/static-files/e9b340fa-8446-4229-83c1-3d9786229018",
+    "https://www.exodus.com/investors/sec-filings/all-sec-filings/content/0001193125-26-492213/d180912d8k.htm",
+    "https://tracksuccession.com/ceo-changes",
+    "https://www.credplatform.com/datasets/company-insider",
+    "https://app.fundz.net/executive-hires",
+    "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261026.htm",
+    "https://industry360.io/2026/12/18/global-ceo-moves-december-2026/",
+    "https://www.sec.gov/Archives/edgar/data/1793229/000179322926000088/ctev-20261217.htm"
+   ],
+   "error": null
+  },
+  "exa": {
+   "found": {
+    "rows[0].current_holder": false,
+    "rows[0].start_date": true,
+    "rows[1].current_holder": false,
+    "rows[1].start_date": true,
+    "rows[2].current_holder": false,
+    "rows[2].start_date": true,
+    "rows[3].current_holder": false,
+    "rows[3].start_date": true,
+    "rows[4].current_holder": false,
+    "rows[5].current_holder": false
+   },
+   "seconds": 0.243,
+   "chars": 24366,
+   "cost": 0.004,
+   "urls": [
+    "https://investors.pricesmart.com/governance/executive-management/default.aspx",
+    "https://www.thehersheycompany.com/content/hershey-corporate/en-us/home/about-us/the-company/leadership.html",
+    "https://www.ulta.com/investor/company-information/leadership-team",
+    "https://www.pmi.com/who-we-are/our-leadership-team",
+    "https://picksmith.co/deep_research/ceo-central.html",
+    "https://www.citigroup.com/global/about-us/leadership/jane-fraser3",
+    "https://eciffo.org/qa/who-is-the-ceo/",
+    "https://stackyear.com/ceos/",
+    "https://theceolens.com/leaders/",
+    "https://chiefindex.com/tools/ceo-tenure-lookup"
+   ],
+   "error": null
+  }
+ }
+}

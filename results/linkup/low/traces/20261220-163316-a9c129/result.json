@@ -1,0 +1,60 @@
+{
+ "id": "20261220-163316-a9c129",
+ "query": "Who is the President of the European Central Bank, and since when?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The available facts name Christine Lagarde as President of the European Central Bank and give 2019-11-01 as her start date, but neither is confirmed. The support for Lagarde as the current president as of December 2026 is undated or older than 12 months, so it may not reflect the present. The 2019-11-01 date rests on only one unofficial source. I could not verify who holds the post today or confirm the date she took office.",
+  "structured": {
+   "name": "Christine Lagarde",
+   "since": "2019-11-01"
+  },
+  "grounding": [
+   {
+    "field": "name",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/home/html/index.ga.html",
+      "title": "European Central Bank",
+      "published": null,
+      "quote": "President Christine Lagarde and Vice-President Boris Vujčić explained the Governing Council’s latest monetary policy decisions and answered questions from journalists at a press conference."
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months; other values seen: Christine Lagarde"
+   },
+   {
+    "field": "since",
+    "citations": [
+     {
+      "url": "https://www.newstalk.com/news/christine-lagarde-appointed-president-european-central-bank-916093",
+      "title": "Christine Lagarde appointed president of European Central Bank | Newstalk",
+      "published": "2019-10-18",
+      "quote": "My sincere thanks to European leaders for appointing me as President of the ECB from 1 November 2019."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.014781,
+  "linkup": 0.011,
+  "model": 0.003781
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 1,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 22279,
+  "outputTokens": 3107
+ },
+ "seconds": 18.28,
+ "trace": "results/linkup/low/traces/20261220-163316-a9c129",
+ "error": null
+}

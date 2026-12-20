@@ -1,0 +1,80 @@
+{
+ "id": "agent_run_ce2ca2a3f5464e838362a2f3736b90ab",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "As of December 20, 2026, Joey Humke works at Submittable as Chief Revenue Officer.",
+  "grounding": [
+   {
+    "field": "structured.employer",
+    "citations": [
+     {
+      "url": "https://www.submittable.com/about",
+      "title": "About Us | Submittable"
+     },
+     {
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420732/0/en/submittable-names-joey-humke-chief-revenue-officer-to-lead-its-next-chapter-of-growth.html",
+      "title": "Submittable Names Joey Humke Chief Revenue Officer to Lead"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.title",
+    "citations": [
+     {
+      "url": "https://www.submittable.com/about",
+      "title": "About Us | Submittable"
+     },
+     {
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420732/0/en/submittable-names-joey-humke-chief-revenue-officer-to-lead-its-next-chapter-of-growth.html",
+      "title": "Submittable Names Joey Humke Chief Revenue Officer to Lead"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "title": "Chief Revenue Officer",
+   "employer": "Submittable"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Where does Joey Humke work now, and what is his job title?",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "properties": {
+    "title": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "employer": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-20T21:27:48.672Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T21:28:03.505Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

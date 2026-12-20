@@ -1,0 +1,124 @@
+{
+ "id": "20261220-165725-46998a",
+ "query": "List every Python 3.15 release published so far (3.15.0 and its bugfix releases, not alphas, betas or release candidates), with the release date of each.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Only 3.15.2 is confirmed as a published Python 3.15 final release, but its release date was not confirmed by the checks. Candidate releases 3.15.0 (2026-10-09), 3.15.1 (2026-10-21), and 3.15.2 (2026-10-25) each came from only one unofficial source at medium confidence, so they are unverified and their dates are uncertain. The list of releases is therefore incomplete and unverified, and the date for 3.15.2 is not confirmed.",
+  "structured": {
+   "releases": [
+    {
+     "version": "3.15.0",
+     "release_date": "2026-10-09"
+    },
+    {
+     "version": "3.15.1",
+     "release_date": "2026-10-21"
+    },
+    {
+     "version": "3.15.2",
+     "release_date": "2026-10-25"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "releases[0].version",
+    "citations": [
+     {
+      "url": "https://test.python.org/downloads/release/python-3150/",
+      "title": "Python Release Python 3.15.0 | Python.org",
+      "published": null,
+      "quote": "**Release date:** Oct. 9, 2026"
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[0].release_date",
+    "citations": [
+     {
+      "url": "https://test.python.org/downloads/release/python-3150/",
+      "title": "Python Release Python 3.15.0 | Python.org",
+      "published": "2026-10-09",
+      "quote": "**Release date:** Oct. 9, 2026"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[1].version",
+    "citations": [
+     {
+      "url": "https://test.python.org/downloads/release/python-3151/",
+      "title": "Python Release Python 3.15.1 | Python.org",
+      "published": null,
+      "quote": "**Release date:** Oct. 21, 2026"
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[1].release_date",
+    "citations": [
+     {
+      "url": "https://test.python.org/downloads/release/python-3151/",
+      "title": "Python Release Python 3.15.1 | Python.org",
+      "published": "2026-10-21",
+      "quote": "**Release date:** Oct. 21, 2026"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[2].version",
+    "citations": [
+     {
+      "url": "https://www.python.org/downloads/source/",
+      "title": "Python Source Releases for Source release",
+      "published": null,
+      "quote": "Stable Releases: Python 3.15.2 - Oct. 25, 2026 · Download Gzipped source tarball · Download XZ compressed source tarball · Python 3.13.17 - Oct. 21, 2026"
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[2].release_date",
+    "citations": [
+     {
+      "url": "https://www.python.org/downloads/source/",
+      "title": "Python Source Releases for Source release",
+      "published": "2026-10-25",
+      "quote": "Stable Releases: Python 3.15.2 - Oct. 25, 2026 · Download Gzipped source tarball · Download XZ compressed source tarball · Python 3.13.17 - Oct. 21, 2026"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.014257,
+  "linkup": 0.01,
+  "model": 0.004257
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 28562,
+  "outputTokens": 2801
+ },
+ "seconds": 18.04,
+ "trace": "results/linkup/low/traces/20261220-165725-46998a",
+ "error": null
+}

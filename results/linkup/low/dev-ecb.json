@@ -1,0 +1,51 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "dev-ecb",
+ "status": "completed",
+ "structured": {
+  "name": "Christine Lagarde",
+  "since": null
+ },
+ "text": "The task's facts identify Christine Lagarde as the President of the European Central Bank, but this is unconfirmed: the support for it is undated or older than 12 months, so it is medium confidence and it is not verified that she still holds the post as of December 2026 or has not been replaced. No page supported a date for when the current President took office, so the question of since when has no answer from these sources.",
+ "fields": {
+  "name": {
+   "value": "Christine Lagarde",
+   "confidence": "medium",
+   "citations": [
+    "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261029~abbb6dc64b.en.html",
+    "https://nl.wikipedia.org/wiki/Christine_Lagarde"
+   ],
+   "granularity": "field"
+  },
+  "since": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  }
+ },
+ "cost": 0.019611,
+ "seconds": 19.03,
+ "raw_path": "results/linkup/low/dev-ecb.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-173416-d153a0",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 28031,
+   "outputTokens": 3615
+  },
+  "cost_split": {
+   "total": 0.019611,
+   "linkup": 0.015,
+   "model": 0.004611
+  },
+  "agent_status": "completed"
+ }
+}

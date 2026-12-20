@@ -1,0 +1,66 @@
+{
+ "id": "20261220-163325-4cefca",
+ "query": "Where does Joey Humke work now, and what is his job title?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Joey Humke works at Submittable, where his current job title is Chief Revenue Officer. Both facts were confirmed against their sources.",
+  "structured": {
+   "employer": "Submittable",
+   "title": "Chief Revenue Officer"
+  },
+  "grounding": [
+   {
+    "field": "employer",
+    "citations": [
+     {
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420732/0/en/submittable-names-joey-humke-chief-revenue-officer-to-lead-its-next-chapter-of-growth.html",
+      "title": "Submittable Names Joey Humke Chief Revenue Officer to Lead Its Next Chapter of Growth",
+      "published": "2026-12-14",
+      "quote": "Submittable, the platform that powers more than $6 billion in grants, scholarships and corporate giving each year, today named Joey Humke as Chief Revenue Officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Hat Creek Consulting"
+   },
+   {
+    "field": "title",
+    "citations": [
+     {
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420732/0/en/submittable-names-joey-humke-chief-revenue-officer-to-lead-its-next-chapter-of-growth.html",
+      "title": "Submittable Names Joey Humke Chief Revenue Officer to Lead Its Next Chapter of Growth",
+      "published": "2026-12-14",
+      "quote": "Submittable, the platform that powers more than $6 billion in grants, scholarships and corporate giving each year, today named Joey Humke as Chief Revenue Officer."
+     },
+     {
+      "url": "https://www.linkedin.com/in/joseph-humke/",
+      "title": "Joey Humke - Hat Creek Consulting - Freelance | LinkedIn",
+      "published": "2002-01-01",
+      "quote": "**Fractional Chief Revenue Officer**"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.019663,
+  "linkup": 0.007,
+  "model": 0.012663
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 2,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 24008,
+  "outputTokens": 1688
+ },
+ "seconds": 12.1,
+ "trace": "results/linkup/medium/traces/20261220-163325-4cefca",
+ "error": null
+}

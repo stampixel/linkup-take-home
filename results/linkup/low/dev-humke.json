@@ -1,0 +1,50 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "dev-humke",
+ "status": "completed",
+ "structured": {
+  "employer": "Submittable",
+  "title": null
+ },
+ "text": "Confirmed: Joey Humke works at Submittable. No answer was found for his current job title, because no page supported a value for it, so the title cannot be stated. Whether he has been replaced or promoted in a recent appointment announcement is likewise unanswered for the same reason.",
+ "fields": {
+  "employer": {
+   "value": "Submittable",
+   "confidence": "high",
+   "citations": [
+    "https://www.financialcontent.com/article/gnwcq-2026-12-14-submittable-names-joey-humke-chief-revenue-officer-to-lead-its-next-chapter-of-growth"
+   ],
+   "granularity": "field"
+  },
+  "title": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  }
+ },
+ "cost": 0.014306,
+ "seconds": 12.67,
+ "raw_path": "results/linkup/low/dev-humke.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-173408-3b063a",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 24315,
+   "outputTokens": 1749
+  },
+  "cost_split": {
+   "total": 0.014306,
+   "linkup": 0.011,
+   "model": 0.003306
+  },
+  "agent_status": "completed"
+ }
+}

@@ -1,0 +1,964 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_ca543d3fb5c843519981a9e39b5e86fd",
+   "status": "queued",
+   "createdAt": "2026-12-20T21:55:06.966Z"
+  },
+  "t": 0.285
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_ca543d3fb5c843519981a9e39b5e86fd",
+   "status": "running"
+  },
+  "t": 0.285
+ },
+ {
+  "event": "agent_run.list_items.schema",
+  "data": {
+   "schema": {
+    "type": "object",
+    "required": [
+     "name"
+    ],
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "position": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "term_start": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "YYYY-MM-DD"
+     }
+    },
+    "additionalProperties": false
+   },
+   "arrayPath": [
+    "members"
+   ],
+   "schemaVersion": 1
+  },
+  "t": 2.724
+ },
+ {
+  "event": "agent_run.tool.code_started",
+  "data": {
+   "callId": "cf5a42b3-e1e9-4989-a2a4-a422563286a2"
+  },
+  "t": 2.724
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Identifying current European Central Bank board members",
+   "tool": "code",
+   "callId": "cf5a42b3-e1e9-4989-a2a4-a422563286a2"
+  },
+  "t": 2.724
+ },
+ {
+  "event": "agent_run.tool.code_finished",
+  "data": {
+   "callId": "cf5a42b3-e1e9-4989-a2a4-a422563286a2",
+   "status": "ok",
+   "fetches": 0,
+   "searches": 0,
+   "durationMs": 547,
+   "stdoutBytes": 306
+  },
+  "t": 2.724
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_ca543d3fb5c843519981a9e39b5e86fd_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "f93eb862-d556-4e29-b0f5-421cd79d1614",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_ca543d3fb5c843519981a9e39b5e86fd",
+   "output_index": 0
+  },
+  "t": 5.765
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_ca543d3fb5c843519981a9e39b5e86fd_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_ca543d3fb5c843519981a9e39b5e86fd",
+   "output_index": 0
+  },
+  "t": 5.765
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/index.en.html",
+    "title": "Executive Board",
+    "callId": "f93eb862-d556-4e29-b0f5-421cd79d1614"
+   }
+  },
+  "t": 5.765
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+    "title": "Executive Board members’ terms of office",
+    "callId": "f93eb862-d556-4e29-b0f5-421cd79d1614"
+   }
+  },
+  "t": 5.765
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ecb.europa.eu/ecb/pdf/orga/ecb.EB_responsibilities.en.pdf",
+    "title": "Distribution of responsibilities among the Members of the Executive Board and the Chief Services Officer",
+    "callId": "f93eb862-d556-4e29-b0f5-421cd79d1614"
+   }
+  },
+  "t": 5.771
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260225~44db0697e5.en.html",
+    "title": "ECB adopts opinion on appointment of its future Vice-President",
+    "callId": "f93eb862-d556-4e29-b0f5-421cd79d1614"
+   }
+  },
+  "t": 5.771
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ecb.europa.eu/ecb/decisions/govc/html/index.en.html",
+    "title": "Governing Council",
+    "callId": "f93eb862-d556-4e29-b0f5-421cd79d1614"
+   }
+  },
+  "t": 5.771
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/03/19/european-council-appoints-boris-vujcic-as-vice-president-of-the-european-central-bank/",
+    "title": "European Council appoints Boris Vujčić as Vice-President of the European Central Bank - Consilium",
+    "callId": "f93eb862-d556-4e29-b0f5-421cd79d1614"
+   }
+  },
+  "t": 5.771
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://skribi.consilium.europa.eu/en/policies/appointment-of-the-european-central-bank-executive-board/",
+    "title": "Appointment of the European Central Bank executive board - Consilium",
+    "callId": "f93eb862-d556-4e29-b0f5-421cd79d1614"
+   }
+  },
+  "t": 5.771
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://eur-lex.europa.eu/eli/dec/2026/755/oj",
+    "title": "Decision - EU - 2026/755 - EN - EUR-Lex",
+    "callId": "f93eb862-d556-4e29-b0f5-421cd79d1614"
+   }
+  },
+  "t": 5.771
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.consilium.europa.eu/sv/policies/appointment-of-the-european-central-bank-executive-board/",
+    "title": "Utnämning av Europeiska centralbankens direktion - Consilium",
+    "callId": "f93eb862-d556-4e29-b0f5-421cd79d1614"
+   }
+  },
+  "t": 5.771
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_ca543d3fb5c843519981a9e39b5e86fd_1",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "fa7cdbdd-7440-477f-8307-0438762814f8",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_ca543d3fb5c843519981a9e39b5e86fd",
+   "output_index": 1
+  },
+  "t": 5.771
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_ca543d3fb5c843519981a9e39b5e86fd_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_ca543d3fb5c843519981a9e39b5e86fd",
+   "output_index": 1
+  },
+  "t": 5.771
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/index.en.html",
+    "title": "Executive Board",
+    "callId": "fa7cdbdd-7440-477f-8307-0438762814f8"
+   }
+  },
+  "t": 5.771
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+    "title": "Executive Board members’ terms of office",
+    "callId": "fa7cdbdd-7440-477f-8307-0438762814f8"
+   }
+  },
+  "t": 5.772
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting contents on current ECB Executive Board members",
+   "tool": "contents",
+   "callId": "fa7cdbdd-7440-477f-8307-0438762814f8"
+  },
+  "t": 8.256
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:christine lagarde",
+   "item": {
+    "name": "Christine Lagarde",
+    "position": "President",
+    "term_start": "2019-11-01"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "Executive Board of the European Central Bank",
+     "workforce": {
+      "total": 1
+     },
+     "description": "Executive Board of the European Central Bank"
+    }
+   },
+   "sources": [
+    {
+     "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/index.en.html",
+     "title": "Executive Board"
+    },
+    {
+     "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+     "title": "Executive Board members’ terms of office"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 8.256
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 1
+  },
+  "t": 8.256
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:boris vujčić",
+   "item": {
+    "name": "Boris Vujčić",
+    "position": "Vice-President",
+    "term_start": "2026-06-01"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "Executive Board of the European Central Bank",
+     "workforce": {
+      "total": 1
+     },
+     "description": "Executive Board of the European Central Bank"
+    }
+   },
+   "sources": [
+    {
+     "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/index.en.html",
+     "title": "Executive Board"
+    },
+    {
+     "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+     "title": "Executive Board members’ terms of office"
+    }
+   ],
+   "listItemId": 2,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 8.256
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 2
+  },
+  "t": 8.256
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:piero cipollone",
+   "item": {
+    "name": "Piero Cipollone",
+    "position": "Executive Board member",
+    "term_start": "2023-11-01"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "Executive Board of the European Central Bank",
+     "workforce": {
+      "total": 1
+     },
+     "description": "Executive Board of the European Central Bank"
+    }
+   },
+   "sources": [
+    {
+     "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/index.en.html",
+     "title": "Executive Board"
+    },
+    {
+     "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+     "title": "Executive Board members’ terms of office"
+    }
+   ],
+   "listItemId": 3,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 8.256
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 3
+  },
+  "t": 8.256
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:frank elderson",
+   "item": {
+    "name": "Frank Elderson",
+    "position": "Executive Board member",
+    "term_start": "2020-12-15"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "Executive Board of the European Central Bank",
+     "workforce": {
+      "total": 1
+     },
+     "description": "Executive Board of the European Central Bank"
+    }
+   },
+   "sources": [
+    {
+     "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/index.en.html",
+     "title": "Executive Board"
+    },
+    {
+     "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+     "title": "Executive Board members’ terms of office"
+    }
+   ],
+   "listItemId": 4,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 8.256
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 4
+  },
+  "t": 8.256
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:philip r lane",
+   "item": {
+    "name": "Philip R. Lane",
+    "position": "Executive Board member",
+    "term_start": "2019-06-01"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "Executive Board of the European Central Bank",
+     "workforce": {
+      "total": 1
+     },
+     "description": "Executive Board of the European Central Bank"
+    }
+   },
+   "sources": [
+    {
+     "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/index.en.html",
+     "title": "Executive Board"
+    },
+    {
+     "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+     "title": "Executive Board members’ terms of office"
+    }
+   ],
+   "listItemId": 5,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 8.256
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 5
+  },
+  "t": 8.256
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:isabel schnabel",
+   "item": {
+    "name": "Isabel Schnabel",
+    "position": "Executive Board member",
+    "term_start": "2020-01-01"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "Executive Board of the European Central Bank",
+     "workforce": {
+      "total": 1
+     },
+     "description": "Executive Board of the European Central Bank"
+    }
+   },
+   "sources": [
+    {
+     "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/index.en.html",
+     "title": "Executive Board"
+    },
+    {
+     "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+     "title": "Executive Board members’ terms of office"
+    }
+   ],
+   "listItemId": 6,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 8.257
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 6
+  },
+  "t": 8.257
+ },
+ {
+  "event": "agent_run.tool.code_started",
+  "data": {
+   "callId": "86186400-d9a3-41c3-9d46-e9f4d02dd99c"
+  },
+  "t": 8.257
+ },
+ {
+  "event": "agent_run.tool.code_finished",
+  "data": {
+   "callId": "86186400-d9a3-41c3-9d46-e9f4d02dd99c",
+   "status": "ok",
+   "fetches": 0,
+   "searches": 0,
+   "durationMs": 4,
+   "stdoutBytes": 3537
+  },
+  "t": 8.257
+ },
+ {
+  "event": "agent_run.tool.code_started",
+  "data": {
+   "callId": "f7ee7a78-18bc-4d9a-95f3-340bf7f1fa1b"
+  },
+  "t": 10.821
+ },
+ {
+  "event": "agent_run.tool.code_finished",
+  "data": {
+   "callId": "f7ee7a78-18bc-4d9a-95f3-340bf7f1fa1b",
+   "status": "ok",
+   "fetches": 0,
+   "searches": 0,
+   "durationMs": 21,
+   "stdoutBytes": 3
+  },
+  "t": 10.821
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Cross-checking current ECB Executive Board terms",
+   "tool": "code",
+   "callId": "f7ee7a78-18bc-4d9a-95f3-340bf7f1fa1b"
+  },
+  "t": 10.821
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:christine lagarde",
+   "item": {
+    "name": "Christine Lagarde",
+    "position": "President",
+    "term_start": "2019-11-01"
+   },
+   "final": true,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "Executive Board of the European Central Bank",
+     "workforce": {
+      "total": 1
+     },
+     "description": "Executive Board of the European Central Bank"
+    }
+   },
+   "sources": [
+    {
+     "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/index.en.html"
+    },
+    {
+     "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 10.821
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:boris vujčić",
+   "item": {
+    "name": "Boris Vujčić",
+    "position": "Vice-President",
+    "term_start": "2026-06-01"
+   },
+   "final": true,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "Executive Board of the European Central Bank",
+     "workforce": {
+      "total": 1
+     },
+     "description": "Executive Board of the European Central Bank"
+    }
+   },
+   "sources": [
+    {
+     "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/index.en.html"
+    },
+    {
+     "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html"
+    }
+   ],
+   "listItemId": 2,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 10.821
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:piero cipollone",
+   "item": {
+    "name": "Piero Cipollone",
+    "position": "Executive Board member",
+    "term_start": "2023-11-01"
+   },
+   "final": true,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "Executive Board of the European Central Bank",
+     "workforce": {
+      "total": 1
+     },
+     "description": "Executive Board of the European Central Bank"
+    }
+   },
+   "sources": [
+    {
+     "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/index.en.html"
+    },
+    {
+     "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html"
+    }
+   ],
+   "listItemId": 3,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 10.821
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:frank elderson",
+   "item": {
+    "name": "Frank Elderson",
+    "position": "Executive Board member",
+    "term_start": "2020-12-15"
+   },
+   "final": true,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "Executive Board of the European Central Bank",
+     "workforce": {
+      "total": 1
+     },
+     "description": "Executive Board of the European Central Bank"
+    }
+   },
+   "sources": [
+    {
+     "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/index.en.html"
+    },
+    {
+     "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html"
+    }
+   ],
+   "listItemId": 4,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 10.822
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:philip r lane",
+   "item": {
+    "name": "Philip R. Lane",
+    "position": "Executive Board member",
+    "term_start": "2019-06-01"
+   },
+   "final": true,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "Executive Board of the European Central Bank",
+     "workforce": {
+      "total": 1
+     },
+     "description": "Executive Board of the European Central Bank"
+    }
+   },
+   "sources": [
+    {
+     "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/index.en.html"
+    },
+    {
+     "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html"
+    }
+   ],
+   "listItemId": 5,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 10.822
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:isabel schnabel",
+   "item": {
+    "name": "Isabel Schnabel",
+    "position": "Executive Board member",
+    "term_start": "2020-01-01"
+   },
+   "final": true,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "Executive Board of the European Central Bank",
+     "workforce": {
+      "total": 1
+     },
+     "description": "Executive Board of the European Central Bank"
+    }
+   },
+   "sources": [
+    {
+     "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/index.en.html"
+    },
+    {
+     "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html"
+    }
+   ],
+   "listItemId": 6,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 10.822
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_ca543d3fb5c843519981a9e39b5e86fd",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 60,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 2
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "",
+    "grounding": [
+     {
+      "field": "structured.members[0]",
+      "citations": [
+       {
+        "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/index.en.html"
+       },
+       {
+        "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[1]",
+      "citations": [
+       {
+        "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/index.en.html"
+       },
+       {
+        "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[2]",
+      "citations": [
+       {
+        "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/index.en.html"
+       },
+       {
+        "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[3]",
+      "citations": [
+       {
+        "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/index.en.html"
+       },
+       {
+        "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[4]",
+      "citations": [
+       {
+        "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/index.en.html"
+       },
+       {
+        "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[5]",
+      "citations": [
+       {
+        "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/index.en.html"
+       },
+       {
+        "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "members": [
+      {
+       "name": "Christine Lagarde",
+       "position": "President",
+       "term_start": "2019-11-01"
+      },
+      {
+       "name": "Boris Vujčić",
+       "position": "Vice-President",
+       "term_start": "2026-06-01"
+      },
+      {
+       "name": "Piero Cipollone",
+       "position": "Executive Board member",
+       "term_start": "2023-11-01"
+      },
+      {
+       "name": "Frank Elderson",
+       "position": "Executive Board member",
+       "term_start": "2020-12-15"
+      },
+      {
+       "name": "Philip R. Lane",
+       "position": "Executive Board member",
+       "term_start": "2019-06-01"
+      },
+      {
+       "name": "Isabel Schnabel",
+       "position": "Executive Board member",
+       "term_start": "2020-01-01"
+      }
+     ]
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "Who are the current members of the ECB Executive Board? Give each member's name, position and the start date of their current term.",
+    "effort": "high",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "members"
+     ],
+     "properties": {
+      "members": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "name",
+         "position",
+         "term_start"
+        ],
+        "properties": {
+         "name": {
+          "type": "string"
+         },
+         "position": {
+          "type": "string"
+         },
+         "term_start": {
+          "type": [
+           "string",
+           "null"
+          ],
+          "description": "YYYY-MM-DD"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-20T21:55:06.966Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-20T21:55:17.512Z",
+   "costDollars": {
+    "total": 0.5,
+    "emails": 0,
+    "search": 0.3,
+    "agentCompute": 0.2,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 10.964
+ }
+]

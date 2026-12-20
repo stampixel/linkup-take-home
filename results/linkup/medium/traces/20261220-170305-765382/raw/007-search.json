@@ -1,0 +1,164 @@
+{
+ "results": [
+  {
+   "name": "Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18 are out - Core Development - Discussions on Python.org",
+   "url": "https://discuss.python.org/t/python-3-15-2-3-14-10-3-13-18-3-12-16-and-3-11-18-are-out/109678",
+   "content": "Here are expedited security releases of Python 3.15, 3.14, 3.13, 3.12 and 3.11.  \nThey address [the compromised eMudhra intermediate CA keys](https://discuss.python.org/t/information-for-python-users-regarding-emudhra-emsign-ca-certificate-security-incident/109576). These keys are now blocked by the `ssl` module as a last resort against their use. Normal uses of `pip`, including to upgrade `pip` itself, are now safe from attacks based on those compromised keys, even if `pip` hasn’t been updated yet.  \n- Python 3.15.2 and 3.14.10 come with binary installers.\n- Python 3.13.18, 3.12.16 and 3.11.18 are source-only security releases.\n### Python 3.13.18 and 3.12.16  \nThis fix was already included in Python 3.15.0 and 3.14.9.  \n- [gh-157579](https://github.com/python/cpython/issues/157579): Fix race condition in the cleanup of`tempfile.TemporaryDirectory`  \nFor the full details, see the [3.15.2 changelog](https://docs.python.org/release/3.15.2/whatsnew/changelog.html), [3.14.10 changelog](https://docs.python.org/release/3.14.10/whatsnew/changelog.html), [3.13.18 changelog](https://docs.python.org/release/3.13.18/whatsnew/changelog.html), [3.12.16 changelog](https://docs.python.org/release/3.12.16/whatsnew/changelog.html) and [3.11.18 changelog](https://docs.python.org/release/3.11.18/whatsnew/changelog.html).",
+   "favicon": "https://favicons.linkup.so?domain=discuss.python.org",
+   "publishedAt": "2026-10-26",
+   "type": "text"
+  },
+  {
+   "name": "Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18 are out | Python Insider",
+   "url": "https://blog.python.org/2026/10/python-3152-31410-31318-31216-31118/",
+   "content": "# Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18 are out  \nHere are expedited security releases of Python 3.15, 3.14, 3.13, 3.12 and 3.11.  \nThey address [the compromised eMudhra intermediate CA keys](https://discuss.python.org/t/information-for-python-users-regarding-emudhra-emsign-ca-certificate-security-incident/109576). These keys are now blocked by the `ssl` module as a last resort against their use. Normal uses of `pip`, including to upgrade `pip` itself, are now safe from attacks based on those compromised keys, even if `pip` hasn’t been updated yet.  \nPython 3.15.2 and 3.14.10 come with binary installers. Python 3.13.18, 3.12.16 and 3.11.18 are source-only security releases.\n### Python 3.13.18 and 3.12.16  \nThis fix was already included in Python 3.15.0 and 3.14.9.  \n- [gh-157579](https://github.com/python/cpython/issues/157579): Fix race condition in the cleanup of`tempfile.TemporaryDirectory`  \nFor the full details, see the [3.15.2 changelog](https://docs.python.org/release/3.15.2/whatsnew/changelog.html), [3.14.10 changelog](https://docs.python.org/release/3.14.10/whatsnew/changelog.html), [3.13.18 changelog](https://docs.python.org/release/3.13.18/whatsnew/changelog.html), [3.12.16 changelog](https://docs.python.org/release/3.12.16/whatsnew/changelog.html) and [3.11.18 changelog](https://docs.python.org/release/3.11.18/whatsnew/changelog.html).",
+   "favicon": "https://favicons.linkup.so?domain=blog.python.org",
+   "publishedAt": "2026-10-26",
+   "type": "text"
+  },
+  {
+   "name": "Python 3.15 Ships and Other Python News for November 2026 – Real Python",
+   "url": "https://realpython.com/python-news-november-2026/",
+   "content": "Join Now: Click here to join the Real Python Newsletter and you’ll never miss another Python tutorial, course, or news update. After last month’s surprise third release candidate, Python 3.15.0 landed on October 9, eight days late and without further drama.\nPython 3.15.2, 3.14.10, 3.13.18, 3.12.16, and 3.11.18 followed on October 26 with an additional safeguard. The ssl module now carries a small blocklist of the compromised public keys and rejects them during verification, no matter which CA bundle you load, addressing CVE-2026-115557. Only 3.15.2 and 3.14.10 come with binary installers, while the older branches are source-only security releases.\nPolars 2.1 followed on October 25. It disallows mixing strings and numbers in eager arithmetic. Astral shipped uv 0.13.0 and Ruff 0.17.0 on the same day, October 9, and both are minor releases with breaking changes, following the pattern of uv 0.12 and Ruff 0.16 in July. In uv, Python 3.15 is now the default version for new downloads, so a bare uv python install on a fresh machine gives you 3.15.\nPydantic 2.14.0 went final after the betas mentioned in last month’s roundup. It drops Python 3.9 and adds support for 3.15. Pillow 13.0.0 drops Python 3.10, adds 3.15, and removes a few older APIs. If you run Django in production, the security releases are the ones to install first.",
+   "favicon": "https://favicons.linkup.so?domain=realpython.com",
+   "publishedAt": "2026-11-02",
+   "type": "text"
+  },
+  {
+   "name": "Python 3.15.1と3.15.2が相次いで公開。正式版から2週間で届いた300件超の修正と、セキュリティの直しを初心者向けに解説 - Python学習サイト「Python WebAcademy」",
+   "url": "https://python-webacademy.com/blog/news-python-3-15-2-release",
+   "content": "Pythonのバージョン番号は、3.15.2のように3つの数字でできています。  \n| 位置 | 例 | 意味 |\n| 1つ目 | 3 | 大きな世代。めったに変わらない |\n| 2つ目 | 15 | 新しい機能が入るバージョン。毎年10月ごろに上がる |\n| 3つ目 | 2 | バグ修正版。新しい機能は入らず、修正だけが入る |  \n3つ目の数字が上がる版では、新しい機能は加わりません。そのため、同じ3.15の中で上げても、**書いたコードが動かなくなる心配はほとんどありません**。\n## 3.15.0と3.15.2で動かしてみた[¶](#31503152)  \nここからは、身近な標準ライブラリの修正を、実際に試してみます。uvを使って3.15.0と3.15.2を並べて入れ、同じコードを動かしました。\nimport sys\n\nprint(sys.version_info[:3])\nprint(sys.version_info >= (3, 15, 2))\n```  \n3.15.2で実行すると、`(3, 15, 2)`と`True`が表示されました。ターミナルで`python --version`と打っても確かめられます。  \n仮想環境は、作ったときのPythonを使い続けます。Python本体を上げたら、**仮想環境も作り直す**のを忘れないようにしましょう。",
+   "favicon": "https://favicons.linkup.so?domain=python-webacademy.com",
+   "publishedAt": "2026-10-29",
+   "type": "text"
+  },
+  {
+   "name": "Python 3.15.3がリリース。14件の安全面の修正を含む約230の変更と、Cookieやgetaddrinfoがより厳しくなった点を初心者向けに解説 - Python学習サイト「Python WebAcademy」",
+   "url": "https://python-webacademy.com/blog/news-python-3-15-3-release",
+   "content": "修正版では、基本的に書き方は変わらず、不具合や安全面の問題が直されます。そのため、同じ3.15系を使っているなら、**できるだけ早く最新の修正版に上げる**のがおすすめです。  \n前回の3.15.2は、こちらで紹介しました。【関連記事】[Python 3.15.2がリリース](https://python-webacademy.com/blog/news-python-3-15-2-release)\n今回、12月8日に公開された版を整理します。どちらも、CPythonの公式リポジトリのタグの日付で確かめました。  \n| 系列 | 公開された版 | 位置づけ |\n| 3.15系 | 3.15.3 | 10月に出た最新の系列の、3回目の修正版 |\n3つ目は、gzipやtarfile、zipfileを、`python -m tarfile`のようにコマンドとして使うときの修正です。変更履歴によると、コマンドとして動くときに、sys.pathの先頭を取り除くようになりました。",
+   "favicon": "https://favicons.linkup.so?domain=python-webacademy.com",
+   "publishedAt": "2026-12-10",
+   "type": "text"
+  },
+  {
+   "name": "Python 3.15.2 for Windows – Download (35.9 MB)",
+   "url": "https://download.org/windows/python",
+   "content": "# Python 3.15.2 for Windows\nYou are on macOS — this is the Windows version. [See the macOS version](https://download.org/mac/python)\n## Download files  \nFile3.15.2EXE  \nVersion3.15.2  \nReleasedDec 13, 2026  \nSize35.9 MB  \nSHA-256  \n`06e225a228191b0f4d1dcf6905fbb21bf9f6970d13a2ec63137ab9bee76f15aa`  \n[Get](https://download.org/windows/python/download)  \nFilepython-3-15-3150-0.exeEXE  \nVersion3.15.3150.0  \nReleasedDec 10, 2026  \nSize34.2 MB  \nSHA-256  \n`fe13ff24929b14629d05df373260205465162c847e940ecd00afe7a30b182403`  \n[Get](https://download.org/windows/python/download/s250716)  \nFilepython-3-15-2150-0.exeEXE  \nVersion3.15.2150.0  \nReleasedOct 26, 2026  \nSize35.9 MB  \nSHA-256  \n`06e225a228191b0f4d1dcf6905fbb21bf9f6970d13a2ec63137ab9bee76f15aa`  \n[Get](https://download.org/windows/python/download/s150924)  \nFilepython-3-13-17150-0.exeEXE  \nVersion3.13.17150.0  \nReleasedOct 22, 2026  \nSize28.6 MB\nFilepython-3-14-7.msiMSI  \nVersion3.14.7  \nReleasedOct 22, 2026  \nSize552.0 KB\n### Digital signature  \nSigned by Python Software Foundation · valid until Oct 27, 2026",
+   "favicon": "https://favicons.linkup.so?domain=download.org",
+   "publishedAt": "2026-12-13",
+   "type": "text"
+  },
+  {
+   "name": "Python 3.15 has been released, find out what's new - Refurbished Computers - ComputerShop.EURefurbished Computers – ComputerShop.EU",
+   "url": "https://computershop.eu/blog/python-3-15-has-been-released-find-out-whats-new",
+   "content": "Python 3.15 represents a new stage in the development of the open-source programming language. According to information published by the Python team, version 3.15.0 includes changes made through 5,643 “commits”, with the participation of 1,012 contributors. The latest stable version, Python 3.15.2, was released on October 25, 2026.\nPython 3.15 was officially released on October 9, 2026 , bringing significant improvements to performance, flexibility, and the developer experience. The new version introduces delayed imports, JIT compiler optimizations, implicit UTF-8 support, and more advanced application analysis tools.\nPython 3.15 brings faster imports, default UTF-8, improved JIT, and new features. Discover the changes and benefits of the update.\nAmong the most important new features in Python 3.15 are: Delayed imports for faster application startup. Improved experimental JIT compiler. UTF-8 used by default for text encoding. New data types, such as frozendict and sentinel . Advanced tools for identifying performance issues. ... Improvements for parallel execution and Python extensions.",
+   "favicon": "https://favicons.linkup.so?domain=computershop.eu",
+   "publishedAt": "2026-10-28",
+   "type": "text"
+  },
+  {
+   "name": "Python 3.15 : nouveautés, calendrier et migration – The Morning Dev",
+   "url": "https://themorning.dev/story/python-3-15-nouveautes-calendrier-et-migration-c6bff5c2461220d4",
+   "content": "- Python 3.15 was released on 9 October 2026.\n- Python 3.15.2 is a security update published on 25 October, according to the python.org download page.\n- Python 3.15 is set to receive fixes until October 2028.\n### Who’s affected  \n- Python 3.15 users\n- Teams planning to migrate to Python 3.15\n### What to do  \n1. Upgrade to Python 3.15.2\n2. Review the migration notes before upgrading from an earlier Python version\nL'essentiel en une minute Python 3.15 est sorti le 9 octobre 2026, et la version à installer aujourd'hui est la 3.15.2, une mise à jour de sécurité publiée le 25 octobre selon la page de téléchargement de python.org . Elle recevra des correctifs jusqu'en octobre 2028, puis des…",
+   "favicon": "https://favicons.linkup.so?domain=themorning.dev",
+   "publishedAt": "2026-11-18",
+   "type": "text"
+  },
+  {
+   "name": "Lots of Python releases for Cybersecurity Awareness Month &#183; Hugo van Kemenade",
+   "url": "https://hugovk.dev/blog/2026/cybersecurity-awareness/",
+   "content": "- [3.15.2](https://www.python.org/downloads/release/python-3152/)\n- 26 October: [Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18 are out](https://blog.python.org/2026/10/python-3152-31410-31318-31216-31118/)",
+   "favicon": "https://favicons.linkup.so?domain=hugovk.dev",
+   "publishedAt": "2026-11-01",
+   "type": "text"
+  },
+  {
+   "name": "Python 3.15.2 and Security Releases Block eMudhra CA Keys - TechProvidence",
+   "url": "https://www.techprovidence.com/python-3-15-2-security-releases-emudhra/",
+   "content": "The Python release team has published five expedited releases at once: Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18. The main reason is the eMudhra certificate authority incident, in which intermediate CA private keys were compromised. These versions make Python’s `ssl` module refuse those keys as a last line of defence. The releases also include other security fixes, so if you run Python applications, scripts or services on your servers, plan to upgrade.\n1. List every Python interpreter on each server and in each image.\n2. Upgrade to the patched release for each branch, or apply the vendor package update.\n3. Recreate virtual environments and restart application services and workers.\n4. Review any code that extracts tar archives from untrusted sources.\n5. If you are still on 3.11 or 3.12, start planning a move to a newer branch.",
+   "favicon": "https://favicons.linkup.so?domain=www.techprovidence.com",
+   "publishedAt": "2026-10-27",
+   "type": "text"
+  },
+  {
+   "name": "Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18 are out · Python Blog · MAE",
+   "url": "https://makeaieverywhere.com/aiengineering/c03d43a4c574",
+   "content": "# Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18 are out  \nSummary  \nFive expedited security releases to distrust the compromised eMudhra intermediate CA keys.",
+   "favicon": "https://favicons.linkup.so?domain=makeaieverywhere.com",
+   "publishedAt": "2026-10-26",
+   "type": "text"
+  },
+  {
+   "name": "Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18 are out — Python Insider | Accept All",
+   "url": "https://acceptallmag.com/story/python-3-15-2-3-14-10-3-13-18-3-12-16-and-3-11-18-are-out-efcece/",
+   "content": "# Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18 are out  \nFive expedited security releases to distrust the compromised eMudhra intermediate CA keys.\n## LanguagesPython 3.15.0 (final) is here! Python Insider",
+   "favicon": "https://favicons.linkup.so?domain=acceptallmag.com",
+   "publishedAt": "2026-10-26",
+   "type": "text"
+  },
+  {
+   "name": "Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18 are out &laquo; Adafruit Industries &#8211; Makers, hackers, artists, designers and engineers!",
+   "url": "https://blog.adafruit.com/2026/10/26/python-3-15-2-3-14-10-3-13-18-3-12-16-and-3-11-18-are-out/",
+   "content": "Hugo van Kemenade announced expedited security releases of Python on the Python Insider blog, covering 3.15, 3.14, 3.13, 3.12 and 3.11.  \nThe releases address the compromised eMudhra intermediate CA keys. Those keys are now blocked by the ssl module as a last resort against their use. Normal uses of pip, including upgrading pip itself, are safe from attacks based on the compromised keys even if pip has not been updated yet.  \nPython 3.15.2 and 3.14.10 come with binary installers. Python 3.13.18, 3.12.16 and 3.11.18 are source-only security releases. The release team recommends upgrading for all users of affected versions, and changelogs for each release are linked from the announcement.  \nSee more at [blog.python.org](https://blog.python.org/2026/10/python-3152-31410-31318-31216-31118/) and content on [GitHub](https://github.com/python/cpython).",
+   "favicon": "https://favicons.linkup.so?domain=blog.adafruit.com",
+   "publishedAt": "2026-10-26",
+   "type": "text"
+  },
+  {
+   "name": "Python 3.15.2 to 3.11.18 Security Releases | LadiesLearningCode.com",
+   "url": "https://ladieslearningcode.com/learn-to-code/python/python-security-releases-versions-3-15-2-to-3-11-18/",
+   "content": "Python 3.15.2, 3.14.10, 3.13.18, 3.12.16, and 3.11.18 are expedited security releases. According to the Python Software Foundation release notice, all five address compromised eMudhra intermediate certificate authority (CA) keys and include two other shared security changes.  \nFor people maintaining Python projects, the immediate point is simple: check which Python version a project uses and plan an update within that same version line where possible. The release notice recommends upgrading for users of the affected versions.\nThe release format differs by version. Python 3.15.2 and Python 3.14.10 include binary installers. A binary installer is a ready-to-run installation package.  \nPython 3.13.18, 3.12.16, and 3.11.18 are source-only security releases. Source-only means the release is provided as source code rather than with the binary installers mentioned for the two newer version lines.  \nThe source notice does not describe installation steps, platform-specific packages, or support arrangements, so maintainers should confirm the appropriate update path for their own environment before making a production change.\n1. Identify the Python version used locally, in automated tests, and in deployment settings.\n2. Match it to the relevant updated release: 3.15.2, 3.14.10, 3.13.18, 3.12.16, or 3.11.18.\n3. Check whether the version line has a binary installer or is listed as source-only.\n4. Test the project after updating, especially code that handles secure connections, archives, cookies, temporary directories, XML, or Windows file-type detection.\n5. Record the version change so collaborators know which interpreter the project expects.  \nThis is practical review guidance rather than a claim that every project will be affected by each fix. The release notice names the corrected components, but it does not say which individual applications are exposed or what testing results each application will have.",
+   "favicon": "https://favicons.linkup.so?domain=ladieslearningcode.com",
+   "publishedAt": "2026-11-05",
+   "type": "text"
+  },
+  {
+   "name": "Python issues expedited security releases blocking compromised eMudhra CA certificates",
+   "url": "https://fosswire.org/news/python-issues-expedited-security-releases-blocking-compromis",
+   "content": "## Summary  \nThe Python release team, led by Hugo van Kemenade, has issued expedited security releases across all maintained Python branches: 3.15.2, 3.14.10, 3.13.18, 3.12.16, and 3.11.18. These updates specifically address the compromise of eMudhra intermediate certificate authority keys by adding them to the ssl module's blocklist as a defensive measure. Binary installers are provided for Python 3.15.2 and 3.14.10, while the older three branches receive source-only security releases that administrators must compile and deploy themselves.  \nThe releases are designed to protect Python's TLS certificate validation even before users can update pip or other tooling. The release team emphasized that standard pip operations, including self-upgrades, remain safe from attacks leveraging the compromised keys regardless of pip's own update status. All users running affected Python versions are advised to upgrade promptly.\n- **ssl module hardening:**The core change adds the compromised eMudhra intermediate CA keys to Python's internal blocklist within the ssl module, preventing their acceptance during TLS certificate chain validation.\n- **Binary vs. source release split:**Only Python 3.15.2 and 3.14.10 receive pre-built binary installers; Python 3.13.18, 3.12.16, and 3.11.18 are distributed as source-only releases requiring manual compilation.\n- **Pip safety guarantee:**The release team confirmed that normal pip usage patterns, including pip self-upgrades, do not expose users to attacks based on the compromised eMudhra keys even without an immediate pip update.\n- **Cross-version coordination:**All five maintained branches were updated simultaneously, reflecting the severity classification and the release team's expedited response timeline for certificate authority compromises.",
+   "favicon": "https://favicons.linkup.so?domain=fosswire.org",
+   "publishedAt": "2026-10-26",
+   "type": "text"
+  },
+  {
+   "name": "Python 3.15 Ships and Other Python News for November 2026",
+   "url": "https://daily.dev/posts/python-3-15-ships-and-other-python-news-for-november-2026-pyxodbd8y",
+   "content": "Python 3.15 shipped on October 9 with lazy imports, frozendict, a sentinel built-in, UTF-8 default encoding, and a new sampling profiler called Tachyon.\nSeparately, eight eMudhra intermediate certificate authorities turned out to have recoverable private keys, forcing emergency security releases across certifi, pip, uv, and CPython itself, including Python 3.15.2, 3.14.10, 3.13.18, 3.12.16, and 3.11.18. pandas 3.1 added a Polars-style DataFrame.select() method, Polars 2.0 went final, and Anthropic's new API version dropped the temperature parameter entirely.",
+   "favicon": "https://favicons.linkup.so?domain=daily.dev",
+   "publishedAt": "2026-11-02",
+   "type": "text"
+  },
+  {
+   "name": "Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18 are out",
+   "url": "https://piefed.nl/c/python@programming.dev/p/228425/python-3-15-2-3-14-10-3-13-18-3-12-16-and-3-11-18-are-out",
+   "content": "# Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18 are out  \nsubmitted  \n[https://blog.python.org/2026/10/python-3152-31410-31318-31216-31118/](https://blog.python.org/2026/10/python-3152-31410-31318-31216-31118/)",
+   "favicon": "https://favicons.linkup.so?domain=piefed.nl",
+   "publishedAt": "2026-10-26",
+   "type": "text"
+  },
+  {
+   "name": "r/Python on Reddit: Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18 are out",
+   "url": "https://www.reddit.com/r/Python/comments/1xgcu6d/python_3152_31410_31318_31216_and_31118_are_out/",
+   "content": "This is another security update that addresses the compromised eMudhra intermediate Certificate Authority keys.\nI'm a little upset, because we are using Python on a windows server. Latest exe Installer is 3.13.17, and for 3.13.18 the site says \"here's the source code, go fuck yourself\". From the 5-year-window, 1.5 years of possible use remain. Subtract the waiting time after a new release until all packages are updated to the new version and you are forced to update every 12 months. ... That was 3.15.0.\nI made a CLI that turns a text script and a folder of images into a narrated vertical short with edge-tts: 4 sentences + 4 images -> 25 s, 1080x1920, 2 MB, in about 20 seconds ... Python 3.14.7 and 3.13.15 are now available!\n235 votes, 34 comments. See https://blog.python.org/2026/10/python-3152-31410-31318-31216-31118/ . This is another security update that addresses the…\nI don’t seem to see similar updates being pushed out in other languages. Do they not have similar vulnerabilities, or is this something additional being implemented in Python? ... This seems to be inspired by new Go releases.",
+   "favicon": "https://favicons.linkup.so?domain=www.reddit.com",
+   "publishedAt": "2026-10-26",
+   "type": "text"
+  },
+  {
+   "name": "Python 周刊 #12：Python 3.15.3 发布，3.16 Alpha 3 临近 — 团子技术日报",
+   "url": "https://daily.steinslab.io/lang/2026-12-14-python-weekly-2026-w51/",
+   "content": "12 月 8 日，发布经理 Hugo van Kemenade 正式推出 **Python 3.15.3**（与 **3.14.11** 同步发布）。  \n| 版本 | 状态 | 发布/计划日期 | 核心内容 |\n| **Python 3.15.3** | 稳定维护版 | 2026-12-08 | 包含约 423 项 bug 修复、构建改进与文档更新（169 位开发者参与） |\n**发生了什么**：距离 3.15.2 发布仅数周，Python 核心团队在 12 月 8 日推出了 3.15.3。本次更新汇集了 169 位贡献者的 423 项提交，覆盖解释器边界情况修复、标准库模块稳定性增强以及多平台构建脚本修正。\n**对谁有影响**：正在使用 Python 3.15.0–3.15.2 的团队建议跟进升级至 3.15.3；使用 3.14 系列的团队可同步更新至 3.14.11。",
+   "favicon": "https://favicons.linkup.so?domain=daily.steinslab.io",
+   "publishedAt": "2026-12-14",
+   "type": "text"
+  },
+  {
+   "name": "Python: which versions still get updates - DEV Community",
+   "url": "https://dev.to/mikweb2025design/python-which-versions-still-get-updates-2nej",
+   "content": "Recommended: Python 3.15 (latest 3.15.2) — the newest version with full support. Tagged with python, devops, linux, sysadmin.\nFull table, kept up to date every day: daniele-michelin.com/en/versions/python/ First published at daniele-michelin.com. End-of-support dates for 25 products, plus an error lexicon of 149 messages, in German, English and Italian. ...",
+   "favicon": "https://favicons.linkup.so?domain=dev.to",
+   "publishedAt": "2026-12-18",
+   "type": "text"
+  }
+ ]
+}

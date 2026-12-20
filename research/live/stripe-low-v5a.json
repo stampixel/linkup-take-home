@@ -1,0 +1,46 @@
+{
+ "id": "20261220-161227-9685df",
+ "query": "Who is the CTO of Stripe?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The only fact found is unconfirmed: one unofficial source names William Gaybrick as Stripe's CTO, with medium confidence. Because it rests on a single unofficial source, it could not be verified, so I cannot state with certainty who the current CTO is or whether that person has left or been replaced.",
+  "structured": {
+   "name": "William Gaybrick (CTO)"
+  },
+  "grounding": [
+   {
+    "field": "name",
+    "citations": [
+     {
+      "url": "https://cryptobriefing.com/stripe-singularity-january-1-2026/",
+      "title": "John Collison says Stripe considers January 1, 2026, the start of the singularity",
+      "published": "2026-10-11",
+      "quote": "Patrick and John Collison signed it alongside CTO William Gaybrick."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source; ruled out: Rahul Patil"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "budget",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.018814,
+  "linkup": 0.016,
+  "model": 0.002814
+ },
+ "usage": {
+  "searches": 3,
+  "fetches": 1,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 14335,
+  "outputTokens": 2761
+ },
+ "seconds": 15.22,
+ "trace": "runs/20261220-161227-9685df",
+ "error": null
+}

@@ -1,0 +1,84 @@
+{
+ "id": "20261220-155402-12c303",
+ "query": "Quelle est l'adresse du siège social de Mistral AI selon le registre des entreprises français ?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Selon les faits fournis, l'adresse du siège social de Mistral AI est 15 rue des Halles, 75001 Paris, mais la source citée est la page juridique de Mistral (mistral.ai/fr/legal) et non le registre lui-même. Le numéro SIREN, 952418325, provient d'une fiche Infogreffe. Je ne peux donc pas confirmer directement l'adresse dans le registre officiel à partir des seuls éléments disponibles.",
+  "structured": {
+   "address": "15 rue des Halles, 75001 Paris",
+   "siren": "952418325"
+  },
+  "grounding": [
+   {
+    "field": "address",
+    "citations": [
+     {
+      "url": "https://mistral.ai/fr/legal",
+      "title": "Avis juridique | Mistral AI",
+      "published": null,
+      "quote": "Mistral AI, une société par actions simplifiée au capital de 15 000 euros, immatriculée au Registre du Commerce et des Sociétés de Paris sous le numéro 952 418 325, dont le siège social est situé au 15 RUE DES HALLES, 75001 PARIS, FRANCE."
+     },
+     {
+      "url": "https://data.inpi.fr/entreprises/952418325?q=mistral+ai",
+      "title": "Mistral AI (Entreprises) - Data INPI",
+      "published": null,
+      "quote": "Adresse du siège · 15 RUE DES HALLES 75001 PARIS 1ER ARRONDISSEMENT FRANCE"
+     },
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/mistral-ai-952418325",
+      "title": "Société MISTRAL AI à 75001 PARIS - SIREN 952 418 325 | L’Annuaire des Entreprises",
+      "published": null,
+      "quote": "Son siège social est domicilié au 15 RUE DES HALLES 75001 PARIS."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "siren",
+    "citations": [
+     {
+      "url": "https://www.infogreffe.fr/entreprise/596bbc8b-fb64-4e22-98fb-9606567e92f1",
+      "title": "Mistral AI (952418325) à Paris - SASh | Infogreffe",
+      "published": null,
+      "quote": "Mistral AI (952418325) à 75001 Paris - SASh - Extrait Kbis, Etat d'endettement | Infogreffe"
+     },
+     {
+      "url": "https://entreprises.lefigaro.fr/mistral-ai-75/entreprise-952418325",
+      "title": "MISTRAL AI (75001) : siret, siren, TVA, adresse...",
+      "published": null,
+      "quote": "Numéro Siren : 952418325"
+     },
+     {
+      "url": "https://leguichetdesformalites.fr/entreprise/952418325-mistral-ai",
+      "title": "MISTRAL AI (75001 Paris) : dirigeants, SIREN et documents",
+      "published": null,
+      "quote": "MISTRAL AI est identifiée par les numéros suivants : SIREN 952418325, SIRET du siège 95241832500025, numéro de TVA intracommunautaire FR95952418325."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: 952 418 325"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006855,
+  "linkup": 0.005,
+  "model": 0.001855
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 9411,
+  "outputTokens": 1827
+ },
+ "seconds": 9.82,
+ "trace": "runs/20261220-155402-12c303",
+ "error": null
+}

@@ -1,0 +1,289 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_65762e9284884681af72f90c7984941c",
+   "status": "queued",
+   "createdAt": "2026-12-20T21:54:49.213Z"
+  },
+  "t": 0.565
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_65762e9284884681af72f90c7984941c",
+   "status": "running"
+  },
+  "t": 0.565
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_65762e9284884681af72f90c7984941c_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "6c28a764-a681-44ff-ac46-f8bde3320025",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_65762e9284884681af72f90c7984941c",
+   "output_index": 0
+  },
+  "t": 3.669
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_65762e9284884681af72f90c7984941c_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_65762e9284884681af72f90c7984941c",
+   "output_index": 0
+  },
+  "t": 3.669
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.python.org/downloads/release/python-3150/",
+    "title": "Python Release Python 3.15.0 | Python.org",
+    "callId": "6c28a764-a681-44ff-ac46-f8bde3320025"
+   }
+  },
+  "t": 3.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://blog.python.org/2026/10/python-3150-final-is-here/",
+    "title": "Python 3.15.0 (final) is here! | Python Insider",
+    "callId": "6c28a764-a681-44ff-ac46-f8bde3320025"
+   }
+  },
+  "t": 3.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://peps.python.org/pep-0790/",
+    "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+    "callId": "6c28a764-a681-44ff-ac46-f8bde3320025"
+   }
+  },
+  "t": 3.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://docs.python.org/3/whatsnew/3.15.html",
+    "title": "What’s new in Python 3.15 — Python 3.15.3 documentation",
+    "callId": "6c28a764-a681-44ff-ac46-f8bde3320025"
+   }
+  },
+  "t": 3.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.python.org/downloads/source/",
+    "title": "Python Source Releases | Python.org",
+    "callId": "6c28a764-a681-44ff-ac46-f8bde3320025"
+   }
+  },
+  "t": 3.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.python.org/doc/versions/",
+    "title": "Python documentation by version | Python.org",
+    "callId": "6c28a764-a681-44ff-ac46-f8bde3320025"
+   }
+  },
+  "t": 3.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://devguide.python.org/versions/",
+    "title": "Status of Python versions",
+    "callId": "6c28a764-a681-44ff-ac46-f8bde3320025"
+   }
+  },
+  "t": 3.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.python.org/downloads/?keys=python+3.15",
+    "title": "Download Python | Python.org",
+    "callId": "6c28a764-a681-44ff-ac46-f8bde3320025"
+   }
+  },
+  "t": 3.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.python.org/ftp/python/3.15.0/",
+    "title": "Index of /ftp/python/3.15.0/",
+    "callId": "6c28a764-a681-44ff-ac46-f8bde3320025"
+   }
+  },
+  "t": 3.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.swarchitect.net/en/python-315-release-2026-10/",
+    "title": "Python 3.15 Is Out: What’s New and What Breaks · SW Architect",
+    "callId": "6c28a764-a681-44ff-ac46-f8bde3320025"
+   }
+  },
+  "t": 3.67
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "6c28a764-a681-44ff-ac46-f8bde3320025"
+  },
+  "t": 3.67
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Python 3.15 release dates",
+   "tool": "search",
+   "callId": "6c28a764-a681-44ff-ac46-f8bde3320025"
+  },
+  "t": 3.67
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_65762e9284884681af72f90c7984941c",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Python has published four stable 3.15 releases so far: 3.15.0 on 2026-10-09, 3.15.1 on 2026-10-21, 3.15.2 on 2026-10-25, and 3.15.3 on 2026-12-08.",
+    "grounding": [
+     {
+      "field": "structured.releases",
+      "citations": [
+       {
+        "url": "https://www.python.org/downloads/release/python-3150/",
+        "title": "Python Release Python 3.15.0 | Python.org"
+       },
+       {
+        "url": "https://www.python.org/doc/versions/",
+        "title": "Python documentation by version | Python.org"
+       },
+       {
+        "url": "https://www.python.org/downloads/release/python-3152/",
+        "title": "Python Release Python 3.15.2 | Python.org"
+       },
+       {
+        "url": "https://www.python.org/downloads/release/python-3151/",
+        "title": "Python Release Python 3.15.1 | Python.org"
+       },
+       {
+        "url": "https://www.python.org/downloads/",
+        "title": "Download Python | Python.org"
+       },
+       {
+        "url": "https://versionping.app/products/python?train=3-15",
+        "title": "Python 3.15 current version, release history and CVE alerts | versionPing"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "releases": [
+      {
+       "version": "3.15.0",
+       "release_date": "2026-10-09"
+      },
+      {
+       "version": "3.15.1",
+       "release_date": "2026-10-21"
+      },
+      {
+       "version": "3.15.2",
+       "release_date": "2026-10-25"
+      },
+      {
+       "version": "3.15.3",
+       "release_date": "2026-12-08"
+      }
+     ]
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "List every Python 3.15 release published so far (3.15.0 and its bugfix releases, not alphas, betas or release candidates), with the release date of each.",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "releases"
+     ],
+     "properties": {
+      "releases": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "version",
+         "release_date"
+        ],
+        "properties": {
+         "version": {
+          "type": "string",
+          "description": "e.g. 3.15.1"
+         },
+         "release_date": {
+          "type": [
+           "string",
+           "null"
+          ],
+          "description": "YYYY-MM-DD"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-20T21:54:49.213Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-20T21:54:52.815Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 4.238
+ }
+]

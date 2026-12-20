@@ -1,0 +1,86 @@
+{
+ "id": "20261220-173559-44b878",
+ "query": "What did Salesforce agree to pay to acquire Braze, and when was the deal announced?",
+ "effort": "high",
+ "status": "completed",
+ "output": {
+  "text": "Salesforce agreed to pay $5.66 billion, or $47.50 per share, to acquire Braze, Inc. The deal was announced on October 20, 2026.",
+  "structured": {
+   "enterprise_value_usd": 5660000000.0,
+   "price_per_share_usd": 47.5,
+   "announced": "2026-10-20"
+  },
+  "grounding": [
+   {
+    "field": "enterprise_value_usd",
+    "citations": [
+     {
+      "url": "https://www.salesforce.com/news/press-releases/2026/10/20/salesforce-signs-definitive-agreement-to-acquire-braze/",
+      "title": "Salesforce Signs Definitive Agreement to Acquire Braze - Salesforce",
+      "published": "2026-10-20",
+      "quote": "for approximately $5.66 billion in enterprise value."
+     },
+     {
+      "url": "https://www.cnbc.com/2026/10/20/salesforce-braze-acquisition-deal.html",
+      "title": "Salesforce to acquire Braze in $5.66 billion deal",
+      "published": "2026-10-20",
+      "quote": "Salesforce announced an agreement Tuesday to buy customer engagement platform Braze in a deal worth about $5.66 billion."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "price_per_share_usd",
+    "citations": [
+     {
+      "url": "https://www.salesforce.com/news/press-releases/2026/10/20/salesforce-signs-definitive-agreement-to-acquire-braze/",
+      "title": "Salesforce Signs Definitive Agreement to Acquire Braze - Salesforce",
+      "published": "2026-10-20",
+      "quote": "Under the terms of the agreement, holders of Braze Class A common stock will receive $47.50 in cash per share."
+     },
+     {
+      "url": "https://app.dealroom.co/news/note/salesforce-to-buy-braze-for-5-66b-to-power-ai-marketing-push",
+      "title": "Salesforce to buy Braze for $5.66B: a 58% premium, but below Braze's 2021 IPO price | Dealroom.co",
+      "published": "2026-10-20",
+      "quote": "Braze Class A shareholders will receive $47.50 in cash per share, a roughly 58% premium to Monday's close of $30.04, according to The Wall Street Journal."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "announced",
+    "citations": [
+     {
+      "url": "https://investors.braze.com/news/news-details/2026/Salesforce-Signs-Definitive-Agreement-to-Acquire-Braze/default.aspx",
+      "title": "Braze | Salesforce Signs Definitive Agreement to Acquire Braze",
+      "published": "2026-10-20",
+      "quote": "October 20, 2026"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.029285,
+  "linkup": 0.012,
+  "model": 0.017285
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 2,
+  "rounds": 3,
+  "modelCalls": 8,
+  "inputTokens": 38254,
+  "outputTokens": 2306
+ },
+ "seconds": 15.78,
+ "trace": "results/linkup/high/traces/20261220-173559-44b878",
+ "error": null
+}

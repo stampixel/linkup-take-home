@@ -1,0 +1,89 @@
+{
+ "id": "agent_run_5bd104b06a64420381aeefe47631efa8",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Christine Lagarde is the President of the European Central Bank, having taken office on 1 November 2019.",
+  "grounding": [
+   {
+    "field": "structured.name",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+      "title": "Executive Board members’ terms of office"
+     },
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/html/cvlagarde.en.html",
+      "title": "Christine Lagarde"
+     },
+     {
+      "url": "https://www.ecb.europa.eu/press/pr/date/2019/html/ecb.pr191101~8f1889db97.en.html",
+      "title": "New President of the European Central Bank"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.since",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+      "title": "Executive Board members’ terms of office"
+     },
+     {
+      "url": "https://www.ecb.europa.eu/press/pr/date/2019/html/ecb.pr191101~8f1889db97.en.html",
+      "title": "New President of the European Central Bank"
+     },
+     {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32019D1740",
+      "title": "European Council Decision (EU) 2019/1740 of 18 October 2019 appointing the President of the European Central Bank"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "name": "Christine Lagarde",
+   "since": "2019-11-01"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Who is the President of the European Central Bank, and since when?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "properties": {
+    "name": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "since": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Date they took office, YYYY-MM-DD"
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-20T21:27:45.291Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T21:27:48.359Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

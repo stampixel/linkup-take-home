@@ -1,0 +1,112 @@
+{
+ "id": "agent_run_65762e9284884681af72f90c7984941c",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Python has published four stable 3.15 releases so far: 3.15.0 on 2026-10-09, 3.15.1 on 2026-10-21, 3.15.2 on 2026-10-25, and 3.15.3 on 2026-12-08.",
+  "grounding": [
+   {
+    "field": "structured.releases",
+    "citations": [
+     {
+      "url": "https://www.python.org/downloads/release/python-3150/",
+      "title": "Python Release Python 3.15.0 | Python.org"
+     },
+     {
+      "url": "https://www.python.org/doc/versions/",
+      "title": "Python documentation by version | Python.org"
+     },
+     {
+      "url": "https://www.python.org/downloads/release/python-3152/",
+      "title": "Python Release Python 3.15.2 | Python.org"
+     },
+     {
+      "url": "https://www.python.org/downloads/release/python-3151/",
+      "title": "Python Release Python 3.15.1 | Python.org"
+     },
+     {
+      "url": "https://www.python.org/downloads/",
+      "title": "Download Python | Python.org"
+     },
+     {
+      "url": "https://versionping.app/products/python?train=3-15",
+      "title": "Python 3.15 current version, release history and CVE alerts | versionPing"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "releases": [
+    {
+     "version": "3.15.0",
+     "release_date": "2026-10-09"
+    },
+    {
+     "version": "3.15.1",
+     "release_date": "2026-10-21"
+    },
+    {
+     "version": "3.15.2",
+     "release_date": "2026-10-25"
+    },
+    {
+     "version": "3.15.3",
+     "release_date": "2026-12-08"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "List every Python 3.15 release published so far (3.15.0 and its bugfix releases, not alphas, betas or release candidates), with the release date of each.",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "releases"
+   ],
+   "properties": {
+    "releases": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "version",
+       "release_date"
+      ],
+      "properties": {
+       "version": {
+        "type": "string",
+        "description": "e.g. 3.15.1"
+       },
+       "release_date": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "YYYY-MM-DD"
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-20T21:54:49.213Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T21:54:52.815Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}
