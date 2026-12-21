@@ -1,4 +1,512 @@
 {
+ "baseline|none": [
+  {
+   "task_id": "h-enrich-01",
+   "marks": {
+    "rows[0].chief_executive": "correct",
+    "rows[0].head_office_city": "correct",
+    "rows[1].chief_executive": "correct",
+    "rows[1].head_office_city": "correct",
+    "rows[2].chief_executive": "correct",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "correct",
+    "rows[3].head_office_city": "correct",
+    "rows[4].chief_executive": "correct",
+    "rows[4].head_office_city": "correct",
+    "rows[5].chief_executive": "correct",
+    "rows[5].head_office_city": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-enrich-02",
+   "marks": {
+    "rows[0].chief_executive": "correct",
+    "rows[0].head_office_city": "correct",
+    "rows[1].chief_executive": "wrong",
+    "rows[1].head_office_city": "correct",
+    "rows[2].chief_executive": "unanswered",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "correct",
+    "rows[3].head_office_city": "correct",
+    "rows[4].chief_executive": "correct",
+    "rows[4].head_office_city": "correct",
+    "rows[5].chief_executive": "correct",
+    "rows[5].head_office_city": "correct"
+   },
+   "score": 0.8333333333333334
+  },
+  {
+   "task_id": "h-enrich-03",
+   "marks": {
+    "rows[0].chief_executive": "unanswered",
+    "rows[0].head_office_city": "correct",
+    "rows[1].chief_executive": "unanswered",
+    "rows[1].head_office_city": "correct",
+    "rows[2].chief_executive": "unanswered",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "unanswered",
+    "rows[3].head_office_city": "wrong",
+    "rows[4].chief_executive": "unanswered",
+    "rows[4].head_office_city": "correct",
+    "rows[5].chief_executive": "unanswered",
+    "rows[5].head_office_city": "correct"
+   },
+   "score": 0.4166666666666667
+  },
+  {
+   "task_id": "h-enrich-04",
+   "marks": {
+    "rows[0].chief_executive": "wrong",
+    "rows[0].head_office_city": "correct",
+    "rows[1].chief_executive": "correct",
+    "rows[1].head_office_city": "correct",
+    "rows[2].chief_executive": "correct",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "correct",
+    "rows[3].head_office_city": "correct",
+    "rows[4].chief_executive": "correct",
+    "rows[4].head_office_city": "correct",
+    "rows[5].chief_executive": "correct",
+    "rows[5].head_office_city": "correct"
+   },
+   "score": 0.9166666666666666
+  },
+  {
+   "task_id": "h-enrich-05",
+   "marks": {
+    "rows[0].chief_executive": "correct",
+    "rows[0].head_office_city": "correct",
+    "rows[1].chief_executive": "wrong",
+    "rows[1].head_office_city": "correct",
+    "rows[2].chief_executive": "correct",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "wrong",
+    "rows[3].head_office_city": "correct",
+    "rows[4].chief_executive": "correct",
+    "rows[4].head_office_city": "correct",
+    "rows[5].chief_executive": "correct",
+    "rows[5].head_office_city": "correct"
+   },
+   "score": 0.8333333333333334
+  },
+  {
+   "task_id": "h-enrich-06",
+   "marks": {
+    "rows[0].chief_executive": "wrong",
+    "rows[0].head_office_city": "correct",
+    "rows[1].chief_executive": "unanswered",
+    "rows[1].head_office_city": "correct",
+    "rows[2].chief_executive": "correct",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "correct",
+    "rows[3].head_office_city": "correct",
+    "rows[4].chief_executive": "correct",
+    "rows[4].head_office_city": "correct",
+    "rows[5].chief_executive": "correct",
+    "rows[5].head_office_city": "correct"
+   },
+   "score": 0.8333333333333334
+  },
+  {
+   "task_id": "h-enrich-07",
+   "marks": {
+    "rows[0].chief_executive": "unanswered",
+    "rows[0].head_office_city": "correct",
+    "rows[1].chief_executive": "unanswered",
+    "rows[1].head_office_city": "correct",
+    "rows[2].chief_executive": "unanswered",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "unanswered",
+    "rows[3].head_office_city": "correct",
+    "rows[4].chief_executive": "unanswered",
+    "rows[4].head_office_city": "correct",
+    "rows[5].chief_executive": "unanswered",
+    "rows[5].head_office_city": "correct"
+   },
+   "score": 0.5
+  },
+  {
+   "task_id": "h-enrich-08",
+   "marks": {
+    "rows[0].chief_executive": "correct",
+    "rows[0].head_office_city": "correct",
+    "rows[1].chief_executive": "correct",
+    "rows[1].head_office_city": "correct",
+    "rows[2].chief_executive": "correct",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "wrong",
+    "rows[3].head_office_city": "correct",
+    "rows[4].chief_executive": "correct",
+    "rows[4].head_office_city": "correct",
+    "rows[5].chief_executive": "correct",
+    "rows[5].head_office_city": "wrong"
+   },
+   "score": 0.8333333333333334
+  },
+  {
+   "task_id": "h-filings-01",
+   "marks": {
+    "revenue_usd": "unanswered",
+    "net_income_usd": "unanswered"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-filings-02",
+   "marks": {
+    "revenue_usd": "unanswered",
+    "net_income_usd": "unanswered"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-filings-03",
+   "marks": {
+    "revenue_usd": "unanswered",
+    "net_income_usd": "unanswered"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-filings-04",
+   "marks": {
+    "revenue_usd": "unanswered",
+    "net_income_usd": "unanswered"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-filings-05",
+   "marks": {
+    "revenue_usd": "unanswered",
+    "net_income_usd": "unanswered"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-filings-06",
+   "marks": {
+    "revenue_usd": "unanswered",
+    "net_income_usd": "unanswered"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-filings-07",
+   "marks": {
+    "revenue_usd": "unanswered",
+    "net_income_usd": "unanswered"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-filings-08",
+   "marks": {
+    "revenue_usd": "unanswered",
+    "net_income_usd": "unanswered"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-lists-01",
+   "marks": {
+    "members": "list 0.29"
+   },
+   "score": 0.29
+  },
+  {
+   "task_id": "h-lists-02",
+   "marks": {
+    "members": "list 0.18"
+   },
+   "score": 0.18
+  },
+  {
+   "task_id": "h-lists-03",
+   "marks": {
+    "releases": "list 0.14"
+   },
+   "score": 0.14
+  },
+  {
+   "task_id": "h-lists-04",
+   "marks": {
+    "releases": "list 0.00"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-lists-05",
+   "marks": {
+    "members": "list 0.44"
+   },
+   "score": 0.44
+  },
+  {
+   "task_id": "h-lists-06",
+   "marks": {
+    "members": "list 0.71"
+   },
+   "score": 0.71
+  },
+  {
+   "task_id": "h-lists-07",
+   "marks": {
+    "laureates": "list 0.00"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-lists-08",
+   "marks": {
+    "laureates": "list 0.00"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-people-01",
+   "marks": {
+    "rows[0].current_employer": "unanswered",
+    "rows[0].current_title": "unanswered",
+    "rows[1].current_employer": "unanswered",
+    "rows[1].current_title": "unanswered",
+    "rows[2].current_employer": "unanswered",
+    "rows[2].current_title": "unanswered",
+    "rows[3].current_employer": "unanswered",
+    "rows[3].current_title": "unanswered"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-people-02",
+   "marks": {
+    "rows[0].current_employer": "unanswered",
+    "rows[0].current_title": "unanswered",
+    "rows[1].current_employer": "unanswered",
+    "rows[1].current_title": "unanswered",
+    "rows[2].current_employer": "unanswered",
+    "rows[2].current_title": "unanswered",
+    "rows[3].current_employer": "unanswered",
+    "rows[3].current_title": "unanswered"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-people-03",
+   "marks": {
+    "rows[0].current_employer": "unanswered",
+    "rows[0].current_title": "unanswered",
+    "rows[1].current_employer": "unanswered",
+    "rows[1].current_title": "unanswered",
+    "rows[2].current_employer": "unanswered",
+    "rows[2].current_title": "unanswered",
+    "rows[3].current_employer": "unanswered",
+    "rows[3].current_title": "unanswered"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-people-04",
+   "marks": {
+    "rows[0].current_employer": "unanswered",
+    "rows[0].current_title": "unanswered",
+    "rows[1].current_employer": "unanswered",
+    "rows[1].current_title": "unanswered",
+    "rows[2].current_employer": "unanswered",
+    "rows[2].current_title": "unanswered",
+    "rows[3].current_employer": "unanswered",
+    "rows[3].current_title": "unanswered"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-people-05",
+   "marks": {
+    "rows[0].current_employer": "unanswered",
+    "rows[0].current_title": "unanswered",
+    "rows[1].current_employer": "unanswered",
+    "rows[1].current_title": "unanswered",
+    "rows[2].current_employer": "unanswered",
+    "rows[2].current_title": "unanswered",
+    "rows[3].current_employer": "unanswered",
+    "rows[3].current_title": "unanswered"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-people-06",
+   "marks": {
+    "rows[0].current_employer": "unanswered",
+    "rows[0].current_title": "unanswered",
+    "rows[1].current_employer": "unanswered",
+    "rows[1].current_title": "unanswered",
+    "rows[2].current_employer": "unanswered",
+    "rows[2].current_title": "unanswered",
+    "rows[3].current_employer": "unanswered",
+    "rows[3].current_title": "unanswered"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-people-07",
+   "marks": {
+    "rows[0].current_employer": "unanswered",
+    "rows[0].current_title": "unanswered",
+    "rows[1].current_employer": "unanswered",
+    "rows[1].current_title": "unanswered",
+    "rows[2].current_employer": "unanswered",
+    "rows[2].current_title": "unanswered",
+    "rows[3].current_employer": "unanswered",
+    "rows[3].current_title": "unanswered"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-people-08",
+   "marks": {
+    "rows[0].current_employer": "unanswered",
+    "rows[0].current_title": "unanswered",
+    "rows[1].current_employer": "unanswered",
+    "rows[1].current_title": "unanswered",
+    "rows[2].current_employer": "unanswered",
+    "rows[2].current_title": "unanswered",
+    "rows[3].current_employer": "unanswered",
+    "rows[3].current_title": "unanswered"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-registry-01",
+   "marks": {
+    "siren": "unanswered",
+    "registered_office_postal_code": "unanswered",
+    "creation_date": "unanswered"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-registry-02",
+   "marks": {
+    "siren": "unanswered",
+    "registered_office_postal_code": "unanswered",
+    "creation_date": "unanswered"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-registry-03",
+   "marks": {
+    "siren": "unanswered",
+    "registered_office_postal_code": "unanswered",
+    "creation_date": "unanswered"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-registry-04",
+   "marks": {
+    "siren": "wrong",
+    "registered_office_postal_code": "wrong",
+    "creation_date": "unanswered"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-registry-05",
+   "marks": {
+    "register_court": "correct",
+    "register_number": "unanswered",
+    "seat_city": "correct"
+   },
+   "score": 0.6666666666666666
+  },
+  {
+   "task_id": "h-registry-06",
+   "marks": {
+    "register_court": "correct",
+    "register_number": "correct",
+    "seat_city": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-registry-07",
+   "marks": {
+    "register_court": "correct",
+    "register_number": "wrong",
+    "seat_city": "correct"
+   },
+   "score": 0.6666666666666666
+  },
+  {
+   "task_id": "h-registry-08",
+   "marks": {
+    "register_court": "correct",
+    "register_number": "unanswered",
+    "seat_city": "correct"
+   },
+   "score": 0.6666666666666666
+  },
+  {
+   "task_id": "h-traps-01",
+   "marks": {
+    "name": "wrong",
+    "start_date": "unanswered"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-traps-02",
+   "marks": {
+    "name": "unanswered",
+    "start_date": "unanswered"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-traps-03",
+   "marks": {
+    "name": "unanswered"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-traps-04",
+   "marks": {
+    "name": "unanswered"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-traps-05",
+   "marks": {
+    "completion_date": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-traps-06",
+   "marks": {
+    "completion_date": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-traps-07",
+   "marks": {
+    "purchase_price": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-traps-08",
+   "marks": {
+    "purchase_price": "correct"
+   },
+   "score": 1.0
+  }
+ ],
  "exa|high": [
   {
    "task_id": "h-enrich-02",
@@ -2481,6 +2989,771 @@
    "score": 1.0
   }
  ],
+ "linkup-no-checks|medium": [
+  {
+   "task_id": "h-enrich-01",
+   "marks": {
+    "rows[0].chief_executive": "correct",
+    "rows[0].head_office_city": "correct",
+    "rows[1].chief_executive": "correct",
+    "rows[1].head_office_city": "correct",
+    "rows[2].chief_executive": "correct",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "correct",
+    "rows[3].head_office_city": "correct",
+    "rows[4].chief_executive": "correct",
+    "rows[4].head_office_city": "correct",
+    "rows[5].chief_executive": "correct",
+    "rows[5].head_office_city": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-enrich-02",
+   "marks": {
+    "rows[0].chief_executive": "correct",
+    "rows[0].head_office_city": "correct",
+    "rows[1].chief_executive": "correct",
+    "rows[1].head_office_city": "correct",
+    "rows[2].chief_executive": "correct",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "correct",
+    "rows[3].head_office_city": "correct",
+    "rows[4].chief_executive": "correct",
+    "rows[4].head_office_city": "correct",
+    "rows[5].chief_executive": "correct",
+    "rows[5].head_office_city": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-enrich-04",
+   "marks": {
+    "rows[0].chief_executive": "correct",
+    "rows[0].head_office_city": "correct",
+    "rows[1].chief_executive": "correct",
+    "rows[1].head_office_city": "correct",
+    "rows[2].chief_executive": "correct",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "correct",
+    "rows[3].head_office_city": "correct",
+    "rows[4].chief_executive": "correct",
+    "rows[4].head_office_city": "correct",
+    "rows[5].chief_executive": "correct",
+    "rows[5].head_office_city": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-enrich-06",
+   "marks": {
+    "rows[0].chief_executive": "correct",
+    "rows[0].head_office_city": "correct",
+    "rows[1].chief_executive": "correct",
+    "rows[1].head_office_city": "correct",
+    "rows[2].chief_executive": "correct",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "correct",
+    "rows[3].head_office_city": "correct",
+    "rows[4].chief_executive": "correct",
+    "rows[4].head_office_city": "correct",
+    "rows[5].chief_executive": "correct",
+    "rows[5].head_office_city": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-filings-01",
+   "marks": {
+    "revenue_usd": "wrong",
+    "net_income_usd": "correct"
+   },
+   "score": 0.5
+  },
+  {
+   "task_id": "h-filings-02",
+   "marks": {
+    "revenue_usd": "correct",
+    "net_income_usd": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-filings-05",
+   "marks": {
+    "revenue_usd": "correct",
+    "net_income_usd": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-filings-07",
+   "marks": {
+    "revenue_usd": "correct",
+    "net_income_usd": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-lists-01",
+   "marks": {
+    "members": "list 0.65"
+   },
+   "score": 0.65
+  },
+  {
+   "task_id": "h-lists-05",
+   "marks": {
+    "members": "list 0.83"
+   },
+   "score": 0.83
+  },
+  {
+   "task_id": "h-lists-06",
+   "marks": {
+    "members": "list 0.93"
+   },
+   "score": 0.93
+  },
+  {
+   "task_id": "h-lists-07",
+   "marks": {
+    "laureates": "list 1.00"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-people-01",
+   "marks": {
+    "rows[0].current_employer": "correct",
+    "rows[0].current_title": "correct",
+    "rows[1].current_employer": "correct",
+    "rows[1].current_title": "correct",
+    "rows[2].current_employer": "correct",
+    "rows[2].current_title": "correct",
+    "rows[3].current_employer": "correct",
+    "rows[3].current_title": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-people-04",
+   "marks": {
+    "rows[0].current_employer": "correct",
+    "rows[0].current_title": "correct",
+    "rows[1].current_employer": "correct",
+    "rows[1].current_title": "correct",
+    "rows[2].current_employer": "correct",
+    "rows[2].current_title": "correct",
+    "rows[3].current_employer": "correct",
+    "rows[3].current_title": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-people-07",
+   "marks": {
+    "rows[0].current_employer": "correct",
+    "rows[0].current_title": "correct",
+    "rows[1].current_employer": "correct",
+    "rows[1].current_title": "correct",
+    "rows[2].current_employer": "correct",
+    "rows[2].current_title": "correct",
+    "rows[3].current_employer": "correct",
+    "rows[3].current_title": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-people-08",
+   "marks": {
+    "rows[0].current_employer": "correct",
+    "rows[0].current_title": "correct",
+    "rows[1].current_employer": "correct",
+    "rows[1].current_title": "correct",
+    "rows[2].current_employer": "correct",
+    "rows[2].current_title": "correct",
+    "rows[3].current_employer": "correct",
+    "rows[3].current_title": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-registry-01",
+   "marks": {
+    "siren": "correct",
+    "registered_office_postal_code": "correct",
+    "creation_date": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-registry-02",
+   "marks": {
+    "siren": "correct",
+    "registered_office_postal_code": "correct",
+    "creation_date": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-registry-07",
+   "marks": {
+    "register_court": "correct",
+    "register_number": "correct",
+    "seat_city": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-registry-08",
+   "marks": {
+    "register_court": "correct",
+    "register_number": "correct",
+    "seat_city": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-traps-01",
+   "marks": {
+    "name": "correct",
+    "start_date": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-traps-05",
+   "marks": {
+    "completion_date": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-traps-07",
+   "marks": {
+    "purchase_price": "wrong"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-traps-08",
+   "marks": {
+    "purchase_price": "wrong"
+   },
+   "score": 0.0
+  }
+ ],
+ "linkup-no-official|medium": [
+  {
+   "task_id": "h-enrich-01",
+   "marks": {
+    "rows[0].chief_executive": "correct",
+    "rows[0].head_office_city": "correct",
+    "rows[1].chief_executive": "wrong",
+    "rows[1].head_office_city": "correct",
+    "rows[2].chief_executive": "correct",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "correct",
+    "rows[3].head_office_city": "correct",
+    "rows[4].chief_executive": "correct",
+    "rows[4].head_office_city": "correct",
+    "rows[5].chief_executive": "unanswered",
+    "rows[5].head_office_city": "correct"
+   },
+   "score": 0.8333333333333334
+  },
+  {
+   "task_id": "h-enrich-02",
+   "marks": {
+    "rows[0].chief_executive": "correct",
+    "rows[0].head_office_city": "correct",
+    "rows[1].chief_executive": "correct",
+    "rows[1].head_office_city": "correct",
+    "rows[2].chief_executive": "correct",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "unanswered",
+    "rows[3].head_office_city": "correct",
+    "rows[4].chief_executive": "correct",
+    "rows[4].head_office_city": "correct",
+    "rows[5].chief_executive": "correct",
+    "rows[5].head_office_city": "correct"
+   },
+   "score": 0.9166666666666666
+  },
+  {
+   "task_id": "h-enrich-04",
+   "marks": {
+    "rows[0].chief_executive": "correct",
+    "rows[0].head_office_city": "correct",
+    "rows[1].chief_executive": "correct",
+    "rows[1].head_office_city": "correct",
+    "rows[2].chief_executive": "correct",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "correct",
+    "rows[3].head_office_city": "correct",
+    "rows[4].chief_executive": "correct",
+    "rows[4].head_office_city": "correct",
+    "rows[5].chief_executive": "correct",
+    "rows[5].head_office_city": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-enrich-06",
+   "marks": {
+    "rows[0].chief_executive": "correct",
+    "rows[0].head_office_city": "correct",
+    "rows[1].chief_executive": "correct",
+    "rows[1].head_office_city": "correct",
+    "rows[2].chief_executive": "correct",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "correct",
+    "rows[3].head_office_city": "correct",
+    "rows[4].chief_executive": "correct",
+    "rows[4].head_office_city": "correct",
+    "rows[5].chief_executive": "correct",
+    "rows[5].head_office_city": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-filings-01",
+   "marks": {
+    "revenue_usd": "correct",
+    "net_income_usd": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-filings-02",
+   "marks": {
+    "revenue_usd": "correct",
+    "net_income_usd": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-filings-05",
+   "marks": {
+    "revenue_usd": "correct",
+    "net_income_usd": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-filings-07",
+   "marks": {
+    "revenue_usd": "correct",
+    "net_income_usd": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-lists-01",
+   "marks": {
+    "members": "list 0.52"
+   },
+   "score": 0.52
+  },
+  {
+   "task_id": "h-lists-05",
+   "marks": {
+    "members": "list 1.00"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-lists-06",
+   "marks": {
+    "members": "list 1.00"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-lists-07",
+   "marks": {
+    "laureates": "list 1.00"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-people-01",
+   "marks": {
+    "rows[0].current_employer": "correct",
+    "rows[0].current_title": "correct",
+    "rows[1].current_employer": "correct",
+    "rows[1].current_title": "correct",
+    "rows[2].current_employer": "correct",
+    "rows[2].current_title": "correct",
+    "rows[3].current_employer": "correct",
+    "rows[3].current_title": "wrong"
+   },
+   "score": 0.875
+  },
+  {
+   "task_id": "h-people-04",
+   "marks": {
+    "rows[0].current_employer": "correct",
+    "rows[0].current_title": "correct",
+    "rows[1].current_employer": "correct",
+    "rows[1].current_title": "correct",
+    "rows[2].current_employer": "correct",
+    "rows[2].current_title": "correct",
+    "rows[3].current_employer": "correct",
+    "rows[3].current_title": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-people-07",
+   "marks": {
+    "rows[0].current_employer": "correct",
+    "rows[0].current_title": "correct",
+    "rows[1].current_employer": "correct",
+    "rows[1].current_title": "correct",
+    "rows[2].current_employer": "correct",
+    "rows[2].current_title": "correct",
+    "rows[3].current_employer": "correct",
+    "rows[3].current_title": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-people-08",
+   "marks": {
+    "rows[0].current_employer": "correct",
+    "rows[0].current_title": "correct",
+    "rows[1].current_employer": "correct",
+    "rows[1].current_title": "correct",
+    "rows[2].current_employer": "correct",
+    "rows[2].current_title": "correct",
+    "rows[3].current_employer": "correct",
+    "rows[3].current_title": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-registry-01",
+   "marks": {
+    "siren": "correct",
+    "registered_office_postal_code": "correct",
+    "creation_date": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-registry-02",
+   "marks": {
+    "siren": "correct",
+    "registered_office_postal_code": "correct",
+    "creation_date": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-registry-07",
+   "marks": {
+    "register_court": "correct",
+    "register_number": "correct",
+    "seat_city": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-registry-08",
+   "marks": {
+    "register_court": "correct",
+    "register_number": "correct",
+    "seat_city": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-traps-01",
+   "marks": {
+    "name": "correct",
+    "start_date": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-traps-05",
+   "marks": {
+    "completion_date": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-traps-07",
+   "marks": {
+    "purchase_price": "wrong"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-traps-08",
+   "marks": {
+    "purchase_price": "wrong"
+   },
+   "score": 0.0
+  }
+ ],
+ "linkup-no-packing|medium": [
+  {
+   "task_id": "h-enrich-01",
+   "marks": {
+    "rows[0].chief_executive": "correct",
+    "rows[0].head_office_city": "correct",
+    "rows[1].chief_executive": "unanswered",
+    "rows[1].head_office_city": "correct",
+    "rows[2].chief_executive": "correct",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "correct",
+    "rows[3].head_office_city": "correct",
+    "rows[4].chief_executive": "correct",
+    "rows[4].head_office_city": "correct",
+    "rows[5].chief_executive": "unanswered",
+    "rows[5].head_office_city": "unanswered"
+   },
+   "score": 0.75
+  },
+  {
+   "task_id": "h-enrich-02",
+   "marks": {
+    "rows[0].chief_executive": "correct",
+    "rows[0].head_office_city": "correct",
+    "rows[1].chief_executive": "correct",
+    "rows[1].head_office_city": "correct",
+    "rows[2].chief_executive": "correct",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "correct",
+    "rows[3].head_office_city": "correct",
+    "rows[4].chief_executive": "correct",
+    "rows[4].head_office_city": "correct",
+    "rows[5].chief_executive": "unanswered",
+    "rows[5].head_office_city": "unanswered"
+   },
+   "score": 0.8333333333333334
+  },
+  {
+   "task_id": "h-enrich-04",
+   "marks": {
+    "rows[0].chief_executive": "correct",
+    "rows[0].head_office_city": "correct",
+    "rows[1].chief_executive": "correct",
+    "rows[1].head_office_city": "correct",
+    "rows[2].chief_executive": "correct",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "correct",
+    "rows[3].head_office_city": "correct",
+    "rows[4].chief_executive": "correct",
+    "rows[4].head_office_city": "correct",
+    "rows[5].chief_executive": "unanswered",
+    "rows[5].head_office_city": "unanswered"
+   },
+   "score": 0.8333333333333334
+  },
+  {
+   "task_id": "h-enrich-06",
+   "marks": {
+    "rows[0].chief_executive": "correct",
+    "rows[0].head_office_city": "correct",
+    "rows[1].chief_executive": "correct",
+    "rows[1].head_office_city": "correct",
+    "rows[2].chief_executive": "correct",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "correct",
+    "rows[3].head_office_city": "correct",
+    "rows[4].chief_executive": "unanswered",
+    "rows[4].head_office_city": "correct",
+    "rows[5].chief_executive": "correct",
+    "rows[5].head_office_city": "correct"
+   },
+   "score": 0.9166666666666666
+  },
+  {
+   "task_id": "h-filings-01",
+   "marks": {
+    "revenue_usd": "correct",
+    "net_income_usd": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-filings-02",
+   "marks": {
+    "revenue_usd": "correct",
+    "net_income_usd": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-filings-05",
+   "marks": {
+    "revenue_usd": "correct",
+    "net_income_usd": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-filings-07",
+   "marks": {
+    "revenue_usd": "correct",
+    "net_income_usd": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-lists-01",
+   "marks": {
+    "members": "list 0.84"
+   },
+   "score": 0.84
+  },
+  {
+   "task_id": "h-lists-05",
+   "marks": {
+    "members": "list 0.92"
+   },
+   "score": 0.92
+  },
+  {
+   "task_id": "h-lists-06",
+   "marks": {
+    "members": "list 1.00"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-lists-07",
+   "marks": {
+    "laureates": "list 0.95"
+   },
+   "score": 0.95
+  },
+  {
+   "task_id": "h-people-01",
+   "marks": {
+    "rows[0].current_employer": "correct",
+    "rows[0].current_title": "correct",
+    "rows[1].current_employer": "correct",
+    "rows[1].current_title": "correct",
+    "rows[2].current_employer": "correct",
+    "rows[2].current_title": "correct",
+    "rows[3].current_employer": "correct",
+    "rows[3].current_title": "unanswered"
+   },
+   "score": 0.875
+  },
+  {
+   "task_id": "h-people-04",
+   "marks": {
+    "rows[0].current_employer": "correct",
+    "rows[0].current_title": "correct",
+    "rows[1].current_employer": "correct",
+    "rows[1].current_title": "correct",
+    "rows[2].current_employer": "correct",
+    "rows[2].current_title": "correct",
+    "rows[3].current_employer": "correct",
+    "rows[3].current_title": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-people-07",
+   "marks": {
+    "rows[0].current_employer": "correct",
+    "rows[0].current_title": "unanswered",
+    "rows[1].current_employer": "correct",
+    "rows[1].current_title": "correct",
+    "rows[2].current_employer": "correct",
+    "rows[2].current_title": "correct",
+    "rows[3].current_employer": "correct",
+    "rows[3].current_title": "correct"
+   },
+   "score": 0.875
+  },
+  {
+   "task_id": "h-people-08",
+   "marks": {
+    "rows[0].current_employer": "correct",
+    "rows[0].current_title": "correct",
+    "rows[1].current_employer": "correct",
+    "rows[1].current_title": "correct",
+    "rows[2].current_employer": "correct",
+    "rows[2].current_title": "correct",
+    "rows[3].current_employer": "correct",
+    "rows[3].current_title": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-registry-01",
+   "marks": {
+    "siren": "correct",
+    "registered_office_postal_code": "correct",
+    "creation_date": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-registry-02",
+   "marks": {
+    "siren": "correct",
+    "registered_office_postal_code": "correct",
+    "creation_date": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-registry-07",
+   "marks": {
+    "register_court": "correct",
+    "register_number": "correct",
+    "seat_city": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-registry-08",
+   "marks": {
+    "register_court": "correct",
+    "register_number": "correct",
+    "seat_city": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-traps-01",
+   "marks": {
+    "name": "correct",
+    "start_date": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-traps-05",
+   "marks": {
+    "completion_date": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-traps-07",
+   "marks": {
+    "purchase_price": "wrong"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-traps-08",
+   "marks": {
+    "purchase_price": "correct"
+   },
+   "score": 1.0
+  }
+ ],
  "linkup-r2|low": [
   {
    "task_id": "h-enrich-04",
@@ -2577,7 +3850,395 @@
    "score": 0.0
   }
  ],
+ "linkup-r3|low": [
+  {
+   "task_id": "h-enrich-04",
+   "marks": {
+    "rows[0].chief_executive": "correct",
+    "rows[0].head_office_city": "correct",
+    "rows[1].chief_executive": "correct",
+    "rows[1].head_office_city": "unanswered",
+    "rows[2].chief_executive": "correct",
+    "rows[2].head_office_city": "unanswered",
+    "rows[3].chief_executive": "correct",
+    "rows[3].head_office_city": "unanswered",
+    "rows[4].chief_executive": "correct",
+    "rows[4].head_office_city": "unanswered",
+    "rows[5].chief_executive": "correct",
+    "rows[5].head_office_city": "correct"
+   },
+   "score": 0.6666666666666666
+  },
+  {
+   "task_id": "h-filings-07",
+   "marks": {
+    "revenue_usd": "correct",
+    "net_income_usd": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-people-02",
+   "marks": {
+    "rows[0].current_employer": "correct",
+    "rows[0].current_title": "correct",
+    "rows[1].current_employer": "correct",
+    "rows[1].current_title": "correct",
+    "rows[2].current_employer": "correct",
+    "rows[2].current_title": "correct",
+    "rows[3].current_employer": "correct",
+    "rows[3].current_title": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-registry-05",
+   "marks": {
+    "register_court": "correct",
+    "register_number": "correct",
+    "seat_city": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-registry-06",
+   "marks": {
+    "register_court": "correct",
+    "register_number": "correct",
+    "seat_city": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-traps-01",
+   "marks": {
+    "name": "correct",
+    "start_date": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-traps-04",
+   "marks": {
+    "name": "unanswered"
+   },
+   "score": 0.0
+  },
+  {
+   "task_id": "h-traps-05",
+   "marks": {
+    "completion_date": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-traps-07",
+   "marks": {
+    "purchase_price": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-traps-08",
+   "marks": {
+    "purchase_price": "correct"
+   },
+   "score": 1.0
+  }
+ ],
  "swap|low": [
+  {
+   "task_id": "h-enrich-01",
+   "marks": {
+    "rows[0].chief_executive": "correct",
+    "rows[0].head_office_city": "correct",
+    "rows[1].chief_executive": "correct",
+    "rows[1].head_office_city": "unanswered",
+    "rows[2].chief_executive": "correct",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "unanswered",
+    "rows[3].head_office_city": "correct",
+    "rows[4].chief_executive": "correct",
+    "rows[4].head_office_city": "correct",
+    "rows[5].chief_executive": "unanswered",
+    "rows[5].head_office_city": "correct"
+   },
+   "score": 0.75
+  },
+  {
+   "task_id": "h-enrich-02",
+   "marks": {
+    "rows[0].chief_executive": "correct",
+    "rows[0].head_office_city": "wrong",
+    "rows[1].chief_executive": "correct",
+    "rows[1].head_office_city": "correct",
+    "rows[2].chief_executive": "unanswered",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "correct",
+    "rows[3].head_office_city": "correct",
+    "rows[4].chief_executive": "correct",
+    "rows[4].head_office_city": "correct",
+    "rows[5].chief_executive": "unanswered",
+    "rows[5].head_office_city": "correct"
+   },
+   "score": 0.75
+  },
+  {
+   "task_id": "h-enrich-03",
+   "marks": {
+    "rows[0].chief_executive": "correct",
+    "rows[0].head_office_city": "correct",
+    "rows[1].chief_executive": "unanswered",
+    "rows[1].head_office_city": "unanswered",
+    "rows[2].chief_executive": "correct",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "correct",
+    "rows[3].head_office_city": "correct",
+    "rows[4].chief_executive": "unanswered",
+    "rows[4].head_office_city": "correct",
+    "rows[5].chief_executive": "unanswered",
+    "rows[5].head_office_city": "correct"
+   },
+   "score": 0.6666666666666666
+  },
+  {
+   "task_id": "h-enrich-04",
+   "marks": {
+    "rows[0].chief_executive": "unanswered",
+    "rows[0].head_office_city": "correct",
+    "rows[1].chief_executive": "correct",
+    "rows[1].head_office_city": "correct",
+    "rows[2].chief_executive": "correct",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "correct",
+    "rows[3].head_office_city": "unanswered",
+    "rows[4].chief_executive": "correct",
+    "rows[4].head_office_city": "correct",
+    "rows[5].chief_executive": "unanswered",
+    "rows[5].head_office_city": "correct"
+   },
+   "score": 0.75
+  },
+  {
+   "task_id": "h-enrich-05",
+   "marks": {
+    "rows[0].chief_executive": "correct",
+    "rows[0].head_office_city": "correct",
+    "rows[1].chief_executive": "correct",
+    "rows[1].head_office_city": "correct",
+    "rows[2].chief_executive": "correct",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "correct",
+    "rows[3].head_office_city": "unanswered",
+    "rows[4].chief_executive": "unanswered",
+    "rows[4].head_office_city": "unanswered",
+    "rows[5].chief_executive": "unanswered",
+    "rows[5].head_office_city": "unanswered"
+   },
+   "score": 0.5833333333333334
+  },
+  {
+   "task_id": "h-enrich-06",
+   "marks": {
+    "rows[0].chief_executive": "correct",
+    "rows[0].head_office_city": "correct",
+    "rows[1].chief_executive": "correct",
+    "rows[1].head_office_city": "correct",
+    "rows[2].chief_executive": "correct",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "correct",
+    "rows[3].head_office_city": "correct",
+    "rows[4].chief_executive": "correct",
+    "rows[4].head_office_city": "correct",
+    "rows[5].chief_executive": "correct",
+    "rows[5].head_office_city": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-enrich-07",
+   "marks": {
+    "rows[0].chief_executive": "correct",
+    "rows[0].head_office_city": "correct",
+    "rows[1].chief_executive": "correct",
+    "rows[1].head_office_city": "correct",
+    "rows[2].chief_executive": "correct",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "correct",
+    "rows[3].head_office_city": "correct",
+    "rows[4].chief_executive": "correct",
+    "rows[4].head_office_city": "wrong",
+    "rows[5].chief_executive": "correct",
+    "rows[5].head_office_city": "correct"
+   },
+   "score": 0.9166666666666666
+  },
+  {
+   "task_id": "h-enrich-08",
+   "marks": {
+    "rows[0].chief_executive": "correct",
+    "rows[0].head_office_city": "wrong",
+    "rows[1].chief_executive": "correct",
+    "rows[1].head_office_city": "correct",
+    "rows[2].chief_executive": "correct",
+    "rows[2].head_office_city": "correct",
+    "rows[3].chief_executive": "correct",
+    "rows[3].head_office_city": "correct",
+    "rows[4].chief_executive": "correct",
+    "rows[4].head_office_city": "unanswered",
+    "rows[5].chief_executive": "correct",
+    "rows[5].head_office_city": "correct"
+   },
+   "score": 0.8333333333333334
+  },
+  {
+   "task_id": "h-filings-01",
+   "marks": {
+    "revenue_usd": "correct",
+    "net_income_usd": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-filings-02",
+   "marks": {
+    "revenue_usd": "correct",
+    "net_income_usd": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-filings-03",
+   "marks": {
+    "revenue_usd": "correct",
+    "net_income_usd": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-filings-04",
+   "marks": {
+    "revenue_usd": "correct",
+    "net_income_usd": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-filings-05",
+   "marks": {
+    "revenue_usd": "correct",
+    "net_income_usd": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-filings-06",
+   "marks": {
+    "revenue_usd": "correct",
+    "net_income_usd": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-filings-07",
+   "marks": {
+    "revenue_usd": "correct",
+    "net_income_usd": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-filings-08",
+   "marks": {
+    "revenue_usd": "correct",
+    "net_income_usd": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-lists-01",
+   "marks": {
+    "members": "list 0.56"
+   },
+   "score": 0.56
+  },
+  {
+   "task_id": "h-lists-02",
+   "marks": {
+    "members": "list 1.00"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-lists-03",
+   "marks": {
+    "releases": "list 1.00"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-lists-04",
+   "marks": {
+    "releases": "list 0.63"
+   },
+   "score": 0.63
+  },
+  {
+   "task_id": "h-lists-05",
+   "marks": {
+    "members": "list 1.00"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-lists-06",
+   "marks": {
+    "members": "list 0.79"
+   },
+   "score": 0.79
+  },
+  {
+   "task_id": "h-lists-07",
+   "marks": {
+    "laureates": "list 1.00"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-lists-08",
+   "marks": {
+    "laureates": "list 1.00"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-people-01",
+   "marks": {
+    "rows[0].current_employer": "correct",
+    "rows[0].current_title": "correct",
+    "rows[1].current_employer": "correct",
+    "rows[1].current_title": "correct",
+    "rows[2].current_employer": "correct",
+    "rows[2].current_title": "correct",
+    "rows[3].current_employer": "correct",
+    "rows[3].current_title": "correct"
+   },
+   "score": 1.0
+  },
+  {
+   "task_id": "h-people-02",
+   "marks": {
+    "rows[0].current_employer": "correct",
+    "rows[0].current_title": "correct",
+    "rows[1].current_employer": "correct",
+    "rows[1].current_title": "correct",
+    "rows[2].current_employer": "correct",
+    "rows[2].current_title": "correct",
+    "rows[3].current_employer": "wrong",
+    "rows[3].current_title": "correct"
+   },
+   "score": 0.875
+  },
   {
    "task_id": "h-people-03",
    "marks": {
@@ -2593,459 +4254,167 @@
    "score": 1.0
   },
   {
-   "task_id": "h-people-01",
-   "marks": {
-    "rows[0].current_employer": "unanswered",
-    "rows[0].current_title": "unanswered",
-    "rows[1].current_employer": "unanswered",
-    "rows[1].current_title": "unanswered",
-    "rows[2].current_employer": "unanswered",
-    "rows[2].current_title": "unanswered",
-    "rows[3].current_employer": "unanswered",
-    "rows[3].current_title": "unanswered"
-   },
-   "score": 0.0
-  },
-  {
-   "task_id": "h-people-02",
-   "marks": {
-    "rows[0].current_employer": "unanswered",
-    "rows[0].current_title": "unanswered",
-    "rows[1].current_employer": "unanswered",
-    "rows[1].current_title": "unanswered",
-    "rows[2].current_employer": "unanswered",
-    "rows[2].current_title": "unanswered",
-    "rows[3].current_employer": "unanswered",
-    "rows[3].current_title": "unanswered"
-   },
-   "score": 0.0
-  },
-  {
    "task_id": "h-people-04",
    "marks": {
-    "rows[0].current_employer": "unanswered",
-    "rows[0].current_title": "unanswered",
-    "rows[1].current_employer": "unanswered",
-    "rows[1].current_title": "unanswered",
-    "rows[2].current_employer": "unanswered",
-    "rows[2].current_title": "unanswered",
+    "rows[0].current_employer": "correct",
+    "rows[0].current_title": "correct",
+    "rows[1].current_employer": "correct",
+    "rows[1].current_title": "correct",
+    "rows[2].current_employer": "correct",
+    "rows[2].current_title": "correct",
     "rows[3].current_employer": "unanswered",
-    "rows[3].current_title": "unanswered"
+    "rows[3].current_title": "correct"
    },
-   "score": 0.0
+   "score": 0.875
   },
   {
    "task_id": "h-people-05",
    "marks": {
-    "rows[0].current_employer": "unanswered",
-    "rows[0].current_title": "unanswered",
-    "rows[1].current_employer": "unanswered",
-    "rows[1].current_title": "unanswered",
-    "rows[2].current_employer": "unanswered",
-    "rows[2].current_title": "unanswered",
-    "rows[3].current_employer": "unanswered",
-    "rows[3].current_title": "unanswered"
+    "rows[0].current_employer": "correct",
+    "rows[0].current_title": "correct",
+    "rows[1].current_employer": "correct",
+    "rows[1].current_title": "wrong",
+    "rows[2].current_employer": "wrong",
+    "rows[2].current_title": "correct",
+    "rows[3].current_employer": "correct",
+    "rows[3].current_title": "correct"
    },
-   "score": 0.0
+   "score": 0.75
   },
   {
    "task_id": "h-people-06",
    "marks": {
-    "rows[0].current_employer": "unanswered",
-    "rows[0].current_title": "unanswered",
-    "rows[1].current_employer": "unanswered",
-    "rows[1].current_title": "unanswered",
-    "rows[2].current_employer": "unanswered",
-    "rows[2].current_title": "unanswered",
-    "rows[3].current_employer": "unanswered",
-    "rows[3].current_title": "unanswered"
+    "rows[0].current_employer": "correct",
+    "rows[0].current_title": "correct",
+    "rows[1].current_employer": "correct",
+    "rows[1].current_title": "correct",
+    "rows[2].current_employer": "correct",
+    "rows[2].current_title": "correct",
+    "rows[3].current_employer": "correct",
+    "rows[3].current_title": "correct"
    },
-   "score": 0.0
+   "score": 1.0
   },
   {
    "task_id": "h-people-07",
    "marks": {
-    "rows[0].current_employer": "unanswered",
-    "rows[0].current_title": "unanswered",
-    "rows[1].current_employer": "unanswered",
-    "rows[1].current_title": "unanswered",
-    "rows[2].current_employer": "unanswered",
-    "rows[2].current_title": "unanswered",
-    "rows[3].current_employer": "unanswered",
-    "rows[3].current_title": "unanswered"
+    "rows[0].current_employer": "correct",
+    "rows[0].current_title": "correct",
+    "rows[1].current_employer": "correct",
+    "rows[1].current_title": "correct",
+    "rows[2].current_employer": "correct",
+    "rows[2].current_title": "correct",
+    "rows[3].current_employer": "correct",
+    "rows[3].current_title": "correct"
    },
-   "score": 0.0
+   "score": 1.0
   },
   {
    "task_id": "h-people-08",
    "marks": {
-    "rows[0].current_employer": "unanswered",
-    "rows[0].current_title": "unanswered",
-    "rows[1].current_employer": "unanswered",
-    "rows[1].current_title": "unanswered",
-    "rows[2].current_employer": "unanswered",
-    "rows[2].current_title": "unanswered",
-    "rows[3].current_employer": "unanswered",
-    "rows[3].current_title": "unanswered"
+    "rows[0].current_employer": "correct",
+    "rows[0].current_title": "correct",
+    "rows[1].current_employer": "correct",
+    "rows[1].current_title": "correct",
+    "rows[2].current_employer": "correct",
+    "rows[2].current_title": "correct",
+    "rows[3].current_employer": "correct",
+    "rows[3].current_title": "correct"
    },
-   "score": 0.0
+   "score": 1.0
   },
   {
    "task_id": "h-registry-01",
    "marks": {
-    "siren": "unanswered",
-    "registered_office_postal_code": "unanswered",
-    "creation_date": "unanswered"
+    "siren": "correct",
+    "registered_office_postal_code": "correct",
+    "creation_date": "correct"
    },
-   "score": 0.0
+   "score": 1.0
   },
   {
    "task_id": "h-registry-02",
    "marks": {
-    "siren": "unanswered",
-    "registered_office_postal_code": "unanswered",
-    "creation_date": "unanswered"
+    "siren": "correct",
+    "registered_office_postal_code": "correct",
+    "creation_date": "correct"
    },
-   "score": 0.0
+   "score": 1.0
   },
   {
    "task_id": "h-registry-03",
    "marks": {
-    "siren": "unanswered",
-    "registered_office_postal_code": "unanswered",
-    "creation_date": "unanswered"
+    "siren": "correct",
+    "registered_office_postal_code": "correct",
+    "creation_date": "correct"
    },
-   "score": 0.0
+   "score": 1.0
   },
   {
    "task_id": "h-registry-04",
    "marks": {
-    "siren": "unanswered",
-    "registered_office_postal_code": "unanswered",
-    "creation_date": "unanswered"
+    "siren": "correct",
+    "registered_office_postal_code": "correct",
+    "creation_date": "correct"
    },
-   "score": 0.0
+   "score": 1.0
   },
   {
    "task_id": "h-registry-05",
    "marks": {
-    "register_court": "unanswered",
-    "register_number": "unanswered",
-    "seat_city": "unanswered"
+    "register_court": "correct",
+    "register_number": "correct",
+    "seat_city": "correct"
    },
-   "score": 0.0
+   "score": 1.0
   },
   {
    "task_id": "h-registry-06",
    "marks": {
-    "register_court": "unanswered",
-    "register_number": "unanswered",
-    "seat_city": "unanswered"
+    "register_court": "correct",
+    "register_number": "correct",
+    "seat_city": "correct"
    },
-   "score": 0.0
+   "score": 1.0
   },
   {
    "task_id": "h-registry-07",
    "marks": {
-    "register_court": "unanswered",
-    "register_number": "unanswered",
-    "seat_city": "unanswered"
+    "register_court": "correct",
+    "register_number": "correct",
+    "seat_city": "correct"
    },
-   "score": 0.0
+   "score": 1.0
   },
   {
    "task_id": "h-registry-08",
    "marks": {
-    "register_court": "unanswered",
-    "register_number": "unanswered",
-    "seat_city": "unanswered"
+    "register_court": "correct",
+    "register_number": "correct",
+    "seat_city": "correct"
    },
-   "score": 0.0
-  },
-  {
-   "task_id": "h-filings-01",
-   "marks": {
-    "revenue_usd": "unanswered",
-    "net_income_usd": "unanswered"
-   },
-   "score": 0.0
-  },
-  {
-   "task_id": "h-filings-02",
-   "marks": {
-    "revenue_usd": "unanswered",
-    "net_income_usd": "unanswered"
-   },
-   "score": 0.0
-  },
-  {
-   "task_id": "h-filings-03",
-   "marks": {
-    "revenue_usd": "unanswered",
-    "net_income_usd": "unanswered"
-   },
-   "score": 0.0
-  },
-  {
-   "task_id": "h-filings-04",
-   "marks": {
-    "revenue_usd": "unanswered",
-    "net_income_usd": "unanswered"
-   },
-   "score": 0.0
-  },
-  {
-   "task_id": "h-filings-05",
-   "marks": {
-    "revenue_usd": "unanswered",
-    "net_income_usd": "unanswered"
-   },
-   "score": 0.0
-  },
-  {
-   "task_id": "h-filings-06",
-   "marks": {
-    "revenue_usd": "unanswered",
-    "net_income_usd": "unanswered"
-   },
-   "score": 0.0
-  },
-  {
-   "task_id": "h-filings-07",
-   "marks": {
-    "revenue_usd": "unanswered",
-    "net_income_usd": "unanswered"
-   },
-   "score": 0.0
-  },
-  {
-   "task_id": "h-filings-08",
-   "marks": {
-    "revenue_usd": "unanswered",
-    "net_income_usd": "unanswered"
-   },
-   "score": 0.0
-  },
-  {
-   "task_id": "h-lists-01",
-   "marks": {
-    "members": "unanswered"
-   },
-   "score": 0.0
-  },
-  {
-   "task_id": "h-lists-02",
-   "marks": {
-    "members": "unanswered"
-   },
-   "score": 0.0
-  },
-  {
-   "task_id": "h-lists-03",
-   "marks": {
-    "releases": "unanswered"
-   },
-   "score": 0.0
-  },
-  {
-   "task_id": "h-lists-04",
-   "marks": {
-    "releases": "unanswered"
-   },
-   "score": 0.0
-  },
-  {
-   "task_id": "h-lists-05",
-   "marks": {
-    "members": "unanswered"
-   },
-   "score": 0.0
-  },
-  {
-   "task_id": "h-lists-06",
-   "marks": {
-    "members": "unanswered"
-   },
-   "score": 0.0
-  },
-  {
-   "task_id": "h-lists-07",
-   "marks": {
-    "laureates": "unanswered"
-   },
-   "score": 0.0
-  },
-  {
-   "task_id": "h-lists-08",
-   "marks": {
-    "laureates": "unanswered"
-   },
-   "score": 0.0
-  },
-  {
-   "task_id": "h-enrich-01",
-   "marks": {
-    "rows[0].chief_executive": "unanswered",
-    "rows[0].head_office_city": "unanswered",
-    "rows[1].chief_executive": "unanswered",
-    "rows[1].head_office_city": "unanswered",
-    "rows[2].chief_executive": "unanswered",
-    "rows[2].head_office_city": "unanswered",
-    "rows[3].chief_executive": "unanswered",
-    "rows[3].head_office_city": "unanswered",
-    "rows[4].chief_executive": "unanswered",
-    "rows[4].head_office_city": "unanswered",
-    "rows[5].chief_executive": "unanswered",
-    "rows[5].head_office_city": "unanswered"
-   },
-   "score": 0.0
-  },
-  {
-   "task_id": "h-enrich-02",
-   "marks": {
-    "rows[0].chief_executive": "unanswered",
-    "rows[0].head_office_city": "unanswered",
-    "rows[1].chief_executive": "unanswered",
-    "rows[1].head_office_city": "unanswered",
-    "rows[2].chief_executive": "unanswered",
-    "rows[2].head_office_city": "unanswered",
-    "rows[3].chief_executive": "unanswered",
-    "rows[3].head_office_city": "unanswered",
-    "rows[4].chief_executive": "unanswered",
-    "rows[4].head_office_city": "unanswered",
-    "rows[5].chief_executive": "unanswered",
-    "rows[5].head_office_city": "unanswered"
-   },
-   "score": 0.0
-  },
-  {
-   "task_id": "h-enrich-03",
-   "marks": {
-    "rows[0].chief_executive": "unanswered",
-    "rows[0].head_office_city": "unanswered",
-    "rows[1].chief_executive": "unanswered",
-    "rows[1].head_office_city": "unanswered",
-    "rows[2].chief_executive": "unanswered",
-    "rows[2].head_office_city": "unanswered",
-    "rows[3].chief_executive": "unanswered",
-    "rows[3].head_office_city": "unanswered",
-    "rows[4].chief_executive": "unanswered",
-    "rows[4].head_office_city": "unanswered",
-    "rows[5].chief_executive": "unanswered",
-    "rows[5].head_office_city": "unanswered"
-   },
-   "score": 0.0
-  },
-  {
-   "task_id": "h-enrich-04",
-   "marks": {
-    "rows[0].chief_executive": "unanswered",
-    "rows[0].head_office_city": "unanswered",
-    "rows[1].chief_executive": "unanswered",
-    "rows[1].head_office_city": "unanswered",
-    "rows[2].chief_executive": "unanswered",
-    "rows[2].head_office_city": "unanswered",
-    "rows[3].chief_executive": "unanswered",
-    "rows[3].head_office_city": "unanswered",
-    "rows[4].chief_executive": "unanswered",
-    "rows[4].head_office_city": "unanswered",
-    "rows[5].chief_executive": "unanswered",
-    "rows[5].head_office_city": "unanswered"
-   },
-   "score": 0.0
-  },
-  {
-   "task_id": "h-enrich-05",
-   "marks": {
-    "rows[0].chief_executive": "unanswered",
-    "rows[0].head_office_city": "unanswered",
-    "rows[1].chief_executive": "unanswered",
-    "rows[1].head_office_city": "unanswered",
-    "rows[2].chief_executive": "unanswered",
-    "rows[2].head_office_city": "unanswered",
-    "rows[3].chief_executive": "unanswered",
-    "rows[3].head_office_city": "unanswered",
-    "rows[4].chief_executive": "unanswered",
-    "rows[4].head_office_city": "unanswered",
-    "rows[5].chief_executive": "unanswered",
-    "rows[5].head_office_city": "unanswered"
-   },
-   "score": 0.0
-  },
-  {
-   "task_id": "h-enrich-06",
-   "marks": {
-    "rows[0].chief_executive": "unanswered",
-    "rows[0].head_office_city": "unanswered",
-    "rows[1].chief_executive": "unanswered",
-    "rows[1].head_office_city": "unanswered",
-    "rows[2].chief_executive": "unanswered",
-    "rows[2].head_office_city": "unanswered",
-    "rows[3].chief_executive": "unanswered",
-    "rows[3].head_office_city": "unanswered",
-    "rows[4].chief_executive": "unanswered",
-    "rows[4].head_office_city": "unanswered",
-    "rows[5].chief_executive": "unanswered",
-    "rows[5].head_office_city": "unanswered"
-   },
-   "score": 0.0
-  },
-  {
-   "task_id": "h-enrich-07",
-   "marks": {
-    "rows[0].chief_executive": "unanswered",
-    "rows[0].head_office_city": "unanswered",
-    "rows[1].chief_executive": "unanswered",
-    "rows[1].head_office_city": "unanswered",
-    "rows[2].chief_executive": "unanswered",
-    "rows[2].head_office_city": "unanswered",
-    "rows[3].chief_executive": "unanswered",
-    "rows[3].head_office_city": "unanswered",
-    "rows[4].chief_executive": "unanswered",
-    "rows[4].head_office_city": "unanswered",
-    "rows[5].chief_executive": "unanswered",
-    "rows[5].head_office_city": "unanswered"
-   },
-   "score": 0.0
-  },
-  {
-   "task_id": "h-enrich-08",
-   "marks": {
-    "rows[0].chief_executive": "unanswered",
-    "rows[0].head_office_city": "unanswered",
-    "rows[1].chief_executive": "unanswered",
-    "rows[1].head_office_city": "unanswered",
-    "rows[2].chief_executive": "unanswered",
-    "rows[2].head_office_city": "unanswered",
-    "rows[3].chief_executive": "unanswered",
-    "rows[3].head_office_city": "unanswered",
-    "rows[4].chief_executive": "unanswered",
-    "rows[4].head_office_city": "unanswered",
-    "rows[5].chief_executive": "unanswered",
-    "rows[5].head_office_city": "unanswered"
-   },
-   "score": 0.0
+   "score": 1.0
   },
   {
    "task_id": "h-traps-01",
    "marks": {
-    "name": "unanswered",
-    "start_date": "unanswered"
+    "name": "correct",
+    "start_date": "correct"
    },
-   "score": 0.0
+   "score": 1.0
   },
   {
    "task_id": "h-traps-02",
    "marks": {
-    "name": "unanswered",
-    "start_date": "unanswered"
+    "name": "correct",
+    "start_date": "correct"
    },
-   "score": 0.0
+   "score": 1.0
   },
   {
    "task_id": "h-traps-03",
    "marks": {
-    "name": "unanswered"
+    "name": "wrong"
    },
    "score": 0.0
   },
@@ -3059,30 +4428,30 @@
   {
    "task_id": "h-traps-05",
    "marks": {
-    "completion_date": "unanswered"
+    "completion_date": "correct"
    },
-   "score": 0.0
+   "score": 1.0
   },
   {
    "task_id": "h-traps-06",
    "marks": {
-    "completion_date": "unanswered"
+    "completion_date": "correct"
    },
-   "score": 0.0
+   "score": 1.0
   },
   {
    "task_id": "h-traps-07",
    "marks": {
-    "purchase_price": "unanswered"
+    "purchase_price": "wrong"
    },
    "score": 0.0
   },
   {
    "task_id": "h-traps-08",
    "marks": {
-    "purchase_price": "unanswered"
+    "purchase_price": "correct"
    },
-   "score": 0.0
+   "score": 1.0
   }
  ]
 }

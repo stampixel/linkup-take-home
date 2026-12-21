@@ -18,8 +18,10 @@ import json
 import pathlib
 import re
 
-from linkup_agent.ledger import Evidence, Ledger, Slot
-from linkup_agent.text import normalize
+from linkup_agent.ledger import Evidence, Ledger, Slot, same_value
+from linkup_agent.steps import _FUTURE
+from linkup_agent.loop import _coerce, _leaf_schema
+from linkup_agent.text import host, normalize
 
 from .judge import Judge
 from .records import RunRecord
@@ -27,10 +29,7 @@ from .score import score_task
 from .store import Store
 from .tasks import load_tasks
 
-STARTS_LATER = re.compile(
-    r"\b(?:(?:will|would|shall|is set to|set to|is due to|is scheduled to|is expected to|to) (?:\w+ )?(?:become|succeed|replace|take (?:over|office|up|on|the)|assume|join|"
-    r"start|begin|step (?:into|up)|be (?:appointed|named|promoted)|serve as|lead)|takes? office (?:on|in)|incoming|designate|successor|"
-    r"next (?:president|chair|chief|ceo|cfo|cto|cro|head|director|governor))\b")
+STARTS_LATER = _FUTURE  # the corrected rule, as shipped after the benchmark
 
 
 def _date(x):
@@ -62,6 +61,21 @@ def relax(ledger: Ledger, today: dt.date) -> int:
     return n
 
 
+def best_supported(ledger: Ledger, slot: Slot) -> str | None:
+    """For a field that would be left blank: the value named by the most different sites, if any evidence supports one."""
+    groups: list[tuple[str, set]] = []
+    for e in ledger.evidence.get(slot.id, []):
+        if e.stance != "supports" or not e.value:
+            continue
+        for value, hosts in groups:
+            if same_value(value, e.value, slot.kind):
+                hosts.add(host(e.url))
+                break
+        else:
+            groups.append((e.value, {host(e.url)}))
+    return max(groups, key=lambda g: len(g[1]))[0] if groups else None
+
+
 def _set(structured: dict, task, path: str, value) -> None:
     m = re.fullmatch(r"([^.\[\]]+)\[(\d+)\]\.(.+)", path)
     if not m:
@@ -72,43 +86,56 @@ def _set(structured: dict, task, path: str, value) -> None:
         rows[int(m[2])][m[3]] = value
 
 
+def replay(task, rec, judge, wording: bool, fill: bool):
+    """The task's score and fields with the chosen changes applied to its stored evidence."""
+    ledger, today = rebuild(rec.extra["trace"])
+    slots = [s for s in ledger.slots if s.id in rec.fields]
+    asran = {s.id: ledger.judge(s, today).value for s in slots}
+    if wording:
+        relax(ledger, today)
+    new, changed = json.loads(json.dumps(rec.structured)), []
+    for s in slots:
+        v = ledger.judge(s, today).value
+        if v is None and fill:
+            v = best_supported(ledger, s)
+        if v != asran[s.id]:
+            value, ok = _coerce(v, _leaf_schema(task.output_schema, s.path))
+            if ok:
+                _set(new, task, s.id, value)
+                changed.append(s.id)
+    scored = score_task(task, RunRecord(**{**rec.__dict__, "structured": new}), judge)
+    faithful = sum((asran[s.id] is None) == (rec.fields[s.id].value is None) for s in slots)
+    return scored, changed, faithful, len(slots)
+
+
+CHANGES = {"as run": (False, False), "wording rule": (True, False), "never blank when evidence backs a value": (False, True), "both": (True, True)}
+
+
 def main(argv=None) -> int:
     p = argparse.ArgumentParser(prog="bench.replay")
     p.add_argument("--tasks", default="tasks/headline.jsonl")
-    p.add_argument("--effort", default="low,medium")
+    p.add_argument("--effort", default="low,medium,high")
     args = p.parse_args(argv)
     store, tasks = Store("results"), load_tasks(args.tasks)
     judge = Judge(store.root / "judge_cache.jsonl")
-    summary = {}
+    summary: dict = {}
     for effort in args.effort.split(","):
-        before = after = same = total = changed = 0.0
-        recovered, n = [], 0
-        for task in tasks:
-            if not store.has("linkup", effort, task.id) or not task.paths():
-                continue
-            rec = store.load("linkup", effort, task.id)
-            ledger, today = rebuild(rec.extra["trace"])
-            roles = [s for s in ledger.slots if s.kind == "role" and s.id in rec.fields]
-            asran = {s.id: ledger.judge(s, today).value for s in roles}
-            same += sum(asran[s.id] == rec.fields[s.id].value for s in roles)
-            total += len(roles)
-            changed += relax(ledger, today)
-            new = json.loads(json.dumps(rec.structured))
-            for s in roles:
-                v = ledger.judge(s, today).value
-                if v != asran[s.id]:
-                    _set(new, task, s.id, v)
-                    recovered.append((task.id, s.id, asran[s.id], v))
-            old_score = score_task(task, rec, judge)
-            new_score = score_task(task, RunRecord(**{**rec.__dict__, "structured": new}), judge)
-            before, after, n = before + old_score.score, after + new_score.score, n + 1
-        summary[effort] = {"tasks": n, "score_as_run": round(before / n, 3), "score_with_change": round(after / n, 3), "role_fields": int(total),
-                           "replay_matches_stored_output": int(same), "evidence_items_changed": int(changed), "fields_changed": recovered}
-        print(f"{effort}: {before / n:.3f} as run -> {after / n:.3f} with the change | replay reproduces {int(same)} of {int(total)} stored role answers | "
-              f"{len(recovered)} fields change")
-        for r in recovered:
-            print("   ", *r, sep=" | ")
-    (store.root / "replay-not-started-rule.json").write_text(json.dumps(summary, indent=1, ensure_ascii=False))
+        for name, (wording, fill) in CHANGES.items():
+            scores, marks, fields, ok, total = [], [], [], 0, 0
+            for task in tasks:
+                if not store.has("linkup", effort, task.id) or not task.paths():
+                    continue
+                scored, changed, faithful, n = replay(task, store.load("linkup", effort, task.id), judge, wording, fill)
+                scores.append(scored.score)
+                marks += [m for m in scored.marks.values() if not m.startswith("list ")]
+                fields += [f"{task.id} {c}: {scored.marks.get(c)}" for c in changed]
+                ok, total = ok + faithful, total + n
+            row = {"score": round(sum(scores) / len(scores), 3), "correct": marks.count("correct"), "wrong": marks.count("wrong"),
+                   "blank": marks.count("unanswered"), "fields_changed": fields}
+            summary.setdefault(effort, {"replay_check": f"{ok} of {total} fields filled or blank exactly as stored"})[name] = row
+            print(f"{effort:7} {name:40} score {row['score']:.3f}  correct {row['correct']}  wrong {row['wrong']}  blank {row['blank']}")
+        print(f"        check: {summary[effort]['replay_check']}")
+    (store.root / "replay-harness-changes.json").write_text(json.dumps(summary, indent=1, ensure_ascii=False))
     return 0
 
 

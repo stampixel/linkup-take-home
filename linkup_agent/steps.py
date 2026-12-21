@@ -338,9 +338,13 @@ def _iso(value: str | None) -> dt.date | None:
 
 _FORMER = r"\b(?:former|formerly|ex-|previously|past|outgoing|departing)\b"
 # Wording that says a change has not happened yet: an appointment that starts later, or a departure still to come.
+# Wording that puts a job change in the future. "Will" alone is not enough: "CEO X will present the results" says nothing
+# about when X started, so the verb must be about taking or leaving the job.
 _FUTURE = re.compile(
-    r"\b(?:will|would|shall|is set to|set to|to succeed|to take (?:office|over|up)|takes? office (?:on|in)|incoming|designate|"
-    r"next (?:president|chair|chief|ceo|cfo|cto|cro|head|director|governor)|is scheduled to|due to (?:take|step|leave|join)|to step down|to join)\b"
+    r"\b(?:(?:will|would|shall|is set to|set to|is expected to|is due to|due to|is scheduled to) (?:\w+ ){0,2}?(?:become|succeed|replace|take (?:over|office|up|on|the)|"
+    r"assume|join|start|begin|step|serve|leave|resign|retire|depart|hand over|be (?:appointed|named|promoted|replaced|succeeded))|"
+    r"to succeed|to take (?:office|over|up)|takes? office (?:on|in)|incoming|designate|"
+    r"next (?:president|chair|chief|ceo|cfo|cto|cro|head|director|governor)|to step down|to join)\b"
 )
 _DEPARTING = re.compile(r"\b(?:steps? down|stepping down|resigns?|leaves?|leaving|departs?|until|retires?|retiring)\b")
 # The leaver written as the object: "will succeed the outgoing President, Christine Lagarde", "the day after Lagarde's departure".
@@ -445,6 +449,9 @@ def to_evidence(candidates: list[dict], hits: list[SearchHit], slots: list[Slot]
             continue
         if slot.kind == "role" and not _mentions_subject(slot, hit, quote):
             dropped.append({**c, "why": "subject not mentioned"})
+            continue
+        if re.search(r"\(\s*(?:this is |it is )?not\b", normalize(value)):
+            dropped.append({**c, "why": "the value says it is not the answer"})  # "free cash flow $2.9B (not net income)"
             continue
         stance = c.get("stance") if c.get("stance") in ("supports", "rules_out") else "supports"
         if not checks and stance == "rules_out":

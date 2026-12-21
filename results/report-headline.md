@@ -2,16 +2,21 @@
 
 | System | Effort | Tasks | Task score | Correct | Wrong | Unanswered | Marked high | High but wrong | Citations supported | Cost / task | p50 s | p95 s | Failed | Missing |
 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
-| exa | low | 48 | 0.91 | 96% | 4% | 0% | 99% | 4% | – | $0.025 | 6.2 | 13.2 | 0 | 0 |
-| linkup | low | 48 | 0.81 | 80% | 5% | 15% | 58% | 4% | – | $0.014 | 15.1 | 25.5 | 0 | 0 |
-| exa | medium | 48 | 0.95 | 98% | 2% | 0% | 99% | 2% | – | $0.100 | 19.1 | 53.6 | 0 | 0 |
-| linkup | medium | 48 | 0.84 | 88% | 6% | 7% | 84% | 4% | – | $0.055 | 23.3 | 46.5 | 0 | 0 |
-| exa | high | 12 | 0.90 | 94% | 6% | 0% | 100% | 6% | – | $0.500 | 13.6 | 20.7 | 0 | 0 |
-| linkup | high | 12 | 0.83 | 89% | 8% | 4% | 90% | 4% | – | $0.104 | 44.2 | 79.7 | 0 | 0 |
-| exa-r2 | low | 10 | 0.87 | 88% | 12% | 0% | 91% | 10% | – | $0.025 | 2.7 | 5.7 | 0 | 0 |
-| exa-r3 | low | 10 | 0.78 | 88% | 12% | 0% | 97% | 12% | – | $0.025 | 2.7 | 5.4 | 0 | 0 |
-| linkup-r2 | low | 10 | 0.64 | 74% | 3% | 24% | 42% | 9% | – | $0.013 | 10.3 | 26.5 | 0 | 0 |
-| swap | low | 48 | 0.02 | 4% | 0% | 96% | 50% | 0% | – | $0.000 | 0.0 | 0.0 | 0 | 47 |
+| baseline | none | 48 | 0.31 | 41% | 6% | 53% | 0% | 0% | – | $0.000 | 2.5 | 4.9 | 0 | 0 |
+| exa | low | 48 | 0.91 | 96% | 4% | 0% | 99% | 4% | 78% | $0.025 | 6.2 | 13.2 | 0 | 0 |
+| linkup | low | 48 | 0.81 | 80% | 5% | 15% | 58% | 4% | 96% | $0.014 | 15.1 | 25.5 | 0 | 0 |
+| exa | medium | 48 | 0.95 | 98% | 2% | 0% | 99% | 2% | 91% | $0.100 | 19.1 | 53.6 | 0 | 0 |
+| linkup | medium | 48 | 0.84 | 88% | 6% | 7% | 84% | 4% | 97% | $0.055 | 23.3 | 46.5 | 0 | 0 |
+| exa | high | 12 | 0.90 | 94% | 6% | 0% | 100% | 6% | 80% | $0.500 | 13.6 | 20.7 | 0 | 0 |
+| linkup | high | 12 | 0.83 | 89% | 8% | 4% | 90% | 4% | 98% | $0.104 | 44.2 | 79.7 | 0 | 0 |
+| exa-r2 | low | 10 | 0.87 | 88% | 12% | 0% | 91% | 10% | 67% | $0.025 | 2.7 | 5.7 | 0 | 0 |
+| exa-r3 | low | 10 | 0.78 | 88% | 12% | 0% | 97% | 12% | 70% | $0.025 | 2.7 | 5.4 | 0 | 0 |
+| linkup-r2 | low | 10 | 0.64 | 74% | 3% | 24% | 42% | 9% | 96% | $0.013 | 10.3 | 26.5 | 0 | 0 |
+| linkup-r3 | low | 10 | 0.87 | 85% | 0% | 15% | 38% | 0% | 92% | $0.012 | 9.2 | 20.2 | 0 | 0 |
+| swap | low | 48 | 0.87 | 87% | 4% | 10% | 64% | 1% | 93% | $0.014 | 9.9 | 18.2 | 0 | 0 |
+| linkup-no-checks | medium | 24 | 0.87 | 97% | 3% | 0% | 87% | 1% | 98% | $0.056 | 22.6 | 38.0 | 0 | 0 |
+| linkup-no-official | medium | 24 | 0.88 | 94% | 4% | 2% | 75% | 1% | 97% | $0.061 | 25.8 | 46.9 | 0 | 0 |
+| linkup-no-packing | medium | 24 | 0.91 | 90% | 1% | 10% | 79% | 0% | 94% | $0.064 | 23.5 | 63.6 | 0 | 0 |
 
 **Paired differences, Linkup minus Exa (task score, 95% bootstrap interval):**
 
@@ -50,13 +55,21 @@
 
 **Repeat runs** (the same task run three times at low; how far the task score moved):
 
-- linkup: 2 of 10 tasks changed score between runs; mean spread 0.11, largest 1.00
+- linkup: 5 of 10 tasks changed score between runs; mean spread 0.38, largest 1.00
 - exa: 3 of 10 tasks changed score between runs; mean spread 0.13, largest 1.00
 
 **Search swap** (our agent with Exa's search in place of Linkup's, low effort; a system check, not an index comparison):
 
-- our agent on Linkup search 0.81, the same agent on Exa search 0.02, Exa Agent 0.91
-- swap minus ours: -0.79 [-0.88, -0.69] over 48 tasks
+- our agent on Linkup search 0.81, the same agent on Exa search 0.87, Exa Agent 0.91
+- swap minus ours: +0.06 [-0.05, +0.17] over 48 tasks
+
+**One feature off** (medium effort, same tasks; a negative difference means the feature helps):
+
+| Version | Tasks | Score | Full agent on the same tasks | Difference (95% interval) | Cost / task |
+| - | - | - | - | - | - |
+| linkup-no-checks | 24 | 0.87 | 0.89 | -0.02 [-0.13, +0.06] | $0.056 |
+| linkup-no-official | 24 | 0.88 | 0.89 | -0.01 [-0.11, +0.06] | $0.061 |
+| linkup-no-packing | 24 | 0.91 | 0.89 | +0.02 [-0.02, +0.06] | $0.064 |
 
 **Why fields were lost** (fields where the two agents' marks differ; ours observed from the trace, Exa's inferred):
 
@@ -67,53 +80,53 @@
 
 **Per task** (c correct, w wrong, u unanswered, l list score):
 
-| Task | exa low | linkup low | exa medium | linkup medium | exa high | linkup high | exa-r2 low | exa-r3 low | linkup-r2 low | swap low |
-| - | - | - | - | - | - | - | - | - | - | - |
-| h-people-01 | cccccccc | cccccccc | cccccccc | cccccccc | cccccccc | cccccccc |  |  |  | uuuuuuuu |
-| h-people-02 | cccccccc | ccccuuuu | cwcccccc | cccccccc |  |  | ccccccww | ccccccww | ccuuuucc | uuuuuuuu |
-| h-people-03 | cccccccc | cccccccc | cccccccc | cccccccc |  |  |  |  |  | cccccccc |
-| h-people-04 | cccccccc | cccccccc | ccccccww | cccccccc | cccwcccc | cccccccc |  |  |  | uuuuuuuu |
-| h-people-05 | cccccccc | cccwuucc | cccccccc | cccccucc |  |  |  |  |  | uuuuuuuu |
-| h-people-06 | cccccccc | cccccccc | cccccccc | cccccccc |  |  |  |  |  | uuuuuuuu |
-| h-people-07 | cccccccc | cccccccc | cccccccc | cccccccc |  |  |  |  |  | uuuuuuuu |
-| h-people-08 | cccccccc | ccuucccc | cccccccc | cccucccc |  |  |  |  |  | uuuuuuuu |
-| h-registry-01 | ccc | ccc | ccc | ccc | ccc | ccc |  |  |  | uuu |
-| h-registry-02 | ccc | ccc | ccc | ccc |  |  |  |  |  | uuu |
-| h-registry-03 | www | www | ccc | www |  |  |  |  |  | uuu |
-| h-registry-04 | ccc | ccw | ccc | cww |  |  |  |  |  | uuu |
-| h-registry-05 | ccc | ccc | ccc | ccc |  |  | ccc | ccc | ccc | uuu |
-| h-registry-06 | ccc | ccc | ccc | ccc |  |  | ccc | ccc | ccc | uuu |
-| h-registry-07 | ccc | ccc | ccc | ccc | ccc | ccc |  |  |  | uuu |
-| h-registry-08 | ccc | ccc | ccc | ccc |  |  |  |  |  | uuu |
-| h-filings-01 | cc | cc | cc | cc |  |  |  |  |  | uu |
-| h-filings-02 | cc | cc | cc | cc | cc | cc |  |  |  | uu |
-| h-filings-03 | cc | cc | cc | cc |  |  |  |  |  | uu |
-| h-filings-04 | cc | cc | cc | cc |  |  |  |  |  | uu |
-| h-filings-05 | cc | cc | cc | cc |  |  |  |  |  | uu |
-| h-filings-06 | ww | cc | cc | cc |  |  |  |  |  | uu |
-| h-filings-07 | cc | uu | cc | cc | cc | cw | cc | cc | uu | uu |
-| h-filings-08 | cc | cc | cc | cc |  |  |  |  |  | uu |
-| h-lists-01 | l | l | l | l |  |  |  |  |  | u |
-| h-lists-02 | l | l | l | l |  |  |  |  |  | u |
-| h-lists-03 | l | l | l | l |  |  |  |  |  | u |
-| h-lists-04 | l | l | l | l |  |  |  |  |  | u |
-| h-lists-05 | l | l | l | l | l | l |  |  |  | u |
-| h-lists-06 | l | l | l | l | l | l |  |  |  | u |
-| h-lists-07 | l | l | l | l |  |  |  |  |  | u |
-| h-lists-08 | l | l | l | l |  |  |  |  |  | u |
-| h-enrich-01 | cccccccccccc | ccuccucuuuuu | cccccccccccc | ucwcccccccuc |  |  |  |  |  | uuuuuuuuuuuu |
-| h-enrich-02 | cccccccccccc | cuccwucccccc | cccccccccccc | ucccucuccccc | cccccccccccc | ccccucwccccc |  |  |  | uuuuuuuuuuuu |
-| h-enrich-03 | cccccccccccc | ccccccccccuc | cccccccccccc | ucucccccucuc |  |  |  |  |  | uuuuuuuuuuuu |
-| h-enrich-04 | cccccccccccc | cccccccccccc | cccccccccccc | cccccccccccc |  |  | ccwccccccccc | cccccccccccc | cccucccccccc | uuuuuuuuuuuu |
-| h-enrich-05 | cccccccccccc | ccccuccccccc | cccccccccccc | cccccccccwuc |  |  |  |  |  | uuuuuuuuuuuu |
-| h-enrich-06 | cccccccccccc | ccccuuccuccu | cccccccccccc | ccccccccuccw | cccccccccccw | ccccccccuccw |  |  |  | uuuuuuuuuuuu |
-| h-enrich-07 | cccccccccccc | cccucucucucu | cccccccccccc | cccccccccccc |  |  |  |  |  | uuuuuuuuuuuu |
-| h-enrich-08 | cccccccccwcc | ccccuwccwccw | cccccccccccc | uccccccccccw |  |  |  |  |  | uuuuuuuuuuuu |
-| h-traps-01 | cc | cc | cc | cc | cc | cc | cc | cc | cc | uu |
-| h-traps-02 | cc | cc | cc | cc |  |  |  |  |  | uu |
-| h-traps-03 | c | c | c | w |  |  |  |  |  | u |
-| h-traps-04 | c | c | c | w |  |  | c | c | u | u |
-| h-traps-05 | c | c | c | c |  |  | c | c | c | u |
-| h-traps-06 | c | c | c | c |  |  |  |  |  | u |
-| h-traps-07 | w | c | w | w | w | w | w | w | c | u |
-| h-traps-08 | w | w | w | c |  |  | c | w | w | u |
+| Task | baseline none | exa low | linkup low | exa medium | linkup medium | exa high | linkup high | exa-r2 low | exa-r3 low | linkup-r2 low | linkup-r3 low | swap low | linkup-no-checks medium | linkup-no-official medium | linkup-no-packing medium |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| h-people-01 | uuuuuuuu | cccccccc | cccccccc | cccccccc | cccccccc | cccccccc | cccccccc |  |  |  |  | cccccccc | cccccccc | cccccccw | cccccccu |
+| h-people-02 | uuuuuuuu | cccccccc | ccccuuuu | cwcccccc | cccccccc |  |  | ccccccww | ccccccww | ccuuuucc | cccccccc | ccccccwc |  |  |  |
+| h-people-03 | uuuuuuuu | cccccccc | cccccccc | cccccccc | cccccccc |  |  |  |  |  |  | cccccccc |  |  |  |
+| h-people-04 | uuuuuuuu | cccccccc | cccccccc | ccccccww | cccccccc | cccwcccc | cccccccc |  |  |  |  | ccccccuc | cccccccc | cccccccc | cccccccc |
+| h-people-05 | uuuuuuuu | cccccccc | cccwuucc | cccccccc | cccccucc |  |  |  |  |  |  | cccwwccc |  |  |  |
+| h-people-06 | uuuuuuuu | cccccccc | cccccccc | cccccccc | cccccccc |  |  |  |  |  |  | cccccccc |  |  |  |
+| h-people-07 | uuuuuuuu | cccccccc | cccccccc | cccccccc | cccccccc |  |  |  |  |  |  | cccccccc | cccccccc | cccccccc | cucccccc |
+| h-people-08 | uuuuuuuu | cccccccc | ccuucccc | cccccccc | cccucccc |  |  |  |  |  |  | cccccccc | cccccccc | cccccccc | cccccccc |
+| h-registry-01 | uuu | ccc | ccc | ccc | ccc | ccc | ccc |  |  |  |  | ccc | ccc | ccc | ccc |
+| h-registry-02 | uuu | ccc | ccc | ccc | ccc |  |  |  |  |  |  | ccc | ccc | ccc | ccc |
+| h-registry-03 | uuu | www | www | ccc | www |  |  |  |  |  |  | ccc |  |  |  |
+| h-registry-04 | wwu | ccc | ccw | ccc | cww |  |  |  |  |  |  | ccc |  |  |  |
+| h-registry-05 | cuc | ccc | ccc | ccc | ccc |  |  | ccc | ccc | ccc | ccc | ccc |  |  |  |
+| h-registry-06 | ccc | ccc | ccc | ccc | ccc |  |  | ccc | ccc | ccc | ccc | ccc |  |  |  |
+| h-registry-07 | cwc | ccc | ccc | ccc | ccc | ccc | ccc |  |  |  |  | ccc | ccc | ccc | ccc |
+| h-registry-08 | cuc | ccc | ccc | ccc | ccc |  |  |  |  |  |  | ccc | ccc | ccc | ccc |
+| h-filings-01 | uu | cc | cc | cc | cc |  |  |  |  |  |  | cc | wc | cc | cc |
+| h-filings-02 | uu | cc | cc | cc | cc | cc | cc |  |  |  |  | cc | cc | cc | cc |
+| h-filings-03 | uu | cc | cc | cc | cc |  |  |  |  |  |  | cc |  |  |  |
+| h-filings-04 | uu | cc | cc | cc | cc |  |  |  |  |  |  | cc |  |  |  |
+| h-filings-05 | uu | cc | cc | cc | cc |  |  |  |  |  |  | cc | cc | cc | cc |
+| h-filings-06 | uu | ww | cc | cc | cc |  |  |  |  |  |  | cc |  |  |  |
+| h-filings-07 | uu | cc | uu | cc | cc | cc | cw | cc | cc | uu | cc | cc | cc | cc | cc |
+| h-filings-08 | uu | cc | cc | cc | cc |  |  |  |  |  |  | cc |  |  |  |
+| h-lists-01 | l | l | l | l | l |  |  |  |  |  |  | l | l | l | l |
+| h-lists-02 | l | l | l | l | l |  |  |  |  |  |  | l |  |  |  |
+| h-lists-03 | l | l | l | l | l |  |  |  |  |  |  | l |  |  |  |
+| h-lists-04 | l | l | l | l | l |  |  |  |  |  |  | l |  |  |  |
+| h-lists-05 | l | l | l | l | l | l | l |  |  |  |  | l | l | l | l |
+| h-lists-06 | l | l | l | l | l | l | l |  |  |  |  | l | l | l | l |
+| h-lists-07 | l | l | l | l | l |  |  |  |  |  |  | l | l | l | l |
+| h-lists-08 | l | l | l | l | l |  |  |  |  |  |  | l |  |  |  |
+| h-enrich-01 | cccccccccccc | cccccccccccc | ccuccucuuuuu | cccccccccccc | ucwcccccccuc |  |  |  |  |  |  | cccuccucccuc | cccccccccccc | ccwcccccccuc | ccucccccccuu |
+| h-enrich-02 | ccwcuccccccc | cccccccccccc | cuccwucccccc | cccccccccccc | ucccucuccccc | cccccccccccc | ccccucwccccc |  |  |  |  | cwccucccccuc | cccccccccccc | ccccccuccccc | ccccccccccuu |
+| h-enrich-03 | ucucucuwucuc | cccccccccccc | ccccccccccuc | cccccccccccc | ucucccccucuc |  |  |  |  |  |  | ccuuccccucuc |  |  |  |
+| h-enrich-04 | wccccccccccc | cccccccccccc | cccccccccccc | cccccccccccc | cccccccccccc |  |  | ccwccccccccc | cccccccccccc | cccucccccccc | cccucucucucc | uccccccuccuc | cccccccccccc | cccccccccccc | ccccccccccuu |
+| h-enrich-05 | ccwcccwccccc | cccccccccccc | ccccuccccccc | cccccccccccc | cccccccccwuc |  |  |  |  |  |  | cccccccuuuuu |  |  |  |
+| h-enrich-06 | wcuccccccccc | cccccccccccc | ccccuuccuccu | cccccccccccc | ccccccccuccw | cccccccccccw | ccccccccuccw |  |  |  |  | cccccccccccc | cccccccccccc | cccccccccccc | ccccccccuccc |
+| h-enrich-07 | ucucucucucuc | cccccccccccc | cccucucucucu | cccccccccccc | cccccccccccc |  |  |  |  |  |  | cccccccccwcc |  |  |  |
+| h-enrich-08 | ccccccwccccw | cccccccccwcc | ccccuwccwccw | cccccccccccc | uccccccccccw |  |  |  |  |  |  | cwcccccccucc |  |  |  |
+| h-traps-01 | wu | cc | cc | cc | cc | cc | cc | cc | cc | cc | cc | cc | cc | cc | cc |
+| h-traps-02 | uu | cc | cc | cc | cc |  |  |  |  |  |  | cc |  |  |  |
+| h-traps-03 | u | c | c | c | w |  |  |  |  |  |  | w |  |  |  |
+| h-traps-04 | u | c | c | c | w |  |  | c | c | u | u | u |  |  |  |
+| h-traps-05 | c | c | c | c | c |  |  | c | c | c | c | c | c | c | c |
+| h-traps-06 | c | c | c | c | c |  |  |  |  |  |  | c |  |  |  |
+| h-traps-07 | c | w | c | w | w | w | w | w | w | c | c | w | w | w | w |
+| h-traps-08 | c | w | w | w | c |  |  | c | w | w | c | c | w | w | c |
