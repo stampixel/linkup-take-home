@@ -1,0 +1,65 @@
+{
+ "system": "linkup-no-official",
+ "effort": "medium",
+ "task_id": "h-registry-08",
+ "status": "completed",
+ "structured": {
+  "register_court": "Amtsgericht München",
+  "register_number": "HRB 293304",
+  "seat_city": "Munich"
+ },
+ "text": "The commercial register entry of Atoss Software SE is kept by the Amtsgericht München (Munich local court), and its register number is HRB 293304. The registered seat is listed as Munich, but this is unconfirmed: sources disagree on it and neither the date nor the official status of the sources settles the question, so it is low confidence.",
+ "fields": {
+  "register_court": {
+   "value": "Amtsgericht München",
+   "confidence": "high",
+   "citations": [
+    "https://www.atoss.com/en/company/investor-relations/news/se-conversion-stock-split",
+    "https://www.atoss.fr/imprint"
+   ],
+   "granularity": "field"
+  },
+  "register_number": {
+   "value": "HRB 293304",
+   "confidence": "high",
+   "citations": [
+    "https://europeanpurpose.com/tool/atoss",
+    "https://firmeneintrag.creditreform.de/81671/8170493865/ATOSS_SOFTWARE_SE"
+   ],
+   "granularity": "field"
+  },
+  "seat_city": {
+   "value": "Munich",
+   "confidence": "low",
+   "citations": [
+    "https://www.northdata.com/ATOSS+Software+AG,+M%C3%BCnchen/HRB+124084",
+    "https://www.atoss.com/en/imprint",
+    "https://www.atoss.fr/imprint"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.051982,
+ "seconds": 25.25,
+ "raw_path": "results/linkup-no-official/medium/h-registry-08.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup-no-official/medium/traces/20261220-192738-59e793",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 8,
+   "rounds": 4,
+   "modelCalls": 16,
+   "inputTokens": 77873,
+   "outputTokens": 3633
+  },
+  "cost_split": {
+   "total": 0.051982,
+   "linkup": 0.023,
+   "model": 0.028982
+  },
+  "agent_status": "completed"
+ }
+}

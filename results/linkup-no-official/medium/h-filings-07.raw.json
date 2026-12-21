@@ -1,0 +1,80 @@
+{
+ "id": "20261220-192804-f686e6",
+ "query": "What were Netflix's total revenue and GAAP net income for its most recent fiscal quarter reported on or before 30 November 2026? Answer in US dollars.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Netflix's total revenue for its most recent fiscal quarter reported on or before 30 November 2026 is confirmed at $12,874 million. Its GAAP net income for that quarter is unconfirmed: one unofficial source gives $3,664 million at medium confidence, so it should not be relied on without checking an official filing. The quarter's end date of 2026-09-30 is also unconfirmed, resting on one unofficial source at medium confidence, though it fits the likely Q3 2026 reporting in October 2026.",
+  "structured": {
+   "revenue_usd": 12874000000.0,
+   "net_income_usd": 3664000000.0,
+   "fiscal_quarter_end": "2026-09-30"
+  },
+  "grounding": [
+   {
+    "field": "revenue_usd",
+    "citations": [
+     {
+      "url": "https://walnutinvest.com/stocks/nflx/earnings",
+      "title": "Netflix (NFLX) Earnings: Q3 2026 Results and Next Report Date - Walnut AI Investing App",
+      "published": "2026-11-08",
+      "quote": "Netflix reported revenue of $12,874 million for Q3 2026, the quarter ended September 30, 2026, against $11,510 million in Q3 2025 (up 12%)."
+     },
+     {
+      "url": "https://longbridge.com/news/302461350",
+      "title": "Netflix | 8-K: FY2026 Q3 Revenue: USD 12.87 B | Longbridge",
+      "published": "2026-10-20",
+      "quote": "Netflix, Inc. reported Q3 2026 revenue of $12,874,176 thousand, marking a 12% year-over-year growth compared to $11,510,307 thousand in Q3 2025."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "net_income_usd",
+    "citations": [
+     {
+      "url": "https://walnutinvest.com/stocks/nflx/earnings",
+      "title": "Netflix (NFLX) Earnings: Q3 2026 Results and Next Report Date - Walnut AI Investing App",
+      "published": "2026-11-08",
+      "quote": "Diluted EPS was $0.87 in Q3 2026, against $0.59 a year earlier (up 49%), on net income of $3,664 million."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "fiscal_quarter_end",
+    "citations": [
+     {
+      "url": "https://walnutinvest.com/stocks/nflx/earnings",
+      "title": "Netflix (NFLX) Earnings: Q3 2026 Results and Next Report Date - Walnut AI Investing App",
+      "published": "2026-11-08",
+      "quote": "The quarter ended September 30, 2026 and Netflix published the results on October 20, 2026."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.068413,
+  "linkup": 0.026,
+  "model": 0.042413
+ },
+ "usage": {
+  "searches": 4,
+  "fetches": 7,
+  "rounds": 4,
+  "modelCalls": 15,
+  "inputTokens": 102117,
+  "outputTokens": 5122
+ },
+ "seconds": 26.5,
+ "trace": "results/linkup-no-official/medium/traces/20261220-192804-f686e6",
+ "error": null
+}

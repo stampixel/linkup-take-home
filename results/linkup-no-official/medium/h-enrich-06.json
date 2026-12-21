@@ -1,0 +1,210 @@
+{
+ "system": "linkup-no-official",
+ "effort": "medium",
+ "task_id": "h-enrich-06",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "MTU Aero Engines",
+    "chief_executive": "Johannes Bussmann",
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Symrise",
+    "chief_executive": "Jean-Yves Parisot",
+    "head_office_city": "Holzminden"
+   },
+   {
+    "company": "RWE",
+    "chief_executive": "Markus Krebber",
+    "head_office_city": "Essen"
+   },
+   {
+    "company": "Fresenius",
+    "chief_executive": "Michael Sen",
+    "head_office_city": "Bad Homburg vor der Höhe"
+   },
+   {
+    "company": "Siemens",
+    "chief_executive": "Roland Busch",
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Airbus",
+    "chief_executive": "Guillaume Faury",
+    "head_office_city": "Leiden"
+   }
+  ]
+ },
+ "text": "MTU Aero Engines: CEO Johannes Bussmann, head office in Munich. Symrise: CEO Jean-Yves Parisot, head office in Holzminden. RWE: head office in Essen (confirmed), but CEO Markus Krebber is unconfirmed, with medium confidence because the support is undated or older than 12 months. Fresenius SE: CEO Michael Sen and head office in Bad Homburg vor der Höhe are unconfirmed, each resting on one unofficial source. Siemens AG: CEO Roland Busch and head office in Munich are unconfirmed, each resting on one unofficial source. Airbus: CEO Guillaume Faury is confirmed, but the head office city is unresolved: sources disagree on Leiden, with low confidence, and neither date nor officialness settles it.",
+ "fields": {
+  "rows[0].company": {
+   "value": "MTU Aero Engines",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Johannes Bussmann",
+   "confidence": "high",
+   "citations": [
+    "https://simplywall.st/stocks/us/capital-goods/otc-mtua.f/mtu-aero-engines/management",
+    "https://tvinvestment.ch/firmen/mtu-aero-engines.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Munich",
+   "confidence": "high",
+   "citations": [
+    "https://www.fidelity.co.uk/factsheet-data/factsheet/DE000A0D9PT0-mtu-aero-engines-ag/profile",
+    "https://www.militaryperiscope.com/defense-companies/mtu-aero-engines/",
+    "https://stockanalysis.com/quote/etr/MTX/company/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Symrise",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Jean-Yves Parisot",
+   "confidence": "high",
+   "citations": [
+    "https://www.symrise.com/newsroom/article/symrise-celebrates-20-years-on-the-stock-exchange-and-rings-in-its-next-chapter/",
+    "https://www.yahoo.com/lifestyle/symrise-names-ceo-161023576.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Holzminden",
+   "confidence": "high",
+   "citations": [
+    "https://www.globaldata.com/company-profile/symrise-ag/",
+    "https://www.symrise.com/newsroom/media-contacts/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "RWE",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Markus Krebber",
+   "confidence": "medium",
+   "citations": [
+    "https://www.ceo-ranking.com/ceo/markus-krebber-rwe",
+    "https://www.unifygtm.com/insights/executives/rwe-ceo",
+    "https://www.linkedin.com/in/markus-krebber"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Essen",
+   "confidence": "high",
+   "citations": [
+    "https://www.zoominfo.com/hq/rwe-ag-office-address/33456764",
+    "https://www.cbinsights.com/company/rwe"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "Fresenius",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Michael Sen",
+   "confidence": "medium",
+   "citations": [
+    "https://www.fresenius.com/node/7311"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Bad Homburg vor der Höhe",
+   "confidence": "medium",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Fresenius_(company)"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Siemens",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Roland Busch",
+   "confidence": "medium",
+   "citations": [
+    "https://futureflash.net/roland-busch/"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "Munich",
+   "confidence": "medium",
+   "citations": [
+    "https://unanswered.io/guide/siemens-headquarters"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Airbus",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Guillaume Faury",
+   "confidence": "high",
+   "citations": [
+    "https://ceo.wiki/wiki/Guillaume_Faury",
+    "https://www.globaldata.com/company-profile/airbus-se/executives/",
+    "https://tvinvestment.ch/koepfe/guillaume-faury.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Leiden",
+   "confidence": "low",
+   "citations": [
+    "https://www.airbus.com/sites/default/files/2023-04/Airbus%20Universal%20Registration%20Document%202022_0.pdf",
+    "https://simplifyingcalculation.com/articles/airbus-se",
+    "https://en.wikipedia.org/wiki/Airbus"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.087576,
+ "seconds": 23.36,
+ "raw_path": "results/linkup-no-official/medium/h-enrich-06.raw.json",
+ "error": null,
+ "stop_reason": "budget",
+ "extra": {
+  "trace": "results/linkup-no-official/medium/traces/20261220-192934-5aec66",
+  "schema_valid": true,
+  "usage": {
+   "searches": 10,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 13,
+   "inputTokens": 74179,
+   "outputTokens": 8378
+  },
+  "cost_split": {
+   "total": 0.087576,
+   "linkup": 0.05,
+   "model": 0.037576
+  },
+  "agent_status": "completed"
+ }
+}

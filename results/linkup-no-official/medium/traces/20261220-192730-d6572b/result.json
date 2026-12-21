@@ -1,0 +1,98 @@
+{
+ "id": "20261220-192730-d6572b",
+ "query": "For the German company IONOS Group SE (the listed Ionos holding company): which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "The commercial register entry of IONOS Group SE is kept by the Amtsgericht (local court) of Montabaur, under register number HRB 25386. Its registered seat is also in Montabaur.",
+  "structured": {
+   "register_court": "Montabaur",
+   "register_number": "HRB 25386",
+   "seat_city": "Montabaur"
+  },
+  "grounding": [
+   {
+    "field": "register_court",
+    "citations": [
+     {
+      "url": "https://www.ionos-group.com/imprint.html",
+      "title": "Imprint | IONOS Group SE",
+      "published": null,
+      "quote": "**Registration Court**\nMontabaur, HRB 25386"
+     },
+     {
+      "url": "https://www.online-handelsregister.de/handelsregisterauszug/rp/Montabaur/HRB/25386/IONOS-Group-SE",
+      "title": "Handelsregisterauszug von IONOS Group SE aus Montabaur (HRB 25386)",
+      "published": null,
+      "quote": "Die Firma IONOS Group SE wird im Handelsregister beim Amtsgericht Montabaur in Rheinland-Pfalz unter der Handelsregister-Nummer HRB 25386 geführt."
+     },
+     {
+      "url": "https://firmeneintrag.creditreform.de/56410/8171113974/IONOS_GROUP_SE",
+      "title": "IONOS Group SE, Montabaur | Firmenauskunft",
+      "published": null,
+      "quote": "Das Unternehmen wird beim Amtsgericht 56410 Montabaur unter der Handelsregister-Nummer HRB 25386 geführt."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "register_number",
+    "citations": [
+     {
+      "url": "https://www.ionos-group.com/fileadmin/Publications/Berichte/FY_2025/IONOS_Annual_Report_2025.pdf",
+      "title": "IONOS GROUP SE Annual Report 2025 2 Dec. 31, 2025 | Dec. 31, 2024 | Variance",
+      "published": "2025-12-31",
+      "quote": "Commercial register: Montabaur, HRB 25386 · The annual financial statements and consolidated financial statements for the year ended December 31, 2025, prepared by the Management Board and…"
+     },
+     {
+      "url": "https://www.online-handelsregister.de/handelsregisterauszug/rp/Montabaur/HRB/25386/IONOS-Group-SE",
+      "title": "Handelsregisterauszug von IONOS Group SE aus Montabaur (HRB 25386)",
+      "published": null,
+      "quote": "Die Firma IONOS Group SE wird im Handelsregister beim Amtsgericht Montabaur in Rheinland-Pfalz unter der Handelsregister-Nummer HRB 25386 geführt."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "seat_city",
+    "citations": [
+     {
+      "url": "https://www.ionos-group.com/fileadmin/Publications/Berichte/IONOS_Annual_Report_2024.pdf",
+      "title": "Annual Report 2024 © IONOS GROUP SE 2025 IONOS Group SE - Management 31.",
+      "published": "2024-12-31",
+      "quote": "IONOS Group SE has its registered office in 56410 Montabaur, Elgendorfer Straße 57, Germany, where it is regis-tered with the local court under HRB 25386."
+     },
+     {
+      "url": "https://www.databyte.de/loesungen/firmensuche/firmenprofil/DE+DB35799090313+Montabaur-HRB-25386",
+      "title": "IONOS Group SE - Firmendaten | databyte",
+      "published": null,
+      "quote": "Die IONOS Group SE mit Sitz in Montabaur (Landkreis Westerwaldkreis) ist im Handelsregister Montabaur unter der Registerblattnummer HRB 25386 als europäische Gesellschaft eingetragen."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.02176,
+  "linkup": 0.008,
+  "model": 0.01376
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 3,
+  "rounds": 2,
+  "modelCalls": 7,
+  "inputTokens": 23181,
+  "outputTokens": 1729
+ },
+ "seconds": 13.13,
+ "trace": "results/linkup-no-official/medium/traces/20261220-192730-d6572b",
+ "error": null
+}

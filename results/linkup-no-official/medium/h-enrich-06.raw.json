@@ -1,0 +1,328 @@
+{
+ "id": "20261220-192934-5aec66",
+ "query": "For each company, find the name of its chief executive and the city of its head office.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "MTU Aero Engines: CEO Johannes Bussmann, head office in Munich. Symrise: CEO Jean-Yves Parisot, head office in Holzminden. RWE: head office in Essen (confirmed), but CEO Markus Krebber is unconfirmed, with medium confidence because the support is undated or older than 12 months. Fresenius SE: CEO Michael Sen and head office in Bad Homburg vor der Höhe are unconfirmed, each resting on one unofficial source. Siemens AG: CEO Roland Busch and head office in Munich are unconfirmed, each resting on one unofficial source. Airbus: CEO Guillaume Faury is confirmed, but the head office city is unresolved: sources disagree on Leiden, with low confidence, and neither date nor officialness settles it.",
+  "structured": {
+   "rows": [
+    {
+     "company": "MTU Aero Engines",
+     "chief_executive": "Johannes Bussmann",
+     "head_office_city": "Munich"
+    },
+    {
+     "company": "Symrise",
+     "chief_executive": "Jean-Yves Parisot",
+     "head_office_city": "Holzminden"
+    },
+    {
+     "company": "RWE",
+     "chief_executive": "Markus Krebber",
+     "head_office_city": "Essen"
+    },
+    {
+     "company": "Fresenius",
+     "chief_executive": "Michael Sen",
+     "head_office_city": "Bad Homburg vor der Höhe"
+    },
+    {
+     "company": "Siemens",
+     "chief_executive": "Roland Busch",
+     "head_office_city": "Munich"
+    },
+    {
+     "company": "Airbus",
+     "chief_executive": "Guillaume Faury",
+     "head_office_city": "Leiden"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[4].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[5].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].chief_executive",
+    "citations": [
+     {
+      "url": "https://simplywall.st/stocks/us/capital-goods/otc-mtua.f/mtu-aero-engines/management",
+      "title": "MTU Aero Engines AG (MTUA.F) Leadership & Management Team Analysis - Simply Wall St",
+      "published": "2026-05-07",
+      "quote": "Johannes Bussmann as Chief Executive Officer of MTU Aero Engines AG effective with the resignation of the current Chief Executive Officer, Mr. Lars Wagner."
+     },
+     {
+      "url": "https://tvinvestment.ch/firmen/mtu-aero-engines.html",
+      "title": "MTU Aero Engines: Firmenprofil, Flugzeugtriebwerke und Triebwerkswartung | TVinvestment",
+      "published": "2025-09-01",
+      "quote": "MTU beschäftigt über 14 000 Mitarbeitende; Konzernchef ist seit September 2025 Johannes Bussmann."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[0].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.fidelity.co.uk/factsheet-data/factsheet/DE000A0D9PT0-mtu-aero-engines-ag/profile",
+      "title": "Company Profile | MTX | DE000A0D9PT0 | Fidelity",
+      "published": "2025-12-31",
+      "quote": "Head office · Dachauer Strasse 665 · Munich · Germany · 80995"
+     },
+     {
+      "url": "https://www.militaryperiscope.com/defense-companies/mtu-aero-engines/",
+      "title": "MTU Aero Engines — Defense Companies — Military Periscope",
+      "published": null,
+      "quote": "MTU Aero Engines GmbH  Dachauer Strasse 665  80995 Munich, Germany"
+     },
+     {
+      "url": "https://stockanalysis.com/quote/etr/MTX/company/",
+      "title": "MTU Aero Engines AG (ETR:MTX) Company Profile &amp; Description",
+      "published": null,
+      "quote": "MTU Aero Engines AG was founded in 1913 and is headquartered in Munich, Germany."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.symrise.com/newsroom/article/symrise-celebrates-20-years-on-the-stock-exchange-and-rings-in-its-next-chapter/",
+      "title": "Symrise celebrates 20 years on the stock exchange and rings in its next chapter - Symrise",
+      "published": "2026-12-14",
+      "quote": "“Our IPO 20 years ago gave us both the opportunity and the responsibility to think bigger,” says Jean-Yves Parisot, CEO of Symrise AG."
+     },
+     {
+      "url": "https://www.yahoo.com/lifestyle/symrise-names-ceo-161023576.html",
+      "title": "Symrise Names New CEO",
+      "published": "2024-02-29",
+      "quote": "Bertram will be succeeded by Jean-Yves Parisot, who is currently Symrise's member of the executive committee in charge of the group's taste, nutrition and health branch."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.globaldata.com/company-profile/symrise-ag/",
+      "title": "Symrise AG Company Profile - Overview - GlobalData",
+      "published": null,
+      "quote": "Symrise is headquartered in Holzminden, Niedersachsen, Germany."
+     },
+     {
+      "url": "https://www.symrise.com/newsroom/media-contacts/",
+      "title": "Media contacts -We answer your questions - Symrise",
+      "published": null,
+      "quote": "Reach out at our corporate headquarters in Holzminden at: Telephone: +49 (0) 5531/90-0 E-mail: info@symrise.com."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.ceo-ranking.com/ceo/markus-krebber-rwe",
+      "title": "Markus Krebber – CEO von RWE: Gehalt &amp; Ranking 2026 | CEO Ranking",
+      "published": null,
+      "quote": "Markus Krebber ist seit 1. Mai 2021 Vorstandsvorsitzender (CEO) der RWE AG."
+     },
+     {
+      "url": "https://www.unifygtm.com/insights/executives/rwe-ceo",
+      "title": "Who is the CEO of RWE in 2026? Markus Krebber | Unify",
+      "published": null,
+      "quote": "Markus Krebber is the Chief Executive Officer of RWE."
+     },
+     {
+      "url": "https://www.linkedin.com/in/markus-krebber",
+      "title": "Markus Krebber",
+      "published": null,
+      "quote": "The search for the new CEO is already underway.In the meantime,I am glad to share that Ingmar Ritzenhofen , CCO and Board Member of both RWE Americas and RWE Supply & Trading, will take over as interim CEO starting January 1, 2027."
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months"
+   },
+   {
+    "field": "rows[2].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.zoominfo.com/hq/rwe-ag-office-address/33456764",
+      "title": "Where is RWE Headquarters? Main Office Address and Global Locations",
+      "published": null,
+      "quote": "RWE main headquarters is located at Opernplatz 1, Essen, Nordrhein-Westfalen, 45128, Germany · The main office is at Opernplatz 1, Essen, Germany."
+     },
+     {
+      "url": "https://www.cbinsights.com/company/rwe",
+      "title": "RWE - Products, Competitors, Financials, Employees, Headquarters Locations",
+      "published": null,
+      "quote": "RWE's headquarters is located at RWE Platz 1, Essen."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.fresenius.com/node/7311",
+      "title": "Fresenius Supervisory Board extends ahead of schedule CEO Michael Sen’s contract by five years --- Christian Pawlu to join Management Board for Fresenius Helios effective July 1, 2026 | FSE",
+      "published": "2026-07-01",
+      "quote": "Michael Sen (57) has been CEO of Fresenius since October 1, 2022."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[3].head_office_city",
+    "citations": [
+     {
+      "url": "https://en.wikipedia.org/wiki/Fresenius_(company)",
+      "title": "Fresenius (company)",
+      "published": null,
+      "quote": "Fresenius SE & Co. KGaA is a German multinational health care company based in Bad Homburg vor der Höhe."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[4].chief_executive",
+    "citations": [
+     {
+      "url": "https://futureflash.net/roland-busch/",
+      "title": "Roland Busch: Siemens-Chef und Industrial AI im Porträt | FUTUREFLASH",
+      "published": "2026-12-07",
+      "quote": "Roland Busch führt Siemens seit Februar 2021 und richtet den Konzern auf industrielle KI aus."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[4].head_office_city",
+    "citations": [
+     {
+      "url": "https://unanswered.io/guide/siemens-headquarters",
+      "title": "Where is Siemens&#39; headquarters? · Unanswered",
+      "published": "2026-11-30",
+      "quote": "Siemens AG has its international headquarters in Munich, the capital of the German state of Bavaria."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[5].chief_executive",
+    "citations": [
+     {
+      "url": "https://ceo.wiki/wiki/Guillaume_Faury",
+      "title": "Guillaume Faury: CEO of Airbus SE | CEO.wiki",
+      "published": "2026-12-03",
+      "quote": "As of December 2026 he remains chief executive.[2]"
+     },
+     {
+      "url": "https://www.globaldata.com/company-profile/airbus-se/executives/",
+      "title": "Airbus SEExecutive & Employee Information - GlobalData",
+      "published": null,
+      "quote": "Mr. Guillaume Faury has been the Chief Executive Officer and a Director of the company since 2019."
+     },
+     {
+      "url": "https://tvinvestment.ch/koepfe/guillaume-faury.html",
+      "title": "Guillaume Faury: CEO von Airbus (seit April 2019) | TVinvestment",
+      "published": null,
+      "quote": "Im April 2019 folgte er Tom Enders als Konzernchef von Airbus."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[5].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.airbus.com/sites/default/files/2023-04/Airbus%20Universal%20Registration%20Document%202022_0.pdf",
+      "title": "Airbus Annual Report 2022 2 Airbus SE is a European public company",
+      "published": "2023-04-04",
+      "quote": "Name of the organisation | Airbus SE Location of headquarters | Leiden, the Netherlands"
+     },
+     {
+      "url": "https://simplifyingcalculation.com/articles/airbus-se",
+      "title": "Airbus SE: A Corporate History",
+      "published": null,
+      "quote": "Its global headquarters are in Leiden, Netherlands, but Airbus also has key operations in France, Spain, and its worldwide operations’ office in Hamburg, Germany."
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Airbus",
+      "title": "Airbus",
+      "published": null,
+      "quote": "Infobox company:\n- name: Airbus SE\n- headquarters location: Leiden, Netherlands (legal headquarters)<br>Blagnac, Greater Toulouse, France (operational headquarters)"
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: Blagnac, Amsterdam"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "budget",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.087576,
+  "linkup": 0.05,
+  "model": 0.037576
+ },
+ "usage": {
+  "searches": 10,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 13,
+  "inputTokens": 74179,
+  "outputTokens": 8378
+ },
+ "seconds": 23.36,
+ "trace": "results/linkup-no-official/medium/traces/20261220-192934-5aec66",
+ "error": null
+}

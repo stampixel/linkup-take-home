@@ -1,0 +1,58 @@
+{
+ "id": "20261220-193009-ff4aad",
+ "query": "How much did Avanade pay to acquire Robiquity?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "The only finding is unconfirmed: the price Avanade paid for Robiquity is listed as undisclosed, but this has low confidence because sources disagree and neither the date nor whether the figure is official settles the matter. So the question has no confirmed answer; the acquisition amount is not reliably known from the available sources.",
+  "structured": {
+   "purchase_price": "undisclosed"
+  },
+  "grounding": [
+   {
+    "field": "purchase_price",
+    "citations": [
+     {
+      "url": "https://devcuration.com/articles/avanade-agrees-to-acquire-robiquity-ai-automation",
+      "title": "Avanade Agrees to Buy Robiquity for UK AI Automation | DevCuration",
+      "published": "2026-11-14",
+      "quote": "Financial terms are undisclosed, and completion remains subject to customary closing conditions and regulatory approvals."
+     },
+     {
+      "url": "https://infercline.com/story/avanade-buys-robiquity-the-manchester-automation-firm-that-has-worked-788f",
+      "title": "Avanade buys Robiquity, the Manchester automation firm that has worked with NHS Scotland and EVRi · Infercline",
+      "published": "2026-11-13",
+      "quote": "Avanade has agreed to buy Robiquity, a Manchester firm that automates business processes with Microsoft tools, for an undisclosed price."
+     },
+     {
+      "url": "https://thecaptable.co.uk/article/avanade-agrees-to-buy-manchester-s-robiquity-four-years-after-growth-capital-partners-backed-the-automation-firm",
+      "title": "Avanade agrees to buy Manchester&#x27;s Robiquity four years after Growth Capital Partners backed the automation firm | The Cap Table",
+      "published": "2026-11-12",
+      "quote": "Avanade, the Accenture and Microsoft joint venture, has agreed to acquire Manchester-based Robiquity for an undisclosed sum."
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: not disclosed"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.061733,
+  "linkup": 0.032,
+  "model": 0.029732
+ },
+ "usage": {
+  "searches": 5,
+  "fetches": 7,
+  "rounds": 4,
+  "modelCalls": 17,
+  "inputTokens": 69945,
+  "outputTokens": 3828
+ },
+ "seconds": 23.74,
+ "trace": "results/linkup-no-official/medium/traces/20261220-193009-ff4aad",
+ "error": null
+}

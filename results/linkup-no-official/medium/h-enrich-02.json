@@ -1,0 +1,210 @@
+{
+ "system": "linkup-no-official",
+ "effort": "medium",
+ "task_id": "h-enrich-02",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Steel Dynamics",
+    "chief_executive": "Mark D. Millett",
+    "head_office_city": "Fort Wayne, Indiana"
+   },
+   {
+    "company": "Kinder Morgan",
+    "chief_executive": "Kimberly A. Dang",
+    "head_office_city": "Houston, Texas"
+   },
+   {
+    "company": "Atmos Energy",
+    "chief_executive": "Kevin Akers",
+    "head_office_city": "Dallas"
+   },
+   {
+    "company": "FedEx",
+    "chief_executive": null,
+    "head_office_city": "Memphis"
+   },
+   {
+    "company": "Marsh McLennan",
+    "chief_executive": "John Q. Doyle",
+    "head_office_city": "New York City"
+   },
+   {
+    "company": "Veralto",
+    "chief_executive": "Jennifer L. Honeycutt",
+    "head_office_city": "Waltham"
+   }
+  ]
+ },
+ "text": "Steel Dynamics: CEO Mark D. Millett, headquartered in Fort Wayne, Indiana. Kinder Morgan: CEO Kimberly A. Dang, headquartered in Houston, Texas. Atmos Energy: CEO Kevin Akers, headquartered in Dallas. Veralto: CEO Jennifer L. Honeycutt, headquartered in Waltham. Marsh McLennan: headquartered in New York City, but its CEO is unconfirmed, as only one unofficial source gave John Q. Doyle at medium confidence. FedEx: no page supported a CEO name, so that question has no answer, and its headquarters city, Memphis, is unconfirmed, resting on one unofficial source at medium confidence.",
+ "fields": {
+  "rows[0].company": {
+   "value": "Steel Dynamics",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Mark D. Millett",
+   "confidence": "high",
+   "citations": [
+    "https://ceotracker.co.uk/company/STLD",
+    "https://cityfort.co/stocks/steel-dynamics",
+    "https://www.steeldynamics.com/leadership/"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Fort Wayne, Indiana",
+   "confidence": "high",
+   "citations": [
+    "https://fwnbc.marketminute.com/quote/NQ:STLD/faq",
+    "https://www.steeldynamics.com/contact-us/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Kinder Morgan",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Kimberly A. Dang",
+   "confidence": "high",
+   "citations": [
+    "https://www.finanznachrichten.de/nachrichten-2026-12/70338255-kinder-morgan-sees-lower-fy27-adjusted-eps-020.htm",
+    "https://steadybase.io/company/kinder-morgan-inc/",
+    "https://www.fool.com/quote/nyse/kmi/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Houston, Texas",
+   "confidence": "high",
+   "citations": [
+    "https://graphiq.ai/dossier/kinder-morgan",
+    "https://www.fool.com/quote/nyse/kmi/",
+    "https://orbitrum.io/projects/kinder-morgan/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Atmos Energy",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Kevin Akers",
+   "confidence": "high",
+   "citations": [
+    "https://www.quantisnow.com/articles/atmos-energy-adds-matthew-gibson-to-board-and-sets-feb-10-annual-meeting",
+    "https://www.investors.atmosenergy.com/governance/executive-management/default.aspx"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Dallas",
+   "confidence": "high",
+   "citations": [
+    "https://www.cience.com/company/atmos-energy/-4367971000133911302",
+    "https://pitchbook.com/profiles/company/41068-09"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "FedEx",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].head_office_city": {
+   "value": "Memphis",
+   "confidence": "medium",
+   "citations": [
+    "https://www.fedex.com/en-us/about/company-structure.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Marsh McLennan",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "John Q. Doyle",
+   "confidence": "medium",
+   "citations": [
+    "https://rallies.ai/news/marsh-mclennan-ceo-john-q-doyle-sells-358-million-in-common-shares-85b906f603751794"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "New York City",
+   "confidence": "high",
+   "citations": [
+    "https://corpdigest.com/company/marsh-mclennan",
+    "https://newikis.com/en/Marsh_McLennan"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Veralto",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Jennifer L. Honeycutt",
+   "confidence": "high",
+   "citations": [
+    "https://www.ariva.de/news/veralto-reports-third-quarter-2026-results-12187723",
+    "https://www.stocktitan.net/sec-filings/VLTO/ars-veralto-corp-sec-filing-00c443d2c313.html",
+    "https://www.veralto.com/leadership/"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Waltham",
+   "confidence": "high",
+   "citations": [
+    "https://www.ariva.de/news/veralto-reports-third-quarter-2026-results-12187723",
+    "https://www.stocktitan.net/sec-filings/VLTO/ars-veralto-corp-sec-filing-00c443d2c313.html",
+    "https://www.veralto.com/contact/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.087249,
+ "seconds": 23.39,
+ "raw_path": "results/linkup-no-official/medium/h-enrich-02.raw.json",
+ "error": null,
+ "stop_reason": "budget",
+ "extra": {
+  "trace": "results/linkup-no-official/medium/traces/20261220-192930-33457a",
+  "schema_valid": true,
+  "usage": {
+   "searches": 10,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 13,
+   "inputTokens": 70690,
+   "outputTokens": 8448
+  },
+  "cost_split": {
+   "total": 0.087249,
+   "linkup": 0.05,
+   "model": 0.037249
+  },
+  "agent_status": "completed"
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "id": "20261220-192724-111764",
+ "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company Chapsvision?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "The SIREN number of Chapsvision is 851 035 329, the postal code of its registered office is 92150, and its creation date is 2019-05-16. All three facts were confirmed against their sources.",
+  "structured": {
+   "siren": "851 035 329",
+   "registered_office_postal_code": "92150",
+   "creation_date": "2019-05-16"
+  },
+  "grounding": [
+   {
+    "field": "siren",
+    "citations": [
+     {
+      "url": "https://www.societe.com/societe/chapsvision-851035329.html",
+      "title": "Société CHAPSVISION à SURESNES (92150). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 851035329",
+      "published": "2026-01-01",
+      "quote": "SIREN\n\n851 035 329"
+     },
+     {
+      "url": "https://www.pappers.fr/entreprise/chapsvision-851035329",
+      "title": "Société CHAPSVISION : Chiffre d&#039;affaires, statuts, extrait d&#039;immatriculation",
+      "published": null,
+      "quote": "| SIREN : | 851 035 329 |"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "registered_office_postal_code",
+    "citations": [
+     {
+      "url": "https://www.societe.com/societe/chapsvision-851035329.html",
+      "title": "Société CHAPSVISION à SURESNES (92150). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 851035329",
+      "published": "2026-01-01",
+      "quote": "ADRESSE\n\n[4 RUE DU PORT AUX VINS, 92150 SURESNES](/entreprises/4_RUE%20DU%20PORT%20AUX%20VINS/92150_SURESNES.html)"
+     },
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/chapsvision-851035329",
+      "title": "Société CHAPSVISION à 92150 SURESNES - SIREN 851 035 329 | L’Annuaire des Entreprises",
+      "published": null,
+      "quote": "La société CHAPSVISION a été créée le 16 mai 2019, il y a 8 ans. Sa forme juridique est SAS, société par actions simplifiée. Son domaine d’activité est : programmation informatique. En 2024, elle était catégorisée Entreprise de Taille Intermédiaire. Elle comptait 100 à 199 salariés. Son siège social est domicilié au 4 RUE DU PORT AUX VINS 92150 SURESNES."
+     },
+     {
+      "url": "https://www.pappers.fr/entreprise/chapsvision-851035329",
+      "title": "Société CHAPSVISION : Chiffre d&#039;affaires, statuts, extrait d&#039;immatriculation",
+      "published": null,
+      "quote": "CHAPSVISION à SURESNES (92150) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "creation_date",
+    "citations": [
+     {
+      "url": "https://entreprises.lefigaro.fr/chapsvision-92/entreprise-851035329",
+      "title": "CHAPSVISION (92150) : siret, siren, TVA, bilan gratuit...",
+      "published": null,
+      "quote": "Date d'immatriculation : 16/05/2019"
+     },
+     {
+      "url": "https://polesocietes.com/entreprises/851035329/chapsvision",
+      "title": "CHAPSVISION | Chiffre d&#x27;affaires, résultat, bilans",
+      "published": null,
+      "quote": "**CHAPSVISION** a été établie le **16/05/2019** et existe depuis **7 ans**."
+     },
+     {
+      "url": "https://indexa.fr/entreprise/chapsvision/informatique-ssii",
+      "title": "CHAPSVISION - Informatique / SSII à Suresnes - Hauts-de-Seine, Ile-de-France en FRANCE | INDEXA",
+      "published": null,
+      "quote": "Date Création : 16/05/2019*(7 ans)*"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.04293,
+  "linkup": 0.015,
+  "model": 0.02793
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 8,
+  "rounds": 4,
+  "modelCalls": 12,
+  "inputTokens": 53794,
+  "outputTokens": 4266
+ },
+ "seconds": 26.66,
+ "trace": "results/linkup-no-official/medium/traces/20261220-192724-111764",
+ "error": null
+}

@@ -1,0 +1,46 @@
+{
+ "id": "20261220-192957-850ec7",
+ "query": "How much did Cohere pay to acquire AISLE?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "The acquisition price Cohere paid for AISLE is unconfirmed. The only finding is that the deal value was reported as undisclosed, based on one unofficial source with medium confidence, so no reliable dollar figure is available.",
+  "structured": {
+   "purchase_price": "undisclosed"
+  },
+  "grounding": [
+   {
+    "field": "purchase_price",
+    "citations": [
+     {
+      "url": "https://brimco.io/news/cohere-acquires-aisle-ai-cybersecurity-startup/",
+      "title": "Cohere to Acquire AISLE, Expanding AI Cybersecurity in Asia-Pacific",
+      "published": "2026-10-15",
+      "quote": "The deal, value undisclosed, aims to integrate AISLE's AI threat detection into Cohere's platform, strengthening security offerings across the Asia-Pacific region."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source; ruled out: not disclosed"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.064922,
+  "linkup": 0.033,
+  "model": 0.031922
+ },
+ "usage": {
+  "searches": 5,
+  "fetches": 8,
+  "rounds": 4,
+  "modelCalls": 18,
+  "inputTokens": 86453,
+  "outputTokens": 4225
+ },
+ "seconds": 24.69,
+ "trace": "results/linkup-no-official/medium/traces/20261220-192957-850ec7",
+ "error": null
+}

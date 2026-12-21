@@ -1,0 +1,234 @@
+{
+ "id": "20261220-192644-2a5d79",
+ "query": "For each person, find where they work now and their current job title.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Brian Matthews (formerly at itel) works at Cisive as Chief Executive Officer, and Kevin Marcus (formerly at WestCap) works at Green Street as Chief Executive Officer; both are confirmed. Chuck Shehadi (formerly at Solugen) is reported to work at unspun as Chief Executive Officer, and Simon Kendall (formerly at TOM FORD FASHION) is reported to work at Rhone as President, but both findings rest on one unofficial source each with medium confidence, so they are unverified.",
+  "structured": {
+   "rows": [
+    {
+     "person": "Chuck Shehadi",
+     "previously_at": "Solugen",
+     "current_employer": "unspun",
+     "current_title": "Chief Executive Officer"
+    },
+    {
+     "person": "Simon Kendall",
+     "previously_at": "TOM FORD FASHION",
+     "current_employer": "Rhone",
+     "current_title": "President"
+    },
+    {
+     "person": "Brian Matthews",
+     "previously_at": "itel",
+     "current_employer": "Cisive",
+     "current_title": "Chief Executive Officer"
+    },
+    {
+     "person": "Kevin Marcus",
+     "previously_at": "WestCap",
+     "current_employer": "Green Street",
+     "current_title": "Chief Executive Officer"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://quincy.newsnetmedia.com/story/578328/unspun-appoints-chuck-shehadi-as-chief-executive-officer/",
+      "title": "unspun Appoints Chuck Shehadi as Chief Executive Officer &#8211; NEWSnet Quincy",
+      "published": "2026-11-16",
+      "quote": "EMERYVILLE, Calif., Nov. 16, 2026 /PRNewswire/ — unspun, the B Corp behind OneWeave™ 3D weaving, has named Chuck Shehadi as Chief Executive Officer."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://quincy.newsnetmedia.com/story/578328/unspun-appoints-chuck-shehadi-as-chief-executive-officer/",
+      "title": "unspun Appoints Chuck Shehadi as Chief Executive Officer &#8211; NEWSnet Quincy",
+      "published": "2026-11-16",
+      "quote": "EMERYVILLE, Calif., Nov. 16, 2026 /PRNewswire/ — unspun, the B Corp behind OneWeave™ 3D weaving, has named Chuck Shehadi as Chief Executive Officer."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://www.europesays.com/france/121311/",
+      "title": "Shuffle Board: Loop Industries Names Adel Essaddam Interim CEO - France",
+      "published": "2026-12-04",
+      "quote": "Rhone has named Simon Kendall its first president."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://www.europesays.com/france/121311/",
+      "title": "Shuffle Board: Loop Industries Names Adel Essaddam Interim CEO - France",
+      "published": "2026-12-04",
+      "quote": "Rhone has named Simon Kendall its first president."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://finance.yahoo.com/technology/articles/cisive-appoints-brian-matthews-chief-141600257.html",
+      "title": "Cisive Appoints Brian Matthews as Chief Executive Officer",
+      "published": "2026-11-02",
+      "quote": "Cisive (\"Cisive\" or the \"Company\"), a leading provider of technology and compliance-driven background screening, workforce risk management, and data services, today announced it has appointed Brian Matthews as Chief Executive Officer."
+     },
+     {
+      "url": "https://www.linkedin.com/in/bdmatthews99",
+      "title": "Brian Matthews",
+      "published": "2017-04-01",
+      "quote": "Chief Executive Officer at Cisive (2026-11-01 – Present)"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://finance.yahoo.com/technology/articles/cisive-appoints-brian-matthews-chief-141600257.html",
+      "title": "Cisive Appoints Brian Matthews as Chief Executive Officer",
+      "published": "2026-11-02",
+      "quote": "Cisive (\"Cisive\" or the \"Company\"), a leading provider of technology and compliance-driven background screening, workforce risk management, and data services, today announced it has appointed Brian Matthews as Chief Executive Officer."
+     },
+     {
+      "url": "https://www.linkedin.com/in/bdmatthews99",
+      "title": "Brian Matthews",
+      "published": "2026-11-01",
+      "quote": "### Chief Executive Officer at Cisive (2026-11-01 – Present)"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/green-street-appoints-kevin-marcus-as-chief-executive-officer-302942472.html",
+      "title": "Green Street Appoints Kevin Marcus as Chief Executive Officer",
+      "published": "2026-11-17",
+      "quote": "NEWPORT BEACH, Calif., Nov. 17, 2026 /PRNewswire/ -- Green Street, a premier provider of independent data, research, analytics, news and advisory services for the global real assets industry, today announced that its Board of Directors has appointed Kevin Marcus as Chief Executive Officer."
+     },
+     {
+      "url": "https://www.greenstreet.com/kevin-marcus/",
+      "title": "Kevin Marcus - Green Street",
+      "published": "2026-11-17",
+      "quote": "Kevin Marcus is the Chief Executive Officer of Green Street and a financial technology executive with three decades of experience building and scaling market-leading businesses across enterprise software, data platforms, and fintech."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/green-street-appoints-kevin-marcus-as-chief-executive-officer-302942472.html",
+      "title": "Green Street Appoints Kevin Marcus as Chief Executive Officer",
+      "published": "2026-11-17",
+      "quote": "NEWPORT BEACH, Calif., Nov. 17, 2026 /PRNewswire/ -- Green Street, a premier provider of independent data, research, analytics, news and advisory services for the global real assets industry, today announced that its Board of Directors has appointed Kevin Marcus as Chief Executive Officer."
+     },
+     {
+      "url": "https://www.greenstreet.com/kevin-marcus/",
+      "title": "Kevin Marcus - Green Street",
+      "published": "2026-11-17",
+      "quote": "Kevin Marcus is the Chief Executive Officer of Green Street and a financial technology executive with three decades of experience building and scaling market-leading businesses across enterprise software, data platforms, and fintech."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "budget",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.07998,
+  "linkup": 0.033,
+  "model": 0.04698
+ },
+ "usage": {
+  "searches": 5,
+  "fetches": 8,
+  "rounds": 3,
+  "modelCalls": 17,
+  "inputTokens": 114014,
+  "outputTokens": 7268
+ },
+ "seconds": 27.43,
+ "trace": "results/linkup-no-official/medium/traces/20261220-192644-2a5d79",
+ "error": null
+}
