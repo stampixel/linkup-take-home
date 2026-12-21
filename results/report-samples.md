@@ -2,7 +2,7 @@
 
 | System | Effort | Tasks | Task score | Correct | Wrong | Unanswered | Marked high | High but wrong | Citations supported | Cost / task | p50 s | p95 s | Failed | Missing |
 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
-| baseline | none | 26 | 0.48 | 53% | 19% | 28% | 0% | 0% | – | $0.000 | 2.2 | 4.6 | 0 | 0 |
+| baseline | none | 26 | 0.48 | 53% | 19% | 28% | 0% | 0% | – | $0.000 | 2.3 | 4.6 | 0 | 0 |
 | exa | low | 26 | 0.94 | 94% | 6% | 0% | 94% | 6% | 85% | $0.025 | 2.4 | 4.6 | 0 | 0 |
 | linkup | low | 26 | 0.83 | 81% | 11% | 8% | 73% | 8% | 97% | $0.011 | 7.5 | 16.2 | 0 | 0 |
 

@@ -175,3 +175,8 @@ def test_a_citation_is_supported_by_a_table_printed_in_millions():
     r = RunRecord("exa", "low", "t9", "completed", {}, "", {p: FieldOut(v, "high", ["https://x.example"], "row") for p, v in t.gold.items()}, 0.0, 1, None, None)
     out = {k.split("|")[3]: v for k, v in asyncio.run(check_citations([t], [r], Page())).items()}
     assert out == {"rev": "supported", "ni": "supported", "other": "unsupported"}
+
+
+def test_median_time_is_the_true_median_for_an_even_number_of_runs():
+    from bench.score import summarize
+    assert summarize([], [_rec("exa", "high", str(i), seconds=s) for i, s in enumerate((10.0, 13.0, 14.0, 30.0))])["p50_seconds"] == 13.5

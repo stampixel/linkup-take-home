@@ -20,10 +20,11 @@ def value(mark: str) -> float:
     return float(mark.split()[1]) if mark.startswith("list ") else float(mark == "correct")
 
 
-def loss_shares() -> None:
+def loss_by_cause() -> dict[str, dict[str, float]]:
+    """Share of the score we lost to Exa, by cause and effort, on the corrected key."""
     scores = json.loads((R / "scores-headline-corrected.json").read_text())
     causes = json.loads((R / "causes-headline-corrected.json").read_text())
-    print("Share of the score we lost to Exa, by cause (corrected key):")
+    out = {}
     for effort in ("low", "medium", "high"):
         ours = {s["task_id"]: s["marks"] for s in scores[f"linkup|{effort}"]}
         exa = {s["task_id"]: s["marks"] for s in scores[f"exa|{effort}"]}
@@ -33,12 +34,20 @@ def loss_shares() -> None:
                 a, b = ours[c["task"]], exa[c["task"]]
                 lost[c["cause"]] += (value(b[c["path"]]) - value(a[c["path"]])) / len(a)
         total = sum(lost.values())
-        print(f"  {effort:7}", {k: f"{v / total:.0%}" for k, v in lost.most_common()})
+        out[effort] = {k: v / total for k, v in lost.most_common()}
+    return out
+
+
+def loss_shares() -> None:
+    causes = json.loads((R / "causes-headline-corrected.json").read_text())
+    print("Share of the score we lost to Exa, by cause (corrected key):")
+    for effort, shares in loss_by_cause().items():
+        print(f"  {effort:7}", {k: f"{v:.0%}" for k, v in shares.items()})
     fields = {(c["task"], c["path"]) for c in causes if c["system"] == "linkup"}
     print("  fields lost, counted per effort:", sum(c["system"] == "linkup" for c in causes), "| distinct fields:", len(fields))
 
 
-def primary_pages(tasks_raw: list[dict]) -> None:
+def primary_pages(tasks_raw: list[dict]) -> tuple[dict, int]:
     def key(u):
         x = urlsplit(u or "")
         return (x.hostname or "").removeprefix("www."), x.path.rstrip("/"), x.query
@@ -50,7 +59,7 @@ def primary_pages(tasks_raw: list[dict]) -> None:
             n += 1
             for e in ("linkup", "exa"):
                 got[e] += src in {key(u) for u in idx["engines"][e]["urls"]}
-    print("Primary source page returned in the top 10 (same host, path and query):", dict(got), "of", n)
+    return dict(got), n
 
 
 def citations_by_row(tasks) -> None:
@@ -81,6 +90,6 @@ def results_per_search() -> None:
 if __name__ == "__main__":
     raw = [json.loads(line) for line in pathlib.Path("tasks/headline.jsonl").read_text().splitlines()]
     loss_shares()
-    primary_pages(raw)
+    print("Primary source page returned in the top 10 (same host, path and query): {} of {}".format(*primary_pages(raw)))
     citations_by_row(load_tasks("tasks/headline.jsonl"))
     results_per_search()

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linkup Agent and Exa Agent compared</title>
+<style>
+:root {
+  color-scheme: light;
+  --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink-2: #666666; --grid: #e7e7e7; --axis: #c2c2c2;
+  --border: rgba(11,11,11,0.10); --ours: #257de0; --ours-2: #84b9f3; --exa: #f47230;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink-2: #9c9c9c; --grid: #303030; --axis: #474747;
+    --border: rgba(255,255,255,0.10); --ours: #338ced; --ours-2: #1757ac; --exa: #e76624;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 1160px; margin: 0 auto; padding: 40px 16px 64px; }
+h1 { font-size: 28px; line-height: 1.2; margin: 0 0 8px; text-wrap: balance; }
+.lead { max-width: 70ch; margin: 0 0 24px; color: var(--ink-2); }
+.bar { display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: center; margin-bottom: 16px; }
+fieldset { border: 0; margin: 0; padding: 0; display: flex; gap: 4px; align-items: center; }
+legend { float: left; padding: 0; margin-right: 8px; color: var(--ink-2); }
+.seg label { cursor: pointer; }
+.seg input { position: absolute; opacity: 0; }
+.seg span { display: block; padding: 6px 12px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface); color: var(--ink-2); }
+.seg input:checked + span { color: var(--ink); border-color: var(--ink); font-weight: 600; }
+.seg input:focus-visible + span { outline: 2px solid var(--ours); outline-offset: 2px; }
+.key { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0; padding: 0; list-style: none; }
+.key li { display: flex; align-items: center; gap: 7px; }
+.key i { width: 12px; height: 12px; border-radius: 3px; }
+.key-note { color: var(--ink-2); margin: 0 0 20px; max-width: 80ch; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 20px; min-width: 0; }
+.wide { grid-column: 1 / -1; }
+h2 { font-size: 17px; line-height: 1.3; margin: 0 0 2px; }
+.card p { margin: 0 0 12px; color: var(--ink-2); font-size: 14px; max-width: 75ch; }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+h3 { font-size: 14px; margin: 12px 0 4px; }
+svg { display: block; width: 100%; overflow: visible; }
+svg text { font: 13px system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--ink-2); }
+svg text.v { fill: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+svg text.c { fill: var(--ink); }
+.hit { fill: transparent; outline: none; }
+.mark { transition: opacity .12s; }
+g.m:hover .mark, g.m:focus-within .mark { opacity: .78; }
+g.m:focus-within .mark { stroke: var(--ink); stroke-width: 1.5; }
+details { margin-top: 12px; font-size: 14px; }
+summary { cursor: pointer; color: var(--ink-2); width: fit-content; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; margin-top: 8px; font-variant-numeric: tabular-nums; }
+th, td { text-align: right; padding: 4px 14px 4px 0; border-bottom: 1px solid var(--grid); white-space: nowrap; font-weight: 400; }
+th:first-child { text-align: left; } thead th { color: var(--ink-2); }
+#tip { position: fixed; z-index: 9; pointer-events: none; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 8px 11px; font-size: 13px;
+  box-shadow: 0 4px 16px rgba(0,0,0,.14); max-width: 280px; visibility: hidden; }
+#tip b { display: block; font-size: 15px; } #tip span { color: var(--ink-2); }
+@media (max-width: 800px) { .grid, .pair { grid-template-columns: minmax(0, 1fr); } main { padding-top: 24px; } }
+@media (prefers-reduced-motion: reduce) { .mark { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Exa Agent gets more right. Ours costs less.</h1>
+  <p class="lead">48 new research tasks, each run once by both agents at matched effort. The high-effort figures cover 12 of those tasks, so they are not directly comparable with low and medium.</p>
+  <div class="bar">
+    <fieldset class="seg"><legend>Answer key</legend>
+      <label><input type="radio" name="key" value="frozen" checked><span>As frozen</span></label>
+      <label><input type="radio" name="key" value="corrected"><span>Corrected</span></label>
+    </fieldset>
+    <ul class="key"><li><i style="background:var(--ours)"></i>Linkup Agent (ours)</li><li><i style="background:var(--exa)"></i>Exa Agent</li></ul>
+  </div>
+  <p class="key-note">“As frozen” is the headline result. “Corrected” applies ten answer-key fixes found after the runs, to both agents alike. It changes scores, wrong answers and citations, but not cost or time.</p>
+  <div class="grid" id="grid"></div>
+</main>
+<div id="tip" role="status"></div>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const D = JSON.parse(document.getElementById("data").textContent);
+const E = ["Low", "Medium", "High"], NAME = {linkup: "Linkup Agent", exa: "Exa Agent"}, COLOR = {linkup: "var(--ours)", exa: "var(--exa)"};
+const f2 = v => v.toFixed(2), pct = v => (v < 1 && v >= .995 ? "99.5" : Math.round(v * 100)) + "%", usd = v => "$" + v.toFixed(v < 0.1 ? 3 : 2), sec = v => (v < 10 ? v.toFixed(1) : Math.round(v)) + " s";
+const signed = v => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(2);
+const NS = "http://www.w3.org/2000/svg", tip = document.getElementById("tip");
+let key = "frozen";
+
+function el(tag, attrs, parent, text) {
+  const n = document.createElementNS(NS, tag);
+  for (const k in attrs) n.setAttribute(k, attrs[k]);
+  if (text !== undefined) n.textContent = text;
+  if (parent) parent.appendChild(n);
+  return n;
+}
+function html(tag, cls, parent, text) {
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (text !== undefined) n.textContent = text;
+  if (parent) parent.appendChild(n);
+  return n;
+}
+function showTip(x, y, value, lines) {
+  tip.replaceChildren();
+  html("b", "", tip, value);
+  lines.forEach(l => { html("span", "", tip, l); tip.append(document.createElement("br")); });
+  const r = tip.getBoundingClientRect();
+  tip.style.left = Math.max(8, Math.min(x + 14, innerWidth - r.width - 8)) + "px";
+  tip.style.top = Math.max(8, y - r.height - 12) + "px";
+  tip.style.visibility = "visible";
+}
+const hideTip = () => tip.style.visibility = "hidden";
+function hit(g, box, value, lines) {
+  const h = el("rect", {...box, class: "hit", tabindex: 0, role: "img", "aria-label": value + ", " + lines.join(", ")}, g);
+  h.addEventListener("pointermove", e => showTip(e.clientX, e.clientY, value, lines));
+  h.addEventListener("pointerleave", hideTip);
+  h.addEventListener("focus", () => { const r = h.getBoundingClientRect(); showTip(r.left + r.width / 2, r.top, value, lines); });
+  h.addEventListener("blur", hideTip);
+}
+const top4 = (x, y, w, h) => { const r = Math.min(4, h, w / 2); return `M${x},${y + h}V${y + r}Q${x},${y} ${x + r},${y}H${x + w - r}Q${x + w},${y} ${x + w},${y + r}V${y + h}Z`; };
+const right4 = (x, y, w, h) => { const r = Math.min(4, w, h / 2); return `M${x},${y}H${x + w - r}Q${x + w},${y} ${x + w},${y + r}V${y + h - r}Q${x + w},${y + h} ${x + w - r},${y + h}H${x}Z`; };
+
+// Grouped columns: one pair per effort level.
+function columns(box, {values, max, ticks, fmt, ref, notes}) {
+  const W = box.clientWidth, H = 236, L = 40, B = 26, T = 18, R = ref ? 74 : 0, y = v => T + (H - T - B) * (1 - v / max);
+  const s = el("svg", {viewBox: `0 0 ${W} ${H}`, height: H}, box), band = (W - L - R) / 3, w = 24;
+  ticks.forEach(t => { el("line", {x1: L, x2: W - R, y1: y(t), y2: y(t), stroke: t === 0 ? "var(--axis)" : "var(--grid)"}, s); el("text", {x: L - 8, y: y(t) + 4, "text-anchor": "end"}, s, fmt(t)); });
+  E.forEach((e, i) => {
+    const cx = L + band * (i + .5);
+    el("text", {x: cx, y: H - 6, "text-anchor": "middle", class: "c"}, s, e);
+    ["linkup", "exa"].forEach((k, j) => {
+      const v = values[k][i], x = cx + (j ? 1 : -w - 1), g = el("g", {class: "m"}, s), h = Math.max(y(0) - y(v), v > 0 ? 1 : 0);
+      el("path", {d: top4(x, y(0) - h, w, h), fill: COLOR[k], class: "mark"}, g);
+      el("text", {x: j ? x + 2 : x + w - 2, y: y(0) - h - 6, "text-anchor": j ? "start" : "end", class: "v"}, g, fmt(v));  // away from each other, so they never touch
+      hit(g, {x: x - (j ? 1 : 14), y: T - 14, width: w + 15, height: y(0) - T + 14}, fmt(v), [NAME[k], e + " effort", ...(notes ? notes(k, i) : [])]);
+    });
+  });
+  if (ref) {
+    el("line", {x1: L, x2: W - R, y1: y(ref.v), y2: y(ref.v), stroke: "var(--ink-2)", "stroke-width": 1.5, "stroke-dasharray": "6 4"}, s);
+    el("text", {x: W - R + 8, y: y(ref.v) - 2, class: "c"}, s, ref.name);
+    el("text", {x: W - R + 8, y: y(ref.v) + 14, class: "v"}, s, fmt(ref.v));
+  }
+}
+// Horizontal bars, one or two per row.
+function rows(box, {names, series, max, fmt, label = 150, notes}) {
+  const W = box.clientWidth, L = Math.min(label, W * .42), R = 48, two = series.length > 1, bh = two ? 14 : 18, row = two ? 44 : 34, H = names.length * row + 4;
+  const s = el("svg", {viewBox: `0 0 ${W} ${H}`, height: H}, box), x = v => (W - L - R) * v / max;
+  el("line", {x1: L, x2: L, y1: 0, y2: H, stroke: "var(--axis)"}, s);
+  names.forEach((n, i) => {
+    const mid = i * row + row / 2 + 2, words = n.split(" "), lines = [""];
+    words.forEach(w => { const t = (lines.at(-1) + " " + w).trim(); if (t.length * 6.9 > L - 12 && lines.at(-1)) lines.push(w); else lines[lines.length - 1] = t; });
+    lines.forEach((t, k) => el("text", {x: L - 10, y: mid + 4 + (k - (lines.length - 1) / 2) * 15, "text-anchor": "end", class: "c"}, s, t));
+    series.forEach((r, j) => {
+      const v = r.values[i], yy = two ? mid + (j ? 1 : -bh - 1) : mid - bh / 2, g = el("g", {class: "m"}, s), wd = Math.max(x(v), v > 0 ? 1 : 0);
+      el("path", {d: right4(L, yy, wd, bh), fill: r.colors ? r.colors[i] : r.color, class: "mark"}, g);
+      el("text", {x: L + wd + 7, y: yy + bh / 2 + 4.5, class: "v"}, g, fmt(v));
+      hit(g, {x: L, y: yy - (two ? 3 : 6), width: W - L, height: bh + (two ? 4 : 12)}, fmt(v), [...(r.name ? [r.name] : []), n, ...(notes ? notes(r, i) : [])]);
+    });
+  });
+}
+function intervals(box, diffs) {
+  const W = box.clientWidth, L = 62, R = 16, H = 176, B = 40, lo = -.3, hi = .1, x = v => L + (W - L - R) * (v - lo) / (hi - lo);
+  const s = el("svg", {viewBox: `0 0 ${W} ${H}`, height: H}, box);
+  [-.3, -.2, -.1, 0, .1].forEach(t => { el("line", {x1: x(t), x2: x(t), y1: 4, y2: H - B, stroke: t === 0 ? "var(--ink-2)" : "var(--grid)", "stroke-width": t === 0 ? 1.5 : 1}, s); el("text", {x: x(t), y: H - B + 18, "text-anchor": "middle"}, s, t ? signed(t) : "0"); });
+  el("text", {x: x(0) - 8, y: H - 4, "text-anchor": "end"}, s, "← Exa ahead"); el("text", {x: x(0) + 8, y: H - 4}, s, "Ours ahead →");
+  diffs.forEach(([m, a, b], i) => {
+    const y = 28 + i * 42, g = el("g", {class: "m"}, s);
+    el("text", {x: L - 10, y: y + 4, "text-anchor": "end", class: "c"}, g, E[i]);
+    el("line", {x1: x(a), x2: x(b), y1: y, y2: y, stroke: "var(--ink)", "stroke-width": 2, "stroke-linecap": "round"}, g);
+    el("circle", {cx: x(m), cy: y, r: 6, fill: "var(--ink)", stroke: "var(--surface)", "stroke-width": 2, class: "mark"}, g);
+    el("text", {x: x(m), y: y - 11, "text-anchor": "middle", class: "v"}, g, signed(m));
+    hit(g, {x: L, y: y - 20, width: W - L, height: 40}, signed(m), [E[i] + " effort, ours minus Exa", `95% interval ${signed(a)} to ${signed(b)}`]);
+  });
+}
+function tradeoff(box, K) {
+  const W = box.clientWidth, H = 300, L = 44, R = 22, T = 14, B = 44, x = v => L + (W - L - R) * v / .55, y = v => T + (H - T - B) * (1 - (v - .7) / .3);
+  const s = el("svg", {viewBox: `0 0 ${W} ${H}`, height: H}, box);
+  [.7, .8, .9, 1].forEach(t => { el("line", {x1: L, x2: W - R, y1: y(t), y2: y(t), stroke: t === .7 ? "var(--axis)" : "var(--grid)"}, s); el("text", {x: L - 8, y: y(t) + 4, "text-anchor": "end"}, s, f2(t)); });
+  [0, .1, .2, .3, .4, .5].forEach(t => el("text", {x: x(t), y: H - B + 18, "text-anchor": "middle"}, s, t ? "$" + t.toFixed(2) : "$0"));
+  el("text", {x: (L + W - R) / 2, y: H - 6, "text-anchor": "middle"}, s, "Cost per task");
+  ["linkup", "exa"].forEach(k => {
+    el("line", {x1: x(D.cost[k][0]), y1: y(K[k].score[0]), x2: x(D.cost[k][1]), y2: y(K[k].score[1]), stroke: COLOR[k], "stroke-width": 2}, s);
+    E.forEach((e, i) => {
+      const cx = x(D.cost[k][i]), cy = y(K[k].score[i]), g = el("g", {class: "m"}, s), hollow = i === 2;
+      el("circle", {cx, cy, r: 6, fill: hollow ? "var(--surface)" : COLOR[k], stroke: hollow ? COLOR[k] : "var(--surface)", "stroke-width": hollow ? 3 : 2, class: "mark"}, g);
+      const up = k === "exa" ? -13 : 22, a = i === 0 ? "start" : "middle";
+      el("text", {x: cx + (i === 0 ? -4 : 0), y: cy + up, "text-anchor": a, class: "c"}, g, e);
+      hit(g, {x: cx - 14, y: cy - 14, width: 28, height: 28}, f2(K[k].score[i]) + " for " + usd(D.cost[k][i]), [NAME[k], e + " effort", hollow ? "12 tasks only" : "48 tasks"]);
+    });
+  });
+}
+function table(card, head, body) {
+  const d = html("details", "", card); html("summary", "", d, "Show the numbers");
+  const t = html("table", "", html("div", "scroll", d)), h = html("tr", "", html("thead", "", t)), b = html("tbody", "", t);
+  head.forEach(c => html("th", "", h, c).scope = "col");
+  body.forEach(r => { const tr = html("tr", "", b); r.forEach((c, i) => { const n = html(i ? "td" : "th", "", tr, c); if (!i) n.scope = "row"; }); });
+}
+function card(title, note, wide) { const c = html("section", "card" + (wide ? " wide" : ""), document.getElementById("grid")); html("h2", "", c, title); if (note) html("p", "", c, note); return c; }
+const byEffort = (v, fmt) => ["linkup", "exa"].map(k => [NAME[k], ...v[k].map(fmt)]), plot = c => html("div", "", c);
+
+function draw() {
+  const open = [...document.querySelectorAll("details")].map(d => d.open);
+  document.getElementById("grid").replaceChildren(); hideTip();
+  const K = D.keys[key], pick = m => ({linkup: K.linkup[m], exa: K.exa[m]}), tasks = i => K.linkup.tasks[i] + " tasks";
+  let c;
+
+  c = card("Score by effort", "Average share of each task’s answers that are right. 1.00 is perfect. The dashed line is the model answering from memory, with no search.");
+  columns(plot(c), {values: pick("score"), max: 1, ticks: [0, .25, .5, .75, 1], fmt: f2, ref: {v: K.no_search, name: "No search"}, notes: (k, i) => [tasks(i)]});
+  table(c, ["Score", ...E], [...byEffort(pick("score"), f2), ["Model with no search", f2(K.no_search), "", ""]]);
+
+  c = card("How sure we are of the gap", "Our score minus Exa’s, task by task, with 95% intervals. An interval that crosses zero could be chance.");
+  intervals(plot(c), K.difference);
+  table(c, ["Ours minus Exa", "Difference", "From", "To"], E.map((e, i) => [e, ...K.difference[i].map(signed)]));
+
+  c = card("Score by type of task", "Eight tasks of each type, so only the larger gaps mean much. We had predicted that we would win job changes and registers.", true);
+  const p = html("div", "pair", c);
+  ["low", "medium"].forEach(e => {
+    const h = html("div", "", p); html("h3", "", h, e === "low" ? "Low effort" : "Medium effort");
+    rows(plot(h), {names: D.groups, max: 1, fmt: f2, label: 130, series: ["linkup", "exa"].map(k => ({name: NAME[k], color: COLOR[k], values: K[k].groups[e]}))});
+  });
+  table(c, ["Type", "Ours, low", "Exa, low", "Ours, medium", "Exa, medium"], D.groups.map((g, i) => [g, ...["low", "medium"].flatMap(e => [f2(K.linkup.groups[e][i]), f2(K.exa.groups[e][i])])]));
+
+  c = card("What each score costs", "Up is better, left is cheaper. The hollow points are high effort, measured on 12 tasks. The score axis starts at 0.70.", true);
+  tradeoff(plot(c), K);
+  table(c, ["Cost per task and score", ...E], ["linkup", "exa"].map(k => [NAME[k], ...E.map((_, i) => usd(D.cost[k][i]) + " for " + f2(K[k].score[i]))]));
+
+  c = card("Cost per task", "At list price.");
+  columns(plot(c), {values: D.cost, max: .55, ticks: [0, .25, .5], fmt: v => v ? usd(v) : "$0", notes: () => ["average per task"]});
+  table(c, ["Cost per task", ...E], byEffort(D.cost, usd));
+
+  c = card("Time per task", "Median. Treat it as rough, because runs of both agents overlapped on one machine.");
+  columns(plot(c), {values: D.seconds, max: 50, ticks: [0, 25, 50], fmt: v => v ? sec(v) : "0 s"});
+  table(c, ["Median time", ...E], byEffort(D.seconds, sec));
+
+  c = card("Wrong answers", "Share of all answers. Lists are left out, because each list gets a single score.");
+  columns(plot(c), {values: pick("wrong"), max: .16, ticks: [0, .08, .16], fmt: pct});
+  table(c, ["Wrong", ...E], byEffort(pick("wrong"), pct));
+
+  c = card("Answers left blank", "Same scale as wrong answers. Our agent leaves a field empty when it is unsure; Exa always answered.");
+  columns(plot(c), {values: pick("blank"), max: .16, ticks: [0, .08, .16], fmt: pct});
+  table(c, ["Blank", ...E], byEffort(pick("blank"), pct));
+
+  c = card("Citations that hold up", "Share of answers where the cited page really states the value. Pages that would not open are left out.");
+  columns(plot(c), {values: pick("cited"), max: 1, ticks: [0, .25, .5, .75, 1], fmt: pct});
+  table(c, ["Cited page states the value", ...E], byEffort(pick("cited"), pct));
+
+  c = card("Why we lost points to Exa", "Share of our lost score by cause, on the corrected key. At high effort (12 tasks) it was all “read, not used”.");
+  const q = c, causes = ["retrieval", "reading", "reasoning"], cn = ["Never found", "Found, not read", "Read, not used"];
+  ["low", "medium"].forEach(e => { const h = html("div", "", q); html("h3", "", h, e === "low" ? "Low effort" : "Medium effort"); rows(plot(h), {names: cn, max: 1, fmt: pct, label: 130, series: [{color: "var(--ours)", values: causes.map(x => D.loss[e][x] || 0)}]}); });
+  table(c, ["Cause", "Low", "Medium", "High"], causes.map((x, i) => [cn[i], ...["low", "medium", "high"].map(e => pct(D.loss[e][x] || 0))]));
+
+  c = card("Search engines head to head", `The same plain query sent to both search APIs: how often the known answer was in the top 10 results. Here blue is Linkup’s search and orange is Exa’s. Median time was ${D.index.seconds.linkup.toFixed(1)} s for Linkup (standard mode) and ${D.index.seconds.exa.toFixed(2)} s for Exa (lite mode).`);
+  const share = k => D.index[k].map(([a, b]) => a / b);
+  rows(plot(c), {names: D.index.rows, max: 1, fmt: pct, label: 170, series: ["linkup", "exa"].map(k => ({name: k === "linkup" ? "Linkup search" : "Exa search", k, color: COLOR[k], values: share(k)})), notes: (r, i) => [D.index[r.k][i].join(" of ")]});
+  table(c, ["In the top 10", "Linkup search", "Exa search"], D.index.rows.map((r, i) => [r, ...["linkup", "exa"].map(k => D.index[k][i].join(" of "))]));
+
+  c = card("What would close the gap", "Always on the frozen key. The muted blue bars are our agent with one thing changed. The first was run in full. The second replays stored evidence, so expect less on new tasks.");
+  const F = D.keys.frozen, near = [["Low: ours", F.linkup.score[0], "var(--ours)"], ["Low: ours with Exa’s search", F.swap, "var(--ours-2)"], ["Low: Exa Agent", F.exa.score[0], "var(--exa)"],
+    ["Medium: ours", D.replay.as_run, "var(--ours)"], ["Medium: ours, fewer blanks", D.replay.both, "var(--ours-2)"], ["Medium: Exa Agent", F.exa.score[1], "var(--exa)"]];
+  rows(plot(c), {names: near.map(n => n[0]), max: 1, fmt: f2, label: 190, series: [{values: near.map(n => n[1]), colors: near.map(n => n[2])}]});
+  table(c, ["Version", "Score"], near.map(n => [n[0], f2(n[1])]));
+
+  document.querySelectorAll("details").forEach((d, i) => d.open = !!open[i]);
+}
+document.querySelectorAll("input[name=key]").forEach(r => r.addEventListener("change", () => { key = r.value; draw(); }));
+let timer, width = innerWidth;
+addEventListener("resize", () => { if (innerWidth === width) return; width = innerWidth; clearTimeout(timer); timer = setTimeout(draw, 80); });
+draw();
+</script>
+</body>
+</html>

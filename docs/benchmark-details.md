@@ -1,0 +1,173 @@
+# Benchmark details
+
+The numbers behind the [README](../README.md): full tables, corrections, and where we departed from our own rules. The rules
+themselves are in [bench/PROTOCOL.md](../bench/PROTOCOL.md).
+
+Terms used here:
+
+- Task score: the average share of a task's answers that were right. A list counts as one answer and can be partly right.
+- Original key: our answer key as committed before the runs. The headline uses it. Corrected key: the same key with the ten
+  fixes listed below.
+- 95% interval: the range the true difference probably falls in. If it includes zero, the difference could be chance.
+
+## Scores
+
+| Effort | Tasks | Linkup Agent | Exa Agent | Difference (95% interval) | Our cost | Exa's cost | Our median time | Exa's |
+| - | - | - | - | - | - | - | - | - |
+| Low | 48 | 0.81 | **0.91** | −0.11 (−0.20 to −0.01) | **$0.014** | $0.025 | 15 s | **6 s** |
+| Medium | 48 | 0.84 | **0.95** | −0.11 (−0.20 to −0.02) | **$0.055** | $0.100 | 23 s | **19 s** |
+| High | 12 | 0.83 | 0.90 | −0.07 (−0.17 to +0.00) | **$0.104** | $0.500 | 44 s | **13 s** |
+
+With no search at all, the model alone scores 0.31. After the runs we corrected ten answers in the key
+([listed below](#corrections-to-the-answer-key)). That widens Exa's lead: 0.98 against 0.84 at low, 0.99 against 0.87 at
+medium, and 0.99 against 0.92 at high.
+
+## By type of task
+
+| Group | We predicted | Low: ours / Exa | Medium: ours / Exa |
+| - | - | - | - |
+| People who changed jobs | Linkup | 0.86 / **1.00** | 0.97 / 0.95 |
+| French and German registers | Linkup | 0.83 / **0.88** | 0.79 / **1.00** |
+| Company filings | Exa | 0.88 / 0.88 | 1.00 / 1.00 |
+| Lists | Exa | 0.67 / **1.00** | 0.82 / **1.00** |
+| Enrichment | Even | 0.74 / **0.99** | 0.83 / **1.00** |
+| Traps | Even | 0.88 / 0.75 | 0.62 / 0.75 |
+
+We expected to win on job changes and on European registers.
+We did neither, apart from a near-tie on job changes at medium. Our lead on traps at low comes from errors in our own
+answer key: on the corrected key that group is 1.00 for both at low, and 0.71 against 1.00 at medium. With eight tasks
+per group, only the larger gaps mean much.
+
+## Linkup's search against Exa's
+
+We sent the same plain query to both search APIs and checked whether the known answer was in the top 10 results.
+
+| | Linkup | Exa |
+| - | - | - |
+| Answers found | 203 of 214 | **213 of 214** |
+| The primary source page itself returned | 51 of 155 | **67 of 155** |
+| Median time | 1.9 s | **0.25 s** |
+| Price per query | $0.005 | $0.004 |
+
+- Trails: complete lists (4 of 8 against 8 of 8), very recent hires (60 of 64 against 64 of 64) and register dates.
+  No answer was found by Linkup alone.
+- Level: filings, enrichment and the trap questions, where both found everything.
+- Speed is the widest gap, about seven times. This was Linkup `standard` against Exa `lite`, the modes our agent and
+  the swap use. Linkup's `fast` mode had a median of 1.2 s in our earlier probes, at the same price; we did not test it here.
+
+This tests the text each API returns, not the size of its index.
+
+## Why we lost points
+
+For each field where the two agents' marks differ (on the corrected key), one cause. Ours are read from the trace. Exa's are inferred,
+because its API does not show what it read.
+
+| Cause | Fields, all efforts | Share of lost score: low | Medium | What it looks like |
+| - | - | - | - | - |
+| Had it, didn't use it (reasoning) | 38 | 34% | **82%** | 18 of these: the answer was in the evidence table and we output nothing |
+| A page had it, we missed it (reading) | 20 | 21% | 12% | The page had it, but it was not extracted, or its quote failed the word-for-word check |
+| Search never found it (retrieval) | 16 | **45%** | 6% | Never in anything we retrieved |
+
+The 74 fields are 55 different ones, some lost at more than one effort level.
+
+As a second check we put Exa's search inside our agent. It scored 0.87, against 0.81 with Linkup's search and 0.91
+for Exa Agent. So search explains somewhere between a third of the gap (corrected key) and a little over half (original key)
+at low effort. The interval for that change includes zero (−0.05 to +0.17), and Exa's search also gave the agent more results
+per search (22 against 14).
+
+## The change to the agent that would help most
+
+When the evidence supports a value, give it with a low-confidence label where the agent now leaves a blank. It is the best
+change we could measure. We re-scored the saved evidence with this rule, with no new runs
+(`uv run python -m bench.replay`):
+
+| Rule | Low | Medium | Medium: correct / wrong / blank |
+| - | - | - | - |
+| As run | 0.808 | 0.841 | 184 / 12 / 14 |
+| Wording fix alone (now in the agent) | 0.814 | 0.857 | 193 / 11 / 6 |
+| Never blank when evidence backs a value | 0.820 | 0.865 | 197 / 13 / 0 |
+| Both | 0.820 | 0.867 | 198 / 12 / 0 |
+
+Together they close about a quarter of the gap at medium, with no net increase in wrong answers, and about a tenth at low.
+The wording fix does more than half of that at medium. These are the tasks that revealed the problem, so expect less on
+new ones. The "never blank" rule is not in the shipped agent yet.
+
+One idea may be worth more, but we have not tested it: read a list whole from its one official page. We build lists
+name by name from snippets, even when that page is open. If that matched Exa's 1.00 on lists, it would add up to 0.06 at
+low and 0.03 at medium.
+
+## Switching off our own features
+
+Not measurably. We switched off one feature at a time on 24 tasks at medium effort:
+
+| Switched off | Score | Full agent, same tasks | Difference (95% interval) |
+| - | - | - | - |
+| Stale and conflict checks | 0.87 | 0.89 | −0.02 (−0.13 to +0.06) |
+| Official-source preference | 0.88 | 0.89 | −0.01 (−0.11 to +0.06) |
+| Many questions per search | 0.91 | 0.89 | +0.02 (−0.02 to +0.06), at 15% more cost |
+
+On the corrected key all three versions score slightly **above** the full agent, and switching off the official-source
+preference helps by 0.03 (+0.00 to +0.06). So that rule may be doing harm. Our rules had planned to pick
+the best change from these runs. None stood out, so we picked it from the saved evidence.
+
+High effort did not beat medium either: 0.83 against 0.86 on the same 12 tasks, for about twice the money. Exa Agent's
+high effort did not help it much on those tasks either (0.90 at both).
+
+## Other common measures
+
+The field uses more than accuracy, so here are the common ones. Definitions and sources are in
+[research/benchmarks.md](../research/benchmarks.md).
+
+| | Low: ours / Exa | Medium: ours / Exa | High: ours / Exa |
+| - | - | - | - |
+| Cost per score point | **$0.017** / $0.027 | **$0.066** / $0.105 | **$0.125** / $0.556 |
+| Correct when it answered (SimpleQA) | 94% / **96%** | 94% / **98%** | 92% / **94%** |
+| SimpleQA F-score | 0.87 / **0.96** | 0.91 / **0.98** | 0.90 / **0.94** |
+| Net score, correct minus wrong | +76 / **+92** | +82 / **+95** | +81 / **+89** |
+| Fields marked "high" that were wrong | 4% / 4% | 4% / **2%** | **4%** / 6% |
+| Cited page states the value | **98%** / 82% | 98% / 97% | **100%** / 86% |
+
+Every row except cost leaves out the list tasks, because each list gets one score instead of right or wrong per field.
+
+Our agent is cheaper at every level. Every filled field has its own
+source and quote. Exa cited a whole row, not the field, for 63% of its answers at low, 38% at medium and 32% at high. Our
+cited pages state the value more often at low and high effort; at medium the two are level. Pages that could not be opened
+are left out for both. We leave a field blank where Exa always answers, but our confident
+answers were no more reliable than Exa's.
+
+## Checks on the results
+
+- The judge: a second vendor's model, blind to the system and to our verdicts, agreed on 98 of 101 decisions
+  (`results/second_judge/`).
+- The spot-check was mostly not done by a person. The protocol promised one. The project owner ruled on two disputed
+  names and handed the rest to Claude, which found 30 of 30 sampled answers right and agreed with 28 of 30 judge decisions
+  ([tasks/spot-check.md](../tasks/spot-check.md)).
+- Chance: ten tasks run three times at low. Our score changed on 5 of 10 (mean spread 0.38), Exa's on 3 of 10 (0.13).
+- Linkup's 30 sample tasks, which we had already studied, at low: Exa 0.94, ours 0.83 (26 gradable tasks), or
+  1.00 against 0.84 on the corrected key. They exposed two number-reading bugs, which we fixed before the 48-task runs. The samples were not rerun.
+- The shipped agent is newer than the benchmarked one. Afterwards we fixed two bugs the runs exposed: "will" in any
+  sentence was read as "has not started yet", and a value labelled "not net income" was accepted. The scores belong to
+  the git tag `benchmarked-agent`.
+
+## Corrections to the answer key
+
+The headline uses the original key. These corrections, each with its reason and evidence, are in
+`tasks/headline-corrections.jsonl` and `tasks/samples-corrections.jsonl`. They are scored separately
+(`bench score --corrected`):
+
+- ITEN (3 fields): two French companies fit the name we gave, so either is accepted.
+- Airbus head office (2): its own page gives Blagnac as the address of its Toulouse headquarters.
+- Cohere's purchase of AISLE (1): dropped. We had said no price was public, but press estimates exist.
+- Avanade's purchase of Robiquity (1): "undisclosed" now counts as "no public answer".
+- Short names (3): VIA for VIA Science, and two chief executives' full first names. The second judge and
+  the project owner both say the last two are the same person.
+- Samples (2): two ambiguous questions dropped.
+
+## Where we departed from our rules
+
+The best change to the agent comes from re-scoring saved evidence, not from the runs with a feature switched off. While scoring the
+samples, and before any headline run, we changed the scorer so that a task with no gradable answer no longer counts as zero
+for either agent. The answers were checked against their sources minutes before the first run, not again after. Runs of both agents overlapped on one machine instead of alternating, so treat the times as
+rough. The job-change tasks use PR Newswire only, because the other wires refuse automated
+checks. Two people were replaced before any run, one because he was in the practice set. Three filing and trap sources
+are syndicated copies of the issuer's release.

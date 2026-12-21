@@ -234,7 +234,7 @@ def summarize(scores: list[TaskScore], records: list[RunRecord]) -> dict:
         "high_share": len(high) / len(answered) if answered else 0.0,
         "high_wrong_rate": sum(m == "wrong" for *_, m in high) / len(high) if high else 0.0,
         "cost_mean": st.mean(r.cost for r in records) if records else 0.0,
-        "p50_seconds": _pct([r.seconds for r in records], 0.5),
+        "p50_seconds": st.median(r.seconds for r in records) if records else None,
         "p95_seconds": _pct([r.seconds for r in records], 0.95),
         "failed": sum(r.status == "failed" for r in records),
         "missing": sum(r.extra.get("missing", False) for r in records),
