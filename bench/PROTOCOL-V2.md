@@ -28,3 +28,7 @@ Tasks and answers are committed before the runs. Version 2 is frozen (tag `v2-ag
 
 Everything else (marking, scores, no reruns, intervals) is as in PROTOCOL.md. Twelve tasks can only show a large difference.
 Results are reported whichever way they come out.
+
+Added before any run on the new tasks: version 1 (tag `benchmarked-agent`) also runs once at low and medium on Test B, so the
+two versions can be compared on tasks neither was tuned on. One company in the enrichment tasks, Deutsche Telekom, was also in
+a register question of the first benchmark, with different facts asked.
