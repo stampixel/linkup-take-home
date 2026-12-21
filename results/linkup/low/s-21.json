@@ -1,0 +1,45 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "s-21",
+ "status": "completed",
+ "structured": {
+  "operating_margin_percent": 46.8
+ },
+ "text": "Microsoft's operating margin in its most recent fiscal year, calculated as operating income divided by total revenue as reported in its annual 10-K filing, was 46.8%.",
+ "fields": {
+  "operating_margin_percent": {
+   "value": 46.8,
+   "confidence": "high",
+   "citations": [
+    "https://sec-api.io/insights/financial-analysis-of-microsoft-fy2026-capital-intensity-against-a-record-margin",
+    "https://filings.tools/msft/10-k/2026-06-30",
+    "https://screwstreet.com/stock/MSFT/operating-margin"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006226,
+ "seconds": 5.16,
+ "raw_path": "results/linkup/low/s-21.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-185346-a957d7",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 9434,
+   "outputTokens": 565
+  },
+  "cost_split": {
+   "total": 0.006226,
+   "linkup": 0.005,
+   "model": 0.001226
+  },
+  "agent_status": "completed"
+ }
+}

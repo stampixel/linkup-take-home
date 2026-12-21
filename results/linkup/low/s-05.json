@@ -1,0 +1,66 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "s-05",
+ "status": "completed",
+ "structured": {
+  "total_funding_usd": 852000000.0,
+  "latest_round_type": "Series D",
+  "latest_round_amount_usd": 500000000.0
+ },
+ "text": "Exa's latest funding round is a Series D, confirmed at $500M. The total disclosed funding across all rounds is unconfirmed: the figure found was $852M, but sources disagree and neither the date nor the official status of that figure could be settled, so it is low confidence.",
+ "fields": {
+  "total_funding_usd": {
+   "value": 852000000.0,
+   "confidence": "low",
+   "citations": [
+    "https://www.aperturetracker.com/companies/exa",
+    "https://aifundingtracker.com/exa-funding/",
+    "https://recentfunding.com/companies/exa/"
+   ],
+   "granularity": "field"
+  },
+  "latest_round_type": {
+   "value": "Series D",
+   "confidence": "high",
+   "citations": [
+    "https://techbytes.app/posts/ai-search-startup-exa-raises-500m-at-7b-valuation-a/",
+    "https://www.aperturetracker.com/companies/exa",
+    "https://aifundingtracker.com/exa-funding/"
+   ],
+   "granularity": "field"
+  },
+  "latest_round_amount_usd": {
+   "value": 500000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://www.aperturetracker.com/companies/exa",
+    "https://aifundingtracker.com/exa-funding/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.018969,
+ "seconds": 13.45,
+ "raw_path": "results/linkup/low/s-05.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-185254-598cb0",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 25182,
+   "outputTokens": 2902
+  },
+  "cost_split": {
+   "total": 0.018969,
+   "linkup": 0.015,
+   "model": 0.003969
+  },
+  "agent_status": "completed"
+ }
+}

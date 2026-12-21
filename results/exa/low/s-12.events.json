@@ -1,0 +1,245 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_0b2857537c0143e68c86277c25a0e8cb",
+   "status": "queued",
+   "createdAt": "2026-12-20T23:52:49.661Z"
+  },
+  "t": 0.235
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_0b2857537c0143e68c86277c25a0e8cb",
+   "status": "running"
+  },
+  "t": 0.235
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_0b2857537c0143e68c86277c25a0e8cb_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "5de7891d-2722-4e6b-b88b-933eaba5c959",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_0b2857537c0143e68c86277c25a0e8cb",
+   "output_index": 0
+  },
+  "t": 2.089
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_0b2857537c0143e68c86277c25a0e8cb_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_0b2857537c0143e68c86277c25a0e8cb",
+   "output_index": 0
+  },
+  "t": 2.089
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+    "title": "Federal Reserve Board - Open Market Operations",
+    "callId": "5de7891d-2722-4e6b-b88b-933eaba5c959"
+   }
+  },
+  "t": 2.089
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+    "title": "Federal Reserve Board - Implementation Note issued December 9, 2026",
+    "callId": "5de7891d-2722-4e6b-b88b-933eaba5c959"
+   }
+  },
+  "t": 2.089
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+    "title": "Federal Reserve issues FOMC statement",
+    "callId": "5de7891d-2722-4e6b-b88b-933eaba5c959"
+   }
+  },
+  "t": 2.089
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://fred.stlouisfed.org/series/dfedtaru",
+    "title": "Federal Funds Target Range - Upper Limit (DFEDTARU) | FRED | St. Louis Fed",
+    "callId": "5de7891d-2722-4e6b-b88b-933eaba5c959"
+   }
+  },
+  "t": 2.089
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points",
+    "title": "Fed Raises Rates 25 Basis Points at December Meeting, Projects Two or More Hikes in 2027. Warsh Says ‘We’re on the Right Track’ | Chase",
+    "callId": "5de7891d-2722-4e6b-b88b-933eaba5c959"
+   }
+  },
+  "t": 2.089
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://alfred.stlouisfed.org/release?rd=2026-12-19&rid=101",
+    "title": "FOMC Press Release, Release Date: 2026-12-19 | ALFRED | St. Louis Fed",
+    "callId": "5de7891d-2722-4e6b-b88b-933eaba5c959"
+   }
+  },
+  "t": 2.089
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://moneytrackerdaily.com/trackers/fed-funds-rate",
+    "title": "Fed Funds Rate Today: 4.00%–4.25% (Since Dec 10, 2026)",
+    "callId": "5de7891d-2722-4e6b-b88b-933eaba5c959"
+   }
+  },
+  "t": 2.089
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://lendnavigator.com/banking/federal-funds-rate",
+    "title": "Current Fed Funds Rate: Target Range, Effective Rate | LendNavigator",
+    "callId": "5de7891d-2722-4e6b-b88b-933eaba5c959"
+   }
+  },
+  "t": 2.089
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.rttnews.com/3721892/fed-raises-interest-rates-by-quarter-point-forecasts-two-rate-hikes-next-year.aspx",
+    "title": "Fed Raises Interest Rates By Quarter Point, Forecasts Two Rate Hikes Next Year",
+    "callId": "5de7891d-2722-4e6b-b88b-933eaba5c959"
+   }
+  },
+  "t": 2.089
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.federalregister.gov/documents/full_text/html/2026/12/17/2026-25722.html",
+    "title": "FOR FURTHER INFORMATION CONTACT:",
+    "callId": "5de7891d-2722-4e6b-b88b-933eaba5c959"
+   }
+  },
+  "t": 2.089
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "5de7891d-2722-4e6b-b88b-933eaba5c959"
+  },
+  "t": 2.089
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for the Federal Reserve’s December 2026 target rate",
+   "tool": "search",
+   "callId": "5de7891d-2722-4e6b-b88b-933eaba5c959"
+  },
+  "t": 2.089
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_0b2857537c0143e68c86277c25a0e8cb",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "As of December 20, 2026, the Federal Reserve's current federal funds target rate range is 4 to 4-1/4 percent, effective since December 10, 2026.",
+    "grounding": [
+     {
+      "field": "structured.target_range",
+      "citations": [
+       {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+        "title": "Federal Reserve Board - Implementation Note issued December 9, 2026"
+       },
+       {
+        "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+        "title": "Federal Reserve issues FOMC statement"
+       },
+       {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "title": "Federal Reserve Board - Federal Reserve issues FOMC statement"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "target_range": "4 to 4-1/4 percent"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "What is the current federal funds target rate range set by the US Federal Reserve?",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "target_range"
+     ],
+     "properties": {
+      "target_range": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "The target range as printed by the Fed, e.g. '3-1/2 to 3-3/4 percent'"
+      }
+     },
+     "additionalProperties": false
+    }
+   },
+   "createdAt": "2026-12-20T23:52:49.661Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-20T23:52:51.626Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 2.387
+ }
+]

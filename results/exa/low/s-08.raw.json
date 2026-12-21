@@ -1,0 +1,110 @@
+{
+ "id": "agent_run_d885d5ed5f2d457dbfa1914e6e9d7197",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Linkup (linkup.so) sells a web search API for AI applications, letting developers and AI agents retrieve current web content with sourced answers, plus fetch and research endpoints. The company is based in France, with its headquarters in Paris and an office in New York.",
+  "grounding": [
+   {
+    "field": "structured.what_it_sells",
+    "citations": [
+     {
+      "url": "https://www.linkup.so/",
+      "title": "Linkup | Web search for AI"
+     },
+     {
+      "url": "https://docs.linkup.so/pages/documentation/get-started/introduction",
+      "title": "Introduction - Linkup API Documentation"
+     },
+     {
+      "url": "https://www.linkup.so/llms.txt"
+     },
+     {
+      "url": "https://faun.dev/company/linkup/",
+      "title": "Linkup: Tools, Jobs and Updates"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.location",
+    "citations": [
+     {
+      "url": "https://faun.dev/company/linkup/",
+      "title": "Linkup: Tools, Jobs and Updates"
+     },
+     {
+      "url": "https://www.linkup.so/terms-of-use",
+      "title": "Linkup - Terms of Use"
+     },
+     {
+      "url": "https://www.linkup.so/contact",
+      "title": "Linkup - Contact"
+     },
+     {
+      "url": "https://tracxn.com/d/companies/linkup/__stZwpFgnQ-W5lHsfgXV8PVJE78UKMA_z-CDZjfjDw8c",
+      "title": "Linkup - 2026 Company Profile, Team & Funding - Tracxn"
+     },
+     {
+      "url": "https://graphiq.ai/dossier/linkup",
+      "title": "Linkup Headquarters & Office Locations | GraphIQ.ai"
+     },
+     {
+      "url": "https://www.euroai.jobs/companies/linkup",
+      "title": "Linkup | EuroAI.jobs"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "location": "Paris, France (with a New York office)",
+   "what_it_sells": "A production-grade web search API that gives AI systems and agents real-time, grounded access to web content, with sourced answers, fetch and research endpoints."
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What does the startup Linkup (linkup.so) sell, and where is it based?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "what_it_sells",
+    "location"
+   ],
+   "properties": {
+    "location": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Where the company is based (country, and city if known)"
+    },
+    "what_it_sells": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "One-line description of the product"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "createdAt": "2026-12-20T23:52:46.018Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T23:52:47.839Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

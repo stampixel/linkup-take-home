@@ -1,0 +1,37 @@
+{
+ "system": "exa",
+ "effort": "low",
+ "task_id": "s-25",
+ "status": "completed",
+ "structured": {
+  "adresse": "15 rue des Halles, 75001 Paris"
+ },
+ "text": "Selon les sources du registre des entreprises français (RNE/Sirene), le siège social de Mistral AI est au 15 rue des Halles, 75001 Paris.",
+ "fields": {
+  "adresse": {
+   "value": "15 rue des Halles, 75001 Paris",
+   "confidence": "high",
+   "citations": [
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/mistral-ai-952418325",
+    "https://mistral.ai/fr/legal/",
+    "https://recherche-entreprises.api.gouv.fr/search?q=952418325"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.025,
+ "seconds": 2.514940541004762,
+ "raw_path": "results/exa/low/s-25.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_46c95807b14a4c549a2f42a5c6b038ed",
+  "usage": {
+   "emails": 0,
+   "searches": 3,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.1
+  },
+  "events_path": "results/exa/low/s-25.events.json"
+ }
+}

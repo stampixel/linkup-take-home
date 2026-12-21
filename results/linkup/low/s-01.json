@@ -1,0 +1,56 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "s-01",
+ "status": "completed",
+ "structured": {
+  "ceo": "Dario Amodei",
+  "headquarters": "San Francisco, California"
+ },
+ "text": "Dario Amodei is confirmed as the current CEO of Anthropic. The headquarters location is unconfirmed: the sources point to San Francisco, California, but they disagree and neither their dates nor their official status resolves the conflict, so this answer is low confidence.",
+ "fields": {
+  "ceo": {
+   "value": "Dario Amodei",
+   "confidence": "high",
+   "citations": [
+    "https://www.growthcab.com/who-is-the-ceo-of-anthropic",
+    "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+    "https://outpoll.com/de/event/dario-amodei-out-as-anthropic-ceo-in-2026"
+   ],
+   "granularity": "field"
+  },
+  "headquarters": {
+   "value": "San Francisco, California",
+   "confidence": "low",
+   "citations": [
+    "https://www.anthropic.com/transparency/voluntary-commitments",
+    "https://derrick-app.com/company/anthropic",
+    "https://unanswered.io/guide/anthropic-based"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.01381,
+ "seconds": 11.78,
+ "raw_path": "results/linkup/low/s-01.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-185242-72f032",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 19377,
+   "outputTokens": 1745
+  },
+  "cost_split": {
+   "total": 0.01381,
+   "linkup": 0.011,
+   "model": 0.00281
+  },
+  "agent_status": "completed"
+ }
+}

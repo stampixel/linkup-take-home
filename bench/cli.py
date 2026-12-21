@@ -233,7 +233,8 @@ def main(argv: list[str] | None = None) -> int:
     scores: dict = {}
     for r in records:
         scores.setdefault((r.system, r.effort), []).append(score_task(by_task[r.task_id], r, judge))
-    (store.root / "scores.json").write_text(json.dumps({f"{k[0]}|{k[1]}": [s.__dict__ for s in v] for k, v in scores.items()}, indent=1))
+    stem = pathlib.Path(args.tasks).stem  # one set of outputs per task file: report-headline.md, report-samples.md, ...
+    (store.root / f"scores-{stem}.json").write_text(json.dumps({f"{k[0]}|{k[1]}": [s.__dict__ for s in v] for k, v in scores.items()}, indent=1))
     citations = {}
     if not args.no_citations:
         cache = store.root / "citations.json"
@@ -248,9 +249,9 @@ def main(argv: list[str] | None = None) -> int:
         citations = {k: v for k, v in citations.items() if k in wanted}  # only verdicts for the answers being reported
     index = [json.loads(p.read_text()) for p in sorted((store.root / "index").glob("*.json")) if p.stem in by_task]
     causes = asyncio.run(_causes(store, by_task, records, scores, index))
-    (store.root / "causes.json").write_text(json.dumps(causes, indent=1, ensure_ascii=False))
+    (store.root / f"causes-{stem}.json").write_text(json.dumps(causes, indent=1, ensure_ascii=False))
     text = report(tasks, records, scores, index, citations, causes=causes, subsets=subsets)
-    (store.root / "report.md").write_text(text)
+    (store.root / f"report-{stem}.md").write_text(text)
     print(text)
     print(f"judge cost this run ${judge.cost:.4f}", file=sys.stderr)
     return 0

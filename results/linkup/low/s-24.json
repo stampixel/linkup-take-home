@@ -1,0 +1,44 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "s-24",
+ "status": "completed",
+ "structured": {
+  "dividend_cents_per_share": 53.0
+ },
+ "text": "Coca-Cola most recently declared a quarterly dividend of 53 cents per share, as of December 2026. This figure was confirmed against its sources.",
+ "fields": {
+  "dividend_cents_per_share": {
+   "value": 53.0,
+   "confidence": "high",
+   "citations": [
+    "https://investors.coca-colacompany.com/news-events/press-releases/detail/1174/coca-cola-board-of-directors-declares-regular-quarterly-dividend",
+    "https://www.heygotrade.com/en/market-outlook/coca-cola-dividend-november-2026/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006079,
+ "seconds": 6.27,
+ "raw_path": "results/linkup/low/s-24.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-185352-84e9bb",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 6615,
+   "outputTokens": 835
+  },
+  "cost_split": {
+   "total": 0.006079,
+   "linkup": 0.005,
+   "model": 0.001079
+  },
+  "agent_status": "completed"
+ }
+}

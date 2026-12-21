@@ -1,0 +1,36 @@
+{
+ "system": "exa",
+ "effort": "low",
+ "task_id": "s-20",
+ "status": "completed",
+ "structured": {
+  "net_sales_usd": 478834000000
+ },
+ "text": "Apple's total net sales in its most recent fiscal year (fiscal 2026, ended September 26, 2026) per its 10-K were **$478,834,000,000**.",
+ "fields": {
+  "net_sales_usd": {
+   "value": 478834000000,
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/R40.htm",
+    "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026.txt"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.025,
+ "seconds": 2.517362541053444,
+ "raw_path": "results/exa/low/s-20.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_2c90de36dc40429a8444c9e84d7fef01",
+  "usage": {
+   "emails": 0,
+   "searches": 3,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.1
+  },
+  "events_path": "results/exa/low/s-20.events.json"
+ }
+}

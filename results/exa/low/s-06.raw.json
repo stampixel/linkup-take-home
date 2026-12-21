@@ -1,0 +1,72 @@
+{
+ "id": "agent_run_261fabc25df74f4aa6932d2e4becd62e",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Hugging Face has approximately 1,245 employees, based on recent company-profile headcount data.",
+  "grounding": [
+   {
+    "field": "structured.employees",
+    "citations": [
+     {
+      "url": "https://huggingface.co/",
+      "title": "Hugging Face"
+     },
+     {
+      "url": "https://linkedin.com/company/huggingface",
+      "title": "Hugging Face"
+     },
+     {
+      "url": "https://www.tipranks.com/private-companies/hugging-face",
+      "title": "Hugging Face Valuation, Funding & Investors | TipRanks"
+     },
+     {
+      "url": "https://tryingrow.com/companies/hugging-face/",
+      "title": "Hugging Face: 1,262 employees, founders & hiring | InGrow"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "employees": 1245
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "How many employees does Hugging Face have, approximately?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "employees"
+   ],
+   "properties": {
+    "employees": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "Approximate number of employees"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "createdAt": "2026-12-20T23:52:43.959Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T23:52:47.727Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

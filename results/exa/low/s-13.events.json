@@ -1,0 +1,249 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_babc231da582468daf0896c00503d1f9",
+   "status": "queued",
+   "createdAt": "2026-12-20T23:52:50.450Z"
+  },
+  "t": 0.238
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_babc231da582468daf0896c00503d1f9",
+   "status": "running"
+  },
+  "t": 0.238
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_babc231da582468daf0896c00503d1f9_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "5852e83c-4994-45bc-beca-a1df9959ed1e",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_babc231da582468daf0896c00503d1f9",
+   "output_index": 0
+  },
+  "t": 2.237
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_babc231da582468daf0896c00503d1f9_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_babc231da582468daf0896c00503d1f9",
+   "output_index": 0
+  },
+  "t": 2.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.anthropic.com/news/models",
+    "title": "Models \\ Anthropic",
+    "callId": "5852e83c-4994-45bc-beca-a1df9959ed1e"
+   }
+  },
+  "t": 2.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://whatisthelatest.ai/latest/anthropic/",
+    "title": "Latest Claude model: Claude Fable 5.2 (Nov 9)",
+    "callId": "5852e83c-4994-45bc-beca-a1df9959ed1e"
+   }
+  },
+  "t": 2.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.claudaily.com/news/claude-ai-updates-december-2026",
+    "title": "Anthropic & Claude AI Updates (December 2026): Latest News | Claudaily",
+    "callId": "5852e83c-4994-45bc-beca-a1df9959ed1e"
+   }
+  },
+  "t": 2.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "title": "Claude Platform release notes - Claude Platform Docs",
+    "callId": "5852e83c-4994-45bc-beca-a1df9959ed1e"
+   }
+  },
+  "t": 2.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "title": "Expanding our safeguards on AI research \\ Anthropic",
+    "callId": "5852e83c-4994-45bc-beca-a1df9959ed1e"
+   }
+  },
+  "t": 2.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.contextstudios.ai/blog/anthropic-updates-december-2026-claude",
+    "title": "Anthropic Updates December 2026: What Claude Can Do Now",
+    "callId": "5852e83c-4994-45bc-beca-a1df9959ed1e"
+   }
+  },
+  "t": 2.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://smartworkflowlab.com/blog/latest-claude-model/",
+    "title": "Latest Claude Model (December 2026): Fable 5.2 and Opus 5.5",
+    "callId": "5852e83c-4994-45bc-beca-a1df9959ed1e"
+   }
+  },
+  "t": 2.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://smallbiztrends.com/anthropic-releases-haiku-5-5-75-cheaper-to-run-than-predecessor/",
+    "title": "Anthropic Releases Haiku 5.5, 75% Cheaper to Run Than Predecessor",
+    "callId": "5852e83c-4994-45bc-beca-a1df9959ed1e"
+   }
+  },
+  "t": 2.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://modelrumors.ai/labs/anthropic",
+    "title": "Anthropic Release History, Benchmarks & API Pricing · ModelRumors.ai",
+    "callId": "5852e83c-4994-45bc-beca-a1df9959ed1e"
+   }
+  },
+  "t": 2.238
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://asof.is/models/claude",
+    "title": "Latest Claude models: Mythos 5.2, Fable 5.2 · AsOf",
+    "callId": "5852e83c-4994-45bc-beca-a1df9959ed1e"
+   }
+  },
+  "t": 2.238
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "5852e83c-4994-45bc-beca-a1df9959ed1e"
+  },
+  "t": 2.238
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Anthropic’s latest Claude model release",
+   "tool": "search",
+   "callId": "5852e83c-4994-45bc-beca-a1df9959ed1e"
+  },
+  "t": 2.238
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_babc231da582468daf0896c00503d1f9",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "The latest Claude model released by Anthropic as of December 20, 2026 is **Claude Fable 5.2**, launched on November 9, 2026 alongside the access-restricted **Claude Mythos 5.2**.",
+    "grounding": [
+     {
+      "field": "structured.model",
+      "citations": [
+       {
+        "url": "https://www.anthropic.com/news/models",
+        "title": "Models \\ Anthropic"
+       },
+       {
+        "url": "https://whatisthelatest.ai/latest/anthropic/",
+        "title": "Latest Claude model: Claude Fable 5.2 (Nov 9)"
+       },
+       {
+        "url": "https://platform.claude.com/docs/en/release-notes/overview",
+        "title": "Claude Platform release notes - Claude Platform Docs"
+       },
+       {
+        "url": "https://platform.claude.com/docs/en/models/overview",
+        "title": "Models overview - Claude Platform Docs"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "model": "Claude Fable 5.2"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "What is the latest Claude model released by Anthropic?",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "model"
+     ],
+     "properties": {
+      "model": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "Name of the model"
+      }
+     },
+     "additionalProperties": false
+    }
+   },
+   "createdAt": "2026-12-20T23:52:50.450Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-20T23:52:52.478Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 2.378
+ }
+]

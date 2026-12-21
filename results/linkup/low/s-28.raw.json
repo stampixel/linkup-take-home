@@ -1,0 +1,52 @@
+{
+ "id": "20261220-185402-0f42d7",
+ "query": "What is the population of Annecy, France per the latest INSEE figure?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "According to the latest INSEE figure, the population of the commune of Annecy, France is 132,117.",
+  "structured": {
+   "population": 132.0
+  },
+  "grounding": [
+   {
+    "field": "population",
+    "citations": [
+     {
+      "url": "https://www.insee.fr/fr/statistiques/1405599?geo=EPCI-200066793+COM-74010",
+      "title": "Comparateur de territoires − Commune d'Annecy (74010) | Insee",
+      "published": null,
+      "quote": "Population: Population en 2023; EPCI : du Grand Annecy (200066793): 213 415; Commune : Annecy (74010): 132 117"
+     },
+     {
+      "url": "https://monmeilleurdemenageur.fr/blog/vivre-a-annecy",
+      "title": "Vivre à Annecy : la ville grandit, combien coûte un loyer ?",
+      "published": "2026-11-28",
+      "quote": "Pour la commune, ces 132 117 habitants forment la population municipale de référence entrée en vigueur au 1er janvier 2026 ; l'Insee présente ces populations comme « officielles et authentifiées par le décret n° 2025-1362 du 26 décembre 2025 », qui arrête, pour chaque commune, la population municipale et la population totale."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: 134 985"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006291,
+  "linkup": 0.005,
+  "model": 0.001291
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 5954,
+  "outputTokens": 1392
+ },
+ "seconds": 7.44,
+ "trace": "results/linkup/low/traces/20261220-185402-0f42d7",
+ "error": null
+}

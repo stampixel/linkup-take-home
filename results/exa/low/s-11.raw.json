@@ -1,0 +1,68 @@
+{
+ "id": "agent_run_0dcb0bcd868a45779ac3bacaf36b7d79",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "The most recent Formula 1 World Drivers' Championship (2026) was won by Kimi Antonelli of Mercedes, who clinched the title with a third-place finish at the Mexico City Grand Prix on November 1, 2026, becoming the sport's youngest ever champion at 20 years old.",
+  "grounding": [
+   {
+    "field": "structured.champion",
+    "citations": [
+     {
+      "url": "https://www.fia.com/news/f1-antonelli-crowned-f1s-youngest-world-champion-verstappen-wins-mexico-city",
+      "title": "F1 – Antonelli crowned F1’s youngest World Champion as Verstappen wins in Mexico City | Federation Internationale de l'Automobile"
+     },
+     {
+      "url": "https://www.formula1.com/en/results/2026/drivers",
+      "title": "2026 DRIVERS' STANDINGS"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "title": "2026 Formula One World Championship"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "champion": "Kimi Antonelli"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Who won the most recent Formula 1 World Drivers' Championship?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "champion"
+   ],
+   "properties": {
+    "champion": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Full name of the champion driver"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "createdAt": "2026-12-20T23:52:48.248Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T23:52:50.782Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

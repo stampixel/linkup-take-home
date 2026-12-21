@@ -1,0 +1,56 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "s-02",
+ "status": "completed",
+ "structured": {
+  "amount_eur": 3.0,
+  "date": "2026-09-08"
+ },
+ "text": "Mistral AI's most recent funding round was announced on 2026-09-08 and was 3 billion euros in size. Both facts were confirmed against their sources.",
+ "fields": {
+  "amount_eur": {
+   "value": 3.0,
+   "confidence": "high",
+   "citations": [
+    "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/",
+    "https://tallycatalog.com/c/mistral-ai/latest-round-size",
+    "https://aibusinessweekly.net/p/mistral-ai-statistics"
+   ],
+   "granularity": "field"
+  },
+  "date": {
+   "value": "2026-09-08",
+   "confidence": "high",
+   "citations": [
+    "https://maccus.fr/en/macron-mistral-frontier-ai/",
+    "https://tallycatalog.com/c/mistral-ai/latest-round-size",
+    "https://aibusinessweekly.net/p/mistral-ai-statistics"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006929,
+ "seconds": 6.33,
+ "raw_path": "results/linkup/low/s-02.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-185242-ffcbc8",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 14832,
+   "outputTokens": 891
+  },
+  "cost_split": {
+   "total": 0.006929,
+   "linkup": 0.005,
+   "model": 0.001929
+  },
+  "agent_status": "completed"
+ }
+}

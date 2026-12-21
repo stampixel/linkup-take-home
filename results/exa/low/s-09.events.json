@@ -1,0 +1,243 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_5411220b109f4b8b8c1b8b18683a7dd8",
+   "status": "queued",
+   "createdAt": "2026-12-20T23:52:47.545Z"
+  },
+  "t": 0.227
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_5411220b109f4b8b8c1b8b18683a7dd8",
+   "status": "running"
+  },
+  "t": 0.228
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_5411220b109f4b8b8c1b8b18683a7dd8_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "ef3f0d6f-df39-404f-b27b-a5734df3efbe",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_5411220b109f4b8b8c1b8b18683a7dd8",
+   "output_index": 0
+  },
+  "t": 1.951
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_5411220b109f4b8b8c1b8b18683a7dd8_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_5411220b109f4b8b8c1b8b18683a7dd8",
+   "output_index": 0
+  },
+  "t": 1.951
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.python.org/downloads/release/python-3153/",
+    "title": "Python Release Python 3.15.3 | Python.org",
+    "callId": "ef3f0d6f-df39-404f-b27b-a5734df3efbe"
+   }
+  },
+  "t": 1.951
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://blog.python.org/2026/12/python-3153-31411/",
+    "title": "Python 3.15.3 and 3.14.11 are out | Python Insider",
+    "callId": "ef3f0d6f-df39-404f-b27b-a5734df3efbe"
+   }
+  },
+  "t": 1.951
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://docs.python.org/3/whatsnew/changelog.html",
+    "title": "Changelog — Python 3.15.3 documentation",
+    "callId": "ef3f0d6f-df39-404f-b27b-a5734df3efbe"
+   }
+  },
+  "t": 1.951
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.python.org/downloads/",
+    "title": "Download Python | Python.org",
+    "callId": "ef3f0d6f-df39-404f-b27b-a5734df3efbe"
+   }
+  },
+  "t": 1.952
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.python.org/doc/versions/",
+    "title": "Python documentation by version | Python.org",
+    "callId": "ef3f0d6f-df39-404f-b27b-a5734df3efbe"
+   }
+  },
+  "t": 1.952
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.python.org/downloads/source/",
+    "title": "Python Source Releases | Python.org",
+    "callId": "ef3f0d6f-df39-404f-b27b-a5734df3efbe"
+   }
+  },
+  "t": 1.952
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.python.org/api/v2/downloads/release/1175/",
+    "callId": "ef3f0d6f-df39-404f-b27b-a5734df3efbe"
+   }
+  },
+  "t": 1.952
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.python.org/downloads/macos/",
+    "title": "Python Releases for macOS | Python.org",
+    "callId": "ef3f0d6f-df39-404f-b27b-a5734df3efbe"
+   }
+  },
+  "t": 1.952
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.python.org/downloads/windows/",
+    "title": "Python Releases for Windows | Python.org",
+    "callId": "ef3f0d6f-df39-404f-b27b-a5734df3efbe"
+   }
+  },
+  "t": 1.952
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.python.org/downloads/release/python-31411/",
+    "title": "Python Release Python 3.14.11 | Python.org",
+    "callId": "ef3f0d6f-df39-404f-b27b-a5734df3efbe"
+   }
+  },
+  "t": 1.952
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "ef3f0d6f-df39-404f-b27b-a5734df3efbe"
+  },
+  "t": 1.952
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Python’s latest stable release",
+   "tool": "search",
+   "callId": "ef3f0d6f-df39-404f-b27b-a5734df3efbe"
+  },
+  "t": 1.952
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_5411220b109f4b8b8c1b8b18683a7dd8",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "The latest stable release of Python as of December 20, 2026 is Python 3.15.3, released on December 8, 2026.",
+    "grounding": [
+     {
+      "field": "structured.version",
+      "citations": [
+       {
+        "url": "https://www.python.org/downloads/release/python-3153/",
+        "title": "Python Release Python 3.15.3 | Python.org"
+       },
+       {
+        "url": "https://www.python.org/downloads/",
+        "title": "Download Python | Python.org"
+       },
+       {
+        "url": "https://www.python.org/api/v2/downloads/release/1175/"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "version": "3.15.3"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "What is the latest stable release version of Python?",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "version"
+     ],
+     "properties": {
+      "version": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "Version number, e.g. '3.14.2'"
+      }
+     },
+     "additionalProperties": false
+    }
+   },
+   "createdAt": "2026-12-20T23:52:47.545Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-20T23:52:49.322Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 2.098
+ }
+]

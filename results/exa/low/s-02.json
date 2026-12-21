@@ -1,0 +1,46 @@
+{
+ "system": "exa",
+ "effort": "low",
+ "task_id": "s-02",
+ "status": "completed",
+ "structured": {
+  "date": "2026-09-08",
+  "amount_eur": 3000000000
+ },
+ "text": "Mistral AI's most recent funding round was a €3 billion Series D, announced on September 8, 2026, at a post-money valuation of more than €21 billion.",
+ "fields": {
+  "date": {
+   "value": "2026-09-08",
+   "confidence": "high",
+   "citations": [
+    "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
+    "https://techcrunch.com/2026/09/08/mistral-raises-e3b-as-sovereign-ai-becomes-big-business/"
+   ],
+   "granularity": "field"
+  },
+  "amount_eur": {
+   "value": 3000000000,
+   "confidence": "high",
+   "citations": [
+    "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
+    "https://techcrunch.com/2026/09/08/mistral-raises-e3b-as-sovereign-ai-becomes-big-business/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.025,
+ "seconds": 2.6643688750918955,
+ "raw_path": "results/exa/low/s-02.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_e3dfc3d6b74a460db8af2e068de8da0c",
+  "usage": {
+   "emails": 0,
+   "searches": 3,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.1
+  },
+  "events_path": "results/exa/low/s-02.events.json"
+ }
+}

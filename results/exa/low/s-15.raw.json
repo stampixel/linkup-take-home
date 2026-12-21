@@ -1,0 +1,87 @@
+{
+ "id": "agent_run_a74d3503416c46cb9c9a69d67cccc39c",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Shopify's CFO is Jeff Hoffmeister, who joined in October 2022 after spending more than two decades at Morgan Stanley in its Technology Investment Banking group.",
+  "grounding": [
+   {
+    "field": "structured.cfo",
+    "citations": [
+     {
+      "url": "https://www.shopify.com/news/shopify-announces-leadership-changes",
+      "title": "Shopify announces leadership changes"
+     },
+     {
+      "url": "https://linkedin.com/in/jeff-hoffmeister-2b028310",
+      "title": "Jeff Hoffmeister"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.previous_employer",
+    "citations": [
+     {
+      "url": "https://www.shopify.com/news/shopify-announces-leadership-changes",
+      "title": "Shopify announces leadership changes"
+     },
+     {
+      "url": "https://linkedin.com/in/jeff-hoffmeister-2b028310",
+      "title": "Jeff Hoffmeister"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "cfo": "Jeff Hoffmeister",
+   "previous_employer": "Morgan Stanley"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Who is the CFO of Shopify, and where did they work before?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "cfo",
+    "previous_employer"
+   ],
+   "properties": {
+    "cfo": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Full name of the CFO"
+    },
+    "previous_employer": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Employer before joining Shopify"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "createdAt": "2026-12-20T23:52:52.072Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T23:52:53.720Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

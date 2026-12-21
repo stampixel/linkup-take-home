@@ -1,0 +1,95 @@
+{
+ "id": "agent_run_db1c554f3ae646d1ab1747f0ce42ae43",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "The head of the European Central Bank is Christine Lagarde, who has served as President since November 2019 (taking office on 1 November 2019).",
+  "grounding": [
+   {
+    "field": "structured.name",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/html/cvlagarde.en.html",
+      "title": "Christine Lagarde"
+     },
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+      "title": "Executive Board members’ terms of office"
+     },
+     {
+      "url": "https://www.ecb.europa.eu/press/pr/date/2019/html/ecb.pr191101~8f1889db97.en.html",
+      "title": "New President of the European Central Bank"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.since",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/html/cvlagarde.en.html",
+      "title": "Christine Lagarde"
+     },
+     {
+      "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+      "title": "Executive Board members’ terms of office"
+     },
+     {
+      "url": "https://www.ecb.europa.eu/press/pr/date/2019/html/ecb.pr191101~8f1889db97.en.html",
+      "title": "New President of the European Central Bank"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "name": "Christine Lagarde",
+   "since": "November 2019"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Who is the head of the European Central Bank and since when?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "name",
+    "since"
+   ],
+   "properties": {
+    "name": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Full name of the ECB President"
+    },
+    "since": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Month and year they took office, e.g. 'January 2015'"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "createdAt": "2026-12-20T23:52:56.041Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T23:52:57.763Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

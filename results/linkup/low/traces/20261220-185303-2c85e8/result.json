@@ -1,0 +1,72 @@
+{
+ "id": "20261220-185303-2c85e8",
+ "query": "What does the startup Linkup (linkup.so) sell, and where is it based?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The fact that Linkup (linkup.so) is based in Fresnes, France is confirmed. What it sells is unconfirmed: one unofficial source (medium confidence) lists its products as the Linkup Search API, Linkup Research, Linkup Fetch, and the Linkup RL Platform, but no official source was found to verify this, so the product description should be treated as uncertain.",
+  "structured": {
+   "what_it_sells": "Linkup Search API, Linkup Research, Linkup Fetch, Linkup RL Platform",
+   "location": "Fresnes, France"
+  },
+  "grounding": [
+   {
+    "field": "what_it_sells",
+    "citations": [
+     {
+      "url": "https://ludbee.com/company/linkup/",
+      "title": "Linkup — products and closest alternatives | Ludbee",
+      "published": "2026-10-23",
+      "quote": "Linkup sells [Linkup Search API](https://ludbee.com/product/linkup-search-api/),[Linkup Research](https://ludbee.com/product/linkup-research/),[Linkup Fetch](https://ludbee.com/product/linkup-fetch/)and[Linkup RL Platform](https://ludbee.com/product/linkup-rl-platform/)(pricing page and official documentation, 23 Oct 2026 to 28 Nov 2026)."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "location",
+    "citations": [
+     {
+      "url": "https://www.linkup.so/privacy-policy",
+      "title": "Linkup - Privacy Policy",
+      "published": null,
+      "quote": "This privacy policy governs and informs you of the manner in which Linkup Technologies (a French société par actions simplifiée with registered offices located 28 avenue des Pépinières, 94260 Fresnes, France, registered with the Créteil register of commerce and companies under number 930 910 740 — hereinafter “We” or “Linkup”) processes and protects personal information that may directly or indirectly identify you (hereinafter “Personal Data” or “Data”)."
+     },
+     {
+      "url": "https://ludbee.com/company/linkup/",
+      "title": "Linkup — products and closest alternatives | Ludbee",
+      "published": "2026-10-23",
+      "quote": "Linkup is headquartered in Fresnes, France ([company disclosure, 23 Oct 2026](https://www.linkup.so/terms-of-use))."
+     },
+     {
+      "url": "https://www.cyberdb.co/ai-vendor/linkup/",
+      "title": "Linkup summary data",
+      "published": "2026-04-26",
+      "quote": "**HQ:**Fresnes, Ile-de-France, France"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Paris, France"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006865,
+  "linkup": 0.005,
+  "model": 0.001865
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 10957,
+  "outputTokens": 1538
+ },
+ "seconds": 7.78,
+ "trace": "results/linkup/low/traces/20261220-185303-2c85e8",
+ "error": null
+}

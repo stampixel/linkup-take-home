@@ -215,7 +215,8 @@ def summarize(scores: list[TaskScore], records: list[RunRecord]) -> dict:
     wrong = sum(m == "wrong" for *_, m in marks) / n
     blank = sum(m == "unanswered" for *_, m in marks) / n
     attempted = correct / (correct + wrong) if correct + wrong else 0.0
-    task_score = st.mean(s.score for s in scores) if scores else 0.0
+    graded = [s for s in scores if s.marks]  # a task with no graded field (no reliable answer exists) is not a zero
+    task_score = st.mean(s.score for s in graded) if graded else 0.0
     cost_mean = st.mean(r.cost for r in records) if records else 0.0
     return {
         # Measures other benchmarks use, defined in research/benchmarks.md section 2.
@@ -224,8 +225,9 @@ def summarize(scores: list[TaskScore], records: list[RunRecord]) -> dict:
         "net_score": round(100 * (correct - wrong), 1),  # AA-Omniscience style: a wrong answer costs what a right one earns
         "hallucination_rate": wrong / (wrong + blank) if wrong + blank else 0.0,  # wrong when it did not know
         "cost_per_point": round(cost_mean / task_score, 4) if task_score else None,
-        "tasks": len(scores),
-        "task_score": st.mean(s.score for s in scores) if scores else 0.0,
+        "tasks": len(graded),
+        "ungraded_tasks": len(scores) - len(graded),
+        "task_score": task_score,
         "correct": sum(m == "correct" for *_, m in marks) / n,
         "wrong": sum(m == "wrong" for *_, m in marks) / n,
         "unanswered": sum(m == "unanswered" for *_, m in marks) / n,

@@ -1,0 +1,44 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "s-28",
+ "status": "completed",
+ "structured": {
+  "population": 132.0
+ },
+ "text": "According to the latest INSEE figure, the population of the commune of Annecy, France is 132,117.",
+ "fields": {
+  "population": {
+   "value": 132.0,
+   "confidence": "high",
+   "citations": [
+    "https://www.insee.fr/fr/statistiques/1405599?geo=EPCI-200066793+COM-74010",
+    "https://monmeilleurdemenageur.fr/blog/vivre-a-annecy"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006291,
+ "seconds": 7.44,
+ "raw_path": "results/linkup/low/s-28.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-185402-0f42d7",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 5954,
+   "outputTokens": 1392
+  },
+  "cost_split": {
+   "total": 0.006291,
+   "linkup": 0.005,
+   "model": 0.001291
+  },
+  "agent_status": "completed"
+ }
+}

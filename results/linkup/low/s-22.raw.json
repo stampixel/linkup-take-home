@@ -1,0 +1,46 @@
+{
+ "id": "20261220-185349-de2470",
+ "query": "What was Tesla's total automotive deliveries in its most recent reported year?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The only figure found is 1,636,129 vehicles delivered by Tesla in calendar year 2025, but it is unconfirmed: it comes from one unofficial source, so its accuracy is medium confidence and it could not be verified against Tesla's own reporting. No official confirmation was found, so this should be treated as a provisional answer.",
+  "structured": {
+   "deliveries": 1636129.0
+  },
+  "grounding": [
+   {
+    "field": "deliveries",
+    "citations": [
+     {
+      "url": "https://www.quantumrun.com/consulting/tesla-statistics/",
+      "title": "Tesla Statistics 2026: Revenue, Vehicle Deliveries, Market Share And Stock Data",
+      "published": "2026-05-19",
+      "quote": "Tesla delivered 1,636,129 vehicles in full-year 2025, an 8.6% drop from 1,789,226 in 2024."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.00632,
+  "linkup": 0.005,
+  "model": 0.00132
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 6967,
+  "outputTokens": 1246
+ },
+ "seconds": 6.57,
+ "trace": "results/linkup/low/traces/20261220-185349-de2470",
+ "error": null
+}

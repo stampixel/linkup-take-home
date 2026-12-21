@@ -1,0 +1,49 @@
+{
+ "id": "agent_run_0856115c438349f8817d0bcd8f8b2b60",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "As of December 20, 2026, Stripe does not publicly name a current CTO. Rahul Patil served as Stripe's CTO until he joined Anthropic in October 2025, and Stripe's recent leadership listings do not show a successor in that role.",
+  "grounding": [],
+  "structured": {
+   "cto": null
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Who is the CTO of Stripe?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "cto"
+   ],
+   "properties": {
+    "cto": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Full name of the CTO"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "createdAt": "2026-12-20T23:52:52.839Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T23:52:55.980Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

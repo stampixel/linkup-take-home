@@ -1,0 +1,249 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_973cdf06cd3949f79746d4561fb82af5",
+   "status": "queued",
+   "createdAt": "2026-12-20T23:52:45.597Z"
+  },
+  "t": 0.222
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_973cdf06cd3949f79746d4561fb82af5",
+   "status": "running"
+  },
+  "t": 0.222
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_973cdf06cd3949f79746d4561fb82af5_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "1edf02e5-badf-4e4d-a4c9-27b4a7258891",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_973cdf06cd3949f79746d4561fb82af5",
+   "output_index": 0
+  },
+  "t": 1.644
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_973cdf06cd3949f79746d4561fb82af5_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_973cdf06cd3949f79746d4561fb82af5",
+   "output_index": 0
+  },
+  "t": 1.644
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://datadoghq.com/",
+    "title": "Datadog",
+    "callId": "1edf02e5-badf-4e4d-a4c9-27b4a7258891"
+   }
+  },
+  "t": 1.644
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/datadog-developers",
+    "title": "Datadog Developer",
+    "callId": "1edf02e5-badf-4e4d-a4c9-27b4a7258891"
+   }
+  },
+  "t": 1.644
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/adaptive-ml",
+    "title": "Adaptive ML (acquired by Datadog)",
+    "callId": "1edf02e5-badf-4e4d-a4c9-27b4a7258891"
+   }
+  },
+  "t": 1.644
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://geteppo.com/",
+    "title": "Eppo by Datadog",
+    "callId": "1edf02e5-badf-4e4d-a4c9-27b4a7258891"
+   }
+  },
+  "t": 1.644
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://dataiku.com/",
+    "title": "Dataiku",
+    "callId": "1edf02e5-badf-4e4d-a4c9-27b4a7258891"
+   }
+  },
+  "t": 1.644
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://newrelic.com/",
+    "title": "New Relic",
+    "callId": "1edf02e5-badf-4e4d-a4c9-27b4a7258891"
+   }
+  },
+  "t": 1.644
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://pagerduty.com/",
+    "title": "PagerDuty",
+    "callId": "1edf02e5-badf-4e4d-a4c9-27b4a7258891"
+   }
+  },
+  "t": 1.644
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://wiz.io/",
+    "title": "Wiz (a Google Company)",
+    "callId": "1edf02e5-badf-4e4d-a4c9-27b4a7258891"
+   }
+  },
+  "t": 1.644
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://mongodb.com/",
+    "title": "MongoDB",
+    "callId": "1edf02e5-badf-4e4d-a4c9-27b4a7258891"
+   }
+  },
+  "t": 1.644
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://dust.tt/",
+    "title": "Dust",
+    "callId": "1edf02e5-badf-4e4d-a4c9-27b4a7258891"
+   }
+  },
+  "t": 1.644
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Datadog’s CEO and headquarters location",
+   "tool": "search",
+   "callId": "1edf02e5-badf-4e4d-a4c9-27b4a7258891"
+  },
+  "t": 1.644
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_973cdf06cd3949f79746d4561fb82af5",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Datadog's CEO is Olivier Pomel, and the company is headquartered in New York City.",
+    "grounding": [
+     {
+      "field": "structured.ceo",
+      "citations": [
+       {
+        "url": "https://datadoghq.com/",
+        "title": "Datadog"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.headquarters",
+      "citations": [
+       {
+        "url": "https://datadoghq.com/",
+        "title": "Datadog"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "ceo": "Olivier Pomel",
+     "headquarters": "New York City"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "Who is the CEO of Datadog and where is it headquartered?",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "ceo",
+      "headquarters"
+     ],
+     "properties": {
+      "ceo": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "Full name of the current CEO"
+      },
+      "headquarters": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "City of the headquarters"
+      }
+     },
+     "additionalProperties": false
+    }
+   },
+   "createdAt": "2026-12-20T23:52:45.597Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-20T23:52:47.108Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 1.931
+ }
+]

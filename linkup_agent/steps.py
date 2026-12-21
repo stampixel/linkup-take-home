@@ -272,6 +272,8 @@ EXTRACT_SYSTEM = """You read web search results and record evidence for research
 Each slot is one part of the task shown first. Read every slot question in the light of that task.
 For each result that bears on a slot, record:
 - value: the answer it gives to the slot question, as short as possible (a name, number with unit, date or place).
+  For amounts keep the scale the page uses: write "€3 billion" or "8,893 million", never a bare "3". If a table says its
+  figures are in millions or thousands, add that word to the number.
 - stance: "supports" if the page says the value is the answer now. "rules_out" only if the page says the value no
   longer holds: the person left, stepped down or was replaced in that role, or is described as its former holder.
   Holding another job as well (a board seat, an advisory role) does not rule a value out.

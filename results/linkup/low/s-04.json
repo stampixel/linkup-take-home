@@ -1,0 +1,56 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "s-04",
+ "status": "completed",
+ "structured": {
+  "headquarters": "Toronto, Canada",
+  "ceo": "Aidan Gomez"
+ },
+ "text": "Cohere, the Canadian AI company, is headquartered in Toronto, Canada. Its CEO is Aidan Gomez, and the checks found no sign that he has left or been replaced.",
+ "fields": {
+  "headquarters": {
+   "value": "Toronto, Canada",
+   "confidence": "high",
+   "citations": [
+    "https://graphiq.ai/dossier/cohere",
+    "https://en.wikipedia.org/wiki/Cohere",
+    "https://corpdigest.com/company/cohere/founders"
+   ],
+   "granularity": "field"
+  },
+  "ceo": {
+   "value": "Aidan Gomez",
+   "confidence": "high",
+   "citations": [
+    "https://shattered.io/cohere-ipo-timing-uncertain-revenue-doubling-25b-series-e-2026/",
+    "https://visionarytalks.com/who-owns-cohere/",
+    "https://www.clay.com/dossier/cohere-ceo"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006535,
+ "seconds": 7.46,
+ "raw_path": "results/linkup/low/s-04.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-185249-48bbcf",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 9122,
+   "outputTokens": 1245
+  },
+  "cost_split": {
+   "total": 0.006535,
+   "linkup": 0.005,
+   "model": 0.001535
+  },
+  "agent_status": "completed"
+ }
+}

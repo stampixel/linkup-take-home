@@ -1,0 +1,45 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "s-06",
+ "status": "completed",
+ "structured": {
+  "employees": 250.0
+ },
+ "text": "The headcount for Hugging Face is unconfirmed: the only figure found is approximately 250 employees, but this is low confidence because sources disagree and neither the date nor whether the figure is official settles which number is right. No confirmed answer can be given.",
+ "fields": {
+  "employees": {
+   "value": 250.0,
+   "confidence": "low",
+   "citations": [
+    "https://www.swfte.com/ai-company-profile/hugging-face",
+    "https://pitchbook.com/profiles/company/168527-08",
+    "https://en.wikipedia.org/wiki/Hugging_Face"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.017237,
+ "seconds": 11.08,
+ "raw_path": "results/linkup/low/s-06.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-185255-63399a",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 12731,
+   "outputTokens": 1928
+  },
+  "cost_split": {
+   "total": 0.017237,
+   "linkup": 0.015,
+   "model": 0.002237
+  },
+  "agent_status": "completed"
+ }
+}

@@ -1,0 +1,256 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_ef60d3587103403d83d9ed792bf501f1",
+   "status": "queued",
+   "createdAt": "2026-12-20T23:52:54.027Z"
+  },
+  "t": 0.226
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_ef60d3587103403d83d9ed792bf501f1",
+   "status": "running"
+  },
+  "t": 0.226
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_ef60d3587103403d83d9ed792bf501f1_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "db228abf-faa9-4ff1-8b6b-cfffbc7e429b",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_ef60d3587103403d83d9ed792bf501f1",
+   "output_index": 0
+  },
+  "t": 2.07
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_ef60d3587103403d83d9ed792bf501f1_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_ef60d3587103403d83d9ed792bf501f1",
+   "output_index": 0
+  },
+  "t": 2.07
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/guillaume-lample-7821095b",
+    "title": "Guillaume Lample",
+    "callId": "db228abf-faa9-4ff1-8b6b-cfffbc7e429b"
+   }
+  },
+  "t": 2.07
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/timothee-lacroix-59517977",
+    "title": "Timothee Lacroix",
+    "callId": "db228abf-faa9-4ff1-8b6b-cfffbc7e429b"
+   }
+  },
+  "t": 2.07
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/jcsamuelian",
+    "title": "Jean-Charles Samuelian-Werve",
+    "callId": "db228abf-faa9-4ff1-8b6b-cfffbc7e429b"
+   }
+  },
+  "t": 2.07
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/cedric-o",
+    "title": "Cédric O",
+    "callId": "db228abf-faa9-4ff1-8b6b-cfffbc7e429b"
+   }
+  },
+  "t": 2.071
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/jesuslanza",
+    "title": "Jesus Lanza Losa",
+    "callId": "db228abf-faa9-4ff1-8b6b-cfffbc7e429b"
+   }
+  },
+  "t": 2.071
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/arthur-mensch",
+    "title": "Arthur Mensch",
+    "callId": "db228abf-faa9-4ff1-8b6b-cfffbc7e429b"
+   }
+  },
+  "t": 2.071
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/alexandrelebrun",
+    "title": "Alex LeBrun",
+    "callId": "db228abf-faa9-4ff1-8b6b-cfffbc7e429b"
+   }
+  },
+  "t": 2.071
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/pierre-michel-lallican-18993129",
+    "title": "Pierre-Michel Lallican",
+    "callId": "db228abf-faa9-4ff1-8b6b-cfffbc7e429b"
+   }
+  },
+  "t": 2.071
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/cyrilverglas",
+    "title": "Cyril Verglas",
+    "callId": "db228abf-faa9-4ff1-8b6b-cfffbc7e429b"
+   }
+  },
+  "t": 2.071
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/sylvain-combettes",
+    "title": "Sylvain Combettes",
+    "callId": "db228abf-faa9-4ff1-8b6b-cfffbc7e429b"
+   }
+  },
+  "t": 2.071
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "db228abf-faa9-4ff1-8b6b-cfffbc7e429b"
+  },
+  "t": 2.071
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Arthur Mensch’s education background",
+   "tool": "search",
+   "callId": "db228abf-faa9-4ff1-8b6b-cfffbc7e429b"
+  },
+  "t": 2.071
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_ef60d3587103403d83d9ed792bf501f1",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Mistral AI's CEO is Arthur Mensch. His profile lists studies at École Polytechnique, ENS Paris-Saclay, Télécom Paris, and a PhD at Université Paris-Saclay.",
+    "grounding": [
+     {
+      "field": "structured.ceo",
+      "citations": [
+       {
+        "url": "https://linkedin.com/in/arthur-mensch",
+        "title": "Arthur Mensch"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.education",
+      "citations": [
+       {
+        "url": "https://linkedin.com/in/arthur-mensch",
+        "title": "Arthur Mensch"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "ceo": "Arthur Mensch",
+     "education": "École Polytechnique, ENS Paris-Saclay, Télécom Paris, and Université Paris-Saclay"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "Who is the CEO of Mistral AI and where did they study?",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "ceo",
+      "education"
+     ],
+     "properties": {
+      "ceo": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "Full name of the CEO"
+      },
+      "education": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "Institution(s) where they studied"
+      }
+     },
+     "additionalProperties": false
+    }
+   },
+   "createdAt": "2026-12-20T23:52:54.027Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-20T23:52:55.985Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 2.355
+ }
+]

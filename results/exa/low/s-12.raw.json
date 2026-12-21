@@ -1,0 +1,68 @@
+{
+ "id": "agent_run_0b2857537c0143e68c86277c25a0e8cb",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "As of December 20, 2026, the Federal Reserve's current federal funds target rate range is 4 to 4-1/4 percent, effective since December 10, 2026.",
+  "grounding": [
+   {
+    "field": "structured.target_range",
+    "citations": [
+     {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "title": "Federal Reserve Board - Implementation Note issued December 9, 2026"
+     },
+     {
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+      "title": "Federal Reserve issues FOMC statement"
+     },
+     {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "title": "Federal Reserve Board - Federal Reserve issues FOMC statement"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "target_range": "4 to 4-1/4 percent"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What is the current federal funds target rate range set by the US Federal Reserve?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "target_range"
+   ],
+   "properties": {
+    "target_range": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "The target range as printed by the Fed, e.g. '3-1/2 to 3-3/4 percent'"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "createdAt": "2026-12-20T23:52:49.661Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T23:52:51.626Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

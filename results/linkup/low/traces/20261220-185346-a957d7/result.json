@@ -1,0 +1,58 @@
+{
+ "id": "20261220-185346-a957d7",
+ "query": "What was Microsoft's operating margin in its most recent fiscal year?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Microsoft's operating margin in its most recent fiscal year, calculated as operating income divided by total revenue as reported in its annual 10-K filing, was 46.8%.",
+  "structured": {
+   "operating_margin_percent": 46.8
+  },
+  "grounding": [
+   {
+    "field": "operating_margin_percent",
+    "citations": [
+     {
+      "url": "https://sec-api.io/insights/financial-analysis-of-microsoft-fy2026-capital-intensity-against-a-record-margin",
+      "title": "Financial analysis of Microsoft, FY2026: capital intensity against a record margin",
+      "published": "2026-09-02",
+      "quote": "| Operating margin (%) | 46.8 | 45.6 | 1.2 pts | n/a |"
+     },
+     {
+      "url": "https://filings.tools/msft/10-k/2026-06-30",
+      "title": "Microsoft 2026 10-K Annual Report (MSFT) | filings.tools",
+      "published": "2026-07-29",
+      "quote": "Revenue rose 17.8% to $332 billion. Operating margin was 46.8%, against 45.6% the year before."
+     },
+     {
+      "url": "https://screwstreet.com/stock/MSFT/operating-margin",
+      "title": "Microsoft (MSFT) operating margin history: 46.8% in FY2026",
+      "published": "2026-06-30",
+      "quote": "Operating margin, FY2026  **46.8%**Year ended Jun 30, 2026"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006226,
+  "linkup": 0.005,
+  "model": 0.001226
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 9434,
+  "outputTokens": 565
+ },
+ "seconds": 5.16,
+ "trace": "results/linkup/low/traces/20261220-185346-a957d7",
+ "error": null
+}

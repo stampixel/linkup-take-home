@@ -1,0 +1,56 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "s-15",
+ "status": "completed",
+ "structured": {
+  "cfo": "Jeff Hoffmeister",
+  "previous_employer": "Morgan Stanley"
+ },
+ "text": "Shopify's CFO is reported to be Jeff Hoffmeister, but this is unconfirmed: the only support found is undated or older than 12 months, so it may be out of date and he could have left or been replaced. Morgan Stanley is confirmed as the employer of Shopify's current CFO before they joined Shopify, though the sources do not name the person in that confirmed fact, so linking it to Hoffmeister is not verified.",
+ "fields": {
+  "cfo": {
+   "value": "Jeff Hoffmeister",
+   "confidence": "medium",
+   "citations": [
+    "https://www.shopify.com/news/shopify-announces-leadership-changes",
+    "https://www.thefilingfool.com/filing/0001962732-26-000005",
+    "https://equibles.com/people/eb719249-fcee-4e8b-b1ff-5cf92859130e/jeff-hoffmeister"
+   ],
+   "granularity": "field"
+  },
+  "previous_employer": {
+   "value": "Morgan Stanley",
+   "confidence": "high",
+   "citations": [
+    "https://startupcfo.ca/who-is/who-is-the-cfo-of-shopify",
+    "https://betakit.com/shopify-swaps-cfo-coo-amid-financial-downturn/",
+    "https://www.yahoo.com/now/shopify-names-cfo-coo-shakeup-150657815.html"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.018603,
+ "seconds": 16.21,
+ "raw_path": "results/linkup/low/s-15.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-185319-faf851",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 21173,
+   "outputTokens": 2972
+  },
+  "cost_split": {
+   "total": 0.018603,
+   "linkup": 0.015,
+   "model": 0.003603
+  },
+  "agent_status": "completed"
+ }
+}

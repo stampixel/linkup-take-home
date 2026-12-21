@@ -1,0 +1,84 @@
+{
+ "id": "20261220-185249-48bbcf",
+ "query": "Where is Cohere headquartered and who is its CEO?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Cohere, the Canadian AI company, is headquartered in Toronto, Canada. Its CEO is Aidan Gomez, and the checks found no sign that he has left or been replaced.",
+  "structured": {
+   "headquarters": "Toronto, Canada",
+   "ceo": "Aidan Gomez"
+  },
+  "grounding": [
+   {
+    "field": "headquarters",
+    "citations": [
+     {
+      "url": "https://graphiq.ai/dossier/cohere",
+      "title": "Cohere Headquarters &amp; Office Locations | GraphIQ.ai",
+      "published": "2026-11-27",
+      "quote": "Toronto, Ontario, Canada."
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Cohere",
+      "title": "Cohere - Wikipedia",
+      "published": "2023-09-12",
+      "quote": "Headquarters: Toronto, Ontario, Canada · Area served: Worldwide · Key people: Aidan Gomez (CEO) Joëlle Pineau (chief AI officer) Phil Blunsom (chief scientist)"
+     },
+     {
+      "url": "https://corpdigest.com/company/cohere/founders",
+      "title": "Cohere Founders: Aidan Gomez, Nick Frosst & Ivan Zhang",
+      "published": null,
+      "quote": "Cohere Inc. Enterprise AI Foundation ModelsFounded 2019- HQ today: Toronto, Ontario, Canada"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "ceo",
+    "citations": [
+     {
+      "url": "https://shattered.io/cohere-ipo-timing-uncertain-revenue-doubling-25b-series-e-2026/",
+      "title": "Cohere IPO Delayed? Revenue Undisclosed [2026]",
+      "published": "2026-11-09",
+      "quote": "Aidan Gomez serves as CEO of Cohere, which is headquartered in Toronto."
+     },
+     {
+      "url": "https://visionarytalks.com/who-owns-cohere/",
+      "title": "Who Owns Cohere? Schwarz, Canada &amp; C$35.7B Series E (2026)",
+      "published": "2026-10-12",
+      "quote": "Aidan Gomez, a cofounder, is CEO and is quoted as CEO in Cohere's October 2026 Series E release."
+     },
+     {
+      "url": "https://www.clay.com/dossier/cohere-ceo",
+      "title": "Who is the CEO of Cohere in 2026? Aidan Gomez&#x27;s Bio | Clay",
+      "published": null,
+      "quote": "Cohere: Co-founder and CEO, September 2019 - Present"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006535,
+  "linkup": 0.005,
+  "model": 0.001535
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 9122,
+  "outputTokens": 1245
+ },
+ "seconds": 7.46,
+ "trace": "results/linkup/low/traces/20261220-185249-48bbcf",
+ "error": null
+}

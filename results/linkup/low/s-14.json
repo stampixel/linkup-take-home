@@ -1,0 +1,44 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "s-14",
+ "status": "completed",
+ "structured": {
+  "target": "Braze"
+ },
+ "text": "The most recent large acquisition announced by Salesforce, as of December 2026, is Braze. This was confirmed by code checking against its sources. No other details, such as deal size or announcement date, were provided in the checked facts.",
+ "fields": {
+  "target": {
+   "value": "Braze",
+   "confidence": "high",
+   "citations": [
+    "https://www.salesforce.com/news/press-releases/2026/10/20/salesforce-signs-definitive-agreement-to-acquire-braze/",
+    "https://navirum.com/2026/11/04/salesforce-acquisitions/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.00614,
+ "seconds": 5.58,
+ "raw_path": "results/linkup/low/s-14.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-185318-73df08",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 7578,
+   "outputTokens": 764
+  },
+  "cost_split": {
+   "total": 0.00614,
+   "linkup": 0.005,
+   "model": 0.00114
+  },
+  "agent_status": "completed"
+ }
+}

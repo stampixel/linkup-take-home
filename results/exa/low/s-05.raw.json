@@ -1,0 +1,98 @@
+{
+ "id": "agent_run_1c22722cf15a4bde86d5741c5e46d1eb",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Exa's total disclosed funding is $862,125,000, with its latest round being a $500,000,000 Series D.",
+  "grounding": [
+   {
+    "field": "structured.total_funding_usd",
+    "citations": [
+     {
+      "url": "https://exa.ai/",
+      "title": "Exa"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.latest_round_type",
+    "citations": [
+     {
+      "url": "https://exa.ai/",
+      "title": "Exa"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.latest_round_amount_usd",
+    "citations": [
+     {
+      "url": "https://exa.ai/",
+      "title": "Exa"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "latest_round_type": "Series D",
+   "total_funding_usd": 862125000,
+   "latest_round_amount_usd": 500000000
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What is Exa (exa.ai)'s total disclosed funding and its latest round?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "total_funding_usd",
+    "latest_round_type",
+    "latest_round_amount_usd"
+   ],
+   "properties": {
+    "latest_round_type": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Name of the latest round, e.g. 'Series C'"
+    },
+    "total_funding_usd": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "Total disclosed funding in US dollars as a plain number"
+    },
+    "latest_round_amount_usd": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "Size of the latest round in US dollars as a plain number"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "createdAt": "2026-12-20T23:52:43.916Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T23:52:45.665Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

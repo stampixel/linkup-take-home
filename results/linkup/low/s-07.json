@@ -1,0 +1,55 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "s-07",
+ "status": "completed",
+ "structured": {
+  "ceo": "Olivier Pomel",
+  "headquarters": "New York City"
+ },
+ "text": "The CEO of Datadog is Olivier Pomel, and the company is headquartered in New York City. Both facts were confirmed against their sources.",
+ "fields": {
+  "ceo": {
+   "value": "Olivier Pomel",
+   "confidence": "high",
+   "citations": [
+    "https://kalkine.com/news/announcements/datadog-ceo-pomel-sells-25365-shares-on-december-2-2026",
+    "https://www.ceo-watch.com/olivier-pomel-co-founder-ceo-of-datadog.html",
+    "https://www.clay.com/dossier/datadog-ceo"
+   ],
+   "granularity": "field"
+  },
+  "headquarters": {
+   "value": "New York City",
+   "confidence": "high",
+   "citations": [
+    "https://bipillinois.com/datadog-inc-senior-software-engineer-cloud-infrastructure",
+    "https://en.wikipedia.org/wiki/Datadog"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006431,
+ "seconds": 6.64,
+ "raw_path": "results/linkup/low/s-07.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-185256-158266",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 9486,
+   "outputTokens": 965
+  },
+  "cost_split": {
+   "total": 0.006431,
+   "linkup": 0.005,
+   "model": 0.001431
+  },
+  "agent_status": "completed"
+ }
+}

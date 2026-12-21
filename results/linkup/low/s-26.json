@@ -1,0 +1,43 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "s-26",
+ "status": "completed",
+ "structured": {
+  "adresse": "Maarweg 165, 50825 Colonia"
+ },
+ "text": "Die Adresse des Hauptsitzes von DeepL SE in Köln lautet laut bestätigter Prüfung: Maarweg 165, 50825 Köln (im Original als „Colonia“ angegeben, also dem lateinischen Namen für Köln).",
+ "fields": {
+  "adresse": {
+   "value": "Maarweg 165, 50825 Colonia",
+   "confidence": "high",
+   "citations": [
+    "https://www.deepl.com/it/publisher"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006181,
+ "seconds": 6.37,
+ "raw_path": "results/linkup/low/s-26.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-185357-2d4b29",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 5217,
+   "outputTokens": 1319
+  },
+  "cost_split": {
+   "total": 0.006181,
+   "linkup": 0.005,
+   "model": 0.001181
+  },
+  "agent_status": "completed"
+ }
+}

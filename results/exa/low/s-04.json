@@ -1,0 +1,48 @@
+{
+ "system": "exa",
+ "effort": "low",
+ "task_id": "s-04",
+ "status": "completed",
+ "structured": {
+  "ceo": "Aidan Gomez",
+  "headquarters": "Toronto, Canada"
+ },
+ "text": "Cohere is headquartered in Toronto, Canada, and its CEO is co-founder Aidan Gomez.",
+ "fields": {
+  "ceo": {
+   "value": "Aidan Gomez",
+   "confidence": "high",
+   "citations": [
+    "https://cohere.com/about",
+    "https://en.wikipedia.org/wiki/Cohere",
+    "https://www.forbes.com/companies/cohere/"
+   ],
+   "granularity": "field"
+  },
+  "headquarters": {
+   "value": "Toronto, Canada",
+   "confidence": "high",
+   "citations": [
+    "https://cohere.com/about",
+    "https://en.wikipedia.org/wiki/Cohere",
+    "https://www.forbes.com/companies/cohere/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.025,
+ "seconds": 2.085177290951833,
+ "raw_path": "results/exa/low/s-04.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_61b80ac33dbc42f7ab47171bba00f534",
+  "usage": {
+   "emails": 0,
+   "searches": 3,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.1
+  },
+  "events_path": "results/exa/low/s-04.events.json"
+ }
+}

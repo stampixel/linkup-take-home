@@ -1,0 +1,58 @@
+{
+ "id": "20261220-185351-e6106f",
+ "query": "What is Alphabet's most recently reported quarterly capital expenditure?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Alphabet's most recently reported quarterly capital expenditure, meaning purchases of property and equipment, is confirmed at $51,355 million (about $51.4 billion) as of December 2026.",
+  "structured": {
+   "capex_usd": 51355000000.0
+  },
+  "grounding": [
+   {
+    "field": "capex_usd",
+    "citations": [
+     {
+      "url": "https://www.fool.com/investing/2026/12/02/warning-ai-spending-push-alphabet-free-cash-flow-into-the-red/",
+      "title": "Warning: AI Spending Just Pushed Alphabet's Free Cash Flow Into the Red | The Motley Fool",
+      "published": "2026-12-02",
+      "quote": "But it spent $51.4 billion on capital expenditures (capex), mostly for artificial intelligence (AI) infrastructure."
+     },
+     {
+      "url": "https://www.datastudios.org/post/alphabet-q3-2026-results-google-cloud-doubles-30-7-billion-capex-51-billion",
+      "title": "Alphabet Q3 2026 results: Google Cloud doubles to $30.7B, capex hits $51.4B",
+      "published": "2026-10-31",
+      "quote": "Purchases of property and equipment reached $51,355 million in the third quarter, up 114% from $23,953 million a year earlier and equal to about 40% of quarterly revenue."
+     },
+     {
+      "url": "https://www.aighten.com/en/blog/alphabet-q3-2026-earnings-google-cloud-capex-cash-flow",
+      "title": "Alphabet Q3 2026 Earnings: Cloud Doubles, Cash Flow Negative",
+      "published": "2026-10-30",
+      "quote": "| Capital expenditures | $51.4B | $24.0B | +114% |"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006346,
+  "linkup": 0.005,
+  "model": 0.001346
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 9999,
+  "outputTokens": 692
+ },
+ "seconds": 5.71,
+ "trace": "results/linkup/low/traces/20261220-185351-e6106f",
+ "error": null
+}

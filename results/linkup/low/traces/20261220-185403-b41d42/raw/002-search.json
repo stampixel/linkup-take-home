@@ -1,0 +1,75 @@
+{
+ "results": [
+  {
+   "name": "Linkup - Linkup vs SERP",
+   "url": "https://www.linkup.so/blog/exa-vs-linkup",
+   "content": "Linkup operates its own web crawler and index, does not scrape Google or any other search engine&#x27;s result pages, and respects robots.txt across all…\nLinkup is not a SERP API. We do not scrape search engines. We operate as a web search API. We crawl the open web directly, respect web standards, and build an index designed for retrieval-augmented generation.\nOne depends on extracting data from search engine interfaces. The other operates its own search infrastructure. Linkup falls into the second category. We do not rely on Google’s results pages, rankings, or interfaces. We operate a proprietary, AI-native web index built through direct crawling and retrieval.\nYes. Linkup operates its own web crawler and index, does not scrape Google or any other search engine's result pages, and respects robots.txt across all crawled domains.\nSERP (Search Engine Results Page) services provide programmatic access to search engine results by automatically querying Google and extracting data from the results pages.",
+   "favicon": "https://favicons.linkup.so?domain=www.linkup.so",
+   "type": "text"
+  },
+  {
+   "name": "Linkup - Bring Your Own Cloud for Enterprise Search Explained",
+   "url": "https://www.linkup.so/blog/what-is-bring-your-own-cloud-for-search",
+   "content": "Linkup is the only web search API offering full BYOC, with both index and infrastructure deployed inside the customer VPC.\n- [94% F-score on Verified SimpleQA](https://www.linkup.so/blog/linkup-establishes-sota-performance-on-simpleqa)from the /search API, #1 among sub-second web search APIs.\n- 61% accuracy on SealQA-0 from the /research endpoint, #1 across the board.\n- Customer-defined index, so the search corpus matches your domain.\nLinkup is the only web search API that offers full BYOC, deploying both the index and the infrastructure inside the customer VPC.",
+   "favicon": "https://favicons.linkup.so?domain=www.linkup.so",
+   "type": "text"
+  },
+  {
+   "name": "Linkup - Building Web Search for AI #1 Mercator",
+   "url": "https://www.linkup.so/blog/how-we-crawl-the-web-for-ai-search",
+   "content": "We named Linkup&#x27;s crawler after Gerardus Mercator, the 16th-century Flemish cartographer behind the 1569 map projection that let sailors…\nStormCrawler runs on top of Apache Storm, a distributed stream-processing engine, so we inherit a battle-tested crawl core and spend our own effort on the parts that are specific to us. A StormCrawler pipeline is a Storm topology: a directed graph of spouts (sources) and bolts (processing stages), each running as many parallel tasks spread across worker processes on many machines. Ours looks like this: The frontier lives in a sharded, queryable index.\nWe think it is the right set of trade-offs for feeding an AI search engine, and it is not the only one worth making. Two things we deliberately left out, each big enough for its own post: what happens to a page after the crawler hands it off (clean markdown, atomic indexing, contextual embeddings, and comparing a billion vectors with XOR and popcount), and how we get petabytes of crawled data out of the pipeline and into storage without losing any of it, which was its own months-long adventure.\nThe reason crawling is actually hard is that the thing you are walking is enormous, adversarial, and never stops growing. Getting from the napkin sketch to Mercator, the crawler that feeds our AI search engine, took years, and almost none of the difficulty is in the part you would have guessed.\nLatency is the time to fetch one page, and the server's response time is out of your hands. Some servers answer in 50 milliseconds, some take five seconds, and no amount of engineering on your side changes that.",
+   "favicon": "https://favicons.linkup.so?domain=www.linkup.so",
+   "type": "text"
+  },
+  {
+   "name": "Linkup - Aleph Alpha x Linkup: Sovereign AI Search",
+   "url": "https://www.linkup.so/case-studies/aleph-alpha-sovereign-search",
+   "content": "# Aleph Alpha x Linkup: sovereignty doesn't stop at the model layer\nIn short, Linkup was the only European web search API that did not force a trade-off between sovereignty and quality.\n- **EU-native infrastructure.**Linkup's index and infrastructure are hosted in the EU.\n- **Zero data retention by default,**and GDPR compliance as a default rather than an add-on — a decisive factor for Aleph Alpha's positioning in the German market specifically.\n- **An owned index built on quality.**Linkup's own proprietary index meant Aleph Alpha wasn't trading answer quality for sovereignty — the main gap it found with every other EU alternative.\n- **Enterprise-grade delivery,**to match Aleph Alpha's production traffic.\nUsing Linkup, Aleph Alpha now offers what it calls “the missing piece of the sovereign stack”: a search layer that matches the same EU-hosted, GDPR-compliant standard as its solutions and models — without compromising on quality.",
+   "favicon": "https://favicons.linkup.so?domain=www.linkup.so",
+   "publishedAt": "2026-10-06",
+   "type": "text"
+  },
+  {
+   "name": "Linkup - Rewind: Searching the Web as It Was",
+   "url": "https://www.linkup.so/blog/rewind-searching-the-web-as-it-was",
+   "content": "Today we’re introducing [Rewind](https://www.linkup.so/use-cases/time-machine), linkup’s historical search engine. It lets an agent search and read the web as it stood at the end of any covered day, using only what linkup’s index had captured by then. The cutoff applies to the pages an agent finds, the text it reads and the statistics that rank its results. We are building Rewind at the scale of the web itself: over 500 billion pages, a decade of web history, and an architecture designed from the ground up for AI training and evaluation.",
+   "favicon": "https://favicons.linkup.so?domain=www.linkup.so",
+   "type": "text"
+  },
+  {
+   "name": "Google vs. SERP APIs: Why Linkup Users Stay Safe",
+   "url": "https://www.linkup.so/blog/linkup-safe-alternative-serpapi",
+   "content": "Linkup is not a SERP API. We do not scrape search engines.  \nWe operate as a web search API. We crawl the open web directly, respect web standards, and build an index designed for retrieval-augmented generation.\nWe crawl the web, identify relevant content, split it into meaningful chunks, vectorize those chunks, and make them retrievable using vector distance.\nWe've detailed how valuable is the alternative in one of our previous [blog post](https://www.linkup.so/blog/linkup-safe-alternative-serpapi/from-6-fragile-calls-to-1-reliable-endpoint)\nLinkup falls into the second category. We do not rely on Google’s results pages, rankings, or interfaces. We operate a proprietary, AI-native web index built through direct crawling and retrieval.",
+   "favicon": "https://favicons.linkup.so?domain=www.linkup.so",
+   "type": "text"
+  },
+  {
+   "name": "Linkup - Deep Research Tool Case Study",
+   "url": "https://www.linkup.so/case-studies/built-internal-productivity-deep-research-tool",
+   "content": "They rebuilt its internal AI tool with **Linkup as the web retrieval layer,**fundamentally changing how the system operates. Rather than generating answers from static memory or financial databases, it now retrieves current, structured information in real time before reasoning begins.  \nLinkup provides stronger international coverage than traditional search engines and is particularly effective at handling multi-intent queries. Because Linkup serves a large number of global enterprises operating across jurisdictions, industries, and regulatory environments, our proprietary index retrieves diverse and regionally relevant sources – not just high-traffic or SEO- visible content. Linkup is also optimized for multi-entity and multi-hop queries (read more in our benchmark [here](https://www.linkup.so/blog/evaluating-ai-search-systems-on-complex-queries)) – retrieving results that span company, geography, regulatory framework, and thematic dimensions within a single search.\nLinkup enables higher data refresh rates, enhancing time-sensitive use cases, and targeted indexing of domain-specific sources such as regulatory filings, legal databases, and proprietary research. Linkup’s enterprise plans provide both standardization and precision. They enable a single, governed AI search infrastructure that serves highly differentiated departmental needs – all without compromising consistency, accuracy, security, or compliance.",
+   "favicon": "https://favicons.linkup.so?domain=www.linkup.so",
+   "type": "text"
+  },
+  {
+   "name": "Linkup - Linkup and Cloudflare: permission-based web access for AI",
+   "url": "https://www.linkup.so/blog/linkup-cloudflare-permission-based-web-access",
+   "content": "## Where Linkup stands  \nLinkup was one of the companies named in Cloudflare's announcement as supporting the permission-based model, alongside publishers, media groups and platforms such as Reddit, Quora, Pinterest and Stack Overflow.\n> “High-quality, trusted content is the lifeblood of Linkup’s answer engine, ensuring we deliver reliable insights to our customers.\nLinkup operates two bots, each with its own user agent and its own published IP ranges:  \n- **LinkupBot**is our web crawler. It retrieves publicly accessible pages to build and maintain the Linkup search index, and it respects robots.txt.\n- **Linkup-User**fetches a single page on demand, when an application built on the Linkup API asks for the content of a specific URL. It does not crawl and does not follow links.",
+   "favicon": "https://favicons.linkup.so?domain=www.linkup.so",
+   "type": "text"
+  },
+  {
+   "name": "Linkup - Web RAG: From 6 Fragile Calls to 1 Reliable Endpoint",
+   "url": "https://www.linkup.so/blog/from-6-fragile-calls-to-1-reliable-endpoint",
+   "content": "Think of it as a single‑endpoint, web‑grounded Q&amp;A engine: you send a plain‑language question and it quietly handles the querying…\nWhat is Linkup? Think of it as a single‑endpoint, web‑grounded Q&A engine: you send a plain‑language question and it quietly handles the querying, crawling, chunking, re‑ranking and answer synthesis—no proxies, captchas or vector DB babysitting required.\nLoading blog post...",
+   "favicon": "https://favicons.linkup.so?domain=www.linkup.so",
+   "type": "text"
+  },
+  {
+   "name": "Linkup - How to Migrate from Exa to Linkup (Without Breaking Your Integration)",
+   "url": "https://www.linkup.so/blog/how-to-migrate-from-exa-to-linkup",
+   "content": "Linkup's model inverts this. There are far fewer parameters on purpose. Everything that Exa expressed as configuration, Linkup expresses through the query text. The query is an instruction to a search agent, not a description of a target page.\nIf you have many call sites to migrate, the fastest path is to give a coding agent a representative sample of your existing Exa calls along with [linkup-for-agents](https://github.com/LinkupPlatform/linkup-for-agents) - Linkup's context pack of knowledge files, workflow recipes, and prompt templates - and have it produce the translated versions.\nThe full parameter documentation and SDK references are in [Linkup's official docs](https://docs.linkup.so). If you migrated from another provider, the same approach applies - Linkup's [guide for migrating from Tavily](https://www.linkup.so/blog/how-to-migrate-from-tavily-to-linkup) covers the equivalent steps for that API.",
+   "favicon": "https://favicons.linkup.so?domain=www.linkup.so",
+   "type": "text"
+  }
+ ]
+}

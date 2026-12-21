@@ -1,0 +1,58 @@
+{
+ "id": "20261220-185314-fe954e",
+ "query": "What is the latest Claude model released by Anthropic?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The only fact available is unconfirmed: a source suggests Claude Fable 5.2 as the most recently released Claude model as of December 2026, but this is low confidence because sources disagree and neither the release date nor whether it is an official Anthropic release could be settled. So I cannot confirm the latest Claude model from the checked material.",
+  "structured": {
+   "model": "Claude Fable 5.2"
+  },
+  "grounding": [
+   {
+    "field": "model",
+    "citations": [
+     {
+      "url": "https://www.contextstudios.ai/blog/anthropic-updates-december-2026-claude",
+      "title": "Anthropic Updates December 2026: What Claude Can Do Now",
+      "published": "2026-12-18",
+      "quote": "Claude Fable 5.2 is intended for especially demanding reasoning and long agentic tasks, and Claude Haiku 5.5 for high volume and low latency."
+     },
+     {
+      "url": "https://forecast.agenticlearning.ai/scans/v2/9744",
+      "title": "Next Fable Model (5.3+) released by December 31, 2026? | Forecasting Agent",
+      "published": "2026-12-15",
+      "quote": "The Claude Platform models overview lists Claude Fable 5.2 (claude-fable-5-2) as the latest Fable model."
+     },
+     {
+      "url": "https://aitoolsreview.co.uk/insights/next-claude-model",
+      "title": "What's the Next Claude Model? Anthropic's New Roadmap (December 2026) - AIToolsReview",
+      "published": "2026-06-23",
+      "quote": "As of 21 November 2026, Anthropic has not announced its next Claude model. Its newest release is Claude Fable 5.2, with the vetted-access Mythos 5.2, launched on 9 November 2026 at $8/$40 per million tokens (about £6.30/£31.60)."
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: Claude Mythos 5.2, Claude Opus 5.5, Claude Fable 5.2 and Claude Mythos 5.2, Claude Haiku 5.5"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.014456,
+  "linkup": 0.011,
+  "model": 0.003456
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 1,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 22240,
+  "outputTokens": 2464
+ },
+ "seconds": 12.53,
+ "trace": "results/linkup/low/traces/20261220-185314-fe954e",
+ "error": null
+}

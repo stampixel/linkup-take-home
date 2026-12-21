@@ -1,0 +1,45 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "s-23",
+ "status": "completed",
+ "structured": {
+  "capex_usd": 51355000000.0
+ },
+ "text": "Alphabet's most recently reported quarterly capital expenditure, meaning purchases of property and equipment, is confirmed at $51,355 million (about $51.4 billion) as of December 2026.",
+ "fields": {
+  "capex_usd": {
+   "value": 51355000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://www.fool.com/investing/2026/12/02/warning-ai-spending-push-alphabet-free-cash-flow-into-the-red/",
+    "https://www.datastudios.org/post/alphabet-q3-2026-results-google-cloud-doubles-30-7-billion-capex-51-billion",
+    "https://www.aighten.com/en/blog/alphabet-q3-2026-earnings-google-cloud-capex-cash-flow"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006346,
+ "seconds": 5.71,
+ "raw_path": "results/linkup/low/s-23.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-185351-e6106f",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 9999,
+   "outputTokens": 692
+  },
+  "cost_split": {
+   "total": 0.006346,
+   "linkup": 0.005,
+   "model": 0.001346
+  },
+  "agent_status": "completed"
+ }
+}

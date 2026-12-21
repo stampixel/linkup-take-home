@@ -1,0 +1,50 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "s-27",
+ "status": "completed",
+ "structured": {
+  "year": null,
+  "founder": "Christophe Vasseur"
+ },
+ "text": "The founding year of the Paris bakery Du Pain et des Idées has no answer, because no source checked supported any year. The founder is unconfirmed: the name Christophe Vasseur was found, but with medium confidence, since the supporting source is undated or more than 12 months old.",
+ "fields": {
+  "year": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "founder": {
+   "value": "Christophe Vasseur",
+   "confidence": "medium",
+   "citations": [
+    "https://www.dupainetdesidees.com/en"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.018687,
+ "seconds": 14.32,
+ "raw_path": "results/linkup/low/s-27.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-185358-e1b618",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 23779,
+   "outputTokens": 2619
+  },
+  "cost_split": {
+   "total": 0.018687,
+   "linkup": 0.015,
+   "model": 0.003687
+  },
+  "agent_status": "completed"
+ }
+}

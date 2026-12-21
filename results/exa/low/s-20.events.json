@@ -1,0 +1,238 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_2c90de36dc40429a8444c9e84d7fef01",
+   "status": "queued",
+   "createdAt": "2026-12-20T23:52:56.347Z"
+  },
+  "t": 0.218
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_2c90de36dc40429a8444c9e84d7fef01",
+   "status": "running"
+  },
+  "t": 0.218
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_2c90de36dc40429a8444c9e84d7fef01_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "55f71bba-3366-4643-b97a-506f0628259a",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_2c90de36dc40429a8444c9e84d7fef01",
+   "output_index": 0
+  },
+  "t": 2.374
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_2c90de36dc40429a8444c9e84d7fef01_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_2c90de36dc40429a8444c9e84d7fef01",
+   "output_index": 0
+  },
+  "t": 2.374
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/R3.htm",
+    "callId": "55f71bba-3366-4643-b97a-506f0628259a"
+   }
+  },
+  "t": 2.374
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.apple.com/newsroom/pdfs/fy2026q4/FY26_Q4_Consolidated_Financial_Statements.pdf",
+    "title": "Apple Inc.",
+    "callId": "55f71bba-3366-4643-b97a-506f0628259a"
+   }
+  },
+  "t": 2.374
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/dxxfzcr7vq3/financials?year=2026",
+    "title": "Apple (AAPL) — Financials, fiscal year 2026",
+    "callId": "55f71bba-3366-4643-b97a-506f0628259a"
+   }
+  },
+  "t": 2.374
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/R40.htm",
+    "title": "Apple Inc. Form 10-K for the period ended September 26, 2026: Revenue - Disaggregated Net Sales and Portion of Net Sales That Was Previously Deferred",
+    "callId": "55f71bba-3366-4643-b97a-506f0628259a"
+   }
+  },
+  "t": 2.374
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026.txt",
+    "callId": "55f71bba-3366-4643-b97a-506f0628259a"
+   }
+  },
+  "t": 2.374
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://signalfresco.com/charts/apple-annual-revenue-by-product-iphone-services-mac-ipad-wearables-10k-2026/",
+    "title": "Apple FY2026: iPhone net sales reach $254.098 billion",
+    "callId": "55f71bba-3366-4643-b97a-506f0628259a"
+   }
+  },
+  "t": 2.374
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://insights.lynoriq.com/companies/apple-inc-aapl",
+    "title": "Apple (AAPL) FY2026 10-K: Revenue +15%, ROE 142.3% | LYNORIQ",
+    "callId": "55f71bba-3366-4643-b97a-506f0628259a"
+   }
+  },
+  "t": 2.374
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.stock-analysis-on.net/NASDAQ/Company/Apple-Inc/Financial-Statement/Income-Statement",
+    "title": "Apple Inc. (NASDAQ:AAPL) | Income Statement",
+    "callId": "55f71bba-3366-4643-b97a-506f0628259a"
+   }
+  },
+  "t": 2.374
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.investing.com/pro/KAS:AAPL_KZ/explorer/total_rev",
+    "title": "Apple Inc (KAS:AAPL_KZ)  Revenue - Investing.com",
+    "callId": "55f71bba-3366-4643-b97a-506f0628259a"
+   }
+  },
+  "t": 2.374
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://finvincio.com/apple-aapl-fy-2026-10-k-analysis/",
+    "title": "Apple (AAPL) FY 2026 10-K Analysis (Filed 2026) | Explained for Beginners - Finvincio – Stock Investing for Beginners",
+    "callId": "55f71bba-3366-4643-b97a-506f0628259a"
+   }
+  },
+  "t": 2.374
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "55f71bba-3366-4643-b97a-506f0628259a"
+  },
+  "t": 2.374
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Apple fiscal-year net sales figures",
+   "tool": "search",
+   "callId": "55f71bba-3366-4643-b97a-506f0628259a"
+  },
+  "t": 2.374
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_2c90de36dc40429a8444c9e84d7fef01",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Apple's total net sales in its most recent fiscal year (fiscal 2026, ended September 26, 2026) per its 10-K were **$478,834,000,000**.",
+    "grounding": [
+     {
+      "field": "structured.net_sales_usd",
+      "citations": [
+       {
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/R40.htm",
+        "title": "Apple Inc. Form 10-K for the period ended September 26, 2026: Revenue - Disaggregated Net Sales and Portion of Net Sales That Was Previously Deferred"
+       },
+       {
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026.txt"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "net_sales_usd": 478834000000
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "What was Apple's total net sales in its most recent fiscal year, per its 10-K?",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "net_sales_usd"
+     ],
+     "properties": {
+      "net_sales_usd": {
+       "type": [
+        "number",
+        "null"
+       ],
+       "description": "Total net sales in US dollars as a plain number"
+      }
+     },
+     "additionalProperties": false
+    }
+   },
+   "createdAt": "2026-12-20T23:52:56.347Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-20T23:52:58.550Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 2.516
+ }
+]

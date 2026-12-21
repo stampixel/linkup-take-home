@@ -1,0 +1,84 @@
+{
+ "id": "20261220-185242-72f032",
+ "query": "Who is the current CEO of Anthropic and where is the company headquartered?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Dario Amodei is confirmed as the current CEO of Anthropic. The headquarters location is unconfirmed: the sources point to San Francisco, California, but they disagree and neither their dates nor their official status resolves the conflict, so this answer is low confidence.",
+  "structured": {
+   "ceo": "Dario Amodei",
+   "headquarters": "San Francisco, California"
+  },
+  "grounding": [
+   {
+    "field": "ceo",
+    "citations": [
+     {
+      "url": "https://www.growthcab.com/who-is-the-ceo-of-anthropic",
+      "title": "Who Is the CEO of Anthropic? Dario Amodei in 2026",
+      "published": "2026-12-17",
+      "quote": "As of December 17, 2026, Dario Amodei is the Anthropic CEO."
+     },
+     {
+      "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+      "title": "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI - CBS News",
+      "published": "2026-12-13",
+      "quote": "The most powerful man in the most important industry in the world is Dario Amodei, the 43-year-old CEO of the artificial intelligence giant Anthropic."
+     },
+     {
+      "url": "https://outpoll.com/de/event/dario-amodei-out-as-anthropic-ceo-in-2026",
+      "title": "Tritt Dario Amodei 2026 als CEO von Anthropic zurück? Quoten &amp; Prognosen | Outpoll",
+      "published": "2026-11-30",
+      "quote": "Dario Amodei, Mitgründer und CEO von Anthropic seit 2021, läutete am 19. November 2026 die Eröffnungsglocke an der Nasdaq für den rekordverdächtigen Börsengang des Unternehmens."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "headquarters",
+    "citations": [
+     {
+      "url": "https://www.anthropic.com/transparency/voluntary-commitments",
+      "title": "Anthropic’s Transparency Hub \\ Anthropic",
+      "published": null,
+      "quote": "Anthropic is a public benefit corporation (PBC) headquartered in San Francisco, California."
+     },
+     {
+      "url": "https://derrick-app.com/company/anthropic",
+      "title": "Anthropic Company Profile: HQ, Leadership, Tech & Key Facts",
+      "published": "2026-11-30",
+      "quote": "Anthropic's headquarters is at 500 Howard Street, San Francisco, California 94105, United States (as of 2026-11-30)."
+     },
+     {
+      "url": "https://unanswered.io/guide/anthropic-based",
+      "title": "Where is Anthropic based? · Unanswered",
+      "published": "2026-11-26",
+      "quote": "Anthropic's headquarters are located at **500 Howard Street, San Francisco, California, United States**."
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: San Francisco, CA"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.01381,
+  "linkup": 0.011,
+  "model": 0.00281
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 1,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 19377,
+  "outputTokens": 1745
+ },
+ "seconds": 11.78,
+ "trace": "results/linkup/low/traces/20261220-185242-72f032",
+ "error": null
+}

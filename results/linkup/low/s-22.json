@@ -1,0 +1,43 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "s-22",
+ "status": "completed",
+ "structured": {
+  "deliveries": 1636129.0
+ },
+ "text": "The only figure found is 1,636,129 vehicles delivered by Tesla in calendar year 2025, but it is unconfirmed: it comes from one unofficial source, so its accuracy is medium confidence and it could not be verified against Tesla's own reporting. No official confirmation was found, so this should be treated as a provisional answer.",
+ "fields": {
+  "deliveries": {
+   "value": 1636129.0,
+   "confidence": "medium",
+   "citations": [
+    "https://www.quantumrun.com/consulting/tesla-statistics/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.00632,
+ "seconds": 6.57,
+ "raw_path": "results/linkup/low/s-22.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-185349-de2470",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 6967,
+   "outputTokens": 1246
+  },
+  "cost_split": {
+   "total": 0.00632,
+   "linkup": 0.005,
+   "model": 0.00132
+  },
+  "agent_status": "completed"
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "id": "agent_run_46c95807b14a4c549a2f42a5c6b038ed",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Selon les sources du registre des entreprises français (RNE/Sirene), le siège social de Mistral AI est au 15 rue des Halles, 75001 Paris.",
+  "grounding": [
+   {
+    "field": "structured.adresse",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/mistral-ai-952418325",
+      "title": "Société MISTRAL AI à 75001 PARIS - SIREN 952 418 325 | L’Annuaire des Entreprises"
+     },
+     {
+      "url": "https://mistral.ai/fr/legal/",
+      "title": "Mentions légales | Mistral"
+     },
+     {
+      "url": "https://recherche-entreprises.api.gouv.fr/search?q=952418325"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "adresse": "15 rue des Halles, 75001 Paris"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Quelle est l'adresse du siège social de Mistral AI selon le registre des entreprises français ?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "adresse"
+   ],
+   "properties": {
+    "adresse": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Adresse du siège social (numéro, rue, code postal, ville)"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "createdAt": "2026-12-20T23:53:00.156Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T23:53:02.227Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

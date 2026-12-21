@@ -21,12 +21,12 @@ from dataclasses import dataclass, field
 import jsonschema
 
 from .config import EFFORTS, Effort, Features, SEARCH_PRICE, load_env
-from .ledger import Evidence, Ledger, Slot, Verdict, is_official, parse_number, same_row, same_value
+from .ledger import NUMBER, _SCALE, Evidence, Ledger, Slot, Verdict, is_official, parse_number, same_row, same_value, to_float
 from .linkup import LinkupClient, SearchHit
 from .llm import AnthropicModel, ModelClient, ModelError, ModelReply, price
 from .steps import (MAX_HIT_CHARS, MAX_PAGE_CHARS, MAX_TOKENS, FetchSpec, ListSpec, SearchSpec, check, discover, extract, follow_up, plan, to_candidates,
                     to_evidence, write_text)
-from .text import find_date
+from .text import find_date, normalize
 from .trace import Trace
 
 FETCH_PRICE_PLAIN = 0.001
@@ -422,7 +422,23 @@ def _types(node: dict) -> set[str]:
     return set(t) if isinstance(t, list) else {t}
 
 
-def _coerce(value: str | None, leaf: dict):
+_UNIT_IN_FIELD = re.compile(r"billion|million|thousand|\bbn\b|\bmn\b|in (?:usd )?(?:m|k|b)\b")
+
+
+def with_quote_scale(value: str, quote: str) -> float | None:
+    """The value as a number, with the scale word the quote puts beside that same number ("3" from "€3 billion" is 3e9).
+    A value that already carries its scale, or whose quote gives none, is returned as it is."""
+    number = parse_number(value)
+    if number is None:
+        return None
+    for m in NUMBER.finditer(normalize(quote or "")):
+        raw = to_float(m[1])
+        if raw is not None and abs(raw - number) < 1e-9 and m[2] in _SCALE:
+            return raw * _SCALE[m[2]]
+    return number
+
+
+def _coerce(value: str | None, leaf: dict, quotes: list[str] | None = None, name: str = ""):
     """Convert a found value to the schema's type. Returns (value, ok)."""
     if value is None:
         return None, True
@@ -431,6 +447,13 @@ def _coerce(value: str | None, leaf: dict):
         return value, True
     if "integer" in types or "number" in types:
         number = parse_number(value)
+        if number is not None and not _UNIT_IN_FIELD.search(f"{name} {leaf.get('description', '')}".lower()):
+            # The field wants plain units. If the model shortened "€3 billion" to "3", take the scale from its own quote.
+            for q in quotes or []:
+                scaled = with_quote_scale(value, q)
+                if scaled is not None and scaled != number:
+                    number = scaled
+                    break
         if number is not None:
             return (int(round(number)) if "integer" in types else number), True
     if "boolean" in types:
@@ -490,7 +513,7 @@ def _build_output(state: _State, schema, rows, slots, unsupported, verdicts):
                             grounding.append({"field": f"{name}[{i}].{key}", "citations": [], "confidence": None, "note": "from input"})
     for s in slots:
         v = verdicts[s.id]
-        value, ok = _coerce(v.value, _leaf_schema(schema, s.path))
+        value, ok = _coerce(v.value, _leaf_schema(schema, s.path), [c.quote for c in v.citations], s.path)
         _set(structured, s.path, value)
         grounding.append(_grounding(state, s, v, s.path, ok))
         if value is None:
@@ -586,7 +609,7 @@ def list_output(ledger: Ledger, spec: ListSpec, today: dt.date, schema: dict, st
                           "confidence": name_v.confidence if name_v else None, "note": note})
         for field_name in spec.fields:
             v = verdicts[f"{spec.path}[{i}].{field_name}"]
-            value, ok = _coerce(v.value, (item_schema.get("properties") or {}).get(field_name, {}))
+            value, ok = _coerce(v.value, (item_schema.get("properties") or {}).get(field_name, {}), [c.quote for c in v.citations], field_name)
             row[field_name] = value
             slot = next(s for s in ledger.slots if s.id == f"{spec.path}[{i}].{field_name}")
             entry = _grounding(state, slot, v, f"{spec.path}[{j}].{field_name}", ok) if state else {

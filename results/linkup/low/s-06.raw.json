@@ -1,0 +1,58 @@
+{
+ "id": "20261220-185255-63399a",
+ "query": "How many employees does Hugging Face have, approximately?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The headcount for Hugging Face is unconfirmed: the only figure found is approximately 250 employees, but this is low confidence because sources disagree and neither the date nor whether the figure is official settles which number is right. No confirmed answer can be given.",
+  "structured": {
+   "employees": 250.0
+  },
+  "grounding": [
+   {
+    "field": "employees",
+    "citations": [
+     {
+      "url": "https://www.swfte.com/ai-company-profile/hugging-face",
+      "title": "Hugging Face AI Company Profile — Funding, Models, Leadership & Strategy",
+      "published": null,
+      "quote": "The company is led by Clement Delangue and has scaled to approximately 250 employees, with +40% YoY year-over-year headcount growth."
+     },
+     {
+      "url": "https://pitchbook.com/profiles/company/168527-08",
+      "title": "Hugging Face 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+      "published": null,
+      "quote": "Hugging Face has 250 total employees."
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Hugging_Face",
+      "title": "Hugging Face",
+      "published": null,
+      "quote": "num employees: 250"
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: 1,262 employees (LinkedIn, December 2026), roughly 650-770 (third-party trackers; not disclosed by company), 1,140 (449 on RocketReach), approximately 635, 280 people, approximately 170, 101-250 headcount, 270 headcount, 449 people, 1,112 employees (LinkedIn)"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.017237,
+  "linkup": 0.015,
+  "model": 0.002237
+ },
+ "usage": {
+  "searches": 3,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 12731,
+  "outputTokens": 1928
+ },
+ "seconds": 11.08,
+ "trace": "results/linkup/low/traces/20261220-185255-63399a",
+ "error": null
+}

@@ -1,0 +1,64 @@
+{
+ "id": "agent_run_8f3defa6ceca476591fe0bb8f1e47825",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Der Hauptsitz von DeepL in Köln ist in der Unternehmensimpressum- und Registerangabe als Maarweg 165, 50825 Köln angegeben.",
+  "grounding": [
+   {
+    "field": "structured.adresse",
+    "citations": [
+     {
+      "url": "https://www.deepl.com/de/publisher",
+      "title": "DeepL-Impressum"
+     },
+     {
+      "url": "https://lei.bloomberg.com/leis/view/391200R5PLBD11JIO417",
+      "title": "DeepL SE - LEI: 391200R5PLBD11JIO417"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "adresse": "Maarweg 165, 50825 Köln"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Was ist die Adresse des Hauptsitzes von DeepL in Köln?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "adresse"
+   ],
+   "properties": {
+    "adresse": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Adresse des Hauptsitzes (Straße, PLZ, Ort)"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "createdAt": "2026-12-20T23:53:01.398Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T23:53:03.143Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

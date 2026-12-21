@@ -1,0 +1,75 @@
+{
+ "id": "agent_run_3e7842dbd35f4a2d9579dcdc0e58b53f",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "The latest INSEE population figure for Annecy (commune 74010) is 132,117 inhabitants, the 2023 population municipale (populations de référence en vigueur au 1er janvier 2026). INSEE also reports a total population of 134,985 when including the population comptée à part.",
+  "grounding": [
+   {
+    "field": "structured.population",
+    "citations": [
+     {
+      "url": "https://www.insee.fr/fr/statistiques/8643952?geo=COM-74010",
+      "title": "Populations de référence 2023 − Commune d'Annecy (74010) | Insee"
+     },
+     {
+      "url": "https://www.insee.fr/fr/statistiques/1405599?geo=COM-74010",
+      "title": "Comparateur de territoires − Commune d'Annecy (74010) | Insee"
+     },
+     {
+      "url": "https://www.insee.fr/fr/statistiques/2011101?geo=COM-74010",
+      "title": "Dossier complet − Commune d'Annecy (74010) | Insee"
+     },
+     {
+      "url": "https://geo.api.gouv.fr/communes/74010?fields=nom%2Cpopulation%2Cdepartement%2Cregion%2Cepci"
+     },
+     {
+      "url": "https://www.ville-annecy.fr/annecy-en-chiffres/",
+      "title": "Annecy en chiffres : population, superficie et repères"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "population": 132117
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What is the population of Annecy, France per the latest INSEE figure?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "population"
+   ],
+   "properties": {
+    "population": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "Population as a plain number"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "createdAt": "2026-12-20T23:53:02.870Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T23:53:05.055Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "s-13",
+ "status": "completed",
+ "structured": {
+  "model": "Claude Fable 5.2"
+ },
+ "text": "The only fact available is unconfirmed: a source suggests Claude Fable 5.2 as the most recently released Claude model as of December 2026, but this is low confidence because sources disagree and neither the release date nor whether it is an official Anthropic release could be settled. So I cannot confirm the latest Claude model from the checked material.",
+ "fields": {
+  "model": {
+   "value": "Claude Fable 5.2",
+   "confidence": "low",
+   "citations": [
+    "https://www.contextstudios.ai/blog/anthropic-updates-december-2026-claude",
+    "https://forecast.agenticlearning.ai/scans/v2/9744",
+    "https://aitoolsreview.co.uk/insights/next-claude-model"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.014456,
+ "seconds": 12.53,
+ "raw_path": "results/linkup/low/s-13.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-185314-fe954e",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 22240,
+   "outputTokens": 2464
+  },
+  "cost_split": {
+   "total": 0.014456,
+   "linkup": 0.011,
+   "model": 0.003456
+  },
+  "agent_status": "completed"
+ }
+}

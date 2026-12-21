@@ -1,0 +1,265 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_db1c554f3ae646d1ab1747f0ce42ae43",
+   "status": "queued",
+   "createdAt": "2026-12-20T23:52:56.041Z"
+  },
+  "t": 0.249
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_db1c554f3ae646d1ab1747f0ce42ae43",
+   "status": "running"
+  },
+  "t": 0.249
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_db1c554f3ae646d1ab1747f0ce42ae43_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "ed2ee7ac-158c-4cc5-be00-c82bec07e196",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_db1c554f3ae646d1ab1747f0ce42ae43",
+   "output_index": 0
+  },
+  "t": 1.998
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_db1c554f3ae646d1ab1747f0ce42ae43_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_db1c554f3ae646d1ab1747f0ce42ae43",
+   "output_index": 0
+  },
+  "t": 1.998
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ecb.europa.eu/ecb/decisions/html/cvlagarde.en.html",
+    "title": "Christine Lagarde",
+    "callId": "ed2ee7ac-158c-4cc5-be00-c82bec07e196"
+   }
+  },
+  "t": 1.998
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+    "title": "Executive Board members’ terms of office",
+    "callId": "ed2ee7ac-158c-4cc5-be00-c82bec07e196"
+   }
+  },
+  "t": 1.998
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.consilium.europa.eu/en/policies/appointment-of-the-european-central-bank-executive-board/",
+    "title": "Appointment of the European Central Bank executive board - Consilium",
+    "callId": "ed2ee7ac-158c-4cc5-be00-c82bec07e196"
+   }
+  },
+  "t": 1.999
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ecb.europa.eu/press/pr/date/2019/html/ecb.pr191101~8f1889db97.en.html",
+    "title": "New President of the European Central Bank",
+    "callId": "ed2ee7ac-158c-4cc5-be00-c82bec07e196"
+   }
+  },
+  "t": 1.999
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32019D1740",
+    "title": "European Council Decision (EU) 2019/1740 of 18 October 2019 appointing the President of the European Central Bank",
+    "callId": "ed2ee7ac-158c-4cc5-be00-c82bec07e196"
+   }
+  },
+  "t": 1.999
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://en.wikipedia.org/wiki/President_of_the_European_Central_Bank",
+    "title": "President of the European Central Bank",
+    "callId": "ed2ee7ac-158c-4cc5-be00-c82bec07e196"
+   }
+  },
+  "t": 1.999
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/christinelagarde",
+    "title": "Christine Lagarde",
+    "callId": "ed2ee7ac-158c-4cc5-be00-c82bec07e196"
+   }
+  },
+  "t": 1.999
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.esrb.europa.eu/news/schedule/html/261001_10th_annual_conference_speakers.en.html",
+    "title": "Tenth annual conference of the European Systemic Risk Board – Speakers",
+    "callId": "ed2ee7ac-158c-4cc5-be00-c82bec07e196"
+   }
+  },
+  "t": 1.999
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://en.wikipedia.org/wiki/Executive_Board_of_the_European_Central_Bank",
+    "title": "Executive Board of the European Central Bank",
+    "callId": "ed2ee7ac-158c-4cc5-be00-c82bec07e196"
+   }
+  },
+  "t": 1.999
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://en.wikipedia.org/wiki/Christine_Lagarde",
+    "title": "Christine Lagarde",
+    "callId": "ed2ee7ac-158c-4cc5-be00-c82bec07e196"
+   }
+  },
+  "t": 1.999
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for the ECB president’s 2026 tenure",
+   "tool": "search",
+   "callId": "ed2ee7ac-158c-4cc5-be00-c82bec07e196"
+  },
+  "t": 1.999
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_db1c554f3ae646d1ab1747f0ce42ae43",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "The head of the European Central Bank is Christine Lagarde, who has served as President since November 2019 (taking office on 1 November 2019).",
+    "grounding": [
+     {
+      "field": "structured.name",
+      "citations": [
+       {
+        "url": "https://www.ecb.europa.eu/ecb/decisions/html/cvlagarde.en.html",
+        "title": "Christine Lagarde"
+       },
+       {
+        "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+        "title": "Executive Board members’ terms of office"
+       },
+       {
+        "url": "https://www.ecb.europa.eu/press/pr/date/2019/html/ecb.pr191101~8f1889db97.en.html",
+        "title": "New President of the European Central Bank"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.since",
+      "citations": [
+       {
+        "url": "https://www.ecb.europa.eu/ecb/decisions/html/cvlagarde.en.html",
+        "title": "Christine Lagarde"
+       },
+       {
+        "url": "https://www.ecb.europa.eu/ecb/decisions/eb/html/executive-board-terms-of-office.en.html",
+        "title": "Executive Board members’ terms of office"
+       },
+       {
+        "url": "https://www.ecb.europa.eu/press/pr/date/2019/html/ecb.pr191101~8f1889db97.en.html",
+        "title": "New President of the European Central Bank"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "name": "Christine Lagarde",
+     "since": "November 2019"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "Who is the head of the European Central Bank and since when?",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "name",
+      "since"
+     ],
+     "properties": {
+      "name": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "Full name of the ECB President"
+      },
+      "since": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "Month and year they took office, e.g. 'January 2015'"
+      }
+     },
+     "additionalProperties": false
+    }
+   },
+   "createdAt": "2026-12-20T23:52:56.041Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-20T23:52:57.763Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 2.144
+ }
+]

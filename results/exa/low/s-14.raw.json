@@ -1,0 +1,68 @@
+{
+ "id": "agent_run_851fccdc7aa844e685315af8b31ca721",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Salesforce's most recent large acquisition announcement was Cresta, an AI voice-agent and contact-center automation company, announced on November 2, 2026. The deal was reported at approximately $2.7 billion and is expected to close in Salesforce's first fiscal quarter of 2028, subject to regulatory approval.",
+  "grounding": [
+   {
+    "field": "structured.target",
+    "citations": [
+     {
+      "url": "https://www.salesforce.com/news/topics/mergers-and-acquisitions/",
+      "title": "Mergers and Acquisitions Archives - Salesforce"
+     },
+     {
+      "url": "https://www.benzinga.com/content/62805135/exclusive-salesforce-acquires-startup-cresta-2-7-billion",
+      "title": "Exclusive: Salesforce Acquires Startup Cresta for $2.7 Billion  - Benzinga"
+     },
+     {
+      "url": "https://ceoeconomy.com/article/salesforce-cresta-voice-ai-agents",
+      "title": "Salesforce agrees to buy voice AI firm Cresta to put agents on customer service calls"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "target": "Cresta"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What was the most recent large acquisition announced by Salesforce?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "target"
+   ],
+   "properties": {
+    "target": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Name of the company being acquired"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "createdAt": "2026-12-20T23:52:51.206Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T23:52:53.145Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

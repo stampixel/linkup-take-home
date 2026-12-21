@@ -1,0 +1,68 @@
+{
+ "id": "agent_run_7298d4479ae8487eb5205187cbdc2dcf",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "The current Chief Scientist at Meta Superintelligence Labs is Shengjia Zhao, appointed in July 2025. Yann LeCun previously served as Chief AI Scientist for FAIR but announced his departure from Meta in November 2025.",
+  "grounding": [
+   {
+    "field": "structured.chief_scientist",
+    "citations": [
+     {
+      "url": "https://aiwiki.ai/wiki/meta_ai",
+      "title": "Meta AI | AI Wiki"
+     },
+     {
+      "url": "https://techcrunch.com/2025/07/25/meta-names-shengjia-zhao-as-chief-scientist-of-ai-superintelligence-unit/",
+      "title": "Meta names Shengjia Zhao as chief scientist of AI superintelligence unit | TechCrunch"
+     },
+     {
+      "url": "https://linkedin.com/in/shengjia-zhao",
+      "title": "Shengjia Zhao"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "chief_scientist": "Shengjia Zhao"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Who is the current Chief Scientist at Meta AI (FAIR) or Meta Superintelligence Labs?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "chief_scientist"
+   ],
+   "properties": {
+    "chief_scientist": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Full name"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "createdAt": "2026-12-20T23:52:53.580Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T23:52:55.555Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "id": "20261220-185307-2b3bab",
+ "query": "What is the latest stable release version of Python?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The latest stable release version of Python as of December 2026 is 3.15.3. This fact was confirmed against its sources.",
+  "structured": {
+   "version": "3.15.3"
+  },
+  "grounding": [
+   {
+    "field": "version",
+    "citations": [
+     {
+      "url": "https://www.python.org/downloads/source/",
+      "title": "Python Source Releases | Python.org",
+      "published": "2026-12-08",
+      "quote": "Python 3.15.3 - Dec. 8, 2026"
+     },
+     {
+      "url": "https://blog.python.org/2026/12/python-3153-31411/",
+      "title": "Python 3.15.3 and 3.14.11 are out | Python Insider",
+      "published": "2026-12-08",
+      "quote": "Python 3.15.3 is the third maintenance release of 3.15, containing around 423 bugfixes, build improvements and documentation changes from 169 contributors since 3.15.2."
+     },
+     {
+      "url": "https://releasealert.dev/github/python/cpython",
+      "title": "python/cpython on GitHub | Release Alert",
+      "published": "2026-12-15",
+      "quote": "|  | [v3.15.3](https://github.com/python/cpython/releases/tag/v3.15.3) Stable | Dec 8, 2026 | Stable |"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.005937,
+  "linkup": 0.005,
+  "model": 0.000937
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 5438,
+  "outputTokens": 787
+ },
+ "seconds": 5.02,
+ "trace": "results/linkup/low/traces/20261220-185307-2b3bab",
+ "error": null
+}

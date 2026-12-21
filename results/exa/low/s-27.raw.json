@@ -1,0 +1,95 @@
+{
+ "id": "agent_run_432252255ad94866a7af7e76900b6ac6",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Du Pain et des Idées, the artisan bakery at 34 rue Yves Toudic in Paris's 10th arrondissement, was founded in 2002 by Christophe Vasseur.",
+  "grounding": [
+   {
+    "field": "structured.year",
+    "citations": [
+     {
+      "url": "https://www.dupainetdesidees.com/en",
+      "title": "Du Pain et Des Idées - Artisan bakery and bread oven-inspired cuisine - Paris 10th"
+     },
+     {
+      "url": "https://www.dupainetdesidees.com/",
+      "title": "Du Pain et Des Idées - Boulangerie artisanale et table autour du four - Paris 10e arr."
+     },
+     {
+      "url": "https://www.wikidata.org/wiki/Q142187251",
+      "title": "Du Pain et des Idées (Q142187251)"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.founder",
+    "citations": [
+     {
+      "url": "https://www.dupainetdesidees.com/en",
+      "title": "Du Pain et Des Idées - Artisan bakery and bread oven-inspired cuisine - Paris 10th"
+     },
+     {
+      "url": "https://www.dupainetdesidees.com/",
+      "title": "Du Pain et Des Idées - Boulangerie artisanale et table autour du four - Paris 10e arr."
+     },
+     {
+      "url": "https://www.wikidata.org/wiki/Q142187251",
+      "title": "Du Pain et des Idées (Q142187251)"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "year": "2002",
+   "founder": "Christophe Vasseur"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What year was the Paris bakery 'Du Pain et des Idées' founded, and by whom?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "year",
+    "founder"
+   ],
+   "properties": {
+    "year": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Year founded, e.g. '1999'"
+    },
+    "founder": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Full name of the founder"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "createdAt": "2026-12-20T23:53:02.100Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T23:53:03.812Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

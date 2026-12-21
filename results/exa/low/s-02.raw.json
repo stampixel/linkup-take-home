@@ -1,0 +1,87 @@
+{
+ "id": "agent_run_e3dfc3d6b74a460db8af2e068de8da0c",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Mistral AI's most recent funding round was a €3 billion Series D, announced on September 8, 2026, at a post-money valuation of more than €21 billion.",
+  "grounding": [
+   {
+    "field": "structured.amount_eur",
+    "citations": [
+     {
+      "url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
+      "title": "Making sovereign, open-weight AI the technology frontier | Mistral"
+     },
+     {
+      "url": "https://techcrunch.com/2026/09/08/mistral-raises-e3b-as-sovereign-ai-becomes-big-business/",
+      "title": "Mistral raises €3B as sovereign AI becomes big business | TechCrunch"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.date",
+    "citations": [
+     {
+      "url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
+      "title": "Making sovereign, open-weight AI the technology frontier | Mistral"
+     },
+     {
+      "url": "https://techcrunch.com/2026/09/08/mistral-raises-e3b-as-sovereign-ai-becomes-big-business/",
+      "title": "Mistral raises €3B as sovereign AI becomes big business | TechCrunch"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "date": "2026-09-08",
+   "amount_eur": 3000000000
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What was the size and date of Mistral AI's most recent funding round?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "amount_eur",
+    "date"
+   ],
+   "properties": {
+    "date": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Announcement date, YYYY-MM-DD"
+    },
+    "amount_eur": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "Size of the round in euros as a plain number (e.g. 500000000)"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "createdAt": "2026-12-20T23:52:41.524Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T23:52:43.627Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

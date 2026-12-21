@@ -1,0 +1,81 @@
+{
+ "results": [
+  {
+   "name": "Claude Platform release notes - Claude Platform Docs",
+   "url": "https://docs.anthropic.com/en/release-notes/api",
+   "content": "December 17, 2026: Fast mode is available for Claude Opus 5.5 on Claude Models on Google Cloud (Anthropic managed).\nThe Messages API can now compact a conversation on demand on the Claude API, in beta with the compact-2026-09-04 beta header.\nThe project fix will apply to data for November 20, 2026 (UTC), and later, so counts that you already pulled for those days can change. It does not recount earlier days. We announced the deprecation of the Claude Opus 4.5 model (claude-opus-4-5-20251101 and claude-opus-4-5), with retirement on the Claude API scheduled for January 22, 2027.\nLong conversations and agent loops on the Messages API can now send smaller requests and get a lower time to first token with message threads, in beta with the message-threads-2026-08-12 beta header.\nA thread expires 5 minutes after its last request and is deleted no more than 1 hour after its last use. Message threads are available on the Claude API, Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed), and Claude in Microsoft Foundry.\nWe’ve deprecated fast mode for Claude Opus 4.8, with removal on November 30, 2026. After removal, requests to claude-opus-4-8 with speed: \"fast\" will return an error. To continue using fast mode, migrate to Claude Opus 5.5. Read more in Fast mode model availability.",
+   "favicon": "https://favicons.linkup.so?domain=docs.anthropic.com",
+   "type": "text"
+  },
+  {
+   "name": "Changelog | Claude by Anthropic",
+   "url": "https://support.anthropic.com/en/articles/12138966-release-notes",
+   "content": "Voice mode and dictation now work in more languages, in beta on all plans.\nDec 17, 2026 · Ask for a tracker, budget, or financial model, and Claude builds a working sheet that you, your team, and Claude can edit together. Generally availableArtifactsClaude+3 · Dec 17, 2026 · Claude Whiteboards, where your team brainstorms with Claude on a shared board, is now generally available.\nModel · Claude FableClaude HaikuClaude MythosClaude OpusClaude Sonnet · Department · Data scienceDesignEngineeringFinanceIT and adminsLegalMarketingOperationsSalesSecurity · Account type · APIEnterpriseIndividualTeam · Get updates by RSS · Copy link · Dec 18, 2026 ·\nNew features and improvements across Claude.",
+   "favicon": "https://favicons.linkup.so?domain=support.anthropic.com",
+   "type": "text"
+  },
+  {
+   "name": "Claude 3.7 Sonnet and Claude Code \\ Anthropic",
+   "url": "https://www.anthropic.com/news/claude-3-7-sonnet",
+   "content": "Today, we’re announcing Claude 3.7 Sonnet[1](#footnote-1), our most intelligent model to date and the first hybrid reasoning model on the market. Claude 3.7 Sonnet can produce near-instant responses or extended, step-by-step thinking that is made [visible to the user](https://youtu.be/t3nnDXa81Hs). API users also have fine-grained control over *how long* the model can think for.  \nClaude 3.7 Sonnet shows particularly strong improvements in coding and front-end web development. Along with the model, we’re also introducing a command line tool for agentic coding, Claude Code. Claude Code is available as a limited research preview, and enables developers to delegate substantial engineering tasks to Claude directly from their terminal.  \nClaude 3.7 Sonnet is now available on all [Claude](https://claude.ai/new) plans—including Free, Pro, Team, and Enterprise—as well as the [Claude Developer Platform](https://docs.claude.com/en/docs/about-claude/models), [Amazon Bedrock](https://aws.amazon.com/bedrock/claude/), and [Google Cloud’s Vertex AI](https://cloud.google.com/vertex-ai/generative-ai/docs/partner-models/use-claude). Extended thinking mode is available on all surfaces except the free Claude tier.  \nIn both standard and extended thinking modes, Claude 3.7 Sonnet has the same price as its predecessors: $3 per million input tokens and $15 per million output tokens—which includes thinking tokens.\nClaude 3.7 Sonnet also makes more nuanced distinctions between harmful and benign requests, reducing [unnecessary refusals by 45%](https://www.anthropic.com/claude-3-7-sonnet-system-card) compared to its predecessor.",
+   "favicon": "https://favicons.linkup.so?domain=www.anthropic.com",
+   "publishedAt": "2025-02-24",
+   "type": "text"
+  },
+  {
+   "name": "Claude Opus 4.6 \\ Anthropic",
+   "url": "https://www.anthropic.com/news/claude-opus-4-6",
+   "content": "- Opus 4.6 extends the frontier of expert-level reasoning.\nClaude Opus 4.6 is available today on [claude.ai](https://claude.ai), our API, and all major cloud platforms. If you’re a developer, use `claude-opus-4-6` via the [Claude API](https://platform.claude.com/docs/en/about-claude/models/overview). Pricing remains the same at $5/$25 per million tokens; for full details, see our [pricing page](https://claude.com/pricing#api).\nWith Opus 4.6, we’ve found that the model brings more focus to the most challenging parts of a task without being told to, moves quickly through the more straightforward parts, handles ambiguous problems with better judgment, and stays productive over longer sessions.  \nOpus 4.6 often thinks more deeply and more carefully revisits its reasoning before settling on an answer.\nOverall, it is just as well-aligned as its predecessor, Claude Opus 4.5, which was our most-aligned frontier model to date. Opus 4.6 also shows the lowest rate of over-refusals—where the model fails to answer benign queries—of any recent Claude model.",
+   "favicon": "https://favicons.linkup.so?domain=www.anthropic.com",
+   "publishedAt": "2026-02-05",
+   "type": "text"
+  },
+  {
+   "name": "Introducing Claude Opus 4.7 \\ Anthropic",
+   "url": "https://www.anthropic.com/news/claude-opus-4-7",
+   "content": "Our latest model, Claude Opus 4.7, is now generally available.  \nOpus 4.7 is a notable improvement on Opus 4.6 in advanced software engineering, with particular gains on the most difficult tasks.\nThe model also has substantially better vision: it can see images in greater resolution.\nOpus 4.7 is available today across all Claude products and our API, Amazon Bedrock, Google Cloud’s Vertex AI, and Microsoft Foundry. Pricing remains the same as Opus 4.6: $5 per million input tokens and $25 per million output tokens. Developers can use `claude-opus-4-7` via the [Claude API](https://platform.claude.com/docs/en/about-claude/models/overview).\nOpus 4.7 is substantially better at following instructions.\n- *Improved multimodal support*. Opus 4.7 has better vision for high-resolution images: it can accept images up to 2,576 pixels on the long edge (\\~3.75 megapixels), more than three times as many as prior Claude models.",
+   "favicon": "https://favicons.linkup.so?domain=www.anthropic.com",
+   "publishedAt": "2026-04-16",
+   "type": "text"
+  },
+  {
+   "name": "Release notes | Claude Help Center",
+   "url": "https://docs.anthropic.com/en/release-notes/claude-apps",
+   "content": "We launched our most capable Sonnet model yet, with a full upgrade of the model’s skills across coding, computer use, long-context…\nAdmins on Enterprise plans can now control what models their users have access to, and what effort level settings they can use. For more information, see Manage model access for your organization. ... We launched Claude Sonnet 5, our most agentic Sonnet model yet, with substantial improvements over Sonnet 4.6 in reasoning, tool use, coding, and knowledge work.\nWe launched our most capable Sonnet model yet, with a full upgrade of the model’s skills across coding, computer use, long-context reasoning, agent planning, knowledge work, and design. Sonnet 4.6 also features a 1M token context window in beta.\nModel selection: Choose between Haiku 4.5 for speed, Sonnet 4.5 for complex tasks, or Opus 4.5 for maximum reasoning power—switch anytime based on what you need. ... Max plan users can now access Claude’s memory capabilities. This feature will roll out to Pro plans gradually over the next two weeks. ... We released our fastest, most cost-efficient model – Claude Haiku 4.5.\nWe just launched Claude Haiku 5.5, the cheapest, fastest, and most capable small model we’ve released, designed for high-volume, cost-sensitive tasks.",
+   "favicon": "https://favicons.linkup.so?domain=docs.anthropic.com",
+   "type": "text"
+  },
+  {
+   "name": "Introducing Claude Sonnet 4.5 \\ Anthropic",
+   "url": "https://www.anthropic.com/news/claude-sonnet-4-5",
+   "content": "This is the [most aligned frontier model](https://www.anthropic.com/claude-sonnet-4-5-system-card) we’ve ever released, showing large improvements across several areas of alignment compared to previous Claude models.  \nClaude Sonnet 4.5 is available everywhere today. If you’re a developer, simply use `claude-sonnet-4-5` via [the Claude API](https://docs.claude.com/en/docs/about-claude/models/overview). Pricing remains the same as Claude Sonnet 4, at $3/$15 per million tokens.\nAs well as being our most capable model, Claude Sonnet 4.5 is our most aligned frontier model yet.\nClaude Sonnet 4.5 is being released under our AI Safety Level 3 (ASL-3) protections, as per [our framework](https://www.anthropic.com/news/announcing-our-updated-responsible-scaling-policy) that matches model capabilities with appropriate safeguards.\nWe’re releasing a temporary research preview alongside Claude Sonnet 4.5, called \"[Imagine with Claude](https://claude.ai/imagine)\".\n\"Imagine with Claude\" is available to Max subscribers for the next five days.",
+   "favicon": "https://favicons.linkup.so?domain=www.anthropic.com",
+   "publishedAt": "2025-09-29",
+   "type": "text"
+  },
+  {
+   "name": "Introducing Claude Haiku 5.5 \\ Anthropic",
+   "url": "https://www.anthropic.com/claude-haiku-5-5",
+   "content": "Introducing Claude Haiku 5.5: the cheapest, fastest, and most capable small model we’ve ever released.  \nClaude Haiku 5.5 is designed for high-volume, cost-sensitive tasks. It reliably handles quick and repetitive workloads (like summaries, compactions, database queries, and classification requests). It pairs well with Opus 5.5 and Sonnet 5.5 as a subagent on coding work.\nHaiku 5.5 is available at a much lower price than Haiku 4.5. On average, it now costs around 75% less to run.\nClaude Haiku 5.5 is available now on all platforms, including Amazon Web Services, Google Cloud, and Microsoft Azure. On the Claude Platform, developers can get started with `claude-haiku-5-5`.\nCache reads now cost 50% less: $0.10 per million tokens rather than $0.20.\nSonnet 5.5 and Opus 5.5 remain better choices for complex agentic coding tasks like those measured by Terminal-Bench 4.0. By contrast, Haiku 5.5 is best suited to more narrowly scoped tasks that might otherwise have been cost-prohibitive with previous versions of Claude—like compaction, summarization, or subagent work.",
+   "favicon": "https://favicons.linkup.so?domain=www.anthropic.com",
+   "publishedAt": "2026-10-07",
+   "type": "text"
+  },
+  {
+   "name": "Claude 3 Haiku: our fastest model yet \\ Anthropic",
+   "url": "https://www.anthropic.com/news/claude-3-haiku",
+   "content": "Today we’re releasing Claude 3 Haiku, the fastest and most affordable model in its intelligence class.\nThe model is now available alongside Sonnet and Opus in the Claude API and on claude.ai for our Claude Pro subscribers.\nClaude 3 Haiku is three times faster than its peers for the vast majority of workloads, processing 21K tokens (\\~30 pages) per second for prompts under 32K tokens \\[1].\nHaiku's pricing model, with a 1:5 input-to-output token ratio, was designed for enterprise workloads which often involve longer prompts.\nFor instance, Claude 3 Haiku can process and analyze 400 Supreme Court cases \\[2] or 2,500 images \\[3] for just one US dollar.\nStarting today, customers can use Claude 3 Haiku through our [API](https://www.anthropic.com/api) or with a Claude Pro subscription on claude.ai. Claude 3 Haiku is available on Amazon Bedrock and will be coming soon to Google Cloud Vertex AI.",
+   "favicon": "https://favicons.linkup.so?domain=www.anthropic.com",
+   "publishedAt": "2024-03-13",
+   "type": "text"
+  },
+  {
+   "name": "Claude 2 \\ Anthropic",
+   "url": "https://www.anthropic.com/news/claude-2",
+   "content": "We are pleased to announce [Claude 2](https://assets.claude.com/bd2a28d2535bfb0494cc8e2a3bf135d2e7523226.pdf), our new model. Claude 2 has improved performance, longer responses, and can be accessed via API as well as a new public-facing beta website, [claude.ai](https://claude.ai).\nFor example, our latest model scored **76.5%** on the multiple choice section of the Bar exam, up from 73.0% with Claude 1.3.\nThe Claude 2 API for businesses is being offered for the same price as Claude 1.3. Additionally, anyone in the US and UK can start using our [beta chat experience](https://claude.ai) today.\nIn this evaluation, Claude 2 was **2x better** at giving harmless responses compared to Claude 1.3.\nClaude 2 powers our chat experience, and is generally available in the US and UK. We are working to make Claude more globally available in the coming months. You can now [create an account](https://claude.ai) and start talking to Claude in natural language, asking it for help with any tasks that you like.\nOur chat experience is an open beta launch, and users should be aware that Claude – like all current models – can generate inappropriate responses.",
+   "favicon": "https://favicons.linkup.so?domain=www.anthropic.com",
+   "publishedAt": "2023-07-11",
+   "type": "text"
+  }
+ ]
+}

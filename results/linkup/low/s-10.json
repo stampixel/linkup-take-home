@@ -1,0 +1,45 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "s-10",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 115800000000.0
+ },
+ "text": "Nvidia's total revenue for its most recently reported fiscal quarter as of December 2026 was $115.8 billion, according to the confirmed fact checked against its sources.",
+ "fields": {
+  "revenue_usd": {
+   "value": 115800000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+    "https://fairsonline.org/nvidia-posts-1158b-quarter-and-guides-130b-vera-rubin-ships",
+    "https://phemex.com/blogs/nvidia-december-2026-10q-filing-explained"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006404,
+ "seconds": 6.44,
+ "raw_path": "results/linkup/low/s-10.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-185307-500f6b",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 9269,
+   "outputTokens": 955
+  },
+  "cost_split": {
+   "total": 0.006404,
+   "linkup": 0.005,
+   "model": 0.001404
+  },
+  "agent_status": "completed"
+ }
+}

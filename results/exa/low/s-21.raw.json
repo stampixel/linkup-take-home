@@ -1,0 +1,68 @@
+{
+ "id": "agent_run_f6b5fe3426244c10823891c0ffdd1448",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Microsoft's operating margin in its most recent fiscal year (FY2026, ended June 30, 2026) was approximately 46.78%, calculated from GAAP operating income of $155.237 billion and revenue of $331.839 billion.",
+  "grounding": [
+   {
+    "field": "structured.operating_margin_percent",
+    "citations": [
+     {
+      "url": "https://www.microsoft.com/investor/reports/ar26/index.html",
+      "title": "Microsoft 2026 Annual Report"
+     },
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+      "title": "10-K"
+     },
+     {
+      "url": "https://stockanalysis.com/stocks/msft/financials/income-statement/",
+      "title": "Microsoft (MSFT) Income Statement"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "operating_margin_percent": 46.78
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What was Microsoft's operating margin in its most recent fiscal year?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "operating_margin_percent"
+   ],
+   "properties": {
+    "operating_margin_percent": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "Operating income divided by revenue, as a percentage, e.g. 45.6"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "createdAt": "2026-12-20T23:52:56.388Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T23:52:59.246Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

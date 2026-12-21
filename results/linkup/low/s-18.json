@@ -1,0 +1,55 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "s-18",
+ "status": "completed",
+ "structured": {
+  "ceo": "Arthur Mensch",
+  "education": "Université Paris-Saclay, ENS Paris-Saclay, Télécom Paris, École Polytechnique"
+ },
+ "text": "The CEO of Mistral AI is Arthur Mensch, confirmed as of December 2026 with no sign he has left or been replaced. His education is not settled: sources list Université Paris-Saclay, ENS Paris-Saclay, Télécom Paris, and École Polytechnique, but they disagree and neither the date nor the official status of the sources resolves which is correct, so this part is uncertain.",
+ "fields": {
+  "ceo": {
+   "value": "Arthur Mensch",
+   "confidence": "high",
+   "citations": [
+    "https://delegia.io/en/blog/founders/arthur-mensch",
+    "https://exa.ai/exapedia/mistral-ai",
+    "https://www.surfe.com/companies/mistral-ai"
+   ],
+   "granularity": "field"
+  },
+  "education": {
+   "value": "Université Paris-Saclay, ENS Paris-Saclay, Télécom Paris, École Polytechnique",
+   "confidence": "low",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Arthur_Mensch",
+    "https://www.aistartupseurope.com/people/arthur-mensch"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.015604,
+ "seconds": 16.92,
+ "raw_path": "results/linkup/low/s-18.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-185335-4c4c25",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 24604,
+   "outputTokens": 4288
+  },
+  "cost_split": {
+   "total": 0.015604,
+   "linkup": 0.011,
+   "model": 0.004604
+  },
+  "agent_status": "completed"
+ }
+}

@@ -21,7 +21,7 @@ MAIN = ("baseline", "exa", "linkup")
 
 
 def _mean(scores, key, ids=None) -> float | None:
-    vals = [s.score for s in scores.get(key, []) if ids is None or s.task_id in ids]
+    vals = [s.score for s in scores.get(key, []) if s.marks and (ids is None or s.task_id in ids)]
     return st.mean(vals) if vals else None
 
 
@@ -76,9 +76,9 @@ def extra_sections(tasks, records, scores, causes, subsets) -> list[str]:
             lines.append(f"- {base}: {changed} of {len(spreads)} tasks changed score between runs; mean spread {st.mean(spreads) if spreads else 0:.2f}, largest {max(spreads) if spreads else 0:.2f}")
     # Swap
     if ("swap", "low") in scores:
-        a = {s.task_id: s.score for s in scores[("swap", "low")]}
-        b = {s.task_id: s.score for s in scores.get(("linkup", "low"), [])}
-        e = {s.task_id: s.score for s in scores.get(("exa", "low"), [])}
+        a = {s.task_id: s.score for s in scores[("swap", "low")] if s.marks}
+        b = {s.task_id: s.score for s in scores.get(("linkup", "low"), []) if s.marks}
+        e = {s.task_id: s.score for s in scores.get(("exa", "low"), []) if s.marks}
         shared = set(a) & set(b)
         mean, lo, hi = paired(a, b) if shared else (0.0, 0.0, 0.0)
         lines += ["", "**Search swap** (our agent with Exa's search in place of Linkup's, low effort; a system check, not an index comparison):", "",
@@ -88,11 +88,11 @@ def extra_sections(tasks, records, scores, causes, subsets) -> list[str]:
     # Feature-off
     offs = sorted(k[0] for k in scores if k[0].startswith("linkup-no-") and k[1] == "medium")
     if offs:
-        full = {s.task_id: s.score for s in scores.get(("linkup", "medium"), [])}
+        full = {s.task_id: s.score for s in scores.get(("linkup", "medium"), []) if s.marks}
         lines += ["", "**One feature off** (medium effort, same tasks; a negative difference means the feature helps):", "",
                   "| Version | Tasks | Score | Full agent on the same tasks | Difference (95% interval) | Cost / task |", "| - | - | - | - | - | - |"]
         for name in offs:
-            a = {s.task_id: s.score for s in scores[(name, "medium")]}
+            a = {s.task_id: s.score for s in scores[(name, "medium")] if s.marks}
             shared = set(a) & set(full)
             mean, lo, hi = paired(a, full) if shared else (0.0, 0.0, 0.0)
             cost = st.mean(r.cost for r in by_key[(name, "medium")]) if by_key[(name, "medium")] else 0.0
@@ -127,8 +127,8 @@ def report(tasks: list[Task], records: list[RunRecord], scores: dict[tuple[str, 
                      f"{s['p50_seconds'] or 0:.1f} | {s['p95_seconds'] or 0:.1f} | {s['failed'] - s['missing']} | {s['missing']} |")
     lines += ["", "**Paired differences, Linkup minus Exa (task score, 95% bootstrap interval):**", ""]
     for effort in EFFORT_ORDER:
-        a = {s.task_id: s.score for s in scores.get(("linkup", effort), [])}
-        b = {s.task_id: s.score for s in scores.get(("exa", effort), [])}
+        a = {s.task_id: s.score for s in scores.get(("linkup", effort), []) if s.marks}
+        b = {s.task_id: s.score for s in scores.get(("exa", effort), []) if s.marks}
         if a and b:
             mean, low, high = paired(a, b)
             lines.append(f"- {effort}: {mean:+.2f} [{low:+.2f}, {high:+.2f}] over {len(set(a) & set(b))} shared tasks")

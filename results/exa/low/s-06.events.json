@@ -1,0 +1,394 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_261fabc25df74f4aa6932d2e4becd62e",
+   "status": "queued",
+   "createdAt": "2026-12-20T23:52:43.959Z"
+  },
+  "t": 0.223
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_261fabc25df74f4aa6932d2e4becd62e",
+   "status": "running"
+  },
+  "t": 0.223
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_261fabc25df74f4aa6932d2e4becd62e_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "a95b3569-eaec-465c-8fa6-dec3f8875d7f",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_261fabc25df74f4aa6932d2e4becd62e",
+   "output_index": 0
+  },
+  "t": 3.081
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_261fabc25df74f4aa6932d2e4becd62e_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_261fabc25df74f4aa6932d2e4becd62e",
+   "output_index": 0
+  },
+  "t": 3.081
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://huggingface.co/",
+    "title": "Hugging Face",
+    "callId": "a95b3569-eaec-465c-8fa6-dec3f8875d7f"
+   }
+  },
+  "t": 3.081
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/x0rycxl5ky7",
+    "title": "Hugging Face SAS",
+    "callId": "a95b3569-eaec-465c-8fa6-dec3f8875d7f"
+   }
+  },
+  "t": 3.081
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/hugging-face",
+    "title": "🤗",
+    "callId": "a95b3569-eaec-465c-8fa6-dec3f8875d7f"
+   }
+  },
+  "t": 3.081
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/hugging-face-ai",
+    "title": "hugging face AI",
+    "callId": "a95b3569-eaec-465c-8fa6-dec3f8875d7f"
+   }
+  },
+  "t": 3.081
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://gradio.app/",
+    "title": "Gradio",
+    "callId": "a95b3569-eaec-465c-8fa6-dec3f8875d7f"
+   }
+  },
+  "t": 3.081
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/hugging-face-krew",
+    "title": "Hugging Face KREW",
+    "callId": "a95b3569-eaec-465c-8fa6-dec3f8875d7f"
+   }
+  },
+  "t": 3.081
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://paperswithcode.co/",
+    "title": "Papers with Code",
+    "callId": "a95b3569-eaec-465c-8fa6-dec3f8875d7f"
+   }
+  },
+  "t": 3.081
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://twin.so/",
+    "title": "Twin",
+    "callId": "a95b3569-eaec-465c-8fa6-dec3f8875d7f"
+   }
+  },
+  "t": 3.081
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://hcompany.ai/",
+    "title": "H Company",
+    "callId": "a95b3569-eaec-465c-8fa6-dec3f8875d7f"
+   }
+  },
+  "t": 3.081
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://ifm.ai/",
+    "title": "Institute of Foundation Models",
+    "callId": "a95b3569-eaec-465c-8fa6-dec3f8875d7f"
+   }
+  },
+  "t": 3.081
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "a95b3569-eaec-465c-8fa6-dec3f8875d7f"
+  },
+  "t": 3.081
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Hugging Face employee count estimates",
+   "tool": "search",
+   "callId": "a95b3569-eaec-465c-8fa6-dec3f8875d7f"
+  },
+  "t": 3.081
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_261fabc25df74f4aa6932d2e4becd62e_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "adc76006-0e08-4ba6-9040-cdd650d28f7b",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_261fabc25df74f4aa6932d2e4becd62e",
+   "output_index": 1
+  },
+  "t": 3.081
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_261fabc25df74f4aa6932d2e4becd62e_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_261fabc25df74f4aa6932d2e4becd62e",
+   "output_index": 1
+  },
+  "t": 3.081
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.reveliolabs.com/companies/hugging-face/employees",
+    "title": "Hugging Face Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "callId": "adc76006-0e08-4ba6-9040-cdd650d28f7b"
+   }
+  },
+  "t": 3.081
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://research.contrary.com/company/hugging-face",
+    "title": "Report: Hugging Face Business Breakdown & Founding Story | Contrary Research",
+    "callId": "adc76006-0e08-4ba6-9040-cdd650d28f7b"
+   }
+  },
+  "t": 3.081
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://getlatka.com/companies/hugging-face",
+    "title": "Hugging Face Revenue 2026: $150M, $235M Raised",
+    "callId": "adc76006-0e08-4ba6-9040-cdd650d28f7b"
+   }
+  },
+  "t": 3.081
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://tracxn.com/d/companies/hugging-face/___89yhA9z0-ZrLstW87xWDVe15Bkl70IZOkQf38SXzmQ",
+    "title": "Hugging Face - 2026 Company Profile, Team, Funding & Competitors - Tracxn",
+    "callId": "adc76006-0e08-4ba6-9040-cdd650d28f7b"
+   }
+  },
+  "t": 3.082
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.forbes.com/companies/hugging-face/",
+    "title": "Hugging Face | Company Overview & News",
+    "callId": "adc76006-0e08-4ba6-9040-cdd650d28f7b"
+   }
+  },
+  "t": 3.082
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/huggingface",
+    "title": "Hugging Face",
+    "callId": "adc76006-0e08-4ba6-9040-cdd650d28f7b"
+   }
+  },
+  "t": 3.082
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/clementdelangue_were-250-team-members-activity-7281279356432265216-npdr",
+    "title": "We're 250 team members 😅😅😅 | Clement Delangue",
+    "callId": "adc76006-0e08-4ba6-9040-cdd650d28f7b"
+   }
+  },
+  "t": 3.082
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.theinformation.com/briefings/hugging-face-lays-off-4-of-staff",
+    "title": "Hugging Face Lays Off 4% of Staff — The Information",
+    "callId": "adc76006-0e08-4ba6-9040-cdd650d28f7b"
+   }
+  },
+  "t": 3.082
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://morecapital.co/companies/hugging-face/",
+    "title": "Hugging Face Stock Price, Valuation and How to Sell | More Capital",
+    "callId": "adc76006-0e08-4ba6-9040-cdd650d28f7b"
+   }
+  },
+  "t": 3.082
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.unifygtm.com/insights/headcount/hugging-face",
+    "title": "Hugging Face Headcount Insights & Observed Profile Trends | Unify",
+    "callId": "adc76006-0e08-4ba6-9040-cdd650d28f7b"
+   }
+  },
+  "t": 3.082
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "adc76006-0e08-4ba6-9040-cdd650d28f7b"
+  },
+  "t": 3.082
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_261fabc25df74f4aa6932d2e4becd62e",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Hugging Face has approximately 1,245 employees, based on recent company-profile headcount data.",
+    "grounding": [
+     {
+      "field": "structured.employees",
+      "citations": [
+       {
+        "url": "https://huggingface.co/",
+        "title": "Hugging Face"
+       },
+       {
+        "url": "https://linkedin.com/company/huggingface",
+        "title": "Hugging Face"
+       },
+       {
+        "url": "https://www.tipranks.com/private-companies/hugging-face",
+        "title": "Hugging Face Valuation, Funding & Investors | TipRanks"
+       },
+       {
+        "url": "https://tryingrow.com/companies/hugging-face/",
+        "title": "Hugging Face: 1,262 employees, founders & hiring | InGrow"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "employees": 1245
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "How many employees does Hugging Face have, approximately?",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "employees"
+     ],
+     "properties": {
+      "employees": {
+       "type": [
+        "number",
+        "null"
+       ],
+       "description": "Approximate number of employees"
+      }
+     },
+     "additionalProperties": false
+    }
+   },
+   "createdAt": "2026-12-20T23:52:43.959Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-20T23:52:47.727Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 4.081
+ }
+]

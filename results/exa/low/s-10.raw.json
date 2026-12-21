@@ -1,0 +1,64 @@
+{
+ "id": "agent_run_6e1bf671c8e44361a1a634ab0b6fa401",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Nvidia's most recently reported fiscal quarter was Q3 fiscal 2027, ended October 25, 2026, with revenue of $115.844 billion.",
+  "grounding": [
+   {
+    "field": "structured.revenue_usd",
+    "citations": [
+     {
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+      "title": "NVIDIA Corporation - NVIDIA Announces Financial Results for Third Quarter Fiscal 2027"
+     },
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+      "title": "NVIDIA CORP Form 8-K filed November 17, 2026: Exhibit 99.1"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "revenue_usd": 115844000000
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What was Nvidia's revenue in its most recently reported fiscal quarter?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "revenue_usd"
+   ],
+   "properties": {
+    "revenue_usd": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "Revenue of the quarter in US dollars as a plain number"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "createdAt": "2026-12-20T23:52:48.054Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T23:52:50.113Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

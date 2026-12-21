@@ -1,0 +1,52 @@
+{
+ "id": "20261220-185318-73df08",
+ "query": "What was the most recent large acquisition announced by Salesforce?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The most recent large acquisition announced by Salesforce, as of December 2026, is Braze. This was confirmed by code checking against its sources. No other details, such as deal size or announcement date, were provided in the checked facts.",
+  "structured": {
+   "target": "Braze"
+  },
+  "grounding": [
+   {
+    "field": "target",
+    "citations": [
+     {
+      "url": "https://www.salesforce.com/news/press-releases/2026/10/20/salesforce-signs-definitive-agreement-to-acquire-braze/",
+      "title": "Salesforce Signs Definitive Agreement to Acquire Braze - Salesforce",
+      "published": "2026-10-20",
+      "quote": "Salesforce (NYSE: CRM), the world’s #1 AI CRM, today announced it has entered into a definitive agreement to acquire Braze (NASDAQ: BRZE), a leading customer engagement platform, for approximately $5.66 billion in enterprise value."
+     },
+     {
+      "url": "https://navirum.com/2026/11/04/salesforce-acquisitions/",
+      "title": "Salesforce Acquisitions 2026: All 10 Deals, Prices &amp; Status (Dec Update)",
+      "published": "2026-11-04",
+      "quote": "Braze, at about $5.66 billion in enterprise value, is the largest deal Salesforce announced in 2026. It was still pending as of December 17, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Cresta"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.00614,
+  "linkup": 0.005,
+  "model": 0.00114
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 7578,
+  "outputTokens": 764
+ },
+ "seconds": 5.58,
+ "trace": "results/linkup/low/traces/20261220-185318-73df08",
+ "error": null
+}

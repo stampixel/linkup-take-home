@@ -1,0 +1,95 @@
+{
+ "id": "agent_run_61b80ac33dbc42f7ab47171bba00f534",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Cohere is headquartered in Toronto, Canada, and its CEO is co-founder Aidan Gomez.",
+  "grounding": [
+   {
+    "field": "structured.headquarters",
+    "citations": [
+     {
+      "url": "https://cohere.com/about",
+      "title": "About Our Company | Cohere"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Cohere",
+      "title": "Cohere"
+     },
+     {
+      "url": "https://www.forbes.com/companies/cohere/",
+      "title": "Cohere | Company Overview & News"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.ceo",
+    "citations": [
+     {
+      "url": "https://cohere.com/about",
+      "title": "About Our Company | Cohere"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Cohere",
+      "title": "Cohere"
+     },
+     {
+      "url": "https://www.forbes.com/companies/cohere/",
+      "title": "Cohere | Company Overview & News"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "ceo": "Aidan Gomez",
+   "headquarters": "Toronto, Canada"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Where is Cohere headquartered and who is its CEO?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "headquarters",
+    "ceo"
+   ],
+   "properties": {
+    "ceo": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Full name of the current CEO"
+    },
+    "headquarters": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "City and country of headquarters"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "createdAt": "2026-12-20T23:52:43.516Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T23:52:45.207Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "s-08",
+ "status": "completed",
+ "structured": {
+  "what_it_sells": "Linkup Search API, Linkup Research, Linkup Fetch, Linkup RL Platform",
+  "location": "Fresnes, France"
+ },
+ "text": "The fact that Linkup (linkup.so) is based in Fresnes, France is confirmed. What it sells is unconfirmed: one unofficial source (medium confidence) lists its products as the Linkup Search API, Linkup Research, Linkup Fetch, and the Linkup RL Platform, but no official source was found to verify this, so the product description should be treated as uncertain.",
+ "fields": {
+  "what_it_sells": {
+   "value": "Linkup Search API, Linkup Research, Linkup Fetch, Linkup RL Platform",
+   "confidence": "medium",
+   "citations": [
+    "https://ludbee.com/company/linkup/"
+   ],
+   "granularity": "field"
+  },
+  "location": {
+   "value": "Fresnes, France",
+   "confidence": "high",
+   "citations": [
+    "https://www.linkup.so/privacy-policy",
+    "https://ludbee.com/company/linkup/",
+    "https://www.cyberdb.co/ai-vendor/linkup/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006865,
+ "seconds": 7.78,
+ "raw_path": "results/linkup/low/s-08.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-185303-2c85e8",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 10957,
+   "outputTokens": 1538
+  },
+  "cost_split": {
+   "total": 0.006865,
+   "linkup": 0.005,
+   "model": 0.001865
+  },
+  "agent_status": "completed"
+ }
+}

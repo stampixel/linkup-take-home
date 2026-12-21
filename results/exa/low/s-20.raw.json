@@ -1,0 +1,63 @@
+{
+ "id": "agent_run_2c90de36dc40429a8444c9e84d7fef01",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Apple's total net sales in its most recent fiscal year (fiscal 2026, ended September 26, 2026) per its 10-K were **$478,834,000,000**.",
+  "grounding": [
+   {
+    "field": "structured.net_sales_usd",
+    "citations": [
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/R40.htm",
+      "title": "Apple Inc. Form 10-K for the period ended September 26, 2026: Revenue - Disaggregated Net Sales and Portion of Net Sales That Was Previously Deferred"
+     },
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026.txt"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "net_sales_usd": 478834000000
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What was Apple's total net sales in its most recent fiscal year, per its 10-K?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "net_sales_usd"
+   ],
+   "properties": {
+    "net_sales_usd": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "Total net sales in US dollars as a plain number"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "createdAt": "2026-12-20T23:52:56.347Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T23:52:58.550Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

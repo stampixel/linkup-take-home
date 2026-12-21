@@ -1,0 +1,78 @@
+{
+ "id": "20261220-185256-158266",
+ "query": "Who is the CEO of Datadog and where is it headquartered?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The CEO of Datadog is Olivier Pomel, and the company is headquartered in New York City. Both facts were confirmed against their sources.",
+  "structured": {
+   "ceo": "Olivier Pomel",
+   "headquarters": "New York City"
+  },
+  "grounding": [
+   {
+    "field": "ceo",
+    "citations": [
+     {
+      "url": "https://kalkine.com/news/announcements/datadog-ceo-pomel-sells-25365-shares-on-december-2-2026",
+      "title": "Datadog CEO Pomel Sells 25,365 Shares on December 2, 2026",
+      "published": "2026-12-02",
+      "quote": "Olivier Pomel, Chief Executive Officer and Director of Datadog, Inc., filed a Form 4 on December 4, 2026, disclosing the sale of 25,365 shares of Class A Common Stock on December 2, 2026, to cover tax withholding obligations related to vesting equity awards."
+     },
+     {
+      "url": "https://www.ceo-watch.com/olivier-pomel-co-founder-ceo-of-datadog.html",
+      "title": "Olivier Pomel – Co-Founder &amp; CEO of Datadog",
+      "published": null,
+      "quote": "As of 2026, Pomel remains Datadog's CEO and co-founder."
+     },
+     {
+      "url": "https://www.clay.com/dossier/datadog-ceo",
+      "title": "Who is the CEO of Datadog in 2026? Olivier Pomel&#x27;s Bio | Clay",
+      "published": null,
+      "quote": "Before taking the helm as CEO and co-founder of Datadog, Olivier Pomel held various software engineering positions at IBM Research and several internet startups."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "headquarters",
+    "citations": [
+     {
+      "url": "https://bipillinois.com/datadog-inc-senior-software-engineer-cloud-infrastructure",
+      "title": "Datadog, Inc. - Senior Software Engineer (Cloud Infrastructure)",
+      "published": "2026-07-23",
+      "quote": "Datadog, Inc. is headquartered in New York City, NY, at 620 8th Avenue."
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Datadog",
+      "title": "Datadog",
+      "published": null,
+      "quote": "Founded and headquartered in New York City, the company is a publicly traded entity on the Nasdaq stock exchange."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006431,
+  "linkup": 0.005,
+  "model": 0.001431
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 9486,
+  "outputTokens": 965
+ },
+ "seconds": 6.64,
+ "trace": "results/linkup/low/traces/20261220-185256-158266",
+ "error": null
+}

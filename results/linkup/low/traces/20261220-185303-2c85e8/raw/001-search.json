@@ -1,0 +1,146 @@
+{
+ "results": [
+  {
+   "name": "Linkup - Baseten + Linkup: Real-Time Web Search for Open-Source Models",
+   "url": "https://www.linkup.so/blog/baseten-linkup",
+   "content": "Baseten handles model serving and inference at scale; Linkup provides structured, real-time web access purpose-built for AI systems.\n[Linkup](https://www.linkup.so/) is a search API built for AI. Linkup returns structured, source-backed content optimized for LLM consumption.  \n- **Multiple search depths**- Standard for simple facts, Deep for multi-step research, and Deep Research (beta) for comprehensive reports\n- **Linkup Fast**- our fastest endpoint, purpose-built for latency-sensitive agents; world’s most accurate sub-second web search, as measured by F1-score on Verified SimpleQA.\n- **Source attribution**- every result includes URLs and snippets for grounding\n- **Privacy-first**-[zero data retention](https://www.linkup.so/blog/what-is-zero-data-retention-and-why-does-it-matter-for-ai-teams),[SOC 2 Type II compliant](https://www.linkup.so/blog/what-is-ai-search-api-compliance-and-what-enterprise-teams-should-demand-in-2026)  \nSince launching in late 2024, Linkup has served tens of thousands of customers - from AI-native startups like Artisan AI and Legora, to global enterprises like KPMG and Arab Bank.\nIn two steps, you can integrate any open-source model with live web search: **check out our [tutorial](https://docs.linkup.so/)**.  \n1. Select a model on Baseten\n2. Define a search\\_web tool powered by Linkup  \nThe model determines when it needs live information. When it does, Linkup handles the retrieval:\n`Linkup API → returns structured results from the live web`\nThe model handles [reasoning](https://www.linkup.so/blog/retrieval-vs-reasoning-where-linkup-and-gpt-fit-in-your-ai-stack). Linkup handles retrieval. Baseten handles infrastructure.",
+   "favicon": "https://favicons.linkup.so?domain=www.linkup.so",
+   "type": "text"
+  },
+  {
+   "name": "Linkup - How to Migrate from SerpAPI to Linkup: Step-by-Step Guide",
+   "url": "https://www.linkup.so/blog/how-to-migrate-from-serp-apis-to-linkup",
+   "content": "The key difference on the response side: SerpAPI returns`snippet`- a short extract designed for human reading. Linkup returns`content`- the full extracted text, ready to pass directly to an LLM.\n**SERP scraping requires proxy rotation, CAPTCHA handling, and parsing logic that breaks when Google updates its interface. Linkup removes all of that. One authenticated API call returns usable content.  \n**Depth control.**The`depth`parameterlets you match retrieval depth to query complexity:`standard`for most queries,`deep`for multi-step research that requires synthesizing across many sources.\n**Fresh content.**Linkup's index is updated in near real-time. For time-sensitive queries - breaking news, regulatory updates, live pricing - results reflect current information rather than a cached ranking snapshot.  \n**EU compliance.**Linkup is a European web search API, with [EU data residency](https://www.linkup.so/blog/what-is-ai-search-api-compliance-and-what-enterprise-teams-should-demand-in-2026),[GDPR compliance](https://www.linkup.so/blog/web-search-apis-in-europe), zero data retention, SOC 2 Type II certification, and signed DPA available for[enterprise deployments](https://www.linkup.so/product/enterprise).\nYes. Linkup integrates with[LangChain](https://python.langchain.com/docs/integrations/tools/linkup/),[LlamaIndex](https://docs.llamaindex.ai/en/stable/examples/tools/linkup/),[CrewAI](https://docs.linkup.so/pages/integrations/crewai),[n8n](https://docs.linkup.so/pages/integrations/n8n),[Zapier](https://docs.linkup.so/pages/integrations/zapier), and[Make](https://docs.linkup.so/pages/integrations/make), as well as direct API access via Python and JavaScript SDKs.\nYes. New accounts start with $20 of free credit. No credit card required.[Create your account here](https://app.linkup.so/).  \nReady to migrate?[Get your API key for free](https://app.linkup.so/)or[read the full migration guide in the docs](https://docs.linkup.so/pages/documentation/tutorials/migrating-from-serpapi).",
+   "favicon": "https://favicons.linkup.so?domain=www.linkup.so",
+   "type": "text"
+  },
+  {
+   "name": "Linkup - AI Agent | Pricing, Reviews & Alternatives",
+   "url": "https://aiagentstore.ai/ai-agent/linkup",
+   "content": "Reasoning: Linkup carries out web searches, page fetching and longer research tasks for queries supplied by an application. Developers choose endpoints and output formats; users validate retrieved sources and decisions based on them.\nShow prospects that Linkup has a public place where they can check product details, pricing, ratings, and reviews. ... Give buyers a third-party profile to explore. ...\nNo signup, script, or maintenance required. ... Exploring Linkup? For web data collection agencies, your own AI agent can map source coverage, run and repair collections, and validate client datasets.\nLinkup at linkup.so provides web search, page fetching and research APIs for AI applications, with structured results and sourced answers. Pricing: freemium....\nFlash/Fast/Standard search is $0.005 for raw results or $0.006 for sourced/structured output; Deep is $0.05/$0.055. Standard Fetch without JavaScript rendering is $0.001; rendering or Pro options can raise a fetch to $0.011. Research jobs list $0.25, $0.50, $1.50 and $2.50 sizes. Check endpoint/output options and eligibility in the current pricing documentation. ... Linkup at linkup.so provides web search, page fetching and research APIs for AI applications, with structured results and sourced answers.",
+   "favicon": "https://favicons.linkup.so?domain=aiagentstore.ai",
+   "type": "text"
+  },
+  {
+   "name": "Linkup | AI Wiki",
+   "url": "https://aiwiki.ai/wiki/linkup",
+   "content": "Founded in 2024 by Philippe Mizrahi, Denis Charrier, and Boris Toledano[1][3], the company builds infrastructure that lets AI systems retrieve current, verified information from the web at the moment they need it, rather than relying on static training data. Linkup positions itself as an alternative to consumer-facing search products like Perplexity and competes in the developer-facing API market alongside Tavily, Exa, Brave Search, and Serper[16]. Linkup logo, from the official website linkup.so.\nLinkup's core product is a web search API accessible via a single HTTP endpoint. Rather than returning a list of links for a human to click through, the API returns structured, sourced content that an AI system can consume directly[10]. The company describes this as building search for AI the way Google built it for people, with the difference that the output is optimized for machine processing rather than human reading[4].\nAt roughly $0.30 to $1.00 per thousand queries, Serper is substantially cheaper than Linkup or Tavily[16]. The tradeoff is that Serper returns search result metadata rather than extracted content, so the consuming application must handle content retrieval and chunking separately. Perplexity offers its Sonar API, which adds an LLM layer on top of search to return synthesized answers. Because Perplexity's primary product is its consumer search application, the API is priced at a premium relative to pure search providers, ranging from $8 to $15 per thousand queries for the Pro tier[15]. Developers building applications that compete with Perplexity's consumer product have noted that the company has at times restricted API access or adjusted terms[15].\nThe key differentiators Linkup emphasizes against the field are: licensed premium content unavailable through crawling; the agentic multi-pass retrieval on deep queries; and its API-first positioning with no competing consumer product that might create incentive to limit API capabilities. In 2026, Linkup added European data sovereignty to this list.",
+   "favicon": "https://favicons.linkup.so?domain=aiwiki.ai",
+   "publishedAt": "2026-05-07",
+   "type": "text"
+  },
+  {
+   "name": "Linkup: Reviews, Features, Pricing, Guides, and Alternatives",
+   "url": "https://aipure.ai/products/linkup",
+   "content": "Linkup is an AI search engine and web integration platform that enables LLMs and AI agents to access accurate, real-time web content and premium…\nDiscover the features, user reviews, and alternatives to Linkup. Linkup is an AI search engine and web integration platform that enables LLMs and AI agents to access accurate, real-time web content and premium sources through a simple API.\nLinkup is an AI search engine and web integration platform that enables LLMs and AI agents to access accurate, real-time web content and premium sources through a simple API. ... Linkup achieved 36,869 visits with a 2.0% increase in July. The slight growth is likely due to normal market fluctuations, as there are no recent updates or significant market activities related to the product.\nLinkup is a platform that connects AI language models (LLMs) to the internet, providing fast and reliable access to premium trusted web content. It enables LLMs to augment their responses with verified information from authorized sources, helping avoid hallucinations while offering 15x faster content retrieval compared to traditional web scraping.\nTrip Planning: Access current travel information and recommendations from reliable sources to assist with travel planning · Fast and efficient content retrieval compared to traditional web scraping ... Sign up for an account: Go to app.linkup.so/sign-up and create a free account.",
+   "favicon": "https://favicons.linkup.so?domain=aipure.ai",
+   "type": "text"
+  },
+  {
+   "name": "Linkup company profile: firmographics, business model, customers, competitors | akta.pro",
+   "url": "https://akta.pro/company-profiles/0000l5s/linkup",
+   "content": "Linkup Technologies  \nWebsite  \n[https://linkup.so](https://linkup.so)\nShort description  \nLinkup provides a production-grade Web Search API for AI systems, indexing individual \"information atoms\" rather than full pages and exposing endpoints for search, fetch, extract, and deep research. It serves AI-native companies and regulated enterprises (SNCF, banks, KPMG, McKinsey) via usage-based pricing and custom enterprise deployments with SOC 2, GDPR, and BYOC options.",
+   "favicon": "https://favicons.linkup.so?domain=akta.pro",
+   "type": "text"
+  },
+  {
+   "name": "Arintoo - Linkup",
+   "url": "https://arintoo.com/en/employees/9a2dc07a-4e8a-4e31-b028-18c1369edd1c",
+   "content": "Linkup is a search engine that empowers AI agents to seamlessly connect to the Internet.\nUnlike traditional search tools, Linkup offers an API-first approach that delivers high-quality web data and exclusive premium content in formats natively optimized for large language models. By providing fast, reliable, and fully compliant access to real-time information, it empowers developers to build sophisticated Retrieval Augmented Generation (RAG) pipelines and scalable agentic workflows. Whether you are building a specialized research tool or a complex autonomous agent, Linkup ensures your AI has the most accurate, up-to-date context available, sourced from trusted partners and delivered with technical precision.\nIndustry: Analytics  \nPricing: Freemium  \nUse cases: Developer, Sales, Creator  \nCapabilities: LangChain, LlamaIndex, OpenAI SDK, Mistral AI\nIntegrates with  \nAPI  \nWebsite  \n[https://linkup.so/](https://linkup.so/)",
+   "favicon": "https://favicons.linkup.so?domain=arintoo.com",
+   "type": "text"
+  },
+  {
+   "name": "Linkup — products and closest alternatives | Ludbee",
+   "url": "https://ludbee.com/company/linkup/",
+   "content": "What AI products does Linkup sell?  \nLinkup sells [Linkup Search API](https://ludbee.com/product/linkup-search-api/),[Linkup Research](https://ludbee.com/product/linkup-research/),[Linkup Fetch](https://ludbee.com/product/linkup-fetch/)and[Linkup RL Platform](https://ludbee.com/product/linkup-rl-platform/)(pricing page and official documentation, 23 Oct 2026 to 28 Nov 2026). Selected offerings, not the vendor's full catalogue.\nLinkup was founded in 2024 ([press release, 14 Dec 2026](https://theaiinsider.tech/2026/02/10/linkup-raises-10m-seed-round-led-by-gradient-to-build-web-search-for-ai/)).\nLinkup is headquartered in Fresnes, France ([company disclosure, 23 Oct 2026](https://www.linkup.so/terms-of-use)).\n[SScrapeGraphAIUndisclosedScrapeGraphAI's own page names Linkup as an alternative or rival.2 of 3 capabilitiesShared product typeNamed rivalCompare](https://ludbee.com/compare/linkup/#vs=scrapegraphai)  \n[CContext.devEarly-stageContext.dev's own comparison page names Linkup as an alternative or rival.2 of 3 capabilitiesShared product typeSame scale bandNamed rivalCompare](https://ludbee.com/compare/linkup/#vs=context-dev)  \n[VValyuUndisclosedValyu's own page names Linkup as an alternative or rival.3 of 3 capabilitiesShared product typeNamed rivalCompare](https://ludbee.com/compare/linkup/#vs=valyu)  \n[EExaLate-stageNeither company names the other. Both sell “Give an AI agent web search” to developer in professional services, by their own pages.2 of 3 capabilitiesShared product typeSame marketCompare](https://ludbee.com/compare/linkup/#vs=exa)  \n[PParallelLate-stageNeither company names the other. Both sell “Give an AI agent web search” to developer, by their own pages.2 of 3 capabilitiesShared product typeSame marketCompare](https://ludbee.com/compare/linkup/#vs=parallel)  \n[NNimbleEarly-stageNeither company names the other. Both sell “Give an AI agent web search” to developer, by their own pages.2 of 3 capabilitiesShared product typeSame marketCompare](https://ludbee.com/compare/linkup/#vs=nimble)\n[YYou.comLate-stageNeither company names the other. Both sell “Give an AI agent web search” to developer in retail & e-commerce, by their own pages.2 of 3 capabilitiesShared product typeSame marketCompare](https://ludbee.com/compare/linkup/#vs=you-com)  \n[OOlostepUndisclosedNeither company names the other. Both sell “Give an AI agent web search” to developer in technology & software, by their own pages.2 of 3 capabilitiesShared product typeSame marketCompare](https://ludbee.com/compare/linkup/#vs=olostep)  \n[PPerplexityLate-stageNeither company names the other. Both sell “Give an AI agent web search” to developer, by their own pages.3 of 3 capabilitiesShared product typeSame marketCompare](https://ludbee.com/compare/linkup/#vs=perplexity)",
+   "favicon": "https://favicons.linkup.so?domain=ludbee.com",
+   "type": "text"
+  },
+  {
+   "name": "Linkup - Digital Marketing Supermarket",
+   "url": "https://digitalmarketingsupermarket.com/ai-agents/linkup/",
+   "content": "Linkup.so is a comprehensive AI-powered networking platform that combines intelligent matchmaking, opportunity discovery, and relationship…\nBy combining intelligent matchmaking, AI analytics, and workflow automation, Linkup.so empowers users to connect with relevant contacts, manage professional relationships, and uncover growth opportunities efficiently. Unlike traditional networking tools, Linkup.so leverages AI to prioritize meaningful connections and actionable insights, making it ideal for individuals and organizations seeking smarter, more productive networking.\nSearch engine optimized for agents to seamlessly and fairly retrieve data from the web and beyond\nLinkup.so is a comprehensive AI-powered networking platform that combines intelligent matchmaking, opportunity discovery, and relationship management. Its ability to prioritize meaningful connections, uncover growth opportunities, and track engagement metrics makes it a valuable tool for professionals, freelancers, and businesses.\nScalable for Professionals & Teams: Useful for solo professionals, freelancers, startups, and enterprise teams managing large networks. These capabilities make Linkup.so a valuable tool for anyone seeking meaningful professional growth and streamlined networking.",
+   "favicon": "https://favicons.linkup.so?domain=digitalmarketingsupermarket.com",
+   "type": "text"
+  },
+  {
+   "name": "LinkupAPI Review 2026: Pricing from $55, Limits, Verdict",
+   "url": "https://www.swarmhit.com/blog/linkupapi-review",
+   "content": "It is primitives, not a product: no campaign or sequence endpoints, no SDKs, no annual billing, and terms and a privacy policy that walk back the zero-storage marketing.\nThree unrelated products share this name, and most search results confuse them. Linkup at linkup.so is an AI web search API used for retrieval pipelines. LinkUp at linkup.com sells job market data.\nLinkup (linkup.so) is an AI web search API for retrieval, and LinkUp (linkup.com) sells job market data. The three companies are unrelated, and search results and directories regularly mix them up, so verify the domain before trusting any pricing or review you find. LinkupAPI costs $55 a month flat for up to 15 connected accounts, then $3.70 per account from 16 to 50, $3.30 from 51 to 200 and $3.00 from 201 to 970, and an Unlimited plan at $3,000 a month flat, all in US dollars excluding VAT. Each band is billed at its own rate, so 60 accounts cost $217.50 a month.\nLinkupAPI at linkupapi.com, the subject of this review, is a LinkedIn and WhatsApp automation API for developers, operated by LINKUPAPI SAS in Paris.\nThe pitch is one API between your software and B2B channels. Three products sit behind 50+ endpoints: an Engagement API for LinkedIn actions (messages, invitations, Sales Navigator InMails, comments, likes, posts and searches), WhatsApp messaging and email sending from Gmail, Outlook or any SMTP and IMAP mailbox; a Prospect Data API for people search, full profiles, company data, job postings and funding rounds; and a Mail API for finding and verifying professional email addresses.",
+   "favicon": "https://favicons.linkup.so?domain=www.swarmhit.com",
+   "type": "text"
+  },
+  {
+   "name": "Linkup - Privacy Policy",
+   "url": "https://www.linkup.so/privacy-policy",
+   "content": "This privacy policy governs and informs you of the manner in which Linkup Technologies (a French société par actions simplifiée with registered offices located 28 avenue des Pépinières, 94260 Fresnes, France, registered with the Créteil register of commerce and companies under number 930 910 740 — hereinafter “We” or “Linkup”) processes and protects personal information that may directly or indirectly identify you (hereinafter “Personal Data” or “Data”).",
+   "favicon": "https://favicons.linkup.so?domain=www.linkup.so",
+   "type": "text"
+  },
+  {
+   "name": "Linkup - AI Startup Profile | AI Market Watch",
+   "url": "https://www.ai-market-watch.com/company/linkup",
+   "content": "Production-grade web search API purpose-built for AI systems, delivering verified real-time 'information atoms' instead of links. Linkup was founded in 2024. The company is led by Philippe Mizrahi. Based in Paris, France.\n2024  \nHeadquarters  \nParis, France\nOfficial website: [https://www.linkup.so](https://www.linkup.so)",
+   "favicon": "https://favicons.linkup.so?domain=www.ai-market-watch.com",
+   "type": "text"
+  },
+  {
+   "name": "Linkup",
+   "url": "https://www.linkedin.com/company/linkup-platform",
+   "content": "- **Headquarters:** New York, United States\n- **Website:** https://linkup.so",
+   "favicon": "https://favicons.linkup.so?domain=www.linkedin.com",
+   "type": "text"
+  },
+  {
+   "name": "Linkup 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+   "url": "https://pitchbook.com/profiles/company/708178-51",
+   "content": "Linkup FAQs: Where is Linkup headquartered? Linkup is headquartered in Fresnes, France. What is the size of Linkup? Linkup has 23 total employees.\nGet the full list » ... Linkup was founded in 2024. Linkup is headquartered in Fresnes, France.\nThe company's platform integrates a specialized search engine that offers natural language query capabilities, structured data extraction in various formats, and dual search modes, including a standard version for rapid facts and a deep version utilizing chain-of-thought reasoning, enabling developers and enterprise teams to enhance the reliability of large language models while minimizing hallucinations through the use of verifiable, real-time web sources.",
+   "favicon": "https://favicons.linkup.so?domain=pitchbook.com",
+   "type": "text"
+  },
+  {
+   "name": "Linkup - 2026 Company Profile, Team & Funding - Tracxn",
+   "url": "https://tracxn.com/d/companies/linkup/__stZwpFgnQ-W5lHsfgXV8PVJE78UKMA_z-CDZjfjDw8c",
+   "content": "FAQs about Linkup: Where is Linkup located? Linkup is headquartered in Paris, France.\nLinkup - AI-powered platform offering access to content. Raised a total funding of $13.2M over 2 rounds from 14 investors.\nIts latest funding round was a Seed round on Feb 03, 2026 for $*****. 13 investors participated in its latest round.\nLinkup is a seed company based in Paris (France), founded in 2024 by Boris Toledano. It operates as an AI-powered platform offering access to content.",
+   "favicon": "https://favicons.linkup.so?domain=tracxn.com",
+   "type": "text"
+  },
+  {
+   "name": "Linkup (Social/Platform Software) 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+   "url": "https://pitchbook.com/profiles/company/502913-98",
+   "content": "Where is Linkup (Social/Platform Software) headquartered? Linkup (Social/Platform Software) is headquartered in Manchester, United Kingdom.\nThe company's application helps folks find friends and expand their social circle, brings people with a common interest together, and allows them to go beyond their social circle and link up in real life, enabling users to build a unique and interactive space to meet new individuals and create new connections. ...\nLinkup (Social/Platform Software) has raised $1.06M. Fortitude Capital(London), , and In5 have invested in Linkup (Social/Platform Software).",
+   "favicon": "https://favicons.linkup.so?domain=pitchbook.com",
+   "type": "text"
+  },
+  {
+   "name": "Linkup - Products, Competitors, Financials, Employees, Headquarters Locations",
+   "url": "https://www.cbinsights.com/company/linkup",
+   "content": "Manchester, England, M15 4TP, United Kingdom · Linkup is a social networking platform that connects individuals through local activities…\nSep 23, 202210 startups improving our relationships, friendships and social connections ... Linkup was founded in 2021. ... Linkup's headquarters is located at A1501 Deansgate, 9 Owen Street, Manchester.\nLinkup is a social networking platform that connects individuals through local activities in areas like food, music, and sports. It provides features for event suggestions, messaging for planning meetups, and opportunities for users to host paid linkups. Linkup serves individuals looking to connect with others and participate in community activities.",
+   "favicon": "https://favicons.linkup.so?domain=www.cbinsights.com",
+   "type": "text"
+  },
+  {
+   "name": "Linkup | Recruit and Employ",
+   "url": "https://www.recruitandemploy.com/companies/linkup",
+   "content": "Linkup builds a production-grade web search API that gives AI applications fast, cited, live web results, used by AI labs, financial institutions and Fortune 500 companies.  \nLinkup is a search infrastructure company founded in 2024.\nThe company is based in Paris, with an office in New York, and raised $10m in seed funding.",
+   "favicon": "https://favicons.linkup.so?domain=www.recruitandemploy.com",
+   "type": "text"
+  },
+  {
+   "name": "Linkup summary data",
+   "url": "https://www.cyberdb.co/ai-vendor/linkup/",
+   "content": "Linkup allows developers to ground large language models in verified information, offering both standard web search and a deep retrieval mode for complex business intelligence.\n**HQ:**Fresnes, Ile-de-France, France  \n**Country:**France",
+   "favicon": "https://favicons.linkup.so?domain=www.cyberdb.co",
+   "publishedAt": "2026-04-26",
+   "type": "text"
+  },
+  {
+   "name": "LinkUp - Overview, News & Similar companies | ZoomInfo.com",
+   "url": "https://www.zoominfo.com/c/link-up-llc/347289341",
+   "content": "LinkUp's headquarters are located at 430 1st Ave N Ste 790, Minneapolis, Minnesota, 55401, United States · Sign Up for FreeTo access detailed company insights ... Headquartered in Minneapolis, Minnesota, LinkUp is a job search engine delivering global job market data and recruitment advertising solutions....\nNew Job Analytics offering leverages Natural Language Processing (NLP) technology over entire job postings to provide actionable insights from company to macro trends.\nLinkup, the social app from Manchester, has just secured over €530k in its mission to bring people closer together via tech.\nHeadquartered in Minneapolis, Minnesota, LinkUp is a job search engine delivering global job market data and recruitment advertising solutions.Explore moreLinkUp's Social Media",
+   "favicon": "https://favicons.linkup.so?domain=www.zoominfo.com",
+   "type": "text"
+  }
+ ]
+}

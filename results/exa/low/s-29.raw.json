@@ -1,0 +1,49 @@
+{
+ "id": "agent_run_52af610d4a5b4f6791f8e9812834832f",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "I could not find any publicly available source stating the exact internal codename of Linkup's first search index in 2023.",
+  "grounding": [],
+  "structured": {
+   "codename": null
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What was the exact internal codename of Linkup's first search index in 2023?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "codename"
+   ],
+   "properties": {
+    "codename": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "The codename"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "createdAt": "2026-12-20T23:53:03.570Z",
+ "stopReason": "iteration_limit_reached",
+ "completedAt": "2026-12-20T23:53:09.226Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

@@ -123,6 +123,13 @@ def test_score_command_writes_causes_for_the_losing_side(tmp_path, capsys):
     store.save(RunRecord("linkup", "low", "t1", "completed", {"name": "Jane Doe"}, "", {"name": FieldOut("Jane Doe", "high", [], "field")}, 0.01, 1, None, None), {})
     store.save(RunRecord("exa", "low", "t1", "completed", {"name": None}, "", {"name": FieldOut(None, None, [], "none")}, 0.025, 1, None, None), {})
     assert main(["score", "--tasks", str(tasks_file), "--results", str(tmp_path / "results"), "--no-citations"]) == 0
-    causes = json.loads((tmp_path / "results" / "causes.json").read_text())
+    causes = json.loads((tmp_path / "results" / "causes-t.json").read_text())
     assert [(c["system"], c["cause"], c["basis"]) for c in causes] == [("exa", "retrieval", "inferred")]
     assert "**Why fields were lost**" in capsys.readouterr().out
+
+
+def test_tasks_with_no_graded_field_do_not_count_as_zero():
+    from bench.score import paired, summarize
+    scores = [TaskScore("a", {"x": "correct"}, 1.0), TaskScore("b", {}, 0.0)]
+    s = summarize(scores, [_rec("linkup", "low", "a"), _rec("linkup", "low", "b")])
+    assert s["task_score"] == 1.0 and s["tasks"] == 1 and s["ungraded_tasks"] == 1

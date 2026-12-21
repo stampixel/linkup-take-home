@@ -1,0 +1,104 @@
+{
+ "id": "20261220-185254-598cb0",
+ "query": "What is Exa (exa.ai)'s total disclosed funding and its latest round?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Exa's latest funding round is a Series D, confirmed at $500M. The total disclosed funding across all rounds is unconfirmed: the figure found was $852M, but sources disagree and neither the date nor the official status of that figure could be settled, so it is low confidence.",
+  "structured": {
+   "total_funding_usd": 852000000.0,
+   "latest_round_type": "Series D",
+   "latest_round_amount_usd": 500000000.0
+  },
+  "grounding": [
+   {
+    "field": "total_funding_usd",
+    "citations": [
+     {
+      "url": "https://www.aperturetracker.com/companies/exa",
+      "title": "Exa Funding: Total Raised and Rounds",
+      "published": "2026-12-10",
+      "quote": "Exa has raised **$852M** across 4 recorded funding rounds."
+     },
+     {
+      "url": "https://aifundingtracker.com/exa-funding/",
+      "title": "Exa Funding: $500M Series D Led by Menlo Ventures at a $7B Valuation - AI Funding Tracker",
+      "published": "2026-12-10",
+      "quote": "Exa has raised more than $850 million across its Series A, B, C and D rounds, plus earlier seed funding."
+     },
+     {
+      "url": "https://recentfunding.com/companies/exa/",
+      "title": "Exa funding rounds: $500M Series B+ (2026), investors",
+      "published": "2026-12-09",
+      "quote": "Total raised: **$852M** across 4 sourced rounds"
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: $857M, $750M"
+   },
+   {
+    "field": "latest_round_type",
+    "citations": [
+     {
+      "url": "https://techbytes.app/posts/ai-search-startup-exa-raises-500m-at-7b-valuation-a/",
+      "title": "AI search startup Exa raises $500 million at $7 billion valuation | Tech Bytes",
+      "published": "2026-12-15",
+      "quote": "Exa Labs raised $500 million in a Series D funding round at a $7 billion valuation on December 9, 2026, the company [announced via TechCrunch](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/)."
+     },
+     {
+      "url": "https://www.aperturetracker.com/companies/exa",
+      "title": "Exa Funding: Total Raised and Rounds",
+      "published": "2026-12-10",
+      "quote": "The latest is a **$500M Series D**, at a **$7B** valuation, announced on 10 Dec 2026, led by [Menlo Ventures](https://www.aperturetracker.com/investors/menlo-ventures)."
+     },
+     {
+      "url": "https://aifundingtracker.com/exa-funding/",
+      "title": "Exa Funding: $500M Series D Led by Menlo Ventures at a $7B Valuation - AI Funding Tracker",
+      "published": "2026-12-10",
+      "quote": "Exa raised $500 million in a Series D round led by Menlo Ventures on December 9, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "latest_round_amount_usd",
+    "citations": [
+     {
+      "url": "https://www.aperturetracker.com/companies/exa",
+      "title": "Exa Funding: Total Raised and Rounds",
+      "published": "2026-12-10",
+      "quote": "The latest is a **$500M Series D**, at a **$7B** valuation, announced on 10 Dec 2026, led by [Menlo Ventures](https://www.aperturetracker.com/investors/menlo-ventures)."
+     },
+     {
+      "url": "https://aifundingtracker.com/exa-funding/",
+      "title": "Exa Funding: $500M Series D Led by Menlo Ventures at a $7B Valuation - AI Funding Tracker",
+      "published": "2026-12-10",
+      "quote": "Exa raised $500 million in a Series D round led by Menlo Ventures on December 9, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.018969,
+  "linkup": 0.015,
+  "model": 0.003969
+ },
+ "usage": {
+  "searches": 3,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 25182,
+  "outputTokens": 2902
+ },
+ "seconds": 13.45,
+ "trace": "results/linkup/low/traces/20261220-185254-598cb0",
+ "error": null
+}

@@ -1,0 +1,68 @@
+{
+ "id": "agent_run_8cb18a65fcc347b080562f0144605531",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Tesla's total automotive deliveries in its most recent reported year, 2025, were 1,636,129 vehicles.",
+  "grounding": [
+   {
+    "field": "structured.deliveries",
+    "citations": [
+     {
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026003837/tsla-20260128-gen.pdf",
+      "title": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, DC 20549"
+     },
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026000016/exhibit9914.htm",
+      "title": "Tesla, Inc. Form 8-K filed January 2, 2026: Exhibit 99.1"
+     },
+     {
+      "url": "https://www.businesswire.com/news/home/20260102525591/en/Tesla-Fourth-Quarter-2025-Production-Deliveries-Deployments",
+      "title": "Tesla Fourth Quarter 2025 Production, Deliveries & Deployments"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "deliveries": 1636129
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What was Tesla's total automotive deliveries in its most recent reported year?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "deliveries"
+   ],
+   "properties": {
+    "deliveries": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "Total vehicles delivered, plain number"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "createdAt": "2026-12-20T23:52:58.214Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T23:52:59.825Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

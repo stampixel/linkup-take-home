@@ -1,0 +1,79 @@
+{
+ "id": "agent_run_e6389b9c25094e72a737713be4434ba1",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Anthropic's current CEO is Dario Amodei, and the company is headquartered in San Francisco, California.",
+  "grounding": [
+   {
+    "field": "structured.ceo",
+    "citations": [
+     {
+      "url": "https://anthropic.com/",
+      "title": "Anthropic"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.headquarters",
+    "citations": [
+     {
+      "url": "https://anthropic.com/",
+      "title": "Anthropic"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "ceo": "Dario Amodei",
+   "headquarters": "San Francisco, California"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Who is the current CEO of Anthropic and where is the company headquartered?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "ceo",
+    "headquarters"
+   ],
+   "properties": {
+    "ceo": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Full name of the current CEO"
+    },
+    "headquarters": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "City and state of the headquarters, e.g. 'Austin, Texas'"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "createdAt": "2026-12-20T23:52:41.508Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T23:52:43.526Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

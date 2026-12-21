@@ -1,0 +1,84 @@
+{
+ "id": "20261220-185319-faf851",
+ "query": "Who is the CFO of Shopify, and where did they work before?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Shopify's CFO is reported to be Jeff Hoffmeister, but this is unconfirmed: the only support found is undated or older than 12 months, so it may be out of date and he could have left or been replaced. Morgan Stanley is confirmed as the employer of Shopify's current CFO before they joined Shopify, though the sources do not name the person in that confirmed fact, so linking it to Hoffmeister is not verified.",
+  "structured": {
+   "cfo": "Jeff Hoffmeister",
+   "previous_employer": "Morgan Stanley"
+  },
+  "grounding": [
+   {
+    "field": "cfo",
+    "citations": [
+     {
+      "url": "https://www.shopify.com/news/shopify-announces-leadership-changes",
+      "title": "Shopify announces leadership changes",
+      "published": "2022-09-08",
+      "quote": "Jeff Hoffmeister Appointed Chief Financial Officer Succeeding Amy Shapero, Who Will Step Down Following Third Quarter Earnings Report"
+     },
+     {
+      "url": "https://www.thefilingfool.com/filing/0001962732-26-000005",
+      "title": "Shopify CFO Jeff Hoffmeister Files Form 144 to Sell Shares for Tax Withholding (SHOP) | The Filing Fool",
+      "published": "2026-12-18",
+      "quote": "Officer Jeff Hoffmeister filed a Form 144 indicating a proposed sale of 5,639 Class A Subordinate Voting Shares through Solium Capital Inc., with an aggregate market value of approximately $909,458."
+     },
+     {
+      "url": "https://equibles.com/people/eb719249-fcee-4e8b-b1ff-5cf92859130e/jeff-hoffmeister",
+      "title": "Jeff Hoffmeister, Executive Profile &amp; Earnings Calls - Equibles",
+      "published": "2026-12-01",
+      "quote": "Jeff Hoffmeister is recorded as CFO at Shopify Inc. (SHOP)."
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months"
+   },
+   {
+    "field": "previous_employer",
+    "citations": [
+     {
+      "url": "https://startupcfo.ca/who-is/who-is-the-cfo-of-shopify",
+      "title": "Shopify CFO Jeff Hoffmeister: Chief Financial Officer Bio",
+      "published": "2026-11-18",
+      "quote": "Hoffmeister spent 22 years in Morgan Stanley’s technology investment banking group, working in New York, London and Boston."
+     },
+     {
+      "url": "https://betakit.com/shopify-swaps-cfo-coo-amid-financial-downturn/",
+      "title": "Shopify swaps CFO, COO amid financial downturn",
+      "published": "2022-09-08",
+      "quote": "Hoffmeister will join Shopify from Morgan Stanley, where he spent over two decades in its technology investment banking group."
+     },
+     {
+      "url": "https://www.yahoo.com/now/shopify-names-cfo-coo-shakeup-150657815.html",
+      "title": "Shopify names new CFO, COO in shakeup of executive ranks",
+      "published": "2022-09-08",
+      "quote": "The Canadian company appointed Jeff Hoffmeister, who led Morgan Stanley’s technology investment banking group, as chief financial officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.018603,
+  "linkup": 0.015,
+  "model": 0.003603
+ },
+ "usage": {
+  "searches": 3,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 21173,
+  "outputTokens": 2972
+ },
+ "seconds": 16.21,
+ "trace": "results/linkup/low/traces/20261220-185319-faf851",
+ "error": null
+}

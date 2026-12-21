@@ -1,0 +1,77 @@
+{
+ "id": "20261220-185358-e1b618",
+ "query": "What year was the Paris bakery 'Du Pain et des Idées' founded, and by whom?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The founding year of the Paris bakery Du Pain et des Idées has no answer, because no source checked supported any year. The founder is unconfirmed: the name Christophe Vasseur was found, but with medium confidence, since the supporting source is undated or more than 12 months old.",
+  "structured": {
+   "year": null,
+   "founder": "Christophe Vasseur"
+  },
+  "grounding": [
+   {
+    "field": "year",
+    "citations": [],
+    "confidence": null,
+    "note": "no page supported a value",
+    "checked": [
+     "https://www.dupainetdesidees.com/en",
+     "https://www.dupainetdesidees.com/",
+     "https://today.paris/de/lieu/du-pain-et-des-idees-n324294628/",
+     "https://today.paris/nl/lieu/du-pain-et-des-idees-n324294628/",
+     "https://akta.pro/company-profiles/000c88j/du-pain-et-des-idees",
+     "https://giftshop.club/en-gb/institutions/du-pain-et-des-idees",
+     "https://www.dupainetdesidees.com/en/philosophie",
+     "https://fr.linkedin.com/company/du-pain-et-des-idees",
+     "https://giftshop.club/fr-us/institutions/du-pain-et-des-idees",
+     "https://www.dupainetdesidees.com/boulangerie",
+     "https://www.lefigaro.fr/gastronomie/cette-celebre-boulangerie-parisienne-se-met-a-la-pizza-20250919",
+     "https://today.paris/en/lieu/du-pain-et-des-idees-n324294628/",
+     "https://www.france-hotel-guide.com/en/blog/best-bakeries-paris/",
+     "https://www.lemonde.fr/en/lifestyle/article/2026/01/11/christophe-vasseur-baker-and-restaurateur_6749297_37.html",
+     "http://www.smallfolktravel.com/postcards/du-pain-et-des-idees/",
+     "https://www.afar.com/places/du-pain-et-des-idees-paris",
+     "https://opentravelguide.com/france/%C3%AEle-de-france/paris/restaurants/du-pain-et-des-idees/",
+     "https://www.dupainetdesidees.com",
+     "https://today.paris/es/lieu/du-pain-et-des-idees-n324294628/",
+     "https://www.societe.com/societe/du-pain-et-des-idees-440661718.html"
+    ]
+   },
+   {
+    "field": "founder",
+    "citations": [
+     {
+      "url": "https://www.dupainetdesidees.com/en",
+      "title": "Du Pain et Des Idées - Artisan bakery and bread oven-inspired cuisine - Paris 10th",
+      "published": null,
+      "quote": "Du Pain et Des Idées is an artisan bakery founded in 2002 by Christophe Vasseur."
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months"
+   }
+  ],
+  "unfilled": [
+   "year"
+  ]
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.018687,
+  "linkup": 0.015,
+  "model": 0.003687
+ },
+ "usage": {
+  "searches": 3,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 23779,
+  "outputTokens": 2619
+ },
+ "seconds": 14.32,
+ "trace": "results/linkup/low/traces/20261220-185358-e1b618",
+ "error": null
+}

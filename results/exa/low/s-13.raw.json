@@ -1,0 +1,72 @@
+{
+ "id": "agent_run_babc231da582468daf0896c00503d1f9",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "The latest Claude model released by Anthropic as of December 20, 2026 is **Claude Fable 5.2**, launched on November 9, 2026 alongside the access-restricted **Claude Mythos 5.2**.",
+  "grounding": [
+   {
+    "field": "structured.model",
+    "citations": [
+     {
+      "url": "https://www.anthropic.com/news/models",
+      "title": "Models \\ Anthropic"
+     },
+     {
+      "url": "https://whatisthelatest.ai/latest/anthropic/",
+      "title": "Latest Claude model: Claude Fable 5.2 (Nov 9)"
+     },
+     {
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "title": "Claude Platform release notes - Claude Platform Docs"
+     },
+     {
+      "url": "https://platform.claude.com/docs/en/models/overview",
+      "title": "Models overview - Claude Platform Docs"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "model": "Claude Fable 5.2"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What is the latest Claude model released by Anthropic?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "model"
+   ],
+   "properties": {
+    "model": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Name of the model"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "createdAt": "2026-12-20T23:52:50.450Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T23:52:52.478Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

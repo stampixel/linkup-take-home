@@ -1,0 +1,67 @@
+{
+ "id": "agent_run_5411220b109f4b8b8c1b8b18683a7dd8",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "The latest stable release of Python as of December 20, 2026 is Python 3.15.3, released on December 8, 2026.",
+  "grounding": [
+   {
+    "field": "structured.version",
+    "citations": [
+     {
+      "url": "https://www.python.org/downloads/release/python-3153/",
+      "title": "Python Release Python 3.15.3 | Python.org"
+     },
+     {
+      "url": "https://www.python.org/downloads/",
+      "title": "Download Python | Python.org"
+     },
+     {
+      "url": "https://www.python.org/api/v2/downloads/release/1175/"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "version": "3.15.3"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What is the latest stable release version of Python?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "version"
+   ],
+   "properties": {
+    "version": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Version number, e.g. '3.14.2'"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "createdAt": "2026-12-20T23:52:47.545Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T23:52:49.322Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": "agent_run_e7453c0413d742d09c7e293e7a333ce0",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "I could not find a published figure for Linkup's exact engineering-team headcount on January 1, 2024. Sources indicate Linkup was founded in 2024 by three co-founders (Philippe Mizrahi, Denis Charrier, Boris Toledano), with LinkedIn start dates of May 2024 and the company's launch in November 2024 — so no reliable, dated engineering headcount for January 1, 2024 exists in the available sources.",
+  "grounding": [],
+  "structured": {
+   "engineering_headcount": null
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What was the exact headcount of Linkup's engineering team on January 1, 2024?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "engineering_headcount"
+   ],
+   "properties": {
+    "engineering_headcount": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "Number of engineers"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "createdAt": "2026-12-20T23:53:04.200Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T23:53:08.354Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

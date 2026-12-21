@@ -1,0 +1,229 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_8cb18a65fcc347b080562f0144605531",
+   "status": "queued",
+   "createdAt": "2026-12-20T23:52:58.214Z"
+  },
+  "t": 0.261
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_8cb18a65fcc347b080562f0144605531",
+   "status": "running"
+  },
+  "t": 0.261
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_8cb18a65fcc347b080562f0144605531_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "4daaa004-21e1-4c54-9898-4138830e6a0b",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_8cb18a65fcc347b080562f0144605531",
+   "output_index": 0
+  },
+  "t": 1.825
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_8cb18a65fcc347b080562f0144605531_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_8cb18a65fcc347b080562f0144605531",
+   "output_index": 0
+  },
+  "t": 1.825
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026003837/tsla-20260128-gen.pdf",
+    "title": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, DC 20549",
+    "callId": "4daaa004-21e1-4c54-9898-4138830e6a0b"
+   }
+  },
+  "t": 1.825
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026000016/exhibit9914.htm",
+    "title": "Tesla, Inc. Form 8-K filed January 2, 2026: Exhibit 99.1",
+    "callId": "4daaa004-21e1-4c54-9898-4138830e6a0b"
+   }
+  },
+  "t": 1.825
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026000016/tsla-20260102-gen.pdf",
+    "title": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, DC 20549",
+    "callId": "4daaa004-21e1-4c54-9898-4138830e6a0b"
+   }
+  },
+  "t": 1.825
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.teslarati.com/tesla-q4-fy-2025-vehicle-delivery-production-results/",
+    "title": "Tesla releases Q4 and FY 2025 vehicle delivery and production report",
+    "callId": "4daaa004-21e1-4c54-9898-4138830e6a0b"
+   }
+  },
+  "t": 1.825
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.businesswire.com/news/home/20260102525591/en/Tesla-Fourth-Quarter-2025-Production-Deliveries-Deployments",
+    "title": "Tesla Fourth Quarter 2025 Production, Deliveries & Deployments",
+    "callId": "4daaa004-21e1-4c54-9898-4138830e6a0b"
+   }
+  },
+  "t": 1.825
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.investopedia.com/tesla-2025-ev-deliveries-fall-for-2nd-straight-year-11878339",
+    "title": "Tesla EV Sales Fall for Second Straight Year as Investors Shift Focus to New Growth Areas",
+    "callId": "4daaa004-21e1-4c54-9898-4138830e6a0b"
+   }
+  },
+  "t": 1.825
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.cnbc.com/2026/01/02/tesla-tsla-q4-2025-vehicle-deliveries.html",
+    "title": "Tesla (TSLA) Q4 2025 vehicle deliveries report",
+    "callId": "4daaa004-21e1-4c54-9898-4138830e6a0b"
+   }
+  },
+  "t": 1.825
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.reuters.com/business/autos-transportation/teslas-quarterly-deliveries-fall-more-than-expected-lower-ev-demand-2026-01-02/",
+    "title": "Tesla loses EV crown to China's BYD as competition, tax credit expiry hit demand | Reuters",
+    "callId": "4daaa004-21e1-4c54-9898-4138830e6a0b"
+   }
+  },
+  "t": 1.826
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://apnews.com/article/tesla-sales-musk-trump-deliveries-robotaxi-6d60715babde97b3b1a8e2416f4065ca",
+    "title": "Tesla loses title of world's top EV maker to China rival amid customer revolt and stiff competition | AP News",
+    "callId": "4daaa004-21e1-4c54-9898-4138830e6a0b"
+   }
+  },
+  "t": 1.826
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://driveteslacanada.ca/news/tesla-misses-q4-delivery-consensus-by-narrow-margin-as-energy-outperforms/",
+    "title": "Tesla misses Q4 delivery consensus by narrow margin as Energy outperforms - Drive Tesla",
+    "callId": "4daaa004-21e1-4c54-9898-4138830e6a0b"
+   }
+  },
+  "t": 1.826
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_8cb18a65fcc347b080562f0144605531",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Tesla's total automotive deliveries in its most recent reported year, 2025, were 1,636,129 vehicles.",
+    "grounding": [
+     {
+      "field": "structured.deliveries",
+      "citations": [
+       {
+        "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026003837/tsla-20260128-gen.pdf",
+        "title": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, DC 20549"
+       },
+       {
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026000016/exhibit9914.htm",
+        "title": "Tesla, Inc. Form 8-K filed January 2, 2026: Exhibit 99.1"
+       },
+       {
+        "url": "https://www.businesswire.com/news/home/20260102525591/en/Tesla-Fourth-Quarter-2025-Production-Deliveries-Deployments",
+        "title": "Tesla Fourth Quarter 2025 Production, Deliveries & Deployments"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "deliveries": 1636129
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "What was Tesla's total automotive deliveries in its most recent reported year?",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "deliveries"
+     ],
+     "properties": {
+      "deliveries": {
+       "type": [
+        "number",
+        "null"
+       ],
+       "description": "Total vehicles delivered, plain number"
+      }
+     },
+     "additionalProperties": false
+    }
+   },
+   "createdAt": "2026-12-20T23:52:58.214Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-20T23:52:59.825Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 1.967
+ }
+]

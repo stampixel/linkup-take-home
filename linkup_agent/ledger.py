@@ -48,7 +48,26 @@ NOT_OFFICIAL = (
 _STATUS_ORDER = {"missing": 0, "conflict": 1, "stale": 2, "single": 3, "settled": 4}
 _GENERIC = {"inc", "incorporated", "ltd", "llc", "corp", "corporation", "co", "company", "sa", "sas", "se", "ag", "gmbh", "plc", "the",
             "group", "holdings", "technologies", "solutions", "systems", "labs", "ai", "of", "and", "de", "la", "le", "et"}
-_SCALE = {"thousand": 1e3, "k": 1e3, "million": 1e6, "m": 1e6, "mn": 1e6, "billion": 1e9, "bn": 1e9, "b": 1e9, "trillion": 1e12, "t": 1e12}
+_SCALE = {"thousand": 1e3, "thousands": 1e3, "k": 1e3, "million": 1e6, "millions": 1e6, "m": 1e6, "mn": 1e6, "mio": 1e6, "millionen": 1e6,
+          "billion": 1e9, "billions": 1e9, "bn": 1e9, "b": 1e9, "milliard": 1e9, "milliards": 1e9, "md": 1e9, "mds": 1e9, "mrd": 1e9, "mrds": 1e9,
+          "milliarden": 1e9, "trillion": 1e12, "trillions": 1e12, "t": 1e12}
+# A number as pages write it: "132 117" (French and German thousands), "1,234,567", "2,5", "47.50", then an optional scale word.
+NUMBER = re.compile(r"(?<![\d.,])(-?\d{1,3}(?: \d{3})+(?:[.,]\d+)?(?!\d)|-?\d[\d,]*(?:\.\d+)?)\s*([a-z]+)?")
+
+
+def to_float(token: str) -> float | None:
+    t = token.replace(" ", "")
+    if "," in t:
+        if re.fullmatch(r"-?\d{1,3}(?:,\d{3})+(?:\.\d+)?", t):
+            t = t.replace(",", "")  # 1,234,567
+        elif re.fullmatch(r"-?\d+,\d+", t):
+            t = t.replace(",", ".")  # 2,5 and 47,50: a decimal comma
+        else:
+            t = t.replace(",", "")
+    try:
+        return float(t)
+    except ValueError:
+        return None
 
 
 def subject_tokens(subject: str) -> set[str]:
@@ -156,24 +175,28 @@ def is_official(url: str, slot: Slot, page_text: str, title: str = "") -> bool:
 
 def parse_number(value: str) -> float | None:
     """A number with its scale word or abbreviation: "€3B" -> 3e9, "$478,834 million" -> 4.78834e11, "12k" -> 12000."""
-    text = normalize(value).replace(",", "")
-    match = re.search(r"(-?\d+(?:\.\d+)?)\s*([a-z]+)?", text)
-    if not match:
+    match = NUMBER.search(normalize(value))
+    raw = to_float(match[1]) if match else None
+    if raw is None:
         return None
-    return float(match[1]) * _SCALE.get(match[2] or "", 1.0)
+    return raw * _SCALE.get(match[2] or "", 1.0)
 
 
 def numbers_in(text: str) -> list[float]:
     """Every number in the text, both as written and with its scale applied."""
     out: list[float] = []
-    for m in re.finditer(r"(-?\d[\d,]*(?:\.\d+)?)\s*([a-z]+)?", normalize(text)):
-        try:
-            raw = float(m[1].replace(",", ""))
-        except ValueError:
+    for m in NUMBER.finditer(normalize(text)):
+        raw = to_float(m[1])
+        if raw is None:
             continue
         out.append(raw)
         if m[2] in _SCALE:
             out.append(raw * _SCALE[m[2]])
+        if " " in m[1]:  # "132 117" may also be two table cells: keep the pieces findable too
+            for piece in m[1].split(" "):
+                p = to_float(piece)
+                if p is not None:
+                    out.append(p)
     return out
 
 

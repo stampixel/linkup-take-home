@@ -1,0 +1,45 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "s-09",
+ "status": "completed",
+ "structured": {
+  "version": "3.15.3"
+ },
+ "text": "The latest stable release version of Python as of December 2026 is 3.15.3. This fact was confirmed against its sources.",
+ "fields": {
+  "version": {
+   "value": "3.15.3",
+   "confidence": "high",
+   "citations": [
+    "https://www.python.org/downloads/source/",
+    "https://blog.python.org/2026/12/python-3153-31411/",
+    "https://releasealert.dev/github/python/cpython"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.005937,
+ "seconds": 5.02,
+ "raw_path": "results/linkup/low/s-09.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-185307-2b3bab",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 5438,
+   "outputTokens": 787
+  },
+  "cost_split": {
+   "total": 0.005937,
+   "linkup": 0.005,
+   "model": 0.000937
+  },
+  "agent_status": "completed"
+ }
+}

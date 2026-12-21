@@ -1,0 +1,275 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_1c22722cf15a4bde86d5741c5e46d1eb",
+   "status": "queued",
+   "createdAt": "2026-12-20T23:52:43.916Z"
+  },
+  "t": 0.213
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_1c22722cf15a4bde86d5741c5e46d1eb",
+   "status": "running"
+  },
+  "t": 0.213
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_1c22722cf15a4bde86d5741c5e46d1eb_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "52951077-a1f7-42da-8315-0be29027ef73",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_1c22722cf15a4bde86d5741c5e46d1eb",
+   "output_index": 0
+  },
+  "t": 1.939
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_1c22722cf15a4bde86d5741c5e46d1eb_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_1c22722cf15a4bde86d5741c5e46d1eb",
+   "output_index": 0
+  },
+  "t": 1.939
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/",
+    "title": "Exa",
+    "callId": "52951077-a1f7-42da-8315-0be29027ef73"
+   }
+  },
+  "t": 1.939
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://fundraisebase.com/",
+    "title": "Fundraisebase",
+    "callId": "52951077-a1f7-42da-8315-0be29027ef73"
+   }
+  },
+  "t": 1.939
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://3ds.com/products/simulia/powerflow",
+    "title": "Exa Corporation",
+    "callId": "52951077-a1f7-42da-8315-0be29027ef73"
+   }
+  },
+  "t": 1.939
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exactly.app/",
+    "title": "Exa Labs",
+    "callId": "52951077-a1f7-42da-8315-0be29027ef73"
+   }
+  },
+  "t": 1.939
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exalabs.ai/",
+    "title": "Exa Labs Global, Inc.",
+    "callId": "52951077-a1f7-42da-8315-0be29027ef73"
+   }
+  },
+  "t": 1.939
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.com.br/",
+    "title": "EXA",
+    "callId": "52951077-a1f7-42da-8315-0be29027ef73"
+   }
+  },
+  "t": 1.939
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/exa-infrastructure",
+    "title": "EXA Infrastructure",
+    "callId": "52951077-a1f7-42da-8315-0be29027ef73"
+   }
+  },
+  "t": 1.939
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://devin.ai/",
+    "title": "Windsurf",
+    "callId": "52951077-a1f7-42da-8315-0be29027ef73"
+   }
+  },
+  "t": 1.939
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://zscc.ai/",
+    "title": "Zettascale Computing Corp.",
+    "callId": "52951077-a1f7-42da-8315-0be29027ef73"
+   }
+  },
+  "t": 1.939
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exacare.com/",
+    "title": "exacare ai",
+    "callId": "52951077-a1f7-42da-8315-0be29027ef73"
+   }
+  },
+  "t": 1.939
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "52951077-a1f7-42da-8315-0be29027ef73"
+  },
+  "t": 1.939
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Exa AI funding totals",
+   "tool": "search",
+   "callId": "52951077-a1f7-42da-8315-0be29027ef73"
+  },
+  "t": 1.939
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_1c22722cf15a4bde86d5741c5e46d1eb",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Exa's total disclosed funding is $862,125,000, with its latest round being a $500,000,000 Series D.",
+    "grounding": [
+     {
+      "field": "structured.total_funding_usd",
+      "citations": [
+       {
+        "url": "https://exa.ai/",
+        "title": "Exa"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.latest_round_type",
+      "citations": [
+       {
+        "url": "https://exa.ai/",
+        "title": "Exa"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.latest_round_amount_usd",
+      "citations": [
+       {
+        "url": "https://exa.ai/",
+        "title": "Exa"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "latest_round_type": "Series D",
+     "total_funding_usd": 862125000,
+     "latest_round_amount_usd": 500000000
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "What is Exa (exa.ai)'s total disclosed funding and its latest round?",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "total_funding_usd",
+      "latest_round_type",
+      "latest_round_amount_usd"
+     ],
+     "properties": {
+      "latest_round_type": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "Name of the latest round, e.g. 'Series C'"
+      },
+      "total_funding_usd": {
+       "type": [
+        "number",
+        "null"
+       ],
+       "description": "Total disclosed funding in US dollars as a plain number"
+      },
+      "latest_round_amount_usd": {
+       "type": [
+        "number",
+        "null"
+       ],
+       "description": "Size of the latest round in US dollars as a plain number"
+      }
+     },
+     "additionalProperties": false
+    }
+   },
+   "createdAt": "2026-12-20T23:52:43.916Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-20T23:52:45.665Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 2.084
+ }
+]

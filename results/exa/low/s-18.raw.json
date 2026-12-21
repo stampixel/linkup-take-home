@@ -1,0 +1,79 @@
+{
+ "id": "agent_run_ef60d3587103403d83d9ed792bf501f1",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Mistral AI's CEO is Arthur Mensch. His profile lists studies at École Polytechnique, ENS Paris-Saclay, Télécom Paris, and a PhD at Université Paris-Saclay.",
+  "grounding": [
+   {
+    "field": "structured.ceo",
+    "citations": [
+     {
+      "url": "https://linkedin.com/in/arthur-mensch",
+      "title": "Arthur Mensch"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.education",
+    "citations": [
+     {
+      "url": "https://linkedin.com/in/arthur-mensch",
+      "title": "Arthur Mensch"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "ceo": "Arthur Mensch",
+   "education": "École Polytechnique, ENS Paris-Saclay, Télécom Paris, and Université Paris-Saclay"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Who is the CEO of Mistral AI and where did they study?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "ceo",
+    "education"
+   ],
+   "properties": {
+    "ceo": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Full name of the CEO"
+    },
+    "education": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Institution(s) where they studied"
+    }
+   },
+   "additionalProperties": false
+  }
+ },
+ "createdAt": "2026-12-20T23:52:54.027Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-20T23:52:55.985Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

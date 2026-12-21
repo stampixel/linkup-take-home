@@ -1,0 +1,39 @@
+{
+ "system": "exa",
+ "effort": "low",
+ "task_id": "s-28",
+ "status": "completed",
+ "structured": {
+  "population": 132117
+ },
+ "text": "The latest INSEE population figure for Annecy (commune 74010) is 132,117 inhabitants, the 2023 population municipale (populations de référence en vigueur au 1er janvier 2026). INSEE also reports a total population of 134,985 when including the population comptée à part.",
+ "fields": {
+  "population": {
+   "value": 132117,
+   "confidence": "high",
+   "citations": [
+    "https://www.insee.fr/fr/statistiques/8643952?geo=COM-74010",
+    "https://www.insee.fr/fr/statistiques/1405599?geo=COM-74010",
+    "https://www.insee.fr/fr/statistiques/2011101?geo=COM-74010",
+    "https://geo.api.gouv.fr/communes/74010?fields=nom%2Cpopulation%2Cdepartement%2Cregion%2Cepci",
+    "https://www.ville-annecy.fr/annecy-en-chiffres/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.025,
+ "seconds": 2.789317667018622,
+ "raw_path": "results/exa/low/s-28.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_3e7842dbd35f4a2d9579dcdc0e58b53f",
+  "usage": {
+   "emails": 0,
+   "searches": 3,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.1
+  },
+  "events_path": "results/exa/low/s-28.events.json"
+ }
+}

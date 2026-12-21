@@ -1,0 +1,241 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_8f3defa6ceca476591fe0bb8f1e47825",
+   "status": "queued",
+   "createdAt": "2026-12-20T23:53:01.398Z"
+  },
+  "t": 0.234
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_8f3defa6ceca476591fe0bb8f1e47825",
+   "status": "running"
+  },
+  "t": 0.234
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_8f3defa6ceca476591fe0bb8f1e47825_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "2918a182-bfca-4c3c-9908-92d3c14e4763",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_8f3defa6ceca476591fe0bb8f1e47825",
+   "output_index": 0
+  },
+  "t": 2.001
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_8f3defa6ceca476591fe0bb8f1e47825_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_8f3defa6ceca476591fe0bb8f1e47825",
+   "output_index": 0
+  },
+  "t": 2.001
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.deepl.com/de/publisher",
+    "title": "DeepL-Impressum",
+    "callId": "2918a182-bfca-4c3c-9908-92d3c14e4763"
+   }
+  },
+  "t": 2.001
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.deepl.com/de/privacy",
+    "title": "DeepL-Datenschutzerklärung | Der Schutz Ihrer Privatsphäre ist uns wichtig",
+    "callId": "2918a182-bfca-4c3c-9908-92d3c14e4763"
+   }
+  },
+  "t": 2.001
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://lei.bloomberg.com/leis/view/391200R5PLBD11JIO417",
+    "title": "DeepL SE - LEI: 391200R5PLBD11JIO417",
+    "callId": "2918a182-bfca-4c3c-9908-92d3c14e4763"
+   }
+  },
+  "t": 2.001
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.online-handelsregister.de/handelsregisterauszug/nw/Koeln/HRB/104617/DeepL-SE",
+    "title": "Handelsregisterauszug von DeepL SE aus Köln (HRB 104617)",
+    "callId": "2918a182-bfca-4c3c-9908-92d3c14e4763"
+   }
+  },
+  "t": 2.002
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.registercheck.de/companies/deepl-se",
+    "title": "DeepL SE, Köln | Registercheck",
+    "callId": "2918a182-bfca-4c3c-9908-92d3c14e4763"
+   }
+  },
+  "t": 2.002
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.deepl.com/de/deepl-accounts-license",
+    "title": "DeepL Allgemeine Geschäftsbedingungen: DeepL Account",
+    "callId": "2918a182-bfca-4c3c-9908-92d3c14e4763"
+   }
+  },
+  "t": 2.002
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://connect.nrw/de/organizations/-/313004",
+    "title": "DeepL GmbH | NRW.Connect",
+    "callId": "2918a182-bfca-4c3c-9908-92d3c14e4763"
+   }
+  },
+  "t": 2.002
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.deepl.com/de/privacy-notice-candidates",
+    "title": "DeepL-Datenschutzerklärung für Bewerber",
+    "callId": "2918a182-bfca-4c3c-9908-92d3c14e4763"
+   }
+  },
+  "t": 2.002
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.northdata.de/DeepL%20SE,%20K%C3%B6ln/HRB%20104617",
+    "title": "DeepL SE, Köln, Amtsgericht Köln HRB 104617: Netzwerk, Wirtschaftsinfos",
+    "callId": "2918a182-bfca-4c3c-9908-92d3c14e4763"
+   }
+  },
+  "t": 2.002
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://jahrestagung.tekom.de/messe/ausstellerverzeichnis/deepl",
+    "title": "Ausstellerverzeichnis",
+    "callId": "2918a182-bfca-4c3c-9908-92d3c14e4763"
+   }
+  },
+  "t": 2.002
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "2918a182-bfca-4c3c-9908-92d3c14e4763"
+  },
+  "t": 2.002
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for DeepL’s Cologne headquarters address",
+   "tool": "search",
+   "callId": "2918a182-bfca-4c3c-9908-92d3c14e4763"
+  },
+  "t": 2.002
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_8f3defa6ceca476591fe0bb8f1e47825",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Der Hauptsitz von DeepL in Köln ist in der Unternehmensimpressum- und Registerangabe als Maarweg 165, 50825 Köln angegeben.",
+    "grounding": [
+     {
+      "field": "structured.adresse",
+      "citations": [
+       {
+        "url": "https://www.deepl.com/de/publisher",
+        "title": "DeepL-Impressum"
+       },
+       {
+        "url": "https://lei.bloomberg.com/leis/view/391200R5PLBD11JIO417",
+        "title": "DeepL SE - LEI: 391200R5PLBD11JIO417"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "adresse": "Maarweg 165, 50825 Köln"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "Was ist die Adresse des Hauptsitzes von DeepL in Köln?",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "adresse"
+     ],
+     "properties": {
+      "adresse": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "Adresse des Hauptsitzes (Straße, PLZ, Ort)"
+      }
+     },
+     "additionalProperties": false
+    }
+   },
+   "createdAt": "2026-12-20T23:53:01.398Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-20T23:53:03.143Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 2.147
+ }
+]

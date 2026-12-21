@@ -1,0 +1,46 @@
+{
+ "id": "20261220-185312-aee952",
+ "query": "What is the current federal funds target rate range set by the US Federal Reserve?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The Federal Open Market Committee's most recent policy statement sets the federal funds target rate range at 4 to 4-1/4 percent. This was confirmed by code against its sources. No other facts were provided, so nothing further can be said about whether this range is still in effect as of today, 2026-12-20, since the check did not report on the date of that statement.",
+  "structured": {
+   "target_range": "4 to 4-1/4 percent"
+  },
+  "grounding": [
+   {
+    "field": "target_range",
+    "citations": [
+     {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+      "published": "2026-12-09",
+      "quote": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006335,
+  "linkup": 0.005,
+  "model": 0.001335
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 7163,
+  "outputTokens": 1237
+ },
+ "seconds": 7.65,
+ "trace": "results/linkup/low/traces/20261220-185312-aee952",
+ "error": null
+}

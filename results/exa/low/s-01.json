@@ -1,0 +1,44 @@
+{
+ "system": "exa",
+ "effort": "low",
+ "task_id": "s-01",
+ "status": "completed",
+ "structured": {
+  "ceo": "Dario Amodei",
+  "headquarters": "San Francisco, California"
+ },
+ "text": "Anthropic's current CEO is Dario Amodei, and the company is headquartered in San Francisco, California.",
+ "fields": {
+  "ceo": {
+   "value": "Dario Amodei",
+   "confidence": "high",
+   "citations": [
+    "https://anthropic.com/"
+   ],
+   "granularity": "field"
+  },
+  "headquarters": {
+   "value": "San Francisco, California",
+   "confidence": "high",
+   "citations": [
+    "https://anthropic.com/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.025,
+ "seconds": 2.6612055408768356,
+ "raw_path": "results/exa/low/s-01.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_e6389b9c25094e72a737713be4434ba1",
+  "usage": {
+   "emails": 0,
+   "searches": 3,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.1
+  },
+  "events_path": "results/exa/low/s-01.events.json"
+ }
+}

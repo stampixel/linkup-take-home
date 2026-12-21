@@ -1,0 +1,241 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_6e1bf671c8e44361a1a634ab0b6fa401",
+   "status": "queued",
+   "createdAt": "2026-12-20T23:52:48.054Z"
+  },
+  "t": 0.222
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_6e1bf671c8e44361a1a634ab0b6fa401",
+   "status": "running"
+  },
+  "t": 0.222
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_6e1bf671c8e44361a1a634ab0b6fa401_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "10cb416a-6787-4e67-a395-da4d4b9cb486",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_6e1bf671c8e44361a1a634ab0b6fa401",
+   "output_index": 0
+  },
+  "t": 2.234
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_6e1bf671c8e44361a1a634ab0b6fa401_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_6e1bf671c8e44361a1a634ab0b6fa401",
+   "output_index": 0
+  },
+  "t": 2.234
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+    "title": "NVIDIA Corporation - NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+    "callId": "10cb416a-6787-4e67-a395-da4d4b9cb486"
+   }
+  },
+  "t": 2.234
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://investor.nvidia.com/financial-info/financial-reports/",
+    "title": "NVIDIA Corporation - Financial Reports",
+    "callId": "10cb416a-6787-4e67-a395-da4d4b9cb486"
+   }
+  },
+  "t": 2.234
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/k21t0xmvy7z/financials?year=2027",
+    "title": "NVIDIA (NVDA) — Financials, fiscal year 2027",
+    "callId": "10cb416a-6787-4e67-a395-da4d4b9cb486"
+   }
+  },
+  "t": 2.234
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+    "title": "NVIDIA CORP Form 8-K filed November 17, 2026: Exhibit 99.1",
+    "callId": "10cb416a-6787-4e67-a395-da4d4b9cb486"
+   }
+  },
+  "t": 2.234
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://usapublishinggroup.com/article/nvidia-q3-fiscal-2027-earnings",
+    "title": "Nvidia Earnings: Q3 Revenue Hits $115.8 Billion",
+    "callId": "10cb416a-6787-4e67-a395-da4d4b9cb486"
+   }
+  },
+  "t": 2.234
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2027/default.aspx",
+    "title": "NVIDIA Corporation - NVIDIA Announces Financial Results for Second Quarter Fiscal 2027",
+    "callId": "10cb416a-6787-4e67-a395-da4d4b9cb486"
+   }
+  },
+  "t": 2.235
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://nvidianews.nvidia.com/_gallery/download_pdf/6afcc55b3d633299c104d103/",
+    "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+    "callId": "10cb416a-6787-4e67-a395-da4d4b9cb486"
+   }
+  },
+  "t": 2.235
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-2026/default.aspx",
+    "title": "NVIDIA Corporation - NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2026",
+    "callId": "10cb416a-6787-4e67-a395-da4d4b9cb486"
+   }
+  },
+  "t": 2.235
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://note.com/asset_alive/n/n8de96d8c9ab7?hl=en",
+    "title": "Nvidia Earnings: Forecasts 75% Revenue Growth Next Fiscal Year, Denies Huang's Return, Shares Up 4% After Hours｜アセットアライブ",
+    "callId": "10cb416a-6787-4e67-a395-da4d4b9cb486"
+   }
+  },
+  "t": 2.235
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-First-Quarter-Fiscal-2027/default.aspx",
+    "title": "NVIDIA Corporation - NVIDIA Announces Financial Results for First Quarter Fiscal 2027",
+    "callId": "10cb416a-6787-4e67-a395-da4d4b9cb486"
+   }
+  },
+  "t": 2.235
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "10cb416a-6787-4e67-a395-da4d4b9cb486"
+  },
+  "t": 2.235
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Nvidia’s latest quarterly revenue figures",
+   "tool": "search",
+   "callId": "10cb416a-6787-4e67-a395-da4d4b9cb486"
+  },
+  "t": 2.235
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_6e1bf671c8e44361a1a634ab0b6fa401",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Nvidia's most recently reported fiscal quarter was Q3 fiscal 2027, ended October 25, 2026, with revenue of $115.844 billion.",
+    "grounding": [
+     {
+      "field": "structured.revenue_usd",
+      "citations": [
+       {
+        "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+        "title": "NVIDIA Corporation - NVIDIA Announces Financial Results for Third Quarter Fiscal 2027"
+       },
+       {
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+        "title": "NVIDIA CORP Form 8-K filed November 17, 2026: Exhibit 99.1"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "revenue_usd": 115844000000
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "What was Nvidia's revenue in its most recently reported fiscal quarter?",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "revenue_usd"
+     ],
+     "properties": {
+      "revenue_usd": {
+       "type": [
+        "number",
+        "null"
+       ],
+       "description": "Revenue of the quarter in US dollars as a plain number"
+      }
+     },
+     "additionalProperties": false
+    }
+   },
+   "createdAt": "2026-12-20T23:52:48.054Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-20T23:52:50.113Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 2.382
+ }
+]

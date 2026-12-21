@@ -1,0 +1,256 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_e6389b9c25094e72a737713be4434ba1",
+   "status": "queued",
+   "createdAt": "2026-12-20T23:52:41.508Z"
+  },
+  "t": 0.52
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_e6389b9c25094e72a737713be4434ba1",
+   "status": "running"
+  },
+  "t": 0.52
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_e6389b9c25094e72a737713be4434ba1_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "737682f8-58bd-4114-b88e-da2fa00415d2",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_e6389b9c25094e72a737713be4434ba1",
+   "output_index": 0
+  },
+  "t": 2.52
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_e6389b9c25094e72a737713be4434ba1_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_e6389b9c25094e72a737713be4434ba1",
+   "output_index": 0
+  },
+  "t": 2.52
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://anthropic.com/",
+    "title": "Anthropic",
+    "callId": "737682f8-58bd-4114-b88e-da2fa00415d2"
+   }
+  },
+  "t": 2.52
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/ch5bbc4hlhf",
+    "title": "The Anthropic",
+    "callId": "737682f8-58bd-4114-b88e-da2fa00415d2"
+   }
+  },
+  "t": 2.52
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://openai.com/",
+    "title": "OpenAI",
+    "callId": "737682f8-58bd-4114-b88e-da2fa00415d2"
+   }
+  },
+  "t": 2.52
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://abc.xyz/",
+    "title": "Alphabet Inc.",
+    "callId": "737682f8-58bd-4114-b88e-da2fa00415d2"
+   }
+  },
+  "t": 2.52
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://anthropic.it/",
+    "title": "Anthropic SB srl",
+    "callId": "737682f8-58bd-4114-b88e-da2fa00415d2"
+   }
+  },
+  "t": 2.52
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://langchain.com/",
+    "title": "LangChain",
+    "callId": "737682f8-58bd-4114-b88e-da2fa00415d2"
+   }
+  },
+  "t": 2.52
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://mistral.ai/",
+    "title": "Mistral",
+    "callId": "737682f8-58bd-4114-b88e-da2fa00415d2"
+   }
+  },
+  "t": 2.52
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://cohere.com/",
+    "title": "Cohere",
+    "callId": "737682f8-58bd-4114-b88e-da2fa00415d2"
+   }
+  },
+  "t": 2.52
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://reflection.ai/",
+    "title": "Reflection",
+    "callId": "737682f8-58bd-4114-b88e-da2fa00415d2"
+   }
+  },
+  "t": 2.52
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://scale.com/",
+    "title": "Scale",
+    "callId": "737682f8-58bd-4114-b88e-da2fa00415d2"
+   }
+  },
+  "t": 2.52
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "737682f8-58bd-4114-b88e-da2fa00415d2"
+  },
+  "t": 2.52
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Anthropic’s leadership and headquarters",
+   "tool": "search",
+   "callId": "737682f8-58bd-4114-b88e-da2fa00415d2"
+  },
+  "t": 2.52
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_e6389b9c25094e72a737713be4434ba1",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Anthropic's current CEO is Dario Amodei, and the company is headquartered in San Francisco, California.",
+    "grounding": [
+     {
+      "field": "structured.ceo",
+      "citations": [
+       {
+        "url": "https://anthropic.com/",
+        "title": "Anthropic"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.headquarters",
+      "citations": [
+       {
+        "url": "https://anthropic.com/",
+        "title": "Anthropic"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "ceo": "Dario Amodei",
+     "headquarters": "San Francisco, California"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "Who is the current CEO of Anthropic and where is the company headquartered?",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "ceo",
+      "headquarters"
+     ],
+     "properties": {
+      "ceo": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "Full name of the current CEO"
+      },
+      "headquarters": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "City and state of the headquarters, e.g. 'Austin, Texas'"
+      }
+     },
+     "additionalProperties": false
+    }
+   },
+   "createdAt": "2026-12-20T23:52:41.508Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-20T23:52:43.526Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 2.661
+ }
+]

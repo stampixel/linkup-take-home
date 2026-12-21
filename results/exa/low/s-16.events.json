@@ -1,0 +1,371 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_0856115c438349f8817d0bcd8f8b2b60",
+   "status": "queued",
+   "createdAt": "2026-12-20T23:52:52.839Z"
+  },
+  "t": 0.231
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_0856115c438349f8817d0bcd8f8b2b60",
+   "status": "running"
+  },
+  "t": 0.231
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_0856115c438349f8817d0bcd8f8b2b60_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "c79cc3a3-94d7-424b-a7d1-cfc5cd73dd17",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_0856115c438349f8817d0bcd8f8b2b60",
+   "output_index": 0
+  },
+  "t": 3.366
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_0856115c438349f8817d0bcd8f8b2b60_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_0856115c438349f8817d0bcd8f8b2b60",
+   "output_index": 0
+  },
+  "t": 3.366
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/jvangael",
+    "title": "Jurgen Van Gael",
+    "callId": "c79cc3a3-94d7-424b-a7d1-cfc5cd73dd17"
+   }
+  },
+  "t": 3.366
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/davidpsingleton",
+    "title": "David Singleton",
+    "callId": "c79cc3a3-94d7-424b-a7d1-cfc5cd73dd17"
+   }
+  },
+  "t": 3.366
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/cianodriscoll",
+    "title": "Cian O'Driscoll",
+    "callId": "c79cc3a3-94d7-424b-a7d1-cfc5cd73dd17"
+   }
+  },
+  "t": 3.366
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/rahul-patil-a0944836",
+    "title": "Rahul Patil",
+    "callId": "c79cc3a3-94d7-424b-a7d1-cfc5cd73dd17"
+   }
+  },
+  "t": 3.366
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/asta-li",
+    "title": "Asta L.",
+    "callId": "c79cc3a3-94d7-424b-a7d1-cfc5cd73dd17"
+   }
+  },
+  "t": 3.367
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/patrickcollison",
+    "title": "Patrick Collison",
+    "callId": "c79cc3a3-94d7-424b-a7d1-cfc5cd73dd17"
+   }
+  },
+  "t": 3.367
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/johnbcollison",
+    "title": "John Collison",
+    "callId": "c79cc3a3-94d7-424b-a7d1-cfc5cd73dd17"
+   }
+  },
+  "t": 3.367
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/jishaabubaker",
+    "title": "Jisha Abubaker",
+    "callId": "c79cc3a3-94d7-424b-a7d1-cfc5cd73dd17"
+   }
+  },
+  "t": 3.367
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/joe-camilleri-4392a24",
+    "title": "Joe Camilleri",
+    "callId": "c79cc3a3-94d7-424b-a7d1-cfc5cd73dd17"
+   }
+  },
+  "t": 3.367
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/tusharj",
+    "title": "Tushar Jain",
+    "callId": "c79cc3a3-94d7-424b-a7d1-cfc5cd73dd17"
+   }
+  },
+  "t": 3.367
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "c79cc3a3-94d7-424b-a7d1-cfc5cd73dd17"
+  },
+  "t": 3.367
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Stripe’s current CTO identity",
+   "tool": "search",
+   "callId": "c79cc3a3-94d7-424b-a7d1-cfc5cd73dd17"
+  },
+  "t": 3.367
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_0856115c438349f8817d0bcd8f8b2b60_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "3bf63afd-ab4f-4483-b85f-f215cda827a8",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_0856115c438349f8817d0bcd8f8b2b60",
+   "output_index": 1
+  },
+  "t": 3.367
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_0856115c438349f8817d0bcd8f8b2b60_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_0856115c438349f8817d0bcd8f8b2b60",
+   "output_index": 1
+  },
+  "t": 3.367
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://telosi.io/vr/stripe",
+    "title": "Is Stripe a good company to work for in 2026? A verified read | Telosi",
+    "callId": "3bf63afd-ab4f-4483-b85f-f215cda827a8"
+   }
+  },
+  "t": 3.367
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.anthropic.com/news/rahul-patil-joins-anthropic",
+    "title": "Rahul Patil joins as Chief Technology Officer \\ Anthropic",
+    "callId": "3bf63afd-ab4f-4483-b85f-f215cda827a8"
+   }
+  },
+  "t": 3.367
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/davidpsingleton_congratulations-rahul-patil-on-your-new-role-activity-7234234758325526529-5Pzl",
+    "title": "Congratulations Rahul Patil on your new role as CTO of Stripe! | David Singleton",
+    "callId": "3bf63afd-ab4f-4483-b85f-f215cda827a8"
+   }
+  },
+  "t": 3.367
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.financemagnates.com/executives/stripe-promotes-rahul-patil-to-chief-technology-officer-david-singleton-departs/",
+    "title": "Stripe Promotes Rahul Patil to Chief Technology Officer, David Singleton Departs",
+    "callId": "3bf63afd-ab4f-4483-b85f-f215cda827a8"
+   }
+  },
+  "t": 3.367
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://techcrunch.com/2025/10/02/anthropic-hires-new-cto-with-focus-on-ai-infrastructure/",
+    "title": "Anthropic hires new CTO with focus on AI infrastructure | TechCrunch",
+    "callId": "3bf63afd-ab4f-4483-b85f-f215cda827a8"
+   }
+  },
+  "t": 3.367
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.pymnts.com/personnel/2024/stripe-cto-david-singleton-to-step-down-start-own-company/",
+    "title": "PYMNTS | Stripe CTO David Singleton to Step Down, Start Own Company",
+    "callId": "3bf63afd-ab4f-4483-b85f-f215cda827a8"
+   }
+  },
+  "t": 3.367
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/rahul-patil-a0944836",
+    "title": "Rahul Patil",
+    "callId": "3bf63afd-ab4f-4483-b85f-f215cda827a8"
+   }
+  },
+  "t": 3.367
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.fintechfutures.com/fintech/stripe-cto-david-singleton-to-step-down-after-seven-years-to-start-own-company",
+    "title": "Stripe CTO David Singleton to step down after seven years to start own company",
+    "callId": "3bf63afd-ab4f-4483-b85f-f215cda827a8"
+   }
+  },
+  "t": 3.368
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.thehindubusinessline.com/info-tech/cto-rahul-patil-brings-bengaluru-roots-to-the-heart-of-anthropics-ai-push/article70637643.ece",
+    "title": "CTO Rahul Patil brings Bengaluru roots to the heart of Anthropic’s AI push - The HinduBusinessLine",
+    "callId": "3bf63afd-ab4f-4483-b85f-f215cda827a8"
+   }
+  },
+  "t": 3.368
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.thehindu.com/sci-tech/technology/anthropic-appoints-rahul-patil-as-new-cto/article70120564.ece",
+    "title": "Anthropic appoints Rahul Patil as new CTO - The Hindu",
+    "callId": "3bf63afd-ab4f-4483-b85f-f215cda827a8"
+   }
+  },
+  "t": 3.368
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "3bf63afd-ab4f-4483-b85f-f215cda827a8"
+  },
+  "t": 3.368
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_0856115c438349f8817d0bcd8f8b2b60",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "As of December 20, 2026, Stripe does not publicly name a current CTO. Rahul Patil served as Stripe's CTO until he joined Anthropic in October 2025, and Stripe's recent leadership listings do not show a successor in that role.",
+    "grounding": [],
+    "structured": {
+     "cto": null
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "Who is the CTO of Stripe?",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "cto"
+     ],
+     "properties": {
+      "cto": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "Full name of the CTO"
+      }
+     },
+     "additionalProperties": false
+    }
+   },
+   "createdAt": "2026-12-20T23:52:52.839Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-20T23:52:55.980Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 3.51
+ }
+]

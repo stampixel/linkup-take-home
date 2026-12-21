@@ -1,0 +1,84 @@
+{
+ "id": "20261220-185242-ffcbc8",
+ "query": "What was the size and date of Mistral AI's most recent funding round?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Mistral AI's most recent funding round was announced on 2026-09-08 and was 3 billion euros in size. Both facts were confirmed against their sources.",
+  "structured": {
+   "amount_eur": 3.0,
+   "date": "2026-09-08"
+  },
+  "grounding": [
+   {
+    "field": "amount_eur",
+    "citations": [
+     {
+      "url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/",
+      "title": "Mistral AI secures €229m in state-backed debt funding - DCD",
+      "published": "2026-12-17",
+      "quote": "Mistral also closed a €3bn ($3.21bn) Series D in September, led by Samsung Electronics, which valued the company at above €21bn ($22.48bn)."
+     },
+     {
+      "url": "https://tallycatalog.com/c/mistral-ai/latest-round-size",
+      "title": "Mistral AI round size history: €3B (Sep 2026) | Tally",
+      "published": "2026-12-04",
+      "quote": "How large was Mistral AI's most recent funding round? **€3B**, as of December 4, 2026."
+     },
+     {
+      "url": "https://aibusinessweekly.net/p/mistral-ai-statistics",
+      "title": "Mistral AI Statistics 2026: Revenue, Valuation &amp; News",
+      "published": "2026-09-09",
+      "quote": "Mistral AI's last funding round was a €3 billion Series D announced on September 8, 2026, at a post-money valuation of more than €21 billion."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "date",
+    "citations": [
+     {
+      "url": "https://maccus.fr/en/macron-mistral-frontier-ai/",
+      "title": "Macron calls Mistral Europe's only frontier AI contender and asks Europe to fund it - MACCUS",
+      "published": "2026-12-11",
+      "quote": "On September 8, 2026, it announced it had raised 3 billion euros in a Series D, a late-stage round."
+     },
+     {
+      "url": "https://tallycatalog.com/c/mistral-ai/latest-round-size",
+      "title": "Mistral AI round size history: €3B (Sep 2026) | Tally",
+      "published": "2026-12-04",
+      "quote": "Sep 8, 2026 | €3B  <br />Series D | [mistral.ai](https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/) · from the source's records |"
+     },
+     {
+      "url": "https://aibusinessweekly.net/p/mistral-ai-statistics",
+      "title": "Mistral AI Statistics 2026: Revenue, Valuation &amp; News",
+      "published": "2026-09-09",
+      "quote": "Mistral AI's last funding round was a €3 billion Series D announced on September 8, 2026, at a post-money valuation of more than €21 billion."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006929,
+  "linkup": 0.005,
+  "model": 0.001929
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 14832,
+  "outputTokens": 891
+ },
+ "seconds": 6.33,
+ "trace": "results/linkup/low/traces/20261220-185242-ffcbc8",
+ "error": null
+}
