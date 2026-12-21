@@ -1,0 +1,80 @@
+{
+ "id": "20261220-192302-28a28f",
+ "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company Chapsvision?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Le numéro SIREN de Chapsvision est 851035329, le code postal de son siège social est 92150, et sa date de création est le 16 mai 2019 (2019-05-16). Les trois faits ont été confirmés par vérification sur leurs sources.",
+  "structured": {
+   "siren": "851035329",
+   "registered_office_postal_code": "92150",
+   "creation_date": "2019-05-16"
+  },
+  "grounding": [
+   {
+    "field": "siren",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/851035329",
+      "title": "CHAPSVISION",
+      "published": "2019-05-16",
+      "quote": "### SIREN 851035329"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "registered_office_postal_code",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/851035329",
+      "title": "CHAPSVISION",
+      "published": "2019-05-16",
+      "quote": "- Registered office: 4 RUE DU PORT AUX VINS, SURESNES, 92150, FR"
+     },
+     {
+      "url": "https://www.chapsvision.com/fr/mentions-legales/",
+      "title": "Mentions légales - ChapsVision",
+      "published": null,
+      "quote": "ayant son siège social au 4 rue du Port aux Vins à Suresnes (92150) – France, enregistrée au RCS de Nanterre sous le n° 851 035 329"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "creation_date",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/851035329",
+      "title": "CHAPSVISION",
+      "published": "2019-05-16",
+      "quote": "**CHAPSVISION** is a corporation formed in France on 2019-05-16. It is the legal entity behind ChapsVision."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006391,
+  "linkup": 0.005,
+  "model": 0.001391
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 8190,
+  "outputTokens": 1144
+ },
+ "seconds": 5.09,
+ "trace": "results/swap/low/traces/20261220-192302-28a28f",
+ "error": null
+}

@@ -1,0 +1,61 @@
+{
+ "system": "linkup-r3",
+ "effort": "low",
+ "task_id": "h-filings-07",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 12874000000.0,
+  "net_income_usd": 3664000000.0,
+  "fiscal_quarter_end": "2026-09-30"
+ },
+ "text": "The most recent Netflix quarter reported on or before 30 November 2026 is expected to be Q3 2026, ended 30 September 2026. One unofficial source gives total revenue of $12.874 billion and GAAP net income of $3,664 million for that quarter, and the same source gives the quarter end date as 2026-09-30. These figures are unconfirmed at medium confidence because they rest on a single unofficial source and were not checked against Netflix's own earnings release.",
+ "fields": {
+  "revenue_usd": {
+   "value": 12874000000.0,
+   "confidence": "medium",
+   "citations": [
+    "https://walnutinvest.com/stocks/nflx/earnings"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 3664000000.0,
+   "confidence": "medium",
+   "citations": [
+    "https://walnutinvest.com/stocks/nflx/earnings"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-09-30",
+   "confidence": "medium",
+   "citations": [
+    "https://walnutinvest.com/stocks/nflx/earnings"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.007257,
+ "seconds": 9.18,
+ "raw_path": "results/linkup-r3/low/h-filings-07.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-r3/low/traces/20261220-192253-050d68",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 13847,
+   "outputTokens": 1744
+  },
+  "cost_split": {
+   "total": 0.007257,
+   "linkup": 0.005,
+   "model": 0.002257
+  },
+  "agent_status": "completed"
+ }
+}

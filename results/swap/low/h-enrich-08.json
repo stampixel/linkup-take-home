@@ -1,0 +1,200 @@
+{
+ "system": "swap",
+ "effort": "low",
+ "task_id": "h-enrich-08",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "TotalEnergies",
+    "chief_executive": "Patrick Pouyanné",
+    "head_office_city": "Paris"
+   },
+   {
+    "company": "Safran",
+    "chief_executive": "Olivier Andriès",
+    "head_office_city": "Paris"
+   },
+   {
+    "company": "Société Générale",
+    "chief_executive": "Slawomir Krupa",
+    "head_office_city": "Paris"
+   },
+   {
+    "company": "Air Liquide",
+    "chief_executive": "François Jackow",
+    "head_office_city": "Paris"
+   },
+   {
+    "company": "Airbus",
+    "chief_executive": "Guillaume Faury",
+    "head_office_city": null
+   },
+   {
+    "company": "Bureau Veritas",
+    "chief_executive": "Hinda Gharbi",
+    "head_office_city": "Courbevoie"
+   }
+  ]
+ },
+ "text": "TotalEnergies: CEO Patrick Pouyanné, head office in Paris. Safran: CEO Olivier Andriès, head office in Paris. Société Générale: CEO Slawomir Krupa, head office in Paris. Air Liquide: CEO François Jackow, head office in Paris. Airbus: CEO Guillaume Faury, but no source supported a head office city, so that question has no answer. Bureau Veritas: head office in Courbevoie; its CEO is listed as Hinda Gharbi, but this is uncertain because the supporting source is undated or older than 12 months, so it may be out of date.",
+ "fields": {
+  "rows[0].company": {
+   "value": "TotalEnergies",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Patrick Pouyanné",
+   "confidence": "high",
+   "citations": [
+    "https://totalenergies.com/newsroom/le-conseil-dadministration-de-totalenergies-reaffirme-la-pertinence-de-la-strategie-de-la-compagnie-et-sa-confiance-dans-la-gouvernance-et-le-management-pour-poursuivre-sa-mise-en-oeuvre-500851/?lang=eng"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Paris",
+   "confidence": "high",
+   "citations": [
+    "https://totalenergies.com/newsroom/le-conseil-dadministration-de-totalenergies-reaffirme-la-pertinence-de-la-strategie-de-la-compagnie-et-sa-confiance-dans-la-gouvernance-et-le-management-pour-poursuivre-sa-mise-en-oeuvre-500851/?lang=eng"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Safran",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Olivier Andriès",
+   "confidence": "high",
+   "citations": [
+    "https://www.safran-group.com/pressroom/safran-governance-board-directors-decisions-concerning-chairman-and-chief-executive-officer-2026-12-02"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Paris",
+   "confidence": "high",
+   "citations": [
+    "https://www.safran-group.com/locations/france/safran-2273440"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Société Générale",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Slawomir Krupa",
+   "confidence": "high",
+   "citations": [
+    "https://www.societegenerale.com/en/group/governance/general-management"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Paris",
+   "confidence": "high",
+   "citations": [
+    "https://www.societegenerale.com/en/legal-information"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "Air Liquide",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "François Jackow",
+   "confidence": "high",
+   "citations": [
+    "https://www.airliquide.com/group/press-releases-news/2026-05-05/combined-general-meeting-air-liquide-shareholders-may-5-2026"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Paris",
+   "confidence": "high",
+   "citations": [
+    "https://www.airliquide.com/sites/airliquide.com/files/2026-05/13-05-2026-articles-of-association-may-2026.pdf"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Airbus",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Guillaume Faury",
+   "confidence": "high",
+   "citations": [
+    "https://www.airbus.com/en/about-us/our-governance/guillaume-faury"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].company": {
+   "value": "Bureau Veritas",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Hinda Gharbi",
+   "confidence": "medium",
+   "citations": [
+    "https://group.bureauveritas.com/newsroom/changes-bureau-veritas-corporate-governance",
+    "https://live.euronext.com/en/product/equities/FR0006174348-XPAR/company-information"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Courbevoie",
+   "confidence": "high",
+   "citations": [
+    "https://group.bureauveritas.com/fr/investisseurs/informations-financieres/statuts",
+    "https://lei.bloomberg.com/leis/view/969500TPU5T3HA5D1F11"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.019642,
+ "seconds": 14.01,
+ "raw_path": "results/swap/low/h-enrich-08.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/swap/low/traces/20261220-192455-e630b3",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 2,
+   "rounds": 2,
+   "modelCalls": 7,
+   "inputTokens": 51875,
+   "outputTokens": 4908
+  },
+  "cost_split": {
+   "total": 0.019642,
+   "linkup": 0.012,
+   "model": 0.007642
+  },
+  "agent_status": "completed",
+  "exa_search_cost": 0.04,
+  "exa_searches": 12
+ }
+}

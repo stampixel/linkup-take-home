@@ -1,0 +1,190 @@
+{
+ "system": "swap",
+ "effort": "low",
+ "task_id": "h-enrich-05",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Heidelberg Materials",
+    "chief_executive": "Dr Dominik von Achten",
+    "head_office_city": "Heidelberg"
+   },
+   {
+    "company": "Continental",
+    "chief_executive": "Christian Kötz",
+    "head_office_city": "Hanover"
+   },
+   {
+    "company": "BASF",
+    "chief_executive": "Dr. Markus Kamieth",
+    "head_office_city": "Ludwigshafen"
+   },
+   {
+    "company": "BMW",
+    "chief_executive": "Milan Nedeljković",
+    "head_office_city": null
+   },
+   {
+    "company": "Siemens Energy",
+    "chief_executive": null,
+    "head_office_city": null
+   },
+   {
+    "company": "Beiersdorf",
+    "chief_executive": null,
+    "head_office_city": null
+   }
+  ]
+ },
+ "text": "Heidelberg Materials: CEO Dr Dominik von Achten (medium confidence, support is undated or older than 12 months); head office city Heidelberg (medium confidence, based on one unofficial source). Continental AG: head office in Hanover (confirmed); CEO Christian Kötz (medium confidence, support is undated or older than 12 months). BASF SE: head office in Ludwigshafen (confirmed); CEO Dr. Markus Kamieth (medium confidence, support is undated or older than 12 months). BMW AG: CEO Milan Nedeljković (medium confidence, based on one unofficial source); head office city could not be found, as no page supported a value. Siemens Energy AG: no answer found for either the CEO or the head office city, as no page supported a value. Beiersdorf AG: no answer found for either the CEO or the head office city, as no page supported a value.",
+ "fields": {
+  "rows[0].company": {
+   "value": "Heidelberg Materials",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Dr Dominik von Achten",
+   "confidence": "medium",
+   "citations": [
+    "https://www.heidelbergmaterials.com/en/company/managing-board/dominik-von-achten"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Heidelberg",
+   "confidence": "medium",
+   "citations": [
+    "https://linkedin.com/in/dr-dominik-von-achten"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Continental",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Christian Kötz",
+   "confidence": "medium",
+   "citations": [
+    "https://www.continental.com/en/press/press-releases/20251217-supervisory-board-meeting/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Hanover",
+   "confidence": "high",
+   "citations": [
+    "https://www.continental.com/en/press/press-releases/20260430-supervisory-board-meeting/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "BASF",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Dr. Markus Kamieth",
+   "confidence": "medium",
+   "citations": [
+    "https://www.basf.com/global/en/who-we-are/organization/management/board-of-executive-directors/dr-markus-kamieth"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Ludwigshafen",
+   "confidence": "high",
+   "citations": [
+    "https://www.basf.com/global/en/who-we-are/organization/management/board-of-executive-directors/dr-markus-kamieth"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "BMW",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Milan Nedeljković",
+   "confidence": "medium",
+   "citations": [
+    "https://www.bmwblog.com/2026/05/13/milan-nedeljkovic-succeeds-oliver-zipse-bmw-ceo-today/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].company": {
+   "value": "Siemens Energy",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].head_office_city": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].company": {
+   "value": "Beiersdorf",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].head_office_city": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  }
+ },
+ "cost": 0.016892,
+ "seconds": 12.82,
+ "raw_path": "results/swap/low/h-enrich-05.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/swap/low/traces/20261220-192443-83d5da",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 40226,
+   "outputTokens": 3738
+  },
+  "cost_split": {
+   "total": 0.016892,
+   "linkup": 0.011,
+   "model": 0.005892
+  },
+  "agent_status": "completed",
+  "exa_search_cost": 0.028,
+  "exa_searches": 7
+ }
+}

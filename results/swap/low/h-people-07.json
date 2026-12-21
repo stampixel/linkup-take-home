@@ -1,0 +1,179 @@
+{
+ "system": "swap",
+ "effort": "low",
+ "task_id": "h-people-07",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "person": "Chuck Shehadi",
+    "previously_at": "Solugen",
+    "current_employer": "unspun",
+    "current_title": "Chief Executive Officer"
+   },
+   {
+    "person": "Simon Kendall",
+    "previously_at": "TOM FORD FASHION",
+    "current_employer": "Rhone",
+    "current_title": "President"
+   },
+   {
+    "person": "Brian Matthews",
+    "previously_at": "itel",
+    "current_employer": "Cisive",
+    "current_title": "Chief Executive Officer"
+   },
+   {
+    "person": "Kevin Marcus",
+    "previously_at": "WestCap",
+    "current_employer": "Green Street",
+    "current_title": "Chief Executive Officer"
+   }
+  ]
+ },
+ "text": "Chuck Shehadi now works at unspun as Chief Executive Officer. Simon Kendall now works at Rhone as President. Brian Matthews now works at Cisive as Chief Executive Officer. For Kevin Marcus, the finding is that he now works at Green Street as Chief Executive Officer, but this is uncertain because it rests on one unofficial source with medium confidence.",
+ "fields": {
+  "rows[0].person": {
+   "value": "Chuck Shehadi",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].previously_at": {
+   "value": "Solugen",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].current_employer": {
+   "value": "unspun",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/unspun-appoints-chuck-shehadi-as-chief-executive-officer-302939995.html",
+    "https://linkedin.com/in/cshehadi"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].current_title": {
+   "value": "Chief Executive Officer",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/unspun-appoints-chuck-shehadi-as-chief-executive-officer-302939995.html",
+    "https://linkedin.com/in/cshehadi"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].person": {
+   "value": "Simon Kendall",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].previously_at": {
+   "value": "TOM FORD FASHION",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].current_employer": {
+   "value": "Rhone",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/rhone-appoints-simon-kendall-as-its-first-ever-president-302952943.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].current_title": {
+   "value": "President",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/rhone-appoints-simon-kendall-as-its-first-ever-president-302952943.html",
+    "https://www.linkedin.com/posts/simon-kendall-a478b52_im-truly-excited-to-share-that-ive-joined-activity-7533902111357501440-JrQ5"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].person": {
+   "value": "Brian Matthews",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].previously_at": {
+   "value": "itel",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].current_employer": {
+   "value": "Cisive",
+   "confidence": "high",
+   "citations": [
+    "https://linkedin.com/in/bdmatthews99",
+    "https://www.cisive.com/blog/welcoming-brian-matthews"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].current_title": {
+   "value": "Chief Executive Officer",
+   "confidence": "high",
+   "citations": [
+    "https://linkedin.com/in/bdmatthews99",
+    "https://www.cisive.com/blog/welcoming-brian-matthews"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].person": {
+   "value": "Kevin Marcus",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].previously_at": {
+   "value": "WestCap",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].current_employer": {
+   "value": "Green Street",
+   "confidence": "medium",
+   "citations": [
+    "https://linkedin.com/in/kevin-marcus-770ab07"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].current_title": {
+   "value": "Chief Executive Officer",
+   "confidence": "medium",
+   "citations": [
+    "https://linkedin.com/in/kevin-marcus-770ab07"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.00807,
+ "seconds": 8.77,
+ "raw_path": "results/swap/low/h-people-07.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/swap/low/traces/20261220-192253-ab012c",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 18051,
+   "outputTokens": 2530
+  },
+  "cost_split": {
+   "total": 0.00807,
+   "linkup": 0.005,
+   "model": 0.00307
+  },
+  "agent_status": "completed",
+  "exa_search_cost": 0.016,
+  "exa_searches": 4
+ }
+}

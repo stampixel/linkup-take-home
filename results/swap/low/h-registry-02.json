@@ -1,0 +1,64 @@
+{
+ "system": "swap",
+ "effort": "low",
+ "task_id": "h-registry-02",
+ "status": "completed",
+ "structured": {
+  "siren": "851035329",
+  "registered_office_postal_code": "92150",
+  "creation_date": "2019-05-16"
+ },
+ "text": "Le numéro SIREN de Chapsvision est 851035329, le code postal de son siège social est 92150, et sa date de création est le 16 mai 2019 (2019-05-16). Les trois faits ont été confirmés par vérification sur leurs sources.",
+ "fields": {
+  "siren": {
+   "value": "851035329",
+   "confidence": "high",
+   "citations": [
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/851035329"
+   ],
+   "granularity": "field"
+  },
+  "registered_office_postal_code": {
+   "value": "92150",
+   "confidence": "high",
+   "citations": [
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/851035329",
+    "https://www.chapsvision.com/fr/mentions-legales/"
+   ],
+   "granularity": "field"
+  },
+  "creation_date": {
+   "value": "2019-05-16",
+   "confidence": "high",
+   "citations": [
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/851035329"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006391,
+ "seconds": 5.09,
+ "raw_path": "results/swap/low/h-registry-02.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/swap/low/traces/20261220-192302-28a28f",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 8190,
+   "outputTokens": 1144
+  },
+  "cost_split": {
+   "total": 0.006391,
+   "linkup": 0.005,
+   "model": 0.001391
+  },
+  "agent_status": "completed",
+  "exa_search_cost": 0.012,
+  "exa_searches": 3
+ }
+}

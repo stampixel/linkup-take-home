@@ -1,0 +1,211 @@
+{
+ "system": "linkup-no-checks",
+ "effort": "medium",
+ "task_id": "h-enrich-02",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Steel Dynamics",
+    "chief_executive": "Mark D. Millett",
+    "head_office_city": "Fort Wayne, Indiana"
+   },
+   {
+    "company": "Kinder Morgan",
+    "chief_executive": "Kim Dang",
+    "head_office_city": "Houston, Texas"
+   },
+   {
+    "company": "Atmos Energy",
+    "chief_executive": "Kevin Akers",
+    "head_office_city": "Dallas"
+   },
+   {
+    "company": "FedEx",
+    "chief_executive": "Raj Subramaniam",
+    "head_office_city": "Memphis"
+   },
+   {
+    "company": "Marsh McLennan",
+    "chief_executive": "John Q. Doyle",
+    "head_office_city": "New York City"
+   },
+   {
+    "company": "Veralto",
+    "chief_executive": "Jennifer L. Honeycutt",
+    "head_office_city": "Waltham, Massachusetts"
+   }
+  ]
+ },
+ "text": "Steel Dynamics: CEO Mark D. Millett, head office in Fort Wayne, Indiana. Kinder Morgan: CEO Kim Dang, head office in Houston, Texas. Atmos Energy: CEO Kevin Akers, head office in Dallas. FedEx: head office in Memphis; its CEO is listed as Raj Subramaniam, but this is unconfirmed because sources disagree and neither the date nor official status of the claim could be settled, so treat the name with caution. Marsh McLennan: CEO John Q. Doyle, head office in New York City. Veralto: CEO Jennifer L. Honeycutt, head office in Waltham, Massachusetts.",
+ "fields": {
+  "rows[0].company": {
+   "value": "Steel Dynamics",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Mark D. Millett",
+   "confidence": "high",
+   "citations": [
+    "https://ir.steeldynamics.com/theresa-e-wagler-to-become-steel-dynamics-president-and-chief-executive-officer-mark-d-millett-to-become-steel-dynamics-executive-chairman/",
+    "https://www.steeldynamics.com/leadership/"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Fort Wayne, Indiana",
+   "confidence": "high",
+   "citations": [
+    "https://www.steeldynamics.com/contact-us/",
+    "https://fwnbc.marketminute.com/quote/NQ:STLD/faq"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Kinder Morgan",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Kim Dang",
+   "confidence": "high",
+   "citations": [
+    "https://ceotracker.co.uk/company/KMI",
+    "https://www.kadoa.com/companies/kmi"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Houston, Texas",
+   "confidence": "high",
+   "citations": [
+    "https://ir.kindermorgan.com/news/news-details/2014/Company-Profile-for-Kinder-Morgan/default.aspx",
+    "https://mergr.com/company/kinder-morgan"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Atmos Energy",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Kevin Akers",
+   "confidence": "high",
+   "citations": [
+    "https://www.investors.atmosenergy.com/news/news-details/2026/Atmos-Energy-Corporation-Announces-Retirement-of-Kim-R--Cocklin-and-Appointment-of-J--Kevin-Akers-as-Chairman-of-the-Board-of-Directors/default.aspx"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Dallas",
+   "confidence": "high",
+   "citations": [
+    "https://www.advfn.com/stock-market/NYSE/ATO/stock-news/99634148/atmos-energy-corporation-announces-retirement-of-k",
+    "https://www.cience.com/company/atmos-energy/-4367971000133911302",
+    "https://pitchbook.com/profiles/company/41068-09"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "FedEx",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Raj Subramaniam",
+   "confidence": "low",
+   "citations": [
+    "https://www.fedex.com/en-us/about/leadership/raj-subramaniam.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Memphis",
+   "confidence": "high",
+   "citations": [
+    "https://www.fedex.com/en-us/about/company-structure.html",
+    "https://graphiq.ai/dossier/fedex"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Marsh McLennan",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "John Q. Doyle",
+   "confidence": "high",
+   "citations": [
+    "https://ceotracker.co.uk/company/MRSH",
+    "https://www.ad-hoc-news.de/boerse/news/corporate-news/marsh-und-mclennan-stock-broussard-to-lead-board-in-2027/70667502",
+    "https://www.thefilingfool.com/filing/0000062709-26-000282"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "New York City",
+   "confidence": "high",
+   "citations": [
+    "https://corpdigest.com/company/marsh-mclennan",
+    "https://newikis.com/en/Marsh_McLennan"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Veralto",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Jennifer L. Honeycutt",
+   "confidence": "high",
+   "citations": [
+    "https://www.ariva.de/news/veralto-reports-third-quarter-2026-results-12187723",
+    "https://www.veralto.com/leader/jennifer-l-honeycutt/",
+    "https://ceotracker.co.uk/company/VLTO"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Waltham, Massachusetts",
+   "confidence": "high",
+   "citations": [
+    "https://www.veralto.com/contact/",
+    "https://newikis.com/en/Veralto"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.07726,
+ "seconds": 21.95,
+ "raw_path": "results/linkup-no-checks/medium/h-enrich-02.raw.json",
+ "error": null,
+ "stop_reason": "budget",
+ "extra": {
+  "trace": "results/linkup-no-checks/medium/traces/20261220-192524-848ced",
+  "schema_valid": true,
+  "usage": {
+   "searches": 7,
+   "fetches": 4,
+   "rounds": 2,
+   "modelCalls": 14,
+   "inputTokens": 78602,
+   "outputTokens": 7865
+  },
+  "cost_split": {
+   "total": 0.07726,
+   "linkup": 0.039,
+   "model": 0.03826
+  },
+  "agent_status": "completed"
+ }
+}

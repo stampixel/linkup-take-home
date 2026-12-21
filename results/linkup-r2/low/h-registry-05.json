@@ -1,0 +1,64 @@
+{
+ "system": "linkup-r2",
+ "effort": "low",
+ "task_id": "h-registry-05",
+ "status": "completed",
+ "structured": {
+  "register_court": "Amtsgericht München",
+  "register_number": "HRB 258711",
+  "seat_city": "Taufkirchen"
+ },
+ "text": "Hensoldt AG's commercial register entry is kept by the Amtsgericht München (Munich local court), under register number HRB 258711. Its registered seat is in Taufkirchen.",
+ "fields": {
+  "register_court": {
+   "value": "Amtsgericht München",
+   "confidence": "high",
+   "citations": [
+    "https://www.hensoldt.net/de/legal-notice",
+    "https://www.online-handelsregister.de/handelsregisterauszug/by/Muenchen/HRB/258711/HENSOLDT-AG"
+   ],
+   "granularity": "field"
+  },
+  "register_number": {
+   "value": "HRB 258711",
+   "confidence": "high",
+   "citations": [
+    "https://www.online-handelsregister.de/handelsregisterauszug/by/Muenchen/HRB/258711/HENSOLDT-AG",
+    "https://www.databyte.de/loesungen/firmensuche/firmenprofil/DE+DB85292040357+Muenchen-HRB-258711"
+   ],
+   "granularity": "field"
+  },
+  "seat_city": {
+   "value": "Taufkirchen",
+   "confidence": "high",
+   "citations": [
+    "https://de.wikipedia.org/wiki/Hensoldt_(Unternehmensgruppe)",
+    "https://www.databyte.de/loesungen/firmensuche/firmenprofil/DE+DB85292040357+Muenchen-HRB-258711"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006538,
+ "seconds": 8.18,
+ "raw_path": "results/linkup-r2/low/h-registry-05.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-r2/low/traces/20261220-192152-8df59b",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 9521,
+   "outputTokens": 1172
+  },
+  "cost_split": {
+   "total": 0.006538,
+   "linkup": 0.005,
+   "model": 0.001538
+  },
+  "agent_status": "completed"
+ }
+}

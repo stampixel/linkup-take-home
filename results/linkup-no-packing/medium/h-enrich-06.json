@@ -1,0 +1,209 @@
+{
+ "system": "linkup-no-packing",
+ "effort": "medium",
+ "task_id": "h-enrich-06",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "MTU Aero Engines",
+    "chief_executive": "Johannes Bussmann",
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Symrise",
+    "chief_executive": "Dr Jean-Yves Parisot",
+    "head_office_city": "Holzminden"
+   },
+   {
+    "company": "RWE",
+    "chief_executive": "Markus Krebber",
+    "head_office_city": "Essen"
+   },
+   {
+    "company": "Fresenius",
+    "chief_executive": "Michael Sen",
+    "head_office_city": "Bad Homburg vor der Höhe"
+   },
+   {
+    "company": "Siemens",
+    "chief_executive": null,
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Airbus",
+    "chief_executive": "Guillaume Faury",
+    "head_office_city": "Leiden"
+   }
+  ]
+ },
+ "text": "MTU Aero Engines: CEO Johannes Bussmann, head office in Munich. Symrise: head office in Holzminden, but its CEO is given as Dr Jean-Yves Parisot only with medium confidence, because the supporting source is undated or older than 12 months. RWE: CEO Markus Krebber, head office in Essen. Fresenius: CEO Michael Sen, head office in Bad Homburg vor der Höhe. Siemens: head office in Munich, but no CEO answer was found because no page supported a value. Airbus: CEO Guillaume Faury, head office listed as Leiden.",
+ "fields": {
+  "rows[0].company": {
+   "value": "MTU Aero Engines",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Johannes Bussmann",
+   "confidence": "high",
+   "citations": [
+    "https://www.mtu.de/fileadmin/DE/5_Investoren/Financial_Report/2025_Results/2026_02_24_MTU_FY_2025_Results_en.pdf"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Munich",
+   "confidence": "high",
+   "citations": [
+    "https://www.mtu.de/about-us/mtu-worldwide/mtu-aero-engines/",
+    "https://sg.finance.yahoo.com/quote/MTUAY/profile/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Symrise",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Dr Jean-Yves Parisot",
+   "confidence": "medium",
+   "citations": [
+    "https://www.symrise.com/newsroom/article/symrise-ag-ceo-change-at-symrise-ag-dr-heinz-juergen-bertram-hands-over-to-dr-jean-yves-parisot/",
+    "https://www.petfoodindustry.com/news-newsletters/pet-food-press-releases/news/16581620/symrise-marks-20-years-on-frankfurt-stock-exchange-eyes-one-symrise-growth",
+    "https://www.hpcmagmea.com/2025/10/27/symrise-fine-fragrance-appoints-nicolas-beaulieu-as-vice-president-senior-perfumer/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Holzminden",
+   "confidence": "high",
+   "citations": [
+    "https://www.symrise.com/imprint/",
+    "https://www.unifygtm.com/insights/executives/symrise-ceo"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "RWE",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Markus Krebber",
+   "confidence": "high",
+   "citations": [
+    "https://www.marketscreener.com/news/rwe-essen-03-december-2026-ce7851dddc81f022",
+    "https://wisevoter.com/world/2026/12/03/rwe-omterra-dogger-bank-south-turbine-agreement",
+    "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/rwe-chief-urges-faster-grid-hook-ups-as-north-sea-foundations-arrive-and-deutsche-bank-lifts-target/70574831"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Essen",
+   "confidence": "high",
+   "citations": [
+    "https://www.rwe.com/en/imprint/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "Fresenius",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Michael Sen",
+   "confidence": "high",
+   "citations": [
+    "https://www.fresenius.com/node/7311",
+    "https://finance.yahoo.com/quote/FRE.DE/profile/",
+    "https://en.wikipedia.org/wiki/Fresenius_(company)"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Bad Homburg vor der Höhe",
+   "confidence": "high",
+   "citations": [
+    "https://www.fresenius.com/100JahreElseKroenerPress",
+    "https://en.wikipedia.org/wiki/Fresenius_(company)",
+    "https://healthcare-digital.com/company/fresenius"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Siemens",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].head_office_city": {
+   "value": "Munich",
+   "confidence": "high",
+   "citations": [
+    "https://www.siemens.com/siemensreport"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Airbus",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Guillaume Faury",
+   "confidence": "high",
+   "citations": [
+    "https://www.airbus.com/en/about-us/our-governance/guillaume-faury",
+    "https://www.globaldata.com/company-profile/airbus-se/executives/"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Leiden",
+   "confidence": "high",
+   "citations": [
+    "https://www.airbus.com:443/en/airbus-contact-us",
+    "https://en.wikipedia.org/wiki/Airbus",
+    "https://corpdigest.com/company/airbus/company-history"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.088397,
+ "seconds": 23.3,
+ "raw_path": "results/linkup-no-packing/medium/h-enrich-06.raw.json",
+ "error": null,
+ "stop_reason": "budget",
+ "extra": {
+  "trace": "results/linkup-no-packing/medium/traces/20261220-192712-5a1c70",
+  "schema_valid": true,
+  "usage": {
+   "searches": 10,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 14,
+   "inputTokens": 82966,
+   "outputTokens": 8254
+  },
+  "cost_split": {
+   "total": 0.088397,
+   "linkup": 0.051,
+   "model": 0.037397
+  },
+  "agent_status": "completed"
+ }
+}

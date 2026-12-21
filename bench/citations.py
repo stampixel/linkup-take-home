@@ -3,6 +3,7 @@ and cached, and the same fetcher is used for both agents so neither gets a frien
 
 from __future__ import annotations
 
+import asyncio
 import hashlib
 import html
 import os
@@ -69,6 +70,16 @@ async def check_citations(tasks: list[Task], records: list[RunRecord], fetcher: 
     """Key "system|effort|task|path" -> supported, unsupported or unreachable. Only graded fields with a value and citations."""
     by_id = {t.id: t for t in tasks}
     out: dict[str, str] = {}
+    # Fetch every cited page once, eight at a time, then judge support from the fetched text.
+    urls = dict.fromkeys(u for r in records if r.task_id in by_id for p in by_id[r.task_id].paths()
+                         if (f := r.fields.get(p)) and f.value is not None for u in f.citations[:3])
+    gate = asyncio.Semaphore(8)
+
+    async def fetch(url):
+        async with gate:
+            return url, await fetcher.get(url)
+
+    fetched = dict(await asyncio.gather(*(fetch(u) for u in urls)))
     for r in records:
         task = by_id.get(r.task_id)
         if task is None:
@@ -77,7 +88,7 @@ async def check_citations(tasks: list[Task], records: list[RunRecord], fetcher: 
             f = r.fields.get(p)
             if not f or f.value is None or not f.citations:
                 continue
-            pages = [await fetcher.get(u) for u in f.citations[:3]]
+            pages = [fetched.get(u) for u in f.citations[:3]]
             reachable = [t for t in pages if t]
             status = "unreachable" if not reachable else ("supported" if any(found(f.value, t) for t in reachable) else "unsupported")
             out[citation_key(r, p)] = status

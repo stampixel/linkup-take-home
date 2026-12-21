@@ -1,0 +1,53 @@
+{
+ "system": "linkup-r3",
+ "effort": "low",
+ "task_id": "h-traps-01",
+ "status": "completed",
+ "structured": {
+  "name": "Ying McGuire",
+  "start_date": "2026-06-01"
+ },
+ "text": "The current CEO of Cascale (formerly the Sustainable Apparel Coalition) is Ying McGuire, who took up the role on June 1, 2026.",
+ "fields": {
+  "name": {
+   "value": "Ying McGuire",
+   "confidence": "high",
+   "citations": [
+    "https://cascale.org/resources/press-news/press-releases/at-annual-meeting-2026-cascale-launches-member-led-effort-to-shape-its-next-decade/"
+   ],
+   "granularity": "field"
+  },
+  "start_date": {
+   "value": "2026-06-01",
+   "confidence": "high",
+   "citations": [
+    "https://cascale.org/resources/press-news/press-releases/cascale-announces-ceo-appointment/",
+    "https://fashionunited.in/news/people/cascale-names-new-ceo/2026021053168"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006714,
+ "seconds": 7.28,
+ "raw_path": "results/linkup-r3/low/h-traps-01.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-r3/low/traces/20261220-192302-149fc0",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 11219,
+   "outputTokens": 1185
+  },
+  "cost_split": {
+   "total": 0.006714,
+   "linkup": 0.005,
+   "model": 0.001714
+  },
+  "agent_status": "completed"
+ }
+}

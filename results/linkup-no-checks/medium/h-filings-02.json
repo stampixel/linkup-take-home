@@ -1,0 +1,65 @@
+{
+ "system": "linkup-no-checks",
+ "effort": "medium",
+ "task_id": "h-filings-02",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 8893000000.0,
+  "net_income_usd": 2717000000.0,
+  "fiscal_quarter_end": "2026-09-30"
+ },
+ "text": "Booking Holdings' total revenue for the fiscal quarter ending 2026-09-30, the most recent quarter reported on or before 30 November 2026, was $8.893 billion (confirmed). Its GAAP net income for that quarter is unconfirmed: the figure found was $2.717 billion, but this is low confidence because sources disagree and neither the reporting date nor whether the source is official settles which figure is correct.",
+ "fields": {
+  "revenue_usd": {
+   "value": 8893000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://www.minichart.com.sg/2026/11/04/booking-holdings-q3-revenue-slips-to-8-89b-after-900m-ftc-charge/",
+    "https://thefinancial.ai/stocks/bkng"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 2717000000.0,
+   "confidence": "low",
+   "citations": [
+    "https://www.minichart.com.sg/2026/11/04/booking-holdings-q3-revenue-slips-to-8-89b-after-900m-ftc-charge/",
+    "https://s25.q4cdn.com/383369491/files/content_files/BKNG-Q3-2026-Earnings-Release.pdf",
+    "https://stocksavvy.ai/filings/booking-holdings-inc-nasdaq/booking-holdings-q3-2026-revenue-up-but-legal-clouds-loom"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-09-30",
+   "confidence": "high",
+   "citations": [
+    "https://s25.q4cdn.com/383369491/files/content_files/BKNG-Q3-2026-Earnings-Release.pdf",
+    "https://thefinancial.ai/stocks/bkng"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.062498,
+ "seconds": 21.9,
+ "raw_path": "results/linkup-no-checks/medium/h-filings-02.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup-no-checks/medium/traces/20261220-192407-b76f21",
+  "schema_valid": true,
+  "usage": {
+   "searches": 4,
+   "fetches": 6,
+   "rounds": 4,
+   "modelCalls": 15,
+   "inputTokens": 75136,
+   "outputTokens": 3176
+  },
+  "cost_split": {
+   "total": 0.062498,
+   "linkup": 0.026,
+   "model": 0.036498
+  },
+  "agent_status": "completed"
+ }
+}

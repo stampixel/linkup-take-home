@@ -1,0 +1,228 @@
+{
+ "id": "20261220-192233-5af9f8",
+ "query": "For each person, find where they work now and their current job title.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Vikesh Gumpalli's current job title is Chief Executive Officer (confirmed). His current employer is unconfirmed: the only finding is \"C1\", from one unofficial source with medium confidence, so it is uncertain and may not be a real company name. Chris Ball works at CeriFi as Chief Executive Officer (both confirmed). Trey Hicks reportedly works at Maptician as Vice President of Strategic Partnerships and Growth, but both facts rest on one unofficial source with medium confidence, so they are uncertain. Grant Roach works at Weatherford Capital as Vice President (both confirmed).",
+  "structured": {
+   "rows": [
+    {
+     "person": "Vikesh Gumpalli",
+     "previously_at": "NTT DATA",
+     "current_employer": "C1",
+     "current_title": "Chief Executive Officer"
+    },
+    {
+     "person": "Chris Ball",
+     "previously_at": "6sense",
+     "current_employer": "CeriFi",
+     "current_title": "Chief Executive Officer"
+    },
+    {
+     "person": "Trey Hicks",
+     "previously_at": "Visix Inc.",
+     "current_employer": "Maptician",
+     "current_title": "Vice President of Strategic Partnerships and Growth"
+    },
+    {
+     "person": "Grant Roach",
+     "previously_at": "Ares Management",
+     "current_employer": "Weatherford Capital",
+     "current_title": "Vice President"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://onec1.mediaroom.com/2026-12-09-C1-Appoints-Vikesh-Gumpalli-as-Chief-Executive-Officer",
+      "title": "C1 Appoints Vikesh Gumpalli as Chief Executive Officer - Dec 9, 2026",
+      "published": "2026-12-09",
+      "quote": "BLOOMINGTON, Minn., Dec. 9, 2026 / PRNewswire/ -- C1, a global technology solutions provider, today announced that its board of directors has appointed Vikesh Gumpalli as Chief Executive Officer, effective immediately."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://onec1.mediaroom.com/2026-12-09-C1-Appoints-Vikesh-Gumpalli-as-Chief-Executive-Officer",
+      "title": "C1 Appoints Vikesh Gumpalli as Chief Executive Officer - Dec 9, 2026",
+      "published": "2026-12-09",
+      "quote": "BLOOMINGTON, Minn., Dec. 9, 2026 / PRNewswire/ -- C1, a global technology solutions provider, today announced that its board of directors has appointed Vikesh Gumpalli as Chief Executive Officer, effective immediately."
+     },
+     {
+      "url": "https://www.onec1.com/who-we-are/leadership/vikesh-gumpalli",
+      "title": "Vikesh Gumpalli | C1",
+      "published": null,
+      "quote": "Vikesh Gumpalli is Chief Executive Officer of C1."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/cerifi-appoints-chris-ball-as-chief-executive-officer-302955910.html",
+      "title": "CeriFi Appoints Chris Ball as Chief Executive Officer",
+      "published": "2026-12-02",
+      "quote": "CeriFi Appoints Chris Ball as Chief Executive Officer"
+     },
+     {
+      "url": "https://www.linkedin.com/posts/jacques-galante-0552876_excited-to-partner-with-chris-ball-as-he-activity-7534052266602024961-YsSZ",
+      "title": "Excited to partner with Chris Ball as he takes the helm as CEO of CeriFi. Looking forward to building on CeriFi’s strong momentum with leading wealth management, financial and legal institutions. | Jacques Galante",
+      "published": "2026-12-03",
+      "quote": "Excited to partner with Chris Ball as he takes the helm as CEO of CeriFi."
+     },
+     {
+      "url": "https://people.equilar.com/bio/person/chris-ball-cerifi/24306875",
+      "title": "Chris F. Ball - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+      "published": null,
+      "quote": "Chief Executive Officer, \n\n Chief Executive Officer Equilar on 12/02/2026 \n\nCeriFi"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Chief Executive Officer"
+   },
+   {
+    "field": "rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://www.morningstar.com/news/pr-newswire/20261202cl10872/cerifi-appoints-chris-ball-as-chief-executive-officer",
+      "title": "CeriFi Appoints Chris Ball as Chief Executive Officer | Morningstar",
+      "published": "2026-12-02",
+      "quote": "announced the appointment of Chris Ball as Chief Executive Officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://www.maptician.com/news/trey-hicks-joins-maptician-as-vice-president-of-strategic-partnerships-and-growth/",
+      "title": "News: Trey Hicks Joins Maptician as VP of Strategic Partnerships and Growth",
+      "published": "2026-11-23",
+      "quote": "Maptician, the workplace management platform built for how modern organizations work, is proud to announce that Trey Hicks has joined the company as Vice President of Strategic Partnerships and Growth."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://www.maptician.com/news/trey-hicks-joins-maptician-as-vice-president-of-strategic-partnerships-and-growth/",
+      "title": "News: Trey Hicks Joins Maptician as VP of Strategic Partnerships and Growth",
+      "published": "2026-11-23",
+      "quote": "Maptician, the workplace management platform built for how modern organizations work, is proud to announce that Trey Hicks has joined the company as Vice President of Strategic Partnerships and Growth."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/weatherford-capital-expands-sports-investment-team-names-grant-roach-as-vice-president-302943503.html",
+      "title": "Weatherford Capital Expands Sports Investment Team, Names Grant Roach as Vice President",
+      "published": "2026-11-18",
+      "quote": "Weatherford Capital, a private investment firm investing across technology, business and consumer services, sports and public-sector markets, has appointed Grant Roach as a Vice President on the sports investment team."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/weatherford-capital-expands-sports-investment-team-names-grant-roach-as-vice-president-302943503.html",
+      "title": "Weatherford Capital Expands Sports Investment Team, Names Grant Roach as Vice President",
+      "published": "2026-11-18",
+      "quote": "Weatherford Capital, a private investment firm investing across technology, business and consumer services, sports and public-sector markets, has appointed Grant Roach as a Vice President on the sports investment team."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.019979,
+  "linkup": 0.015,
+  "model": 0.004979
+ },
+ "usage": {
+  "searches": 3,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 31313,
+  "outputTokens": 3696
+ },
+ "seconds": 13.18,
+ "trace": "results/swap/low/traces/20261220-192233-5af9f8",
+ "error": null
+}

@@ -1,0 +1,394 @@
+{
+ "id": "20261220-192401-ee2819",
+ "query": "List every curl release published in calendar year 2026 (up to 20 December 2026), with the release date of each.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Confirmed release versions include curl 8.18.0, 8.19.0, 8.20.0, 8.21.0, 8.23.0, 8.24.0, Rock-solid curl 8.18.1, 8.18.2, 8.20.1, 8.20.2, and 8.14.2 and 8.14.3, but only the version names are confirmed. Their 2026 release dates are unconfirmed, each resting on one unofficial source at medium confidence: 8.18.0 2026-01-07, 8.19.0 2026-03-11, 8.20.0 2026-04-29, 8.21.0 2026-06-24, 8.23.0 2026-10-14, 8.24.0 2026-12-09, Rock-solid 8.18.1 2026-02-25, 8.18.2 2026-09-02, 8.20.1 2026-09-07, 8.20.2 2026-10-14, 8.14.2 2026-09-07, and 8.14.3 2026-10-14. No release date was confirmed for 8.22.0, so it is unknown whether such a release exists, and the list above is therefore not verified as complete.",
+  "structured": {
+   "releases": [
+    {
+     "version": "8.18.0",
+     "release_date": "2026-01-07"
+    },
+    {
+     "version": "8.19.0",
+     "release_date": "2026-03-11"
+    },
+    {
+     "version": "8.20.0",
+     "release_date": "2026-04-29"
+    },
+    {
+     "version": "8.21.0",
+     "release_date": "2026-06-24"
+    },
+    {
+     "version": "8.23.0",
+     "release_date": "2026-10-14"
+    },
+    {
+     "version": "8.24.0",
+     "release_date": "2026-12-09"
+    },
+    {
+     "version": "Rock-solid curl 8.18.1",
+     "release_date": "2026-02-25"
+    },
+    {
+     "version": "Rock-solid curl 8.18.2",
+     "release_date": "2026-09-02"
+    },
+    {
+     "version": "Rock-solid curl 8.20.1",
+     "release_date": "2026-09-07"
+    },
+    {
+     "version": "Rock-solid curl 8.20.2",
+     "release_date": "2026-10-14"
+    },
+    {
+     "version": "Rock-solid curl 8.14.2",
+     "release_date": "2026-09-07"
+    },
+    {
+     "version": "Rock-solid curl 8.14.3",
+     "release_date": "2026-10-14"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "releases[0].version",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/versions.html",
+      "title": "curl - Versions",
+      "published": "2026-12-09",
+      "quote": "- 8.18.0: January 7 2026"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[0].release_date",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/releases.html",
+      "title": "curl - Release Table",
+      "published": "2026-12-09",
+      "quote": "| 272 | 8.18.0 | Jan 7 2026 | 11 months | 63 | 391 | 5 | 399 | 2235 | 40 | 74 |"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[1].version",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/versions.html",
+      "title": "curl - Versions",
+      "published": "2026-12-09",
+      "quote": "- 8.19.0: March 11 2026"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[1].release_date",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/releases.html",
+      "title": "curl - Release Table",
+      "published": "2026-12-09",
+      "quote": "| 273 | 8.19.0 | Mar 11 2026 | 9 months | 63 | 264 | 8 | 336 | 1844 | 35 | 70 |"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[2].version",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/versions.html",
+      "title": "curl - Versions",
+      "published": "2026-12-09",
+      "quote": "- 8.20.0: April 29 2026"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[2].release_date",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/releases.html",
+      "title": "curl - Release Table",
+      "published": "2026-12-09",
+      "quote": "| 274 | 8.20.0 | Apr 29 2026 | 7 months | 49 | 273 | 8 | 273 | 1580 | 27 | 62 |"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[3].version",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/versions.html",
+      "title": "curl - Versions",
+      "published": "2026-12-09",
+      "quote": "- 8.21.0: June 24 2026"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[3].release_date",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/releases.html",
+      "title": "curl - Release Table",
+      "published": "2026-12-09",
+      "quote": "| 275 | 8.21.0 | Jun 24 2026 | 5 months | 56 | 274 | 6 | 224 | 1307 | 19 | 50 |"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[4].version",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/versions.html",
+      "title": "curl - Versions",
+      "published": "2026-12-09",
+      "quote": "- 8.23.0: October 14, 2026"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[4].release_date",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/releases.html",
+      "title": "curl - Release Table",
+      "published": "2026-12-09",
+      "quote": "| 277 | 8.23.0 | Oct 14 2026 | 56 days | 42 | 283 | 4 | 98 | 731 | 7 | 19 |"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[5].version",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/versions.html",
+      "title": "curl - Versions",
+      "published": "2026-12-09",
+      "quote": "- 8.24.0: December 9, 2026"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[5].release_date",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/releases.html",
+      "title": "curl - Release Table",
+      "published": "2026-12-09",
+      "quote": "| 278 | 8.24.0 | Dec 9 2026 | – | 56 | 448 | 3 | 56 | 448 | 3 | 0 |"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[6].version",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/versions.html",
+      "title": "curl - Versions",
+      "published": "2026-12-09",
+      "quote": "- Rock-solid curl 8.18.1: February 25, 2026"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[6].release_date",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/versions.html",
+      "title": "curl - Versions",
+      "published": "2026-12-09",
+      "quote": "- Rock-solid curl 8.18.1: February 25, 2026"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[7].version",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/versions.html",
+      "title": "curl - Versions",
+      "published": "2026-12-09",
+      "quote": "- Rock-solid curl 8.18.2: September 2, 2026"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[7].release_date",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/versions.html",
+      "title": "curl - Versions",
+      "published": "2026-12-09",
+      "quote": "- Rock-solid curl 8.18.2: September 2, 2026"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[8].version",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/versions.html",
+      "title": "curl - Versions",
+      "published": "2026-12-09",
+      "quote": "- Rock-solid curl 8.20.1: September 7, 2026"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[8].release_date",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/versions.html",
+      "title": "curl - Versions",
+      "published": "2026-12-09",
+      "quote": "- Rock-solid curl 8.20.1: September 7, 2026"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[9].version",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/versions.html",
+      "title": "curl - Versions",
+      "published": "2026-12-09",
+      "quote": "- Rock-solid curl 8.20.2: October 14, 2026"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[9].release_date",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/versions.html",
+      "title": "curl - Versions",
+      "published": "2026-12-09",
+      "quote": "- Rock-solid curl 8.20.2: October 14, 2026"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[10].version",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/versions.html",
+      "title": "curl - Versions",
+      "published": "2026-12-09",
+      "quote": "- Rock-solid curl 8.14.2: September 7, 2026"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[10].release_date",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/versions.html",
+      "title": "curl - Versions",
+      "published": "2026-12-09",
+      "quote": "- Rock-solid curl 8.14.2: September 7, 2026"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[11].version",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/versions.html",
+      "title": "curl - Versions",
+      "published": "2026-12-09",
+      "quote": "- Rock-solid curl 8.14.3: October 14, 2026"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[11].release_date",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/versions.html",
+      "title": "curl - Versions",
+      "published": "2026-12-09",
+      "quote": "- Rock-solid curl 8.14.3: October 14, 2026"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.009297,
+  "linkup": 0.005,
+  "model": 0.004297
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 4,
+  "inputTokens": 20651,
+  "outputTokens": 4464
+ },
+ "seconds": 16.1,
+ "trace": "results/swap/low/traces/20261220-192401-ee2819",
+ "error": null
+}

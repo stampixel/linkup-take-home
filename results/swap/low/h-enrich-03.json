@@ -1,0 +1,196 @@
+{
+ "system": "swap",
+ "effort": "low",
+ "task_id": "h-enrich-03",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "HSBC",
+    "chief_executive": "Georges Elhedery",
+    "head_office_city": "London"
+   },
+   {
+    "company": "British American Tobacco",
+    "chief_executive": null,
+    "head_office_city": null
+   },
+   {
+    "company": "Informa",
+    "chief_executive": "Stephen A. Carter",
+    "head_office_city": "London"
+   },
+   {
+    "company": "Segro",
+    "chief_executive": "David Sleath",
+    "head_office_city": "London"
+   },
+   {
+    "company": "Anglo American",
+    "chief_executive": null,
+    "head_office_city": "London"
+   },
+   {
+    "company": "National Grid",
+    "chief_executive": null,
+    "head_office_city": "London"
+   }
+  ]
+ },
+ "text": "HSBC Holdings: CEO Georges Elhedery, head office London (both confirmed). Informa: CEO Stephen A. Carter, head office London (both confirmed). SEGRO: head office London (confirmed); the CEO David Sleath is unconfirmed, since the support found is undated or older than 12 months (medium confidence). Anglo American: head office London (confirmed), but no source supported a value for its CEO. National Grid: head office London (confirmed), but no source supported a value for its CEO. British American Tobacco: no source supported a value for either the CEO or the head office city, so neither question has an answer.",
+ "fields": {
+  "rows[0].company": {
+   "value": "HSBC",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Georges Elhedery",
+   "confidence": "high",
+   "citations": [
+    "https://www.hsbc.com/who-we-are/our-people/board-of-directors/georges-elhedery"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://www.hsbc.com/-/files/hsbc/investors/results-and-announcements/stock-exchange-announcements/2026/may/sea-260505-publication-of-base-prospectus-supplement.pdf"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "British American Tobacco",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].head_office_city": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].company": {
+   "value": "Informa",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Stephen A. Carter",
+   "confidence": "high",
+   "citations": [
+    "https://www.informa.com/globalassets/documents/investor-relations/2026/informa-plc---appointment-of-tom-glocer-as-chair-elect.pdf?_t_hit.id=Informa_Domain_Models_Pages_NewsArticlePage%2F_4f530d2c-e46a-4001-96d4-7b27a94afc8a_en&_t_hit.pos=1&_t_tags=language%3Aen%2Csiteid%3Ac65bbe3e-31a7-4fc3-aa2f-886eff6e6700",
+    "https://6ix.com/stock/lse-inf/informa-plc/people"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://www.informa.com/investors/shareholder-centre/shareholder-faqs/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "Segro",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "David Sleath",
+   "confidence": "medium",
+   "citations": [
+    "https://www.segro.com/media/kbshtxbq/segro_annual-report-accounts-2025.pdf",
+    "https://linkedin.com/in/david-sleath-9b169a10"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://www.segro.com/media/iukdqbhb/segro-emtn-update-2026-base-prospectus-final-submission-version.pdf"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Anglo American",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://www.angloamerican.com/investors/investor-relations-contacts",
+    "https://en.wikipedia.org/wiki/Anglo_American_plc"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "National Grid",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://www.nationalgrid.com/document/579781/download",
+    "https://www.globaldata.com/company-profile/national-grid-plc"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.021659,
+ "seconds": 16.54,
+ "raw_path": "results/swap/low/h-enrich-03.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/swap/low/traces/20261220-192434-7e6810",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 42474,
+   "outputTokens": 4824
+  },
+  "cost_split": {
+   "total": 0.021659,
+   "linkup": 0.015,
+   "model": 0.006659
+  },
+  "agent_status": "completed",
+  "exa_search_cost": 0.044,
+  "exa_searches": 13
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "system": "swap",
+ "effort": "low",
+ "task_id": "h-registry-03",
+ "status": "completed",
+ "structured": {
+  "siren": "538712894",
+  "registered_office_postal_code": "69570",
+  "creation_date": "2011-12-09"
+ },
+ "text": "The French company ITEN has SIREN number 538712894, its registered office (siège social) has postal code 69570, and its creation date is 2011-12-09.",
+ "fields": {
+  "siren": {
+   "value": "538712894",
+   "confidence": "high",
+   "citations": [
+    "https://entreprises.lefigaro.fr/i-ten-69/entreprise-538712894",
+    "https://societe.busyplace.fr/entreprise/i-ten/538712894"
+   ],
+   "granularity": "field"
+  },
+  "registered_office_postal_code": {
+   "value": "69570",
+   "confidence": "high",
+   "citations": [
+    "https://www.codelei.fr/leicert/969500L0ZQMWT3NY7T55/",
+    "https://app.dataprospects.fr/entreprises/I-TEN/538712894"
+   ],
+   "granularity": "field"
+  },
+  "creation_date": {
+   "value": "2011-12-09",
+   "confidence": "high",
+   "citations": [
+    "https://entreprises.lefigaro.fr/i-ten-69/entreprise-538712894",
+    "https://societe.busyplace.fr/entreprise/i-ten/538712894",
+    "https://app.dataprospects.fr/entreprises/I-TEN/538712894"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.00651,
+ "seconds": 5.0,
+ "raw_path": "results/swap/low/h-registry-03.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/swap/low/traces/20261220-192306-126608",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 9097,
+   "outputTokens": 1201
+  },
+  "cost_split": {
+   "total": 0.00651,
+   "linkup": 0.005,
+   "model": 0.00151
+  },
+  "agent_status": "completed",
+  "exa_search_cost": 0.012,
+  "exa_searches": 3
+ }
+}

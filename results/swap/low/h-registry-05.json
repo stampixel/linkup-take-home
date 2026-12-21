@@ -1,0 +1,64 @@
+{
+ "system": "swap",
+ "effort": "low",
+ "task_id": "h-registry-05",
+ "status": "completed",
+ "structured": {
+  "register_court": "District court of Munich",
+  "register_number": "HRB 258711",
+  "seat_city": "Taufkirchen"
+ },
+ "text": "The commercial register entry of Hensoldt AG is kept by the district court (Amtsgericht) of Munich, under register number HRB 258711. Its registered seat is in Taufkirchen.",
+ "fields": {
+  "register_court": {
+   "value": "District court of Munich",
+   "confidence": "high",
+   "citations": [
+    "https://www.hensoldt.net/legal-notice"
+   ],
+   "granularity": "field"
+  },
+  "register_number": {
+   "value": "HRB 258711",
+   "confidence": "high",
+   "citations": [
+    "https://www.hensoldt.net/legal-notice",
+    "https://www.online-handelsregister.de/handelsregisterauszug/by/Muenchen/HRB/258711/HENSOLDT-AG"
+   ],
+   "granularity": "field"
+  },
+  "seat_city": {
+   "value": "Taufkirchen",
+   "confidence": "high",
+   "citations": [
+    "https://investors.hensoldt.net/media/document/c1c7e7cb-79d9-4b68-b312-f8bc17467fce/assets/HENSOLDT_AG_Articles_of_Association_2025_05_27.pdf?disposition=inline"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006445,
+ "seconds": 6.14,
+ "raw_path": "results/swap/low/h-registry-05.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/swap/low/traces/20261220-192309-5fd259",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 7428,
+   "outputTokens": 1405
+  },
+  "cost_split": {
+   "total": 0.006445,
+   "linkup": 0.005,
+   "model": 0.001445
+  },
+  "agent_status": "completed",
+  "exa_search_cost": 0.008,
+  "exa_searches": 2
+ }
+}

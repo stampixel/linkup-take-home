@@ -1,0 +1,63 @@
+{
+ "system": "swap",
+ "effort": "low",
+ "task_id": "h-filings-08",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 114477000000.0,
+  "net_income_usd": 30711000000.0,
+  "fiscal_quarter_end": "2026-09-26"
+ },
+ "text": "Apple's most recent fiscal quarter reported on or before 30 November 2026 ended 2026-09-26. For that quarter, total net revenue was $114,477 million and GAAP net income was $30,711 million.",
+ "fields": {
+  "revenue_usd": {
+   "value": 114477000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 30711000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-09-26",
+   "confidence": "high",
+   "citations": [
+    "https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.014925,
+ "seconds": 9.25,
+ "raw_path": "results/swap/low/h-filings-08.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/swap/low/traces/20261220-192336-96af87",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 29416,
+   "outputTokens": 1967
+  },
+  "cost_split": {
+   "total": 0.014925,
+   "linkup": 0.011,
+   "model": 0.003925
+  },
+  "agent_status": "completed",
+  "exa_search_cost": 0.012,
+  "exa_searches": 3
+ }
+}

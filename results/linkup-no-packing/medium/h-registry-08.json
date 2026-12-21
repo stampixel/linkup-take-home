@@ -1,0 +1,67 @@
+{
+ "system": "linkup-no-packing",
+ "effort": "medium",
+ "task_id": "h-registry-08",
+ "status": "completed",
+ "structured": {
+  "register_court": "Amtsgericht München",
+  "register_number": "HRB 293304",
+  "seat_city": "München"
+ },
+ "text": "The registered seat of ATOSS Software SE is confirmed as Munich (München). The court keeping its commercial register entry is reported as the Amtsgericht München, and the register number as HRB 293304, but both are unconfirmed: the sources disagree, and neither the date of the sources nor their official status resolves the conflict, so these two answers should be treated as low confidence.",
+ "fields": {
+  "register_court": {
+   "value": "Amtsgericht München",
+   "confidence": "low",
+   "citations": [
+    "https://www.atoss.com/de/impressum",
+    "https://firmeneintrag.creditreform.de/81671/8170493865/ATOSS_SOFTWARE_SE",
+    "https://www.atoss.fr/imprint"
+   ],
+   "granularity": "field"
+  },
+  "register_number": {
+   "value": "HRB 293304",
+   "confidence": "low",
+   "citations": [
+    "https://www.atoss.com/de/impressum",
+    "https://backend.atoss.com/sites/default/files/2026-03/atoss-jahresfinanzbericht-2025_0.pdf",
+    "https://firmeneintrag.creditreform.de/81671/8170493865/ATOSS_SOFTWARE_SE"
+   ],
+   "granularity": "field"
+  },
+  "seat_city": {
+   "value": "München",
+   "confidence": "high",
+   "citations": [
+    "https://www.atoss.com/de/unternehmen/investor-relations/nachrichten/atoss-se-umwandlung-erfolgreich-abgeschlossen",
+    "https://www.boerse-online.de/dpa-afx/eqs-news-atoss-software-se-se-umwandlung-erfolgreich-abgeschlossen-umsetzung-des-aktiensplits-deutsch-376763.html",
+    "https://firmeneintrag.creditreform.de/81671/8170493865/ATOSS_SOFTWARE_SE"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.082634,
+ "seconds": 33.89,
+ "raw_path": "results/linkup-no-packing/medium/h-registry-08.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup-no-packing/medium/traces/20261220-192516-6c7983",
+  "schema_valid": true,
+  "usage": {
+   "searches": 6,
+   "fetches": 8,
+   "rounds": 4,
+   "modelCalls": 19,
+   "inputTokens": 113903,
+   "outputTokens": 7634
+  },
+  "cost_split": {
+   "total": 0.082634,
+   "linkup": 0.038,
+   "model": 0.044634
+  },
+  "agent_status": "completed"
+ }
+}

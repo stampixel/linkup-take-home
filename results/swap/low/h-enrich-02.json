@@ -1,0 +1,202 @@
+{
+ "system": "swap",
+ "effort": "low",
+ "task_id": "h-enrich-02",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Steel Dynamics",
+    "chief_executive": "Mark D. Millett",
+    "head_office_city": "Houston"
+   },
+   {
+    "company": "Kinder Morgan",
+    "chief_executive": "Kimberly Allen Dang",
+    "head_office_city": "Houston"
+   },
+   {
+    "company": "Atmos Energy",
+    "chief_executive": null,
+    "head_office_city": "Dallas"
+   },
+   {
+    "company": "FedEx",
+    "chief_executive": "Raj Subramaniam",
+    "head_office_city": "Memphis"
+   },
+   {
+    "company": "Marsh McLennan",
+    "chief_executive": "John Q. Doyle",
+    "head_office_city": "New York City"
+   },
+   {
+    "company": "Veralto",
+    "chief_executive": null,
+    "head_office_city": "Waltham"
+   }
+  ]
+ },
+ "text": "Steel Dynamics: CEO is Mark D. Millett (confirmed); head office city Houston is unconfirmed, supported by one unofficial source at medium confidence. Kinder Morgan: head office is Houston (confirmed); CEO Kimberly Allen Dang is unconfirmed, at medium confidence because the support is undated or older than 12 months. Atmos Energy: head office is Dallas (confirmed); no page supported a CEO name, so that question has no answer. FedEx: head office is Memphis (confirmed); CEO Raj Subramaniam is unconfirmed, at medium confidence because the support is undated or older than 12 months. Marsh McLennan: head office is New York City (confirmed); CEO John Q. Doyle is unconfirmed, at medium confidence because the support is undated or older than 12 months. Veralto: head office is Waltham (confirmed); no page supported a CEO name, so that question has no answer.",
+ "fields": {
+  "rows[0].company": {
+   "value": "Steel Dynamics",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Mark D. Millett",
+   "confidence": "high",
+   "citations": [
+    "https://ir.steeldynamics.com/theresa-e-wagler-to-become-steel-dynamics-president-and-chief-executive-officer-mark-d-millett-to-become-steel-dynamics-executive-chairman/",
+    "https://www.sec.gov/Archives/edgar/data/1022671/000110465926090129/tm2622182d1_8k.htm"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Houston",
+   "confidence": "medium",
+   "citations": [
+    "https://www.kindermorgan.com/Contact-Us/Contact-Us"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Kinder Morgan",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Kimberly Allen Dang",
+   "confidence": "medium",
+   "citations": [
+    "https://www.kindermorgan.com/About-Us/Management",
+    "https://stackyear.com/stocks/kmi/ceo/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Houston",
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1506307/000150630726000011/kmi-20251231.htm",
+    "https://www.kindermorgan.com/Contact-Us/Contact-Us"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Atmos Energy",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].head_office_city": {
+   "value": "Dallas",
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/731802/000073180225000056/ato-20250930.htm"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "FedEx",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Raj Subramaniam",
+   "confidence": "medium",
+   "citations": [
+    "https://www.fedex.com/en-us/about/leadership/raj-subramaniam.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Memphis",
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1048911/000104891125000011/fdx-20250531.htm",
+    "https://en.wikipedia.org/wiki/FedEx"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Marsh McLennan",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "John Q. Doyle",
+   "confidence": "medium",
+   "citations": [
+    "https://www.marsh.com/content/mmc-web/mmc-v2/en/news-events/2022/september/marsh-mclennan-announces-john-q--doyle-to-succeed-daniel-s--glas.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "New York City",
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/62709/000006270926000022/mrsh-20251231.htm",
+    "https://www.marsh.com/en/corp/contact.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Veralto",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].head_office_city": {
+   "value": "Waltham",
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000011/vlto-20251231.htm",
+    "https://www.veralto.com/contact/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.019615,
+ "seconds": 15.7,
+ "raw_path": "results/swap/low/h-enrich-02.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/swap/low/traces/20261220-192427-c40481",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 2,
+   "rounds": 2,
+   "modelCalls": 7,
+   "inputTokens": 51937,
+   "outputTokens": 4843
+  },
+  "cost_split": {
+   "total": 0.019615,
+   "linkup": 0.012,
+   "model": 0.007615
+  },
+  "agent_status": "completed",
+  "exa_search_cost": 0.04,
+  "exa_searches": 12
+ }
+}

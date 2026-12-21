@@ -1,0 +1,174 @@
+{
+ "system": "linkup-no-packing",
+ "effort": "medium",
+ "task_id": "h-people-07",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "person": "Chuck Shehadi",
+    "previously_at": "Solugen",
+    "current_employer": "unspun",
+    "current_title": null
+   },
+   {
+    "person": "Simon Kendall",
+    "previously_at": "TOM FORD FASHION",
+    "current_employer": "Rhone",
+    "current_title": "President"
+   },
+   {
+    "person": "Brian Matthews",
+    "previously_at": "itel",
+    "current_employer": "Cisive",
+    "current_title": "Chief Executive Officer"
+   },
+   {
+    "person": "Kevin Marcus",
+    "previously_at": "WestCap",
+    "current_employer": "Green Street",
+    "current_title": "Chief Executive Officer"
+   }
+  ]
+ },
+ "text": "Chuck Shehadi now works at unspun, but no source confirmed his current job title, so that question has no answer. Simon Kendall now works at Rhone as President. Brian Matthews now works at Cisive as Chief Executive Officer. Kevin Marcus now works at Green Street as Chief Executive Officer.",
+ "fields": {
+  "rows[0].person": {
+   "value": "Chuck Shehadi",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].previously_at": {
+   "value": "Solugen",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].current_employer": {
+   "value": "unspun",
+   "confidence": "high",
+   "citations": [
+    "https://finance.yahoo.com/technology/articles/unspun-appoints-chuck-shehadi-chief-140000509.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].current_title": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].person": {
+   "value": "Simon Kendall",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].previously_at": {
+   "value": "TOM FORD FASHION",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].current_employer": {
+   "value": "Rhone",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/rhone-appoints-simon-kendall-as-its-first-ever-president-302952943.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].current_title": {
+   "value": "President",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/rhone-appoints-simon-kendall-as-its-first-ever-president-302952943.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].person": {
+   "value": "Brian Matthews",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].previously_at": {
+   "value": "itel",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].current_employer": {
+   "value": "Cisive",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/cisive-appoints-brian-matthews-as-chief-executive-officer-302925442.html",
+    "https://www.linkedin.com/in/bdmatthews99"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].current_title": {
+   "value": "Chief Executive Officer",
+   "confidence": "high",
+   "citations": [
+    "https://www.nativo.ventures/2026/11/02/cisive-appoints-brian-matthews-as-chief-executive-officer/",
+    "https://www.linkedin.com/in/bdmatthews99"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].person": {
+   "value": "Kevin Marcus",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].previously_at": {
+   "value": "WestCap",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].current_employer": {
+   "value": "Green Street",
+   "confidence": "high",
+   "citations": [
+    "https://www.commercialsearch.com/news/cre-people-on-the-move/",
+    "https://ca.greenstreet.com/kevin-marcus/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].current_title": {
+   "value": "Chief Executive Officer",
+   "confidence": "high",
+   "citations": [
+    "https://faribai.com/2026/11/28/green-street-ceo/",
+    "https://ca.greenstreet.com/kevin-marcus/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.076943,
+ "seconds": 63.96,
+ "raw_path": "results/linkup-no-packing/medium/h-people-07.raw.json",
+ "error": null,
+ "stop_reason": "budget",
+ "extra": {
+  "trace": "results/linkup-no-packing/medium/traces/20261220-192429-e4fc1a",
+  "schema_valid": true,
+  "usage": {
+   "searches": 7,
+   "fetches": 6,
+   "rounds": 3,
+   "modelCalls": 15,
+   "inputTokens": 86580,
+   "outputTokens": 5719
+  },
+  "cost_split": {
+   "total": 0.076943,
+   "linkup": 0.039,
+   "model": 0.037943
+  },
+  "agent_status": "completed"
+ }
+}

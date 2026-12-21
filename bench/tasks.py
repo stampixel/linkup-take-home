@@ -7,6 +7,7 @@ Paths use the agent's form, such as rows[0].current_holder.
 
 from __future__ import annotations
 
+import copy
 import json
 import pathlib
 import re
@@ -103,3 +104,28 @@ def load_tasks(path: str | pathlib.Path) -> list[Task]:
                 raise TaskError(f"{task.id}: gold for {p!r} must be a number")
         tasks.append(task)
     return tasks
+
+
+def apply_corrections(tasks: list[Task], path: str | pathlib.Path) -> list[Task]:
+    """Tasks with the logged answer-key corrections applied, as copies. Each line of the file gives the task, the path,
+    the frozen value it replaces ("old"), and either a "new" value or "drop": true, always with a "reason"."""
+    by_id = {t.id: copy.deepcopy(t) for t in tasks}
+    for n, line in enumerate(pathlib.Path(path).read_text().splitlines(), 1):
+        if not line.strip():
+            continue
+        c = json.loads(line)
+        task = by_id.get(c.get("task"))
+        if task is None:
+            if c.get("task"):
+                raise TaskError(f"correction {n}: unknown task {c['task']!r}")
+            continue
+        if not c.get("reason"):
+            raise TaskError(f"correction {n}: no reason given")
+        if c.get("path") not in task.gold or task.gold[c["path"]] != c.get("old"):
+            raise TaskError(f"correction {n}: {c.get('path')!r} does not hold the frozen value {c.get('old')!r}")
+        if c.get("drop"):
+            del task.gold[c["path"]]
+            task.ungraded = [*task.ungraded, c["path"]]
+        else:
+            task.gold[c["path"]] = c["new"]
+    return [by_id[t.id] for t in tasks]

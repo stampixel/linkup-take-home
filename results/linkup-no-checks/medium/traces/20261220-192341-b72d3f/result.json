@@ -1,0 +1,264 @@
+{
+ "id": "20261220-192341-b72d3f",
+ "query": "For each person, find where they work now and their current job title.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Dave McCann, formerly at IBM Consulting, now works at Zafin as Chief Revenue Officer. Randy Guy, formerly at FIS, now works at Stavtar as Chief Technology Officer. Jon Gregoire, formerly at P1 Dental Partners, now works at Parkview Dental Partners as CEO. Tim West, formerly at ConnectWise, now works at Paessler as Chief Revenue Officer.",
+  "structured": {
+   "rows": [
+    {
+     "person": "Dave McCann",
+     "previously_at": "IBM Consulting",
+     "current_employer": "Zafin",
+     "current_title": "Chief Revenue Officer"
+    },
+    {
+     "person": "Randy Guy",
+     "previously_at": "FIS",
+     "current_employer": "Stavtar",
+     "current_title": "Chief Technology Officer"
+    },
+    {
+     "person": "Jon Gregoire",
+     "previously_at": "P1 Dental Partners",
+     "current_employer": "Parkview Dental Partners",
+     "current_title": "CEO"
+    },
+    {
+     "person": "Tim West",
+     "previously_at": "ConnectWise",
+     "current_employer": "Paessler",
+     "current_title": "Chief Revenue Officer"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/zafin-appoints-former-ibm-global-consulting-executive-dave-mccann-as-chief-revenue-officer-302961319.html",
+      "title": "Zafin Appoints Former IBM Global Consulting Executive Dave McCann as Chief Revenue Officer",
+      "published": "2026-12-09",
+      "quote": "Zafin, the AI platform company for regulated institutions, today announced the appointment of Dave McCann as Chief Revenue Officer."
+     },
+     {
+      "url": "https://claveprep.com/news/p/zafin-appoints-former-ibm-executive-dave-mccann-as-chief-revenue-officer",
+      "title": "Zafin Appoints Former IBM Executive Dave… | ClavePrep",
+      "published": "2026-12-09",
+      "quote": "Zafin appointed former IBM Global Consulting executive Dave McCann as chief revenue officer on 9 December 2026 to lead its global revenue organization and expand enterprise AI adoption."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/zafin-appoints-former-ibm-global-consulting-executive-dave-mccann-as-chief-revenue-officer-302961319.html",
+      "title": "Zafin Appoints Former IBM Global Consulting Executive Dave McCann as Chief Revenue Officer",
+      "published": "2026-12-09",
+      "quote": "Zafin, the AI platform company for regulated institutions, today announced the appointment of Dave McCann as Chief Revenue Officer."
+     },
+     {
+      "url": "https://claveprep.com/news/p/zafin-appoints-former-ibm-executive-dave-mccann-as-chief-revenue-officer",
+      "title": "Zafin Appoints Former IBM Executive Dave… | ClavePrep",
+      "published": "2026-12-09",
+      "quote": "Zafin announced the appointment of Dave McCann as chief revenue officer on 9 December 2026 in Toronto."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://fairsonline.org/stavtar-hires-ex-fis-capital-markets-cto-randy-guy-cto",
+      "title": "Stavtar hires ex-FIS Capital Markets CTO Randy Guy as CTO | FairsOnline",
+      "published": "2026-12-10",
+      "quote": "Stavtar, a Business Spend Management software provider for alternative asset managers, has appointed Randy Guy, formerly Global Chief Technology Officer of the Capital Markets business at FIS, as its Chief Technology Officer."
+     },
+     {
+      "url": "https://www.tradersmagazine.com/xtra/stavtar-appoints-fis-veteran-randy-guy-as-cto/",
+      "title": "Stavtar Appoints FIS Veteran Randy Guy as CTO - Traders Magazine",
+      "published": "2026-12-08",
+      "quote": "Stavtar, a leading provider of Business Spend Management software for the alternative asset management industry, today announced the appointment of Randy Guy as Chief Technology Officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://fairsonline.org/stavtar-hires-ex-fis-capital-markets-cto-randy-guy-cto",
+      "title": "Stavtar hires ex-FIS Capital Markets CTO Randy Guy as CTO | FairsOnline",
+      "published": "2026-12-10",
+      "quote": "Stavtar, a Business Spend Management software provider for alternative asset managers, has appointed Randy Guy, formerly Global Chief Technology Officer of the Capital Markets business at FIS, as its Chief Technology Officer."
+     },
+     {
+      "url": "https://www.tradersmagazine.com/xtra/stavtar-appoints-fis-veteran-randy-guy-as-cto/",
+      "title": "Stavtar Appoints FIS Veteran Randy Guy as CTO - Traders Magazine",
+      "published": "2026-12-08",
+      "quote": "Stavtar, a leading provider of Business Spend Management software for the alternative asset management industry, today announced the appointment of Randy Guy as Chief Technology Officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://www.drbicuspid.com/dental-business/industry-updates/article/16349450/dso-parkview-dental-appoints-new-ceo",
+      "title": "DSO Parkview Dental appoints new CEO | DrBicuspid.com",
+      "published": "2026-11-10",
+      "quote": "Dental service organization (DSO) Parkview Dental Partners has appointed Jon Gregoire as its CEO."
+     },
+     {
+      "url": "https://startuprise.io/parkview-dental-partners-appoints-jon-gregoire/",
+      "title": "Parkview Dental Partners Appoints Jon Gregoire as Chief Executive Officer",
+      "published": "2026-11-04",
+      "quote": "Parkview Dental Partners, a dental services company backed by Cathay Capital, has appointed Jon Gregoire as its new Chief Executive Officer (CEO)."
+     },
+     {
+      "url": "https://www.beckersdental.com/executive-moves/15-new-dental-ceos-in-2026/",
+      "title": "15 new dental CEOs in 2026 - Becker’s Dental Review - DSO + Dental News",
+      "published": null,
+      "quote": "Sarasota, Fla.-based Parkview Dental Partners named Jon Gregoire as its next CEO."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://www.drbicuspid.com/dental-business/industry-updates/article/16349450/dso-parkview-dental-appoints-new-ceo",
+      "title": "DSO Parkview Dental appoints new CEO | DrBicuspid.com",
+      "published": "2026-11-10",
+      "quote": "Dental service organization (DSO) Parkview Dental Partners has appointed Jon Gregoire as its CEO."
+     },
+     {
+      "url": "https://www.beckersdental.com/executive-moves/15-new-dental-ceos-in-2026/",
+      "title": "15 new dental CEOs in 2026 - Becker’s Dental Review - DSO + Dental News",
+      "published": null,
+      "quote": "Sarasota, Fla.-based Parkview Dental Partners [named](https://www.beckersdental.com/executive-moves/parkview-dental-partners-appoints-new-ceo/) Jon Gregoire as its next CEO."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Chief Executive Officer"
+   },
+   {
+    "field": "rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/paessler-appoints-tim-west-as-chief-revenue-officer-and-darren-yetzer-as-channel-chief-to-lead-partner-first-growth-302967634.html",
+      "title": "Paessler Appoints Tim West as Chief Revenue Officer and Darren Yetzer as Channel Chief to Lead Partner-First Growth",
+      "published": "2026-12-15",
+      "quote": "Tim West joins as Chief Revenue Officer and Darren Yetzer as Channel Chief."
+     },
+     {
+      "url": "https://www.itpro.com/it-leadership/paessler-targets-partner-growth-with-latest-leadership-hires",
+      "title": "Paessler targets partner growth with latest leadership hires | ChannelPro",
+      "published": "2026-12-17",
+      "quote": "Reporting to Paessler CEO Jason Teichman, Tim West will oversee global sales, customer success, channel, and partnerships organizations as CRO."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/paessler-appoints-tim-west-as-chief-revenue-officer-and-darren-yetzer-as-channel-chief-to-lead-partner-first-growth-302967634.html",
+      "title": "Paessler Appoints Tim West as Chief Revenue Officer and Darren Yetzer as Channel Chief to Lead Partner-First Growth",
+      "published": "2026-12-15",
+      "quote": "Paessler, a leading provider of IT and OT monitoring solutions, today announced two leadership appointments that put partners at the center of its growth: Tim West joins as Chief Revenue Officer and Darren Yetzer as Channel Chief."
+     },
+     {
+      "url": "https://www.itpro.com/it-leadership/paessler-targets-partner-growth-with-latest-leadership-hires",
+      "title": "Paessler targets partner growth with latest leadership hires | ChannelPro",
+      "published": "2026-12-17",
+      "quote": "Tim West has been named as the company’s new chief revenue officer, while Darren Yetzer takes on the role of channel chief."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.050813,
+  "linkup": 0.023,
+  "model": 0.027813
+ },
+ "usage": {
+  "searches": 4,
+  "fetches": 3,
+  "rounds": 2,
+  "modelCalls": 10,
+  "inputTokens": 59750,
+  "outputTokens": 4254
+ },
+ "seconds": 17.03,
+ "trace": "results/linkup-no-checks/medium/traces/20261220-192341-b72d3f",
+ "error": null
+}

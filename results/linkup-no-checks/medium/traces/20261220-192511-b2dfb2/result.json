@@ -1,0 +1,340 @@
+{
+ "id": "20261220-192511-b2dfb2",
+ "query": "List every laureate of the 2026 Nobel Prizes (all six prizes, including the Sveriges Riksbank Prize in Economic Sciences), with the prize category of each.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Confirmed: Michael Woodford's name and eligibility, and Francis Halzen's category as Physics, but Halzen's name is unconfirmed and rests on one unofficial source at medium confidence. Names for Henri B. Kagan, Kenso Soai, Karl Deisseroth, Peter Hegemann, Georg Nagel, Anne Carson, Navanethem Pillay and Robert E. Hall are confirmed, but their categories (Chemistry, Chemistry, Physiology or Medicine, Physiology or Medicine, Physiology or Medicine, Literature, Peace, Economic Sciences) rest on one unofficial source each at medium confidence. Michael Woodford's category, Economic Sciences, is also unconfirmed, from one unofficial source. The other seven named laureates' eligibility is likewise based on one unofficial source each. No confirmed source covers the full list of six prizes, so the answer cannot be finalized.",
+  "structured": {
+   "laureates": [
+    {
+     "name": "Francis Halzen",
+     "category": "Physics"
+    },
+    {
+     "name": "Henri B. Kagan",
+     "category": "Chemistry"
+    },
+    {
+     "name": "Kenso Soai",
+     "category": "Chemistry"
+    },
+    {
+     "name": "Karl Deisseroth",
+     "category": "Physiology or Medicine"
+    },
+    {
+     "name": "Peter Hegemann",
+     "category": "Physiology or Medicine"
+    },
+    {
+     "name": "Georg Nagel",
+     "category": "Physiology or Medicine"
+    },
+    {
+     "name": "Anne Carson",
+     "category": "Literature"
+    },
+    {
+     "name": "Navanethem Pillay",
+     "category": "Peace"
+    },
+    {
+     "name": "Robert E. Hall",
+     "category": "Economic Sciences"
+    },
+    {
+     "name": "Michael Woodford",
+     "category": "Economic Sciences"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "laureates[0].name",
+    "citations": [
+     {
+      "url": "https://qazinform.com/news/nobel-prize-2026-the-message-behind-the-worlds-most-prestigious-awards-cb08b4",
+      "title": "Nobel Prize 2026: The message behind the world’s most prestigious awards",
+      "published": "2026-12-11",
+      "quote": "Francis Halzen received the physics prize, while Henri B. Kagan and Kenso Soai shared the chemistry prize."
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "laureates[0].category",
+    "citations": [
+     {
+      "url": "https://qazinform.com/news/nobel-prize-2026-the-message-behind-the-worlds-most-prestigious-awards-cb08b4",
+      "title": "Nobel Prize 2026: The message behind the world’s most prestigious awards",
+      "published": "2026-12-11",
+      "quote": "Francis Halzen received the physics prize, while Henri B. Kagan and Kenso Soai shared the chemistry prize."
+     },
+     {
+      "url": "https://www.nobelprize.org/prizes/physics/2026/press-release/",
+      "title": "Press release: Nobel Prize in Physics 2026 - NobelPrize.org",
+      "published": "2026-10-06",
+      "quote": "The Royal Swedish Academy of Sciences has decided to award the Nobel Prize in Physics 2026 to Francis Halzen"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "laureates[1].name",
+    "citations": [
+     {
+      "url": "https://www.nobelprize.org/prizes/chemistry/2026/popular-information/",
+      "title": "Nobel Prize in Chemistry 2026 - Popular information - NobelPrize.org",
+      "published": null,
+      "quote": "The Nobel Prize in Chemistry 2026 was awarded jointly to Henri B. Kagan and Kenso Soai \"for the discovery of non-linear effects and autocatalysis in asymmetric organic synthesis\""
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "laureates[1].category",
+    "citations": [
+     {
+      "url": "https://www.nobelprize.org/prizes/chemistry/2026/press-release/",
+      "title": "Press release: Nobel Prize in Chemistry 2026 - NobelPrize.org",
+      "published": "2026-10-07",
+      "quote": "The Royal Swedish Academy of Sciences has decided to award the Nobel Prize in Chemistry 2026 to"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "laureates[2].name",
+    "citations": [
+     {
+      "url": "https://www.nobelprize.org/prizes/chemistry/2026/popular-information/",
+      "title": "Nobel Prize in Chemistry 2026 - Popular information - NobelPrize.org",
+      "published": null,
+      "quote": "The Nobel Prize in Chemistry 2026 was awarded jointly to Henri B. Kagan and Kenso Soai \"for the discovery of non-linear effects and autocatalysis in asymmetric organic synthesis\""
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "laureates[2].category",
+    "citations": [
+     {
+      "url": "https://www.nobelprize.org/prizes/chemistry/2026/press-release/",
+      "title": "Press release: Nobel Prize in Chemistry 2026 - NobelPrize.org",
+      "published": "2026-10-07",
+      "quote": "The Royal Swedish Academy of Sciences has decided to award the Nobel Prize in Chemistry 2026 to"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "laureates[3].name",
+    "citations": [
+     {
+      "url": "https://www.nobelprize.org/prizes/medicine/2026/popular-information/",
+      "title": "Nobel Prize in Physiology or Medicine 2026 - Popular information - NobelPrize.org",
+      "published": null,
+      "quote": "The Nobel Prize in Physiology or Medicine 2026 was awarded jointly to Karl Deisseroth, Peter Hegemann and Georg Nagel \"for their discoveries concerning light-gated ion channels and optogenetics\""
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "laureates[3].category",
+    "citations": [
+     {
+      "url": "https://www.nobelprize.org/prizes/medicine/2026/press-release/",
+      "title": "Press release: Nobel Prize in Physiology or Medicine 2026 - NobelPrize.org",
+      "published": "2026-10-05",
+      "quote": "The [Nobel Assembly at Karolinska Institutet](https://nobelprizemedicine.org) has decided to award the 2026 Nobel Prize in Physiology or Medicine jointly to:"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "laureates[4].name",
+    "citations": [
+     {
+      "url": "https://www.nobelprize.org/prizes/medicine/2026/popular-information/",
+      "title": "Nobel Prize in Physiology or Medicine 2026 - Popular information - NobelPrize.org",
+      "published": null,
+      "quote": "The Nobel Prize in Physiology or Medicine 2026 was awarded jointly to Karl Deisseroth, Peter Hegemann and Georg Nagel \"for their discoveries concerning light-gated ion channels and optogenetics\""
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "laureates[4].category",
+    "citations": [
+     {
+      "url": "https://www.nobelprize.org/prizes/medicine/2026/press-release/",
+      "title": "Press release: Nobel Prize in Physiology or Medicine 2026 - NobelPrize.org",
+      "published": "2026-10-05",
+      "quote": "The [Nobel Assembly at Karolinska Institutet](https://nobelprizemedicine.org) has decided to award the 2026 Nobel Prize in Physiology or Medicine jointly to:"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "laureates[5].name",
+    "citations": [
+     {
+      "url": "https://www.nobelprize.org/prizes/medicine/2026/popular-information/",
+      "title": "Nobel Prize in Physiology or Medicine 2026 - Popular information - NobelPrize.org",
+      "published": null,
+      "quote": "The Nobel Prize in Physiology or Medicine 2026 was awarded jointly to Karl Deisseroth, Peter Hegemann and Georg Nagel \"for their discoveries concerning light-gated ion channels and optogenetics\""
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "laureates[5].category",
+    "citations": [
+     {
+      "url": "https://www.nobelprize.org/prizes/medicine/2026/press-release/",
+      "title": "Press release: Nobel Prize in Physiology or Medicine 2026 - NobelPrize.org",
+      "published": "2026-10-05",
+      "quote": "The [Nobel Assembly at Karolinska Institutet](https://nobelprizemedicine.org) has decided to award the 2026 Nobel Prize in Physiology or Medicine jointly to:"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "laureates[6].name",
+    "citations": [
+     {
+      "url": "https://www.nobelprize.org/prizes/literature/2026/carson/facts/",
+      "title": "Anne Carson – Facts – 2026 - NobelPrize.org",
+      "published": null,
+      "quote": "The Nobel Prize in Literature 2026 was awarded to Anne Carson \"for her bold and inventive oeuvre that, in playful dialogue with the classical tradition, has created new forms for contemporary literature\""
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "laureates[6].category",
+    "citations": [
+     {
+      "url": "https://www.nobelprize.org/prizes/literature/2026/carson/facts/",
+      "title": "Anne Carson – Facts – 2026 - NobelPrize.org",
+      "published": null,
+      "quote": "The Nobel Prize in Literature 2026 was awarded to Anne Carson \"for her bold and inventive oeuvre that, in playful dialogue with the classical tradition, has created new forms for contemporary literature\""
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "laureates[7].name",
+    "citations": [
+     {
+      "url": "https://www.nobelprize.org/prizes/peace/2026/prize-announcement/",
+      "title": "Nobel Peace Prize 2026 - Prize announcement - NobelPrize.org",
+      "published": null,
+      "quote": "The Nobel Peace Prize 2026 was awarded to Navanethem Pillay \"for her efforts to promote peace and international law\""
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "laureates[7].category",
+    "citations": [
+     {
+      "url": "https://www.nobelprize.org/prizes/peace/2026/summary/",
+      "title": "Nobel Peace Prize 2026 - NobelPrize.org",
+      "published": "2026-12-20",
+      "quote": "The Nobel Peace Prize 2026 was awarded to Navanethem Pillay \"for her efforts to promote peace and international law\""
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "laureates[8].name",
+    "citations": [
+     {
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2026/press-release/",
+      "title": "Prize in Economic Sciences 2026 - Press release - NobelPrize.org",
+      "published": "2026-10-12",
+      "quote": "The Royal Swedish Academy of Sciences has decided to award the Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2026 to Robert E. Hall"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "laureates[8].category",
+    "citations": [
+     {
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2026/press-release/",
+      "title": "Prize in Economic Sciences 2026 - Press release - NobelPrize.org",
+      "published": "2026-10-12",
+      "quote": "The Royal Swedish Academy of Sciences has decided to award the Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2026 to Robert E. Hall"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "laureates[9].name",
+    "citations": [
+     {
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2026/press-release/",
+      "title": "Prize in Economic Sciences 2026 - Press release - NobelPrize.org",
+      "published": "2026-10-12",
+      "quote": "Michael Woodford Columbia University, New York, USA."
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "laureates[9].category",
+    "citations": [
+     {
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2026/press-release/",
+      "title": "Prize in Economic Sciences 2026 - Press release - NobelPrize.org",
+      "published": "2026-10-12",
+      "quote": "The Royal Swedish Academy of Sciences has decided to award the Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2026 to Robert E. Hall"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "budget",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.086426,
+  "linkup": 0.037,
+  "model": 0.049426
+ },
+ "usage": {
+  "searches": 6,
+  "fetches": 7,
+  "rounds": 3,
+  "modelCalls": 18,
+  "inputTokens": 109404,
+  "outputTokens": 9635
+ },
+ "seconds": 35.56,
+ "trace": "results/linkup-no-checks/medium/traces/20261220-192511-b2dfb2",
+ "error": null
+}

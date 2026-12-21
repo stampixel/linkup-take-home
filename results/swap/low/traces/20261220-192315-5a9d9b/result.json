@@ -1,0 +1,80 @@
+{
+ "id": "20261220-192315-5a9d9b",
+ "query": "For the German company IONOS Group SE (the listed Ionos holding company): which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "IONOS Group SE is kept in the commercial register of the local court (Amtsgericht) of Montabaur, under register number HRB 25386. Its registered seat is also in Montabaur.",
+  "structured": {
+   "register_court": "Montabaur",
+   "register_number": "HRB 25386",
+   "seat_city": "Montabaur"
+  },
+  "grounding": [
+   {
+    "field": "register_court",
+    "citations": [
+     {
+      "url": "https://www.ionos-group.com/imprint.html",
+      "title": "Imprint | IONOS Group SE",
+      "published": null,
+      "quote": "Registration Court Montabaur, HRB 25386"
+     },
+     {
+      "url": "https://www.online-handelsregister.de/handelsregisterauszug/rp/Montabaur/HRB/25386/IONOS-Group-SE",
+      "title": "Handelsregisterauszug von IONOS Group SE aus Montabaur (HRB 25386)",
+      "published": null,
+      "quote": "Die Firma IONOS Group SE wird im Handelsregister beim Amtsgericht Montabaur in Rheinland-Pfalz unter der Handelsregister-Nummer HRB 25386 geführt."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "register_number",
+    "citations": [
+     {
+      "url": "https://www.ionos-group.com/imprint.html",
+      "title": "Imprint | IONOS Group SE",
+      "published": null,
+      "quote": "Registration Court Montabaur, HRB 25386"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "seat_city",
+    "citations": [
+     {
+      "url": "https://www.ionos-group.com/fileadmin/Corporate_Governance/Satzung/Articles_IONOS_Group_SE_September_2026.pdf",
+      "title": "Articles of Association of the",
+      "published": null,
+      "quote": "The Company has its registered seat in Montabaur, Germany."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006439,
+  "linkup": 0.005,
+  "model": 0.001439
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 9142,
+  "outputTokens": 1049
+ },
+ "seconds": 4.51,
+ "trace": "results/swap/low/traces/20261220-192315-5a9d9b",
+ "error": null
+}

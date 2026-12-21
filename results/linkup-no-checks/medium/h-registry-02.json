@@ -1,0 +1,65 @@
+{
+ "system": "linkup-no-checks",
+ "effort": "medium",
+ "task_id": "h-registry-02",
+ "status": "completed",
+ "structured": {
+  "siren": "851035329",
+  "registered_office_postal_code": "92150",
+  "creation_date": "2019-05-16"
+ },
+ "text": "Chapsvision has SIREN number 851035329, its registered office (siège social) has postal code 92150, and its creation date is 2019-05-16. All three facts were confirmed against their sources.",
+ "fields": {
+  "siren": {
+   "value": "851035329",
+   "confidence": "high",
+   "citations": [
+    "https://checkers.fr/entreprise/chapsvision-851035329",
+    "https://www.societe.com/societe/chapsvision-851035329.html",
+    "https://entreprises.lefigaro.fr/chapsvision-92/entreprise-851035329"
+   ],
+   "granularity": "field"
+  },
+  "registered_office_postal_code": {
+   "value": "92150",
+   "confidence": "high",
+   "citations": [
+    "https://www.societe.com/societe/chapsvision-851035329.html",
+    "https://www.pappers.fr/entreprise/chapsvision-851035329"
+   ],
+   "granularity": "field"
+  },
+  "creation_date": {
+   "value": "2019-05-16",
+   "confidence": "high",
+   "citations": [
+    "https://entreprises.lefigaro.fr/chapsvision-92/entreprise-851035329",
+    "https://www.lumo-data.com/entreprise/chapsvision-85103532900024"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.036837,
+ "seconds": 22.35,
+ "raw_path": "results/linkup-no-checks/medium/h-registry-02.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-no-checks/medium/traces/20261220-192345-e1ba49",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 6,
+   "rounds": 3,
+   "modelCalls": 10,
+   "inputTokens": 50216,
+   "outputTokens": 3153
+  },
+  "cost_split": {
+   "total": 0.036837,
+   "linkup": 0.014,
+   "model": 0.022837
+  },
+  "agent_status": "completed"
+ }
+}

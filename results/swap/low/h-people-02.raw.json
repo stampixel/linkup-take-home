@@ -1,0 +1,228 @@
+{
+ "id": "20261220-192233-3b8d2f",
+ "query": "For each person, find where they work now and their current job title.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Anand Iqbal Gulati's current job title is Vice President Sales, APAC (confirmed), but his current employer is only unconfirmed: one unofficial source says GomSpace, at medium confidence. Michael Bettini is confirmed as Chief Commercial Officer at Aventria Health Group. Carnell Elliott is confirmed as Chief Commercial Officer, and his current employer is reported as TriNetX by one unofficial source only (medium confidence, unconfirmed). For David Vanuch, both the employer (VIA) and the job title (Senior Vice President, Contracts and Government Affairs) rest on one unofficial source each at medium confidence, so neither is confirmed.",
+  "structured": {
+   "rows": [
+    {
+     "person": "Anand Iqbal Gulati",
+     "previously_at": "Rheinmetall",
+     "current_employer": "GomSpace",
+     "current_title": "Vice President Sales, APAC"
+    },
+    {
+     "person": "Michael Bettini",
+     "previously_at": "RedSail Technologies",
+     "current_employer": "Aventria Health Group",
+     "current_title": "Chief Commercial Officer"
+    },
+    {
+     "person": "Carnell Elliott",
+     "previously_at": "Henry Schein One",
+     "current_employer": "TriNetX",
+     "current_title": "Chief Commercial Officer"
+    },
+    {
+     "person": "David Vanuch",
+     "previously_at": "C3.ai",
+     "current_employer": "VIA",
+     "current_title": "Senior Vice President, Contracts and Government Affairs"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://defenseexecs.com/gomspace-gulati-vp-sales/",
+      "title": "GomSpace names Rheinmetall sales head Anand Gulati vice president of sales for APAC – Defense Execs",
+      "published": "2026-11-04",
+      "quote": "GomSpace has appointed Anand Iqbal Gulati as vice president of sales for Asia-Pacific and Benjamin Hamel as vice president of sales for Europe, the Middle East and Africa, the company said in a statement."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://www.tmcnet.com/usubmit/2026/11/04/10474934.htm",
+      "title": "GomSpace Strengthens Global Commercial Organization with Appointment of New Vice Presidents of Sales for APAC and EMEA",
+      "published": "2026-11-04",
+      "quote": "GomSpace, announces the appointment of Anand Iqbal Gulati as Vice President Sales, APAC and Benjamin Hamel as Vice President Sales, EMEA."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/aventria-health-group-names-michael-bettini-as-chief-commercial-officer-302963623.html",
+      "title": "Aventria Health Group Names Michael Bettini as Chief Commercial Officer",
+      "published": "2026-12-10",
+      "quote": "Aventria Health Group today announced the appointment of Michael Bettini as Chief Commercial Officer, effective December 7, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/aventria-health-group-names-michael-bettini-as-chief-commercial-officer-302963623.html",
+      "title": "Aventria Health Group Names Michael Bettini as Chief Commercial Officer",
+      "published": "2026-12-10",
+      "quote": "Aventria Health Group today announced the appointment of Michael Bettini as Chief Commercial Officer, effective December 7, 2026."
+     },
+     {
+      "url": "https://fairsonline.org/aventria-health-group-names-michael-bettini-chief-commercial-officer",
+      "title": "Aventria Health Group names Michael Bettini chief commercial officer | FairsOnline",
+      "published": "2026-12-11",
+      "quote": "Aventria Health Group appointed Michael Bettini as Chief Commercial Officer, effective December 7, 2026, to lead commercial strategy for its ReCaptRx prescription recovery technology."
+     },
+     {
+      "url": "https://www.linkedin.com/posts/aventria-health-group_chiefcommercialofficer-patientaccess-lifesciences-activity-7536874389317804032-B313",
+      "title": "Please welcome Michael Bettini, Aventria Health Group's new Chief Commercial Officer. | Aventria® Health Group",
+      "published": "2026-12-10",
+      "quote": "Please welcome Michael Bettini, Aventria Health Group's new Chief Commercial Officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://trinetx.com/press-releases/trinetx-names-carnell-elliott-chief-commercial-officer/",
+      "title": "TriNetX Names Carnell Elliott Chief Commercial Officer - TriNetX",
+      "published": "2026-11-17",
+      "quote": "CAMBRIDGE, Mass., Nov. 17, 2026 — TriNetX®, the world's leading federated health data network, today announced the appointment of Carnell Elliott as Chief Commercial Officer to lead its sales, global healthcare partnerships, and marketing teams as the company enters its next chapter of growth."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://www.linkedin.com/in/carnell-elliott-a5650613",
+      "title": "Carnell Elliott",
+      "published": "2026-12-05",
+      "quote": "### Chief Commercial Officer - [TriNetX](https://www.linkedin.com/company/trinetx) (Current)"
+     },
+     {
+      "url": "https://people.equilar.com/bio/person/carnell-elliott-trinetx/56187158",
+      "title": "Carnell Elliott - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+      "published": null,
+      "quote": "Chief Commercial Officer at TriNetX"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://www.solvewithvia.com/via-taps-david-vanuch-to-lead-government-affairs/",
+      "title": "VIA Taps David Vanuch to Lead Government Affairs - VIA",
+      "published": "2026-11-03",
+      "quote": "VIA Science, Inc. (VIA), a leading software provider to defense, law enforcement, and humanitarian organizations, today announced the appointment of David Vanuch as Senior Vice President of Contracts and Government Affairs."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://defenseexecs.com/people/david-vanuch/",
+      "title": "David Vanuch – Defense Execs",
+      "published": "2026-11-03",
+      "quote": "Senior Vice President, Contracts and Government Affairs, VIA"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.019701,
+  "linkup": 0.015,
+  "model": 0.004701
+ },
+ "usage": {
+  "searches": 3,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 30401,
+  "outputTokens": 3322
+ },
+ "seconds": 11.56,
+ "trace": "results/swap/low/traces/20261220-192233-3b8d2f",
+ "error": null
+}

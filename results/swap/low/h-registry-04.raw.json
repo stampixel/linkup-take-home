@@ -1,0 +1,92 @@
+{
+ "id": "20261220-192307-fee190",
+ "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company Qonto?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Qonto SAS has SIREN number 819 489 626, its registered office (siège social) has postal code 75010, and its creation date is 2016-04-04. All three facts were confirmed against their sources.",
+  "structured": {
+   "siren": "819 489 626",
+   "registered_office_postal_code": "75010",
+   "creation_date": "2016-04-04"
+  },
+  "grounding": [
+   {
+    "field": "siren",
+    "citations": [
+     {
+      "url": "https://www.infogreffe.fr/entreprise/2a12318e-1174-406e-8b7b-7c7687e01356",
+      "title": "Qonto (819489626) à Paris - SACAh | Infogreffe",
+      "published": "2022-11-22",
+      "quote": "Entreprise : Qonto, 819 489 626"
+     },
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/qonto-qonto-819489626",
+      "title": "Société QONTO (QONTO) à 75010 PARIS - SIREN 819 489 626 | L’Annuaire des Entreprises",
+      "published": null,
+      "quote": "Unité légale ‣ 819 489 626 en activité"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "registered_office_postal_code",
+    "citations": [
+     {
+      "url": "https://support-fr.qonto.com/hc/fr/articles/23947682837009-Mentions-L%C3%A9gales",
+      "title": "Mentions Légales – Centre d'aide",
+      "published": "2026-08-09",
+      "quote": "QONTO SA, Société par actions simplifiée au capital de 301 024,39 €, immatriculée au RCS de Paris sous le numéro 819489626 et dont le siège social se situe 6 impasse Bonne Nouvelle - 75010 Paris."
+     },
+     {
+      "url": "https://www.societe.com/societe/qonto-819489626.html",
+      "title": "Société QONTO à PARIS (75010). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 819489626",
+      "published": null,
+      "quote": "Siège social : 6 Impasse Bonne Nouvelle 75010 Paris 819 489 626 R.C.S."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "creation_date",
+    "citations": [
+     {
+      "url": "https://recherche-entreprises.api.gouv.fr/search?q=819489626",
+      "title": "",
+      "published": "2026-07-01",
+      "quote": "results[0].date_creation: 2016-04-04"
+     },
+     {
+      "url": "https://openbase.fr/entreprise/qonto-819489626",
+      "title": "QONTO à PARIS — SIREN 819 489 626 | OpenBase",
+      "published": null,
+      "quote": "Date de création 04/04/2016 Copier Date de création"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.014366,
+  "linkup": 0.011,
+  "model": 0.003367
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 1,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 24155,
+  "outputTokens": 1902
+ },
+ "seconds": 9.14,
+ "trace": "results/swap/low/traces/20261220-192307-fee190",
+ "error": null
+}

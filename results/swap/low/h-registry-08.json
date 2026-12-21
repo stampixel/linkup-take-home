@@ -1,0 +1,65 @@
+{
+ "system": "swap",
+ "effort": "low",
+ "task_id": "h-registry-08",
+ "status": "completed",
+ "structured": {
+  "register_court": "Amtsgericht München",
+  "register_number": "HRB 293304",
+  "seat_city": "München"
+ },
+ "text": "The commercial register entry for Atoss Software AG is kept by the Amtsgericht München. Its register number is HRB 293304, and its registered seat is in München.",
+ "fields": {
+  "register_court": {
+   "value": "Amtsgericht München",
+   "confidence": "high",
+   "citations": [
+    "https://www.atoss.com/de/unternehmen/investor-relations/nachrichten/atoss-se-umwandlung-erfolgreich-abgeschlossen",
+    "https://backend.atoss.com/sites/default/files/2024-03/umwandlungsbericht.pdf",
+    "https://www.firmendatenbanken.de/unternehmen/detail/399014/atoss-software-ag.htm"
+   ],
+   "granularity": "field"
+  },
+  "register_number": {
+   "value": "HRB 293304",
+   "confidence": "high",
+   "citations": [
+    "https://www.atoss.com/de/impressum"
+   ],
+   "granularity": "field"
+  },
+  "seat_city": {
+   "value": "München",
+   "confidence": "high",
+   "citations": [
+    "https://backend.atoss.com/sites/default/files/2024-03/umwandlungsbericht.pdf"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.016571,
+ "seconds": 12.28,
+ "raw_path": "results/swap/low/h-registry-08.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/swap/low/traces/20261220-192316-7c4a4b",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 2,
+   "rounds": 2,
+   "modelCalls": 7,
+   "inputTokens": 30383,
+   "outputTokens": 3065
+  },
+  "cost_split": {
+   "total": 0.016571,
+   "linkup": 0.012,
+   "model": 0.004571
+  },
+  "agent_status": "completed",
+  "exa_search_cost": 0.012,
+  "exa_searches": 3
+ }
+}

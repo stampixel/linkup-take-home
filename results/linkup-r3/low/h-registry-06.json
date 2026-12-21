@@ -1,0 +1,63 @@
+{
+ "system": "linkup-r3",
+ "effort": "low",
+ "task_id": "h-registry-06",
+ "status": "completed",
+ "structured": {
+  "register_court": "Bonn District Court (Amtsgericht Bonn)",
+  "register_number": "HRB 6794",
+  "seat_city": "Bonn"
+ },
+ "text": "Deutsche Telekom AG's commercial register entry is kept by the Bonn District Court (Amtsgericht Bonn). Its register number is HRB 6794. Its registered seat is in Bonn.",
+ "fields": {
+  "register_court": {
+   "value": "Bonn District Court (Amtsgericht Bonn)",
+   "confidence": "high",
+   "citations": [
+    "https://www.telekom.com/de/allgemein/impressum",
+    "https://report.telekom.com/annual-report-2023/notes/summary-of-accounting-policies/general-information.html"
+   ],
+   "granularity": "field"
+  },
+  "register_number": {
+   "value": "HRB 6794",
+   "confidence": "high",
+   "citations": [
+    "https://bericht.telekom.com/geschaeftsbericht-2018/anhang/grundlagen-und-methoden/allgemeine-angaben.html"
+   ],
+   "granularity": "field"
+  },
+  "seat_city": {
+   "value": "Bonn",
+   "confidence": "high",
+   "citations": [
+    "https://www.telekom.com/de/allgemein/impressum",
+    "https://report.telekom.com/annual-report-2023/notes/summary-of-accounting-policies/general-information.html"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006712,
+ "seconds": 8.31,
+ "raw_path": "results/linkup-r3/low/h-registry-06.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-r3/low/traces/20261220-192246-9a4a0b",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 9568,
+   "outputTokens": 1511
+  },
+  "cost_split": {
+   "total": 0.006712,
+   "linkup": 0.005,
+   "model": 0.001712
+  },
+  "agent_status": "completed"
+ }
+}

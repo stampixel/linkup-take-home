@@ -1,0 +1,98 @@
+{
+ "id": "20261220-192306-126608",
+ "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company ITEN?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The French company ITEN has SIREN number 538712894, its registered office (siège social) has postal code 69570, and its creation date is 2011-12-09.",
+  "structured": {
+   "siren": "538712894",
+   "registered_office_postal_code": "69570",
+   "creation_date": "2011-12-09"
+  },
+  "grounding": [
+   {
+    "field": "siren",
+    "citations": [
+     {
+      "url": "https://entreprises.lefigaro.fr/i-ten-69/entreprise-538712894",
+      "title": "I-TEN (69570) : siret, siren, TVA, bilan gratuit...",
+      "published": "2026-11-19",
+      "quote": "Numéro Siren :\n: 538712894"
+     },
+     {
+      "url": "https://societe.busyplace.fr/entreprise/i-ten/538712894",
+      "title": "I-TEN - SIREN 538712894 - dirigeants, adresse, bilan, statuts | Busyplace Société",
+      "published": null,
+      "quote": "I-TEN est une sa à conseil d'administration (s.a.i.) immatriculée sous le SIREN 538 712 894, ayant son siège social à Dardilly (69570)."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "registered_office_postal_code",
+    "citations": [
+     {
+      "url": "https://www.codelei.fr/leicert/969500L0ZQMWT3NY7T55/",
+      "title": "I-TEN - LEI: 969500L0ZQMWT3NY7T55 | Registre LEI",
+      "published": "2011-12-09",
+      "quote": "| Code postal | 69570 |"
+     },
+     {
+      "url": "https://app.dataprospects.fr/entreprises/I-TEN/538712894",
+      "title": "Entreprise I-TEN à DARDILLY (69570) - SIREN 538712894",
+      "published": null,
+      "quote": "Adresse du siège : DARDILLY, code postal 69570."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "creation_date",
+    "citations": [
+     {
+      "url": "https://entreprises.lefigaro.fr/i-ten-69/entreprise-538712894",
+      "title": "I-TEN (69570) : siret, siren, TVA, bilan gratuit...",
+      "published": "2026-11-19",
+      "quote": "Date d'immatriculation :\n: 09/12/2011"
+     },
+     {
+      "url": "https://societe.busyplace.fr/entreprise/i-ten/538712894",
+      "title": "I-TEN - SIREN 538712894 - dirigeants, adresse, bilan, statuts | Busyplace Société",
+      "published": null,
+      "quote": "SA à conseil d'administration (s.a.i.) • Créée le 09/12/2011 • 14 ans d'existence"
+     },
+     {
+      "url": "https://app.dataprospects.fr/entreprises/I-TEN/538712894",
+      "title": "Entreprise I-TEN à DARDILLY (69570) - SIREN 538712894",
+      "published": null,
+      "quote": "Date de création :\n\n 09/12/2011"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.00651,
+  "linkup": 0.005,
+  "model": 0.00151
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 9097,
+  "outputTokens": 1201
+ },
+ "seconds": 5.0,
+ "trace": "results/swap/low/traces/20261220-192306-126608",
+ "error": null
+}

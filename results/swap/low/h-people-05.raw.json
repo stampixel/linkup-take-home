@@ -1,0 +1,216 @@
+{
+ "id": "20261220-192245-f8775b",
+ "query": "For each person, find where they work now and their current job title.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Andrew Schneider now works at TruGreen as Chief Marketing Officer, and Adam Drapczuk now works at Salaera as Chief Financial Officer; both are confirmed. Lauren Boyman's current employer is reported as Broadridge with the title Global Chief Marketing & Communications Officer, and Mario Sawaya's as Mace with the title President for the Americas, but each rests on one unofficial source with medium confidence, so these are uncertain.",
+  "structured": {
+   "rows": [
+    {
+     "person": "Andrew Schneider",
+     "previously_at": "Stanley Steemer International",
+     "current_employer": "TruGreen",
+     "current_title": "Chief Marketing Officer"
+    },
+    {
+     "person": "Lauren Boyman",
+     "previously_at": "KPMG",
+     "current_employer": "Broadridge",
+     "current_title": "Global Chief Marketing & Communications Officer"
+    },
+    {
+     "person": "Mario Sawaya",
+     "previously_at": "AECOM",
+     "current_employer": "Mace",
+     "current_title": "President for the Americas"
+    },
+    {
+     "person": "Adam Drapczuk",
+     "previously_at": "NEXGEL",
+     "current_employer": "Salaera",
+     "current_title": "Chief Financial Officer"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/trugreen-announces-andrew-schneider-as-new-chief-marketing-officer-302956633.html",
+      "title": "TruGreen Announces Andrew Schneider as New Chief Marketing Officer",
+      "published": "2026-12-03",
+      "quote": "TruGreen, America's No. 1 lawn care company, today publicly announced the appointment of Andrew Schneider as Chief Marketing Officer (CMO), effective immediately."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/trugreen-announces-andrew-schneider-as-new-chief-marketing-officer-302956633.html",
+      "title": "TruGreen Announces Andrew Schneider as New Chief Marketing Officer",
+      "published": "2026-12-03",
+      "quote": "TruGreen, America's No. 1 lawn care company, today publicly announced the appointment of Andrew Schneider as Chief Marketing Officer (CMO), effective immediately."
+     },
+     {
+      "url": "https://linkedin.com/in/andrew-schneider-14b06728",
+      "title": "Andrew Schneider",
+      "published": "2026-12-12",
+      "quote": "SVP, Chief Marketing Officer at TruGreen"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://linkedin.com/in/laurenboyman",
+      "title": "Lauren Wagner Boyman",
+      "published": "2026-12-07",
+      "quote": "Global Chief Marketing & Communications Officer at Broadridge"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://linkedin.com/in/laurenboyman",
+      "title": "Lauren Wagner Boyman",
+      "published": "2026-12-07",
+      "quote": "Global Chief Marketing & Communications Officer at Broadridge"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://linkedin.com/in/mario-sawaya-69174013",
+      "title": "Mario Sawaya",
+      "published": "2026-12-08",
+      "quote": "### President, Americas - [Mace](https://www.linkedin.com/company/mace-group) (Current)"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://www.macegroup.com/news/mace-consult-appoints-new-president-for-the-americas/",
+      "title": "Mace | Mace Consult appoints new President for the Americas",
+      "published": "2026-11-19",
+      "quote": "Mace Consult has appointed Mario Sawaya as President for its Americas business, reinforcing the company's commitment to building on its strong presence across North and South America."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://www.biospace.com/press-releases/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-of-the-board-of-directors",
+      "title": "Salaera Appoints Adam Drapczuk as Chief Financial Officer and Member of the Board of Directors - BioSpace",
+      "published": "2026-12-16",
+      "quote": "Salaera Appoints Adam Drapczuk as Chief Financial Officer and Member of the Board of Directors"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Achieving Consulting Excellence, LLC"
+   },
+   {
+    "field": "rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://www.biospace.com/press-releases/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-of-the-board-of-directors",
+      "title": "Salaera Appoints Adam Drapczuk as Chief Financial Officer and Member of the Board of Directors - BioSpace",
+      "published": "2026-12-16",
+      "quote": "today announced the appointment of Adam Drapczuk as Chief Financial Officer (CFO) and a member of its Board of Directors, effective December 7, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.008224,
+  "linkup": 0.005,
+  "model": 0.003224
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 21633,
+  "outputTokens": 2121
+ },
+ "seconds": 7.8,
+ "trace": "results/swap/low/traces/20261220-192245-f8775b",
+ "error": null
+}

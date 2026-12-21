@@ -1,0 +1,98 @@
+{
+ "id": "20261220-192311-942f90",
+ "query": "For the German company Deutsche Telekom: which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The registered seat of Deutsche Telekom AG is confirmed to be in Bonn, and its commercial register number is confirmed as HRB 6794. The court keeping the register entry is unconfirmed: sources point to the Amtsgericht Bonn, but they disagree and neither the date nor the official status of the source settles the question, so this answer is uncertain.",
+  "structured": {
+   "register_court": "Amtsgericht Bonn",
+   "register_number": "HRB 6794",
+   "seat_city": "Bonn"
+  },
+  "grounding": [
+   {
+    "field": "register_court",
+    "citations": [
+     {
+      "url": "https://bericht.telekom.com/geschaeftsbericht-2020/anhang/grundlagen-und-methoden/allgemeine-angaben.html",
+      "title": "Allgemeine Angaben - Deutsche Telekom Geschäftsbericht 2020",
+      "published": null,
+      "quote": "Die Gesellschaft wurde am 2. Januar 1995 unter der Firma Deutsche Telekom AG in das Handelsregister als Aktiengesellschaft beim Amtsgericht Bonn (HRB 6794) eingetragen."
+     },
+     {
+      "url": "https://www.telekom.com/de/sites/pflichtangaben-dtag",
+      "title": "Pflichtangaben DTAG | Deutsche Telekom",
+      "published": null,
+      "quote": "**Handelsregister:** Amtsgericht Bonn HRB 6794"
+     },
+     {
+      "url": "https://www.online-handelsregister.de/handelsregisterauszug/nw/Bonn/HRB/6794/Deutsche-Telekom-AG",
+      "title": "Handelsregisterauszug von Deutsche Telekom AG aus Bonn (HRB 6794)",
+      "published": null,
+      "quote": "Die Firma Deutsche Telekom AG wird im Handelsregister beim Amtsgericht Bonn in Nordrhein-Westfalen unter der Handelsregister-Nummer HRB 6794 geführt."
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: Local Court Bonn"
+   },
+   {
+    "field": "register_number",
+    "citations": [
+     {
+      "url": "https://www.telekom.com/en/general/legal-notice",
+      "title": "Legal Notice | Deutsche Telekom",
+      "published": "2025-10-01",
+      "quote": "Commercial Register: Local Court Bonn HRB 6794, Registered office: Bonn VAT ID No. DE 123475223 Email: impressum@telekom.de Phone: 0228 / 181-0"
+     },
+     {
+      "url": "https://www.online-handelsregister.de/handelsregisterauszug/nw/Bonn/HRB/6794/Deutsche-Telekom-AG",
+      "title": "Handelsregisterauszug von Deutsche Telekom AG aus Bonn (HRB 6794)",
+      "published": null,
+      "quote": "Deutsche Telekom AG ist beim Handelsregister Bonn unter der Handelsregisternummer HRB 6794 eingetragen."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "seat_city",
+    "citations": [
+     {
+      "url": "https://www.telekom.com/en/general/legal-notice",
+      "title": "Legal Notice | Deutsche Telekom",
+      "published": "2025-10-01",
+      "quote": "Commercial Register: Local Court Bonn HRB 6794, Registered office: Bonn VAT ID No. DE 123475223 Email: impressum@telekom.de Phone: 0228 / 181-0"
+     },
+     {
+      "url": "https://bericht.telekom.com/geschaeftsbericht-2020/anhang/grundlagen-und-methoden/allgemeine-angaben.html",
+      "title": "Allgemeine Angaben - Deutsche Telekom Geschäftsbericht 2020",
+      "published": null,
+      "quote": "Sitz der Gesellschaft ist Bonn, Deutschland. Die Anschrift lautet: Deutsche Telekom AG, Friedrich-Ebert-Allee 140, 53113 Bonn."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.014105,
+  "linkup": 0.011,
+  "model": 0.003105
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 1,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 18210,
+  "outputTokens": 2569
+ },
+ "seconds": 10.56,
+ "trace": "results/swap/low/traces/20261220-192311-942f90",
+ "error": null
+}

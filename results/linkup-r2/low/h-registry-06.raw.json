@@ -1,0 +1,92 @@
+{
+ "id": "20261220-192152-b98800",
+ "query": "For the German company Deutsche Telekom: which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The registered seat of Deutsche Telekom AG is Bonn, and its commercial register number is HRB 6794, both confirmed. The court keeping the register entry is unconfirmed: the sources suggest Bonn District Court (Amtsgericht Bonn), but they disagree and neither their dates nor their official status settles the question, so this answer has low confidence.",
+  "structured": {
+   "register_court": "Bonn District Court (Amtsgericht Bonn)",
+   "register_number": "HRB 6794",
+   "seat_city": "Bonn"
+  },
+  "grounding": [
+   {
+    "field": "register_court",
+    "citations": [
+     {
+      "url": "https://report.telekom.com/annual-report-2023/notes/summary-of-accounting-policies/general-information.html",
+      "title": "General information - Deutsche Telekom Annual Report 2023",
+      "published": null,
+      "quote": "The Company was entered into the commercial register of the Bonn District Court (Amtsgericht – HRB 6794) as a stock corporation under the name Deutsche Telekom AG on January 2, 1995."
+     },
+     {
+      "url": "https://www.telekom.com/de/telekom/impressum-1812",
+      "title": "Impressum | Deutsche Telekom",
+      "published": null,
+      "quote": "Handelsregister:**\nAmtsgericht Bonn HRB 6794,\nSitz der Gesellschaft Bonn"
+     },
+     {
+      "url": "https://www.online-handelsregister.de/handelsregisterauszug/nw/Bonn/HRB/6794/Deutsche-Telekom-AG",
+      "title": "Handelsregisterauszug von Deutsche Telekom AG aus Bonn (HRB 6794)",
+      "published": null,
+      "quote": "Die Firma Deutsche Telekom AG wird im Handelsregister beim Amtsgericht Bonn in Nordrhein-Westfalen unter der Handelsregister-Nummer HRB 6794 geführt."
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: Local Court Bonn"
+   },
+   {
+    "field": "register_number",
+    "citations": [
+     {
+      "url": "https://www.telekom.com/de/allgemein/impressum",
+      "title": "Impressum | Deutsche Telekom",
+      "published": "2026-09-01",
+      "quote": "Amtsgericht Bonn HRB 6794, Sitz der Gesellschaft Bonn"
+     },
+     {
+      "url": "https://bericht.telekom.com/geschaeftsbericht-2018/anhang/grundlagen-und-methoden/allgemeine-angaben.html",
+      "title": "Allgemeine Angaben - Deutsche Telekom AG Geschäftsbericht 2018",
+      "published": null,
+      "quote": "Die Gesellschaft wurde am 2. Januar 1995 unter der Firma Deutsche Telekom AG in das Handelsregister beim Amtsgericht Bonn (HRB 6794) eingetragen."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "seat_city",
+    "citations": [
+     {
+      "url": "https://bericht.telekom.com/geschaeftsbericht-2023/anhang/grundlagen-und-methoden/allgemeine-angaben.html",
+      "title": "Allgemeine Angaben - Deutsche Telekom Geschäftsbericht 2025",
+      "published": null,
+      "quote": "Sitz der Gesellschaft ist Bonn, Deutschland."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.013988,
+  "linkup": 0.011,
+  "model": 0.002988
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 1,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 19132,
+  "outputTokens": 2149
+ },
+ "seconds": 13.25,
+ "trace": "results/linkup-r2/low/traces/20261220-192152-b98800",
+ "error": null
+}

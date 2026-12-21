@@ -1,0 +1,210 @@
+{
+ "system": "linkup-no-checks",
+ "effort": "medium",
+ "task_id": "h-enrich-06",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "MTU Aero Engines",
+    "chief_executive": "Johannes Bussmann",
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Symrise",
+    "chief_executive": "Jean-Yves Parisot",
+    "head_office_city": "Holzminden"
+   },
+   {
+    "company": "RWE",
+    "chief_executive": "Markus Krebber",
+    "head_office_city": "Essen"
+   },
+   {
+    "company": "Fresenius",
+    "chief_executive": "Michael Sen",
+    "head_office_city": "Bad Homburg vor der Höhe"
+   },
+   {
+    "company": "Siemens",
+    "chief_executive": "Roland Busch",
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Airbus",
+    "chief_executive": "Guillaume Faury",
+    "head_office_city": "Toulouse"
+   }
+  ]
+ },
+ "text": "Confirmed: Symrise's CEO is Jean-Yves Parisot and its head office is in Holzminden; RWE's CEO is Markus Krebber and its head office is in Essen; Fresenius SE's CEO is Michael Sen; Siemens AG's head office is in Munich; Airbus's CEO is Guillaume Faury; MTU Aero Engines' head office is in Munich. Unconfirmed: MTU Aero Engines' CEO is reported as Johannes Bussmann, but sources disagree and neither date nor officialness settles it (low confidence). Fresenius SE's head office is reported as Bad Homburg vor der Höhe, based on one unofficial source (medium confidence). Siemens AG's CEO is reported as Roland Busch, but the support is undated or older than 12 months (medium confidence). Airbus's head office is reported as Toulouse, but sources disagree and neither date nor officialness settles it (low confidence).",
+ "fields": {
+  "rows[0].company": {
+   "value": "MTU Aero Engines",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Johannes Bussmann",
+   "confidence": "low",
+   "citations": [
+    "https://www.mtu.de/about-us/corporate-governance/executive-board/",
+    "https://simplywall.st/stocks/us/capital-goods/otc-mtua.f/mtu-aero-engines/management"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Munich",
+   "confidence": "high",
+   "citations": [
+    "https://www.mtu.de/imprint/",
+    "https://www.militaryperiscope.com/defense-companies/mtu-aero-engines/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Symrise",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Jean-Yves Parisot",
+   "confidence": "high",
+   "citations": [
+    "https://www.symrise.com/newsroom/article/symrise-celebrates-20-years-on-the-stock-exchange-and-rings-in-its-next-chapter/",
+    "https://www.yahoo.com/lifestyle/symrise-names-ceo-161023576.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Holzminden",
+   "confidence": "high",
+   "citations": [
+    "https://petfood.symrise.com/newsroom/detail/symrise-acquisition-of-wing-pet-food-in-apac-now-completed-1/",
+    "https://www.symrise.com/newsroom/media-contacts/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "RWE",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Markus Krebber",
+   "confidence": "high",
+   "citations": [
+    "https://www.rwe.com/en/investor-relations/financial-calendar-and-publications/news-and-ad-hoc-announcements/news/news-2026-11-03/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Essen",
+   "confidence": "high",
+   "citations": [
+    "https://www.cbinsights.com/company/rwe",
+    "https://www.globaldata.com/company-profile/rwe-ag/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "Fresenius",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Michael Sen",
+   "confidence": "high",
+   "citations": [
+    "https://www.fresenius.com/overview",
+    "https://financialreports.eu/filings/fresenius-se-co-kgaa/annual-report/2026/34648597/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Bad Homburg vor der Höhe",
+   "confidence": "medium",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Fresenius_(company)"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Siemens",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Roland Busch",
+   "confidence": "medium",
+   "citations": [
+    "https://press.siemens.com/global/en/pressrelease/siemens-ag-supervisory-board-announces-executive-leadership-appointments-accelerate",
+    "https://futureflash.net/roland-busch/",
+    "https://factsledger.com/people/roland-busch/"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "Munich",
+   "confidence": "high",
+   "citations": [
+    "https://unanswered.io/guide/siemens-headquarters",
+    "https://keyfactsenergy.com/directory/1016/"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Airbus",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Guillaume Faury",
+   "confidence": "high",
+   "citations": [
+    "https://aviationweek.com/air-transport/aircraft-propulsion/airbus-ceo-confident-meeting-record-2026-delivery-target",
+    "https://www.businessday.co.za/world/international-companies/2026-10-04-ceo-decision-looms-as-airbus-reshapes-leadership/"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Toulouse",
+   "confidence": "low",
+   "citations": [
+    "https://www.airbus.com:443/en/airbus-contact-us",
+    "https://handwiki.org/wiki/Company:Airbus",
+    "https://www.startuprad.io/entities/airbus"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.092558,
+ "seconds": 29.91,
+ "raw_path": "results/linkup-no-checks/medium/h-enrich-06.raw.json",
+ "error": null,
+ "stop_reason": "budget",
+ "extra": {
+  "trace": "results/linkup-no-checks/medium/traces/20261220-192546-088fef",
+  "schema_valid": true,
+  "usage": {
+   "searches": 8,
+   "fetches": 5,
+   "rounds": 3,
+   "modelCalls": 17,
+   "inputTokens": 90971,
+   "outputTokens": 8597
+  },
+  "cost_split": {
+   "total": 0.092558,
+   "linkup": 0.045,
+   "model": 0.047558
+  },
+  "agent_status": "completed"
+ }
+}

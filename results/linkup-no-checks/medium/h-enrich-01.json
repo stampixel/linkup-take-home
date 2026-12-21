@@ -1,0 +1,208 @@
+{
+ "system": "linkup-no-checks",
+ "effort": "medium",
+ "task_id": "h-enrich-01",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Emcor",
+    "chief_executive": "Tony Guzzi",
+    "head_office_city": "Norwalk"
+   },
+   {
+    "company": "Waters Corporation",
+    "chief_executive": "Udit Batra",
+    "head_office_city": "Milford"
+   },
+   {
+    "company": "C.H. Robinson",
+    "chief_executive": "Dave Bozeman",
+    "head_office_city": "Eden Prairie, Minnesota"
+   },
+   {
+    "company": "NiSource",
+    "chief_executive": "Lloyd Yates",
+    "head_office_city": "Merrillville, Indiana"
+   },
+   {
+    "company": "Amcor",
+    "chief_executive": "Peter Konieczny",
+    "head_office_city": "Zurich"
+   },
+   {
+    "company": "Apollo Global Management",
+    "chief_executive": "Marc Rowan",
+    "head_office_city": "New York"
+   }
+  ]
+ },
+ "text": "Emcor Group's head office is in Norwalk, but its CEO is unconfirmed: Tony Guzzi was reported, though sources disagree and neither the date nor officialness of that report settles whether he is current (low confidence). Waters Corporation is led by Udit Batra and headquartered in Milford. C.H. Robinson is led by Dave Bozeman and headquartered in Eden Prairie, Minnesota. NiSource's head office is in Merrillville, Indiana; its CEO was reported as Lloyd Yates, but that support is undated or older than 12 months, so this is only medium confidence and may be outdated. Amcor is led by Peter Konieczny and headquartered in Zurich. Apollo Global Management is led by Marc Rowan and headquartered in New York.",
+ "fields": {
+  "rows[0].company": {
+   "value": "Emcor",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Tony Guzzi",
+   "confidence": "low",
+   "citations": [
+    "https://6ix.com/news/emcor-group-inc-announces-participation-in-upcoming-investor-event-1",
+    "https://bsmmag.mydigitalpublication.com/publication/?i=874173&article_id=5244385&view=articleBrowser"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Norwalk",
+   "confidence": "high",
+   "citations": [
+    "https://www.zoominfo.com/hq/emcor-office-address/12812382",
+    "https://www.globaldata.com/company-profile/emcor-group-inc/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Waters Corporation",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Udit Batra",
+   "confidence": "high",
+   "citations": [
+    "https://www.biopharmawatch.com/news/WAT/waters-corporation-evercore-healthcare-conference-2026",
+    "https://www.waters.com/nextgen/us/en/about-waters/leadership.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Milford",
+   "confidence": "high",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Waters_Corporation",
+    "https://www.zoominfo.com/hq/waters-corp-office-address/244793485"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "C.H. Robinson",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Dave Bozeman",
+   "confidence": "high",
+   "citations": [
+    "https://www.chrobinson.com/es-ar/about-us/newsroom/?Category=Innovation",
+    "https://craft.co/ch-robinson/executives"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Eden Prairie, Minnesota",
+   "confidence": "high",
+   "citations": [
+    "https://www.chrobinson.com/en-us/contact/find-an-office/",
+    "https://newikis.com/en/C._H._Robinson"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "NiSource",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Lloyd Yates",
+   "confidence": "medium",
+   "citations": [
+    "https://www.nisource.com/company/leadership/lloyd-yates",
+    "https://ceotracker.co.uk/company/NI",
+    "https://geo.sig.ai/brands/nisource"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Merrillville, Indiana",
+   "confidence": "high",
+   "citations": [
+    "https://www.nisource.com/company",
+    "https://www.cience.com/company/nisource/4627237279209144093"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Amcor",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Peter Konieczny",
+   "confidence": "high",
+   "citations": [
+    "https://amcor.com/media/news/amcor-announces-board-chair-transition"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "Zurich",
+   "confidence": "high",
+   "citations": [
+    "https://proxy.amcor.com/contact-us",
+    "https://enrichlayer.com/company/amcor"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Apollo Global Management",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Marc Rowan",
+   "confidence": "high",
+   "citations": [
+    "https://ir.apollo.com/sec-filings/content/0001858681-26-000074/exhibit991pressreleasedate.htm"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "New York",
+   "confidence": "high",
+   "citations": [
+    "https://www.apollo.com/aboutus/our-locations.html"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.07946,
+ "seconds": 25.0,
+ "raw_path": "results/linkup-no-checks/medium/h-enrich-01.raw.json",
+ "error": null,
+ "stop_reason": "budget",
+ "extra": {
+  "trace": "results/linkup-no-checks/medium/traces/20261220-192518-5bd4fa",
+  "schema_valid": true,
+  "usage": {
+   "searches": 7,
+   "fetches": 4,
+   "rounds": 3,
+   "modelCalls": 15,
+   "inputTokens": 67622,
+   "outputTokens": 6763
+  },
+  "cost_split": {
+   "total": 0.07946,
+   "linkup": 0.039,
+   "model": 0.04046
+  },
+  "agent_status": "completed"
+ }
+}

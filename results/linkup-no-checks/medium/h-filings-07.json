@@ -1,0 +1,63 @@
+{
+ "system": "linkup-no-checks",
+ "effort": "medium",
+ "task_id": "h-filings-07",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 12874000000.0,
+  "net_income_usd": 3664000000.0,
+  "fiscal_quarter_end": "2026-09-30"
+ },
+ "text": "Netflix's total revenue for its most recent quarter reported on or before 30 November 2026 was $12,874 million, and its GAAP net income was $3,664 million. The quarter's end date of 2026-09-30 is unconfirmed: it rests on one unofficial source, so the quarter is likely Q3 2026 but this is not verified.",
+ "fields": {
+  "revenue_usd": {
+   "value": 12874000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://walnutinvest.com/stocks/nflx/earnings",
+    "https://tickersage.com/stocks/nflx/earnings/q3-2026/"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 3664000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://walnutinvest.com/stocks/nflx/earnings",
+    "https://tickersage.com/stocks/nflx/earnings/q3-2026/"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-09-30",
+   "confidence": "medium",
+   "citations": [
+    "https://walnutinvest.com/stocks/nflx/earnings"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.051092,
+ "seconds": 24.97,
+ "raw_path": "results/linkup-no-checks/medium/h-filings-07.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup-no-checks/medium/traces/20261220-192424-3d90db",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 7,
+   "rounds": 4,
+   "modelCalls": 14,
+   "inputTokens": 68893,
+   "outputTokens": 4041
+  },
+  "cost_split": {
+   "total": 0.051092,
+   "linkup": 0.017,
+   "model": 0.034092
+  },
+  "agent_status": "completed"
+ }
+}

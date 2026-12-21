@@ -1,0 +1,316 @@
+{
+ "id": "20261220-192518-5bd4fa",
+ "query": "For each company, find the name of its chief executive and the city of its head office.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Emcor Group's head office is in Norwalk, but its CEO is unconfirmed: Tony Guzzi was reported, though sources disagree and neither the date nor officialness of that report settles whether he is current (low confidence). Waters Corporation is led by Udit Batra and headquartered in Milford. C.H. Robinson is led by Dave Bozeman and headquartered in Eden Prairie, Minnesota. NiSource's head office is in Merrillville, Indiana; its CEO was reported as Lloyd Yates, but that support is undated or older than 12 months, so this is only medium confidence and may be outdated. Amcor is led by Peter Konieczny and headquartered in Zurich. Apollo Global Management is led by Marc Rowan and headquartered in New York.",
+  "structured": {
+   "rows": [
+    {
+     "company": "Emcor",
+     "chief_executive": "Tony Guzzi",
+     "head_office_city": "Norwalk"
+    },
+    {
+     "company": "Waters Corporation",
+     "chief_executive": "Udit Batra",
+     "head_office_city": "Milford"
+    },
+    {
+     "company": "C.H. Robinson",
+     "chief_executive": "Dave Bozeman",
+     "head_office_city": "Eden Prairie, Minnesota"
+    },
+    {
+     "company": "NiSource",
+     "chief_executive": "Lloyd Yates",
+     "head_office_city": "Merrillville, Indiana"
+    },
+    {
+     "company": "Amcor",
+     "chief_executive": "Peter Konieczny",
+     "head_office_city": "Zurich"
+    },
+    {
+     "company": "Apollo Global Management",
+     "chief_executive": "Marc Rowan",
+     "head_office_city": "New York"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[4].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[5].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].chief_executive",
+    "citations": [
+     {
+      "url": "https://6ix.com/news/emcor-group-inc-announces-participation-in-upcoming-investor-event-1",
+      "title": "EMCOR Group, Inc. Announces Participation in Upcoming Investor Event (NYSE:EME) | 6ix",
+      "published": "2026-11-20",
+      "quote": "EMCOR Group, Inc. (NYSE: EME) announced today that Tony Guzzi, Chairman, President, and Chief Executive Officer, Jason Nalbandian, Senior Vice President and Chief Financial Officer, and Lucas Sullivan, Director, Financial Planning & Analysis, will participate in the following investor event."
+     },
+     {
+      "url": "https://bsmmag.mydigitalpublication.com/publication/?i=874173&article_id=5244385&view=articleBrowser",
+      "title": "Building Services Management • December 2026 • Industry News",
+      "published": "2026-11-28",
+      "quote": "“EMCOR delivered another quarter of exceptional growth, margin performance, operating cash flow, and capital allocation,” said Tony Guzzi, chairman, president, and CEO."
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: Anthony J. Guzzi"
+   },
+   {
+    "field": "rows[0].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.zoominfo.com/hq/emcor-office-address/12812382",
+      "title": "Where is EMCOR Headquarters? Main Office Address and Global Locations",
+      "published": null,
+      "quote": "EMCOR main headquarters is located at 301 Merritt 7, Norwalk, Connecticut, 06851, United States"
+     },
+     {
+      "url": "https://www.globaldata.com/company-profile/emcor-group-inc/",
+      "title": "EMCOR Group Inc Company Profile - EMCOR Group Inc Overview - GlobalData",
+      "published": null,
+      "quote": "EMCOR is headquartered in Norwalk, Connecticut, the US."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.biopharmawatch.com/news/WAT/waters-corporation-evercore-healthcare-conference-2026",
+      "title": "Waters CEO to Join Evercore Healthcare Conference - WAT",
+      "published": "2026-11-17",
+      "quote": "Udit Batra, Ph.D., Waters President and Chief Executive Officer, will participate in a fireside chat at the 9th Annual Evercore Healthcare Conference on Tuesday, December 1, 2026, at 9:10 AM Eastern Time."
+     },
+     {
+      "url": "https://www.waters.com/nextgen/us/en/about-waters/leadership.html",
+      "title": "Waters Corporation Leadership | Executive Management & Board of Directors | Waters",
+      "published": null,
+      "quote": "As President and CEO of Waters Corporation, Dr. Udit Batra brings more than two decades of leadership and operational expertise in healthcare and life…"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].head_office_city",
+    "citations": [
+     {
+      "url": "https://en.wikipedia.org/wiki/Waters_Corporation",
+      "title": "Waters Corporation",
+      "published": null,
+      "quote": "Waters Corporation is an American company headquartered in Milford, Massachusetts that provides analytical instruments and software used for chromatography, mass spectrometry, laboratory informatics, and rheometry by the life sciences, materials, and food industries."
+     },
+     {
+      "url": "https://www.zoominfo.com/hq/waters-corp-office-address/244793485",
+      "title": "Where is Waters Headquarters? Main Office Address and Global Locations",
+      "published": null,
+      "quote": "The official headquarters of Waters Corp is located at 34 Maple St, Milford, Massachusetts, United States."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.chrobinson.com/es-ar/about-us/newsroom/?Category=Innovation",
+      "title": "Global Newsroom | C.H. Robinson",
+      "published": "2026-11-30",
+      "quote": "CEO Dave Bozeman joined Fortune 500 leaders to explore how AI is elevating the role of people, transforming how work gets done, and helping companies navigate the forces reshaping the industrial economy"
+     },
+     {
+      "url": "https://craft.co/ch-robinson/executives",
+      "title": "C.H. Robinson CEO and Key Executive Team | Craft.co",
+      "published": null,
+      "quote": "C.H. Robinson's President, Chief Executive Officer & Director is Dave Bozeman."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.chrobinson.com/en-us/contact/find-an-office/",
+      "title": "Office Locations | C.H. Robinson",
+      "published": null,
+      "quote": "Map Marker 14701 Charlson Road, Eden Prairie, Minnesota, 55347-5076, United States"
+     },
+     {
+      "url": "https://newikis.com/en/C._H._Robinson",
+      "title": "C. H. Robinson - Newikis",
+      "published": null,
+      "quote": "The company is headquartered in [Eden Prairie, Minnesota](https://newikis.com/en/Eden_Prairie,_Minnesota), with more than 300 offices and over 15,000 employees in North America, Europe, Asia, and South America."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.nisource.com/company/leadership/lloyd-yates",
+      "title": "Lloyd Yates - NiSource",
+      "published": null,
+      "quote": "Lloyd Yates has been NiSource President and Chief Executive Officer since February 2022, and was also elected to the…"
+     },
+     {
+      "url": "https://ceotracker.co.uk/company/NI",
+      "title": "NiSource (NI) CEO History | CEO Tracker",
+      "published": "2026-11-28",
+      "quote": "Lloyd Yates was appointed President and Chief Executive Officer of NiSource Inc., effective February 14, 2022, succeeding Joe Hamrock."
+     },
+     {
+      "url": "https://geo.sig.ai/brands/nisource",
+      "title": "NiSource (NI) Revenue &amp; Market Share 2026 | Climate &amp; Energy",
+      "published": "2026-10-13",
+      "quote": "Lloyd M. Yates has served as President and Chief Executive Officer of NiSource Inc. since February 2022, leading more than 7,000 employees in providing energy to nearly four million natural gas and electric customers across six states."
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months"
+   },
+   {
+    "field": "rows[3].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.nisource.com/company",
+      "title": "Company - NiSource",
+      "published": null,
+      "quote": "Headquartered in Merrillville, Indiana – about 35 miles from Chicago – we also have a significant corporate presence in Columbus, Ohio."
+     },
+     {
+      "url": "https://www.cience.com/company/nisource/4627237279209144093",
+      "title": "Ni Source - Company Info, Employees &amp; Competitors",
+      "published": null,
+      "quote": "Answer: NiSource's headquarters are located at 801 E 86th Ave, Merrillville, [Indiana,](https://www.cience.com/companies-database/united-states/industries/indiana) 46410, [United States](https://www.cience.com/companies-database/united-states)"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[4].chief_executive",
+    "citations": [
+     {
+      "url": "https://amcor.com/media/news/amcor-announces-board-chair-transition",
+      "title": "Amcor announces Board Chair transition | Amcor",
+      "published": "2026-09-29",
+      "quote": "\"On behalf of our Board of Directors, I want to thank Graeme for his visionary leadership and extensive contributions,\" said Peter Konieczny, Amcor CEO."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[4].head_office_city",
+    "citations": [
+     {
+      "url": "https://proxy.amcor.com/contact-us",
+      "title": "Contact Us | Amcor",
+      "published": null,
+      "quote": "Main offices contact information: Head Office, Zurich · Thurgauerstrasse 34 CH-8050, Zürich, Switzerland +41 (0)44 316 1717"
+     },
+     {
+      "url": "https://enrichlayer.com/company/amcor",
+      "title": "Amcor: Employees, Funding, HQ &amp; Competitors | Enrich Layer",
+      "published": "2026-11-04",
+      "quote": "Amcor is headquartered in Zürich, Switzerland, and has about 34,000 employees."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[5].chief_executive",
+    "citations": [
+     {
+      "url": "https://ir.apollo.com/sec-filings/content/0001858681-26-000074/exhibit991pressreleasedate.htm",
+      "title": "8-K: Current report | Apollo Global Management, Inc. (APO)",
+      "published": "2026-12-09",
+      "quote": "Marc Rowan will continue as CEO and Chair of AGM and James Zelter will continue as President."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[5].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.apollo.com/aboutus/our-locations.html",
+      "title": "Our Locations | Apollo Global Management",
+      "published": null,
+      "quote": "Global Headquarters Apollo Global Management, Inc. 9 West 57th Street, 41st Floor New York, NY 10019"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "budget",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.07946,
+  "linkup": 0.039,
+  "model": 0.04046
+ },
+ "usage": {
+  "searches": 7,
+  "fetches": 4,
+  "rounds": 3,
+  "modelCalls": 15,
+  "inputTokens": 67622,
+  "outputTokens": 6763
+ },
+ "seconds": 25.0,
+ "trace": "results/linkup-no-checks/medium/traces/20261220-192518-5bd4fa",
+ "error": null
+}

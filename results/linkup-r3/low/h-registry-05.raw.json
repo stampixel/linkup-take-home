@@ -1,0 +1,86 @@
+{
+ "id": "20261220-192246-efebfc",
+ "query": "For the German company Hensoldt: which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The register number of Hensoldt AG is HRB 258711, and its registered seat is in Taufkirchen. The court that keeps its commercial register entry is not confirmed: one unofficial source names the Amtsgericht München, but this is uncertain because it rests on a single unofficial source with medium confidence.",
+  "structured": {
+   "register_court": "Amtsgericht München",
+   "register_number": "HRB 258711",
+   "seat_city": "Taufkirchen"
+  },
+  "grounding": [
+   {
+    "field": "register_court",
+    "citations": [
+     {
+      "url": "https://www.online-handelsregister.de/handelsregisterauszug/by/Muenchen/HRB/258711/HENSOLDT-AG",
+      "title": "Handelsregisterauszug von HENSOLDT AG aus Taufkirchen (HRB 258711)",
+      "published": null,
+      "quote": "Die Firma HENSOLDT AG wird im Handelsregister beim Amtsgericht München in Bayern unter der Handelsregister-Nummer HRB 258711 geführt."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "register_number",
+    "citations": [
+     {
+      "url": "https://www.eqs-news.com/news/agm-announcements/hensoldt-ag-bekanntmachung-der-einberufung-zur-hauptversammlung-am-22-05-2026-in-hensoldt-net-hv-mit-dem-ziel-der-europaweiten-verbreitung-gemas-c2a7121-aktg/c653e9cc-a87f-4502-a281-79e9a588526a_de",
+      "title": "HENSOLDT AG: Bekanntmachung der Einberufung zur Hauptversammlung am 22.05.2026 in hensoldt.net/hv mit dem Ziel der europaweiten Verbreitung gemäß §121 AktG | HV-Bekanntmachungen - EQS News",
+      "published": null,
+      "quote": "Registergericht: Amtsgericht München, HRB 258711"
+     },
+     {
+      "url": "https://www.online-handelsregister.de/handelsregisterauszug/by/Muenchen/HRB/258711/HENSOLDT-AG",
+      "title": "Handelsregisterauszug von HENSOLDT AG aus Taufkirchen (HRB 258711)",
+      "published": null,
+      "quote": "Die Firma HENSOLDT AG wird im Handelsregister beim Amtsgericht München in Bayern unter der Handelsregister-Nummer HRB 258711 geführt."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "seat_city",
+    "citations": [
+     {
+      "url": "https://de.wikipedia.org/wiki/Hensoldt_(Unternehmensgruppe)",
+      "title": "Hensoldt (Unternehmensgruppe)",
+      "published": null,
+      "quote": "- sitz: Taufkirchen,"
+     },
+     {
+      "url": "https://www.databyte.de/loesungen/firmensuche/firmenprofil/DE+DB85292040357+Muenchen-HRB-258711",
+      "title": "HENSOLDT AG - Firmendaten | databyte",
+      "published": null,
+      "quote": "Die HENSOLDT AG mit Sitz in Taufkirchen (Landkreis München) ist im Handelsregister München unter der Registerblattnummer HRB 258711 als Aktiengesellschaft eingetragen."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006691,
+  "linkup": 0.005,
+  "model": 0.001691
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 11278,
+  "outputTokens": 1127
+ },
+ "seconds": 6.67,
+ "trace": "results/linkup-r3/low/traces/20261220-192246-efebfc",
+ "error": null
+}

@@ -1,0 +1,281 @@
+{
+ "id": "20261220-192152-95b7e6",
+ "query": "For each person, find where they work now and their current job title.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Anand Iqbal Gulati's current employer is reported as GomSpace, but this is unconfirmed: it rests on one unofficial source with medium confidence. His current job title is confirmed as Vice President Sales, APAC. For Michael Bettini and Carnell Elliott, no page supported a value for either their current employer or their job title, so those questions have no answer. For David Vanuch, the current employer is reported as VIA Science, Inc. (VIA) and the title as Senior Vice President of Contracts and Government Affairs, but both are unconfirmed, each resting on one unofficial source with medium confidence.",
+  "structured": {
+   "rows": [
+    {
+     "person": "Anand Iqbal Gulati",
+     "previously_at": "Rheinmetall",
+     "current_employer": "GomSpace",
+     "current_title": "Vice President Sales, APAC"
+    },
+    {
+     "person": "Michael Bettini",
+     "previously_at": "RedSail Technologies",
+     "current_employer": null,
+     "current_title": null
+    },
+    {
+     "person": "Carnell Elliott",
+     "previously_at": "Henry Schein One",
+     "current_employer": null,
+     "current_title": null
+    },
+    {
+     "person": "David Vanuch",
+     "previously_at": "C3.ai",
+     "current_employer": "VIA Science, Inc. (VIA)",
+     "current_title": "Senior Vice President of Contracts and Government Affairs"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://gomspace.com/gomspace-strengthens-global-commercial-organization-with-appointment-of-new-vice/",
+      "title": "GomSpace Strengthens Global Commercial Organization with Appointment of New Vice Presidents of Sales for APAC and EMEA - GomSpace",
+      "published": "2026-11-04",
+      "quote": "GomSpace, announces the appointment of **Anand Iqbal Gulati** as Vice President Sales, APAC **and Benjamin Hamel** as Vice President Sales, EMEA."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://www.exterrajsc.com/p/regional-sales-chiefs-named-by-gomspace",
+      "title": "Regional Sales Chiefs Named by GomSpace for Asia-Pacific, EMEA Markets",
+      "published": "2026-11-25",
+      "quote": "Anand Iqbal Gulati is vice president of sales for APAC."
+     },
+     {
+      "url": "https://news.cision.com/gomspace-a-s/r/gomspace-strengthens-global-commercial-organization-with-appointment-of-new-vice-presidents-of-sales,c4419755",
+      "title": "GomSpace Strengthens Global Commercial Organization with Appointment of New Vice Presidents of Sales for APAC and EMEA - GomSpace A/S",
+      "published": "2026-11-04",
+      "quote": "**Anand Iqbal Gulati** joins GomSpace as Vice President Sales, APAC, bringing extensive experience in sales, business development, and strategic market expansion across Asia."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_employer",
+    "citations": [],
+    "confidence": null,
+    "note": "no page supported a value",
+    "checked": [
+     "https://www.defencenordic.com/article/view/1254817/danish_satellite_company_recruits_rheinmetall_sales_chief",
+     "https://www.inderes.fi/en/releases/gomspace-as-gomspace-strengthens-global-commercial-organization-with-appointment-of-new-vice-presidents-of-sales-for-apac-and-emea",
+     "https://gomspace.com/gomspace-strengthens-global-commercial-organization-with-appointment-of-new-vice/",
+     "https://news.cision.com/gomspace-a-s/r/gomspace-strengthens-global-commercial-organization-with-appointment-of-new-vice-presidents-of-sales,c4419755",
+     "https://borsvarlden.com/artiklar/gomspace-utser-tva-regionala-forsaljningschefer",
+     "https://fairsonline.org/aventria-health-group-names-michael-bettini-chief-commercial-officer",
+     "https://pharmadossier.com/press-releases/aventria-health-group-names-michael-bettini-as-chief-commercial-officer-20261210ny17174",
+     "https://finance.yahoo.com/healthcare/articles/aventria-health-group-names-michael-183000320.html",
+     "https://www.prnewswire.com/news-releases/aventria-health-group-names-michael-bettini-as-chief-commercial-officer-302963623.html",
+     "https://wisevoter.com/world/us/nj/jersey-city/2026/12/14/aventria-health-group-appoints-michael-bettini",
+     "https://vir.com.vn/health-data-network-trinetx-appoints-carnell-elliott-chief-commercial-officer-165429.html",
+     "https://www.asianhhm.com/appointments/carnell-elliott",
+     "https://www.citybiz.co/article/934712/trinetx-appoints-carnell-elliott-as-chief-commercial-officer/",
+     "https://app.dealroom.co/news/feed/trinetx-appoints-henry-schein-one-s-carnell-elliott-as-chief-commercial-officer",
+     "https://trinetx.com/press-releases/trinetx-names-carnell-elliott-chief-commercial-officer/",
+     "https://www.whitepages.com/name/David-Matthew-Vanuch/Stafford-VA/PN92EReDYw8",
+     "https://rocketreach.co/david-vanuch-email_139163862",
+     "https://www.zoominfo.com/p/David-Vanuch/2368882800",
+     "https://opengovus.com/sam-entity/YT9GYGR24NW9",
+     "https://www.solvewithvia.com/via-taps-david-vanuch-to-lead-government-affairs/"
+    ]
+   },
+   {
+    "field": "rows[1].current_title",
+    "citations": [],
+    "confidence": null,
+    "note": "no page supported a value",
+    "checked": [
+     "https://www.defencenordic.com/article/view/1254817/danish_satellite_company_recruits_rheinmetall_sales_chief",
+     "https://www.inderes.fi/en/releases/gomspace-as-gomspace-strengthens-global-commercial-organization-with-appointment-of-new-vice-presidents-of-sales-for-apac-and-emea",
+     "https://gomspace.com/gomspace-strengthens-global-commercial-organization-with-appointment-of-new-vice/",
+     "https://news.cision.com/gomspace-a-s/r/gomspace-strengthens-global-commercial-organization-with-appointment-of-new-vice-presidents-of-sales,c4419755",
+     "https://borsvarlden.com/artiklar/gomspace-utser-tva-regionala-forsaljningschefer",
+     "https://fairsonline.org/aventria-health-group-names-michael-bettini-chief-commercial-officer",
+     "https://pharmadossier.com/press-releases/aventria-health-group-names-michael-bettini-as-chief-commercial-officer-20261210ny17174",
+     "https://finance.yahoo.com/healthcare/articles/aventria-health-group-names-michael-183000320.html",
+     "https://www.prnewswire.com/news-releases/aventria-health-group-names-michael-bettini-as-chief-commercial-officer-302963623.html",
+     "https://wisevoter.com/world/us/nj/jersey-city/2026/12/14/aventria-health-group-appoints-michael-bettini",
+     "https://vir.com.vn/health-data-network-trinetx-appoints-carnell-elliott-chief-commercial-officer-165429.html",
+     "https://www.asianhhm.com/appointments/carnell-elliott",
+     "https://www.citybiz.co/article/934712/trinetx-appoints-carnell-elliott-as-chief-commercial-officer/",
+     "https://app.dealroom.co/news/feed/trinetx-appoints-henry-schein-one-s-carnell-elliott-as-chief-commercial-officer",
+     "https://trinetx.com/press-releases/trinetx-names-carnell-elliott-chief-commercial-officer/",
+     "https://www.whitepages.com/name/David-Matthew-Vanuch/Stafford-VA/PN92EReDYw8",
+     "https://rocketreach.co/david-vanuch-email_139163862",
+     "https://www.zoominfo.com/p/David-Vanuch/2368882800",
+     "https://opengovus.com/sam-entity/YT9GYGR24NW9",
+     "https://www.solvewithvia.com/via-taps-david-vanuch-to-lead-government-affairs/"
+    ]
+   },
+   {
+    "field": "rows[2].current_employer",
+    "citations": [],
+    "confidence": null,
+    "note": "no page supported a value",
+    "checked": [
+     "https://www.defencenordic.com/article/view/1254817/danish_satellite_company_recruits_rheinmetall_sales_chief",
+     "https://www.inderes.fi/en/releases/gomspace-as-gomspace-strengthens-global-commercial-organization-with-appointment-of-new-vice-presidents-of-sales-for-apac-and-emea",
+     "https://gomspace.com/gomspace-strengthens-global-commercial-organization-with-appointment-of-new-vice/",
+     "https://news.cision.com/gomspace-a-s/r/gomspace-strengthens-global-commercial-organization-with-appointment-of-new-vice-presidents-of-sales,c4419755",
+     "https://borsvarlden.com/artiklar/gomspace-utser-tva-regionala-forsaljningschefer",
+     "https://fairsonline.org/aventria-health-group-names-michael-bettini-chief-commercial-officer",
+     "https://pharmadossier.com/press-releases/aventria-health-group-names-michael-bettini-as-chief-commercial-officer-20261210ny17174",
+     "https://finance.yahoo.com/healthcare/articles/aventria-health-group-names-michael-183000320.html",
+     "https://www.prnewswire.com/news-releases/aventria-health-group-names-michael-bettini-as-chief-commercial-officer-302963623.html",
+     "https://wisevoter.com/world/us/nj/jersey-city/2026/12/14/aventria-health-group-appoints-michael-bettini",
+     "https://vir.com.vn/health-data-network-trinetx-appoints-carnell-elliott-chief-commercial-officer-165429.html",
+     "https://www.asianhhm.com/appointments/carnell-elliott",
+     "https://www.citybiz.co/article/934712/trinetx-appoints-carnell-elliott-as-chief-commercial-officer/",
+     "https://app.dealroom.co/news/feed/trinetx-appoints-henry-schein-one-s-carnell-elliott-as-chief-commercial-officer",
+     "https://trinetx.com/press-releases/trinetx-names-carnell-elliott-chief-commercial-officer/",
+     "https://www.whitepages.com/name/David-Matthew-Vanuch/Stafford-VA/PN92EReDYw8",
+     "https://rocketreach.co/david-vanuch-email_139163862",
+     "https://www.zoominfo.com/p/David-Vanuch/2368882800",
+     "https://opengovus.com/sam-entity/YT9GYGR24NW9",
+     "https://www.solvewithvia.com/via-taps-david-vanuch-to-lead-government-affairs/"
+    ]
+   },
+   {
+    "field": "rows[2].current_title",
+    "citations": [],
+    "confidence": null,
+    "note": "no page supported a value",
+    "checked": [
+     "https://www.defencenordic.com/article/view/1254817/danish_satellite_company_recruits_rheinmetall_sales_chief",
+     "https://www.inderes.fi/en/releases/gomspace-as-gomspace-strengthens-global-commercial-organization-with-appointment-of-new-vice-presidents-of-sales-for-apac-and-emea",
+     "https://gomspace.com/gomspace-strengthens-global-commercial-organization-with-appointment-of-new-vice/",
+     "https://news.cision.com/gomspace-a-s/r/gomspace-strengthens-global-commercial-organization-with-appointment-of-new-vice-presidents-of-sales,c4419755",
+     "https://borsvarlden.com/artiklar/gomspace-utser-tva-regionala-forsaljningschefer",
+     "https://fairsonline.org/aventria-health-group-names-michael-bettini-chief-commercial-officer",
+     "https://pharmadossier.com/press-releases/aventria-health-group-names-michael-bettini-as-chief-commercial-officer-20261210ny17174",
+     "https://finance.yahoo.com/healthcare/articles/aventria-health-group-names-michael-183000320.html",
+     "https://www.prnewswire.com/news-releases/aventria-health-group-names-michael-bettini-as-chief-commercial-officer-302963623.html",
+     "https://wisevoter.com/world/us/nj/jersey-city/2026/12/14/aventria-health-group-appoints-michael-bettini",
+     "https://vir.com.vn/health-data-network-trinetx-appoints-carnell-elliott-chief-commercial-officer-165429.html",
+     "https://www.asianhhm.com/appointments/carnell-elliott",
+     "https://www.citybiz.co/article/934712/trinetx-appoints-carnell-elliott-as-chief-commercial-officer/",
+     "https://app.dealroom.co/news/feed/trinetx-appoints-henry-schein-one-s-carnell-elliott-as-chief-commercial-officer",
+     "https://trinetx.com/press-releases/trinetx-names-carnell-elliott-chief-commercial-officer/",
+     "https://www.whitepages.com/name/David-Matthew-Vanuch/Stafford-VA/PN92EReDYw8",
+     "https://rocketreach.co/david-vanuch-email_139163862",
+     "https://www.zoominfo.com/p/David-Vanuch/2368882800",
+     "https://opengovus.com/sam-entity/YT9GYGR24NW9",
+     "https://www.solvewithvia.com/via-taps-david-vanuch-to-lead-government-affairs/"
+    ]
+   },
+   {
+    "field": "rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://www.solvewithvia.com/via-taps-david-vanuch-to-lead-government-affairs/",
+      "title": "VIA Taps David Vanuch to Lead Government Affairs - VIA",
+      "published": "2026-11-03",
+      "quote": "[VIA Science, Inc. (VIA)](https://www.solvewithvia.com/), a leading software provider to defense, law enforcement, and humanitarian organizations, today announced the appointment of David Vanuch as Senior Vice President of Contracts and Government Affairs."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://www.solvewithvia.com/via-taps-david-vanuch-to-lead-government-affairs/",
+      "title": "VIA Taps David Vanuch to Lead Government Affairs - VIA",
+      "published": "2026-11-03",
+      "quote": "today announced the appointment of David Vanuch as Senior Vice President of Contracts and Government Affairs."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   }
+  ],
+  "unfilled": [
+   "rows[1].current_employer",
+   "rows[1].current_title",
+   "rows[2].current_employer",
+   "rows[2].current_title"
+  ]
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.018997,
+  "linkup": 0.015,
+  "model": 0.003997
+ },
+ "usage": {
+  "searches": 3,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 24263,
+  "outputTokens": 3142
+ },
+ "seconds": 15.85,
+ "trace": "results/linkup-r2/low/traces/20261220-192152-95b7e6",
+ "error": null
+}

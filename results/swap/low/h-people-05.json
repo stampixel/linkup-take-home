@@ -1,0 +1,175 @@
+{
+ "system": "swap",
+ "effort": "low",
+ "task_id": "h-people-05",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "person": "Andrew Schneider",
+    "previously_at": "Stanley Steemer International",
+    "current_employer": "TruGreen",
+    "current_title": "Chief Marketing Officer"
+   },
+   {
+    "person": "Lauren Boyman",
+    "previously_at": "KPMG",
+    "current_employer": "Broadridge",
+    "current_title": "Global Chief Marketing & Communications Officer"
+   },
+   {
+    "person": "Mario Sawaya",
+    "previously_at": "AECOM",
+    "current_employer": "Mace",
+    "current_title": "President for the Americas"
+   },
+   {
+    "person": "Adam Drapczuk",
+    "previously_at": "NEXGEL",
+    "current_employer": "Salaera",
+    "current_title": "Chief Financial Officer"
+   }
+  ]
+ },
+ "text": "Andrew Schneider now works at TruGreen as Chief Marketing Officer, and Adam Drapczuk now works at Salaera as Chief Financial Officer; both are confirmed. Lauren Boyman's current employer is reported as Broadridge with the title Global Chief Marketing & Communications Officer, and Mario Sawaya's as Mace with the title President for the Americas, but each rests on one unofficial source with medium confidence, so these are uncertain.",
+ "fields": {
+  "rows[0].person": {
+   "value": "Andrew Schneider",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].previously_at": {
+   "value": "Stanley Steemer International",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].current_employer": {
+   "value": "TruGreen",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/trugreen-announces-andrew-schneider-as-new-chief-marketing-officer-302956633.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].current_title": {
+   "value": "Chief Marketing Officer",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/trugreen-announces-andrew-schneider-as-new-chief-marketing-officer-302956633.html",
+    "https://linkedin.com/in/andrew-schneider-14b06728"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].person": {
+   "value": "Lauren Boyman",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].previously_at": {
+   "value": "KPMG",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].current_employer": {
+   "value": "Broadridge",
+   "confidence": "medium",
+   "citations": [
+    "https://linkedin.com/in/laurenboyman"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].current_title": {
+   "value": "Global Chief Marketing & Communications Officer",
+   "confidence": "medium",
+   "citations": [
+    "https://linkedin.com/in/laurenboyman"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].person": {
+   "value": "Mario Sawaya",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].previously_at": {
+   "value": "AECOM",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].current_employer": {
+   "value": "Mace",
+   "confidence": "medium",
+   "citations": [
+    "https://linkedin.com/in/mario-sawaya-69174013"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].current_title": {
+   "value": "President for the Americas",
+   "confidence": "medium",
+   "citations": [
+    "https://www.macegroup.com/news/mace-consult-appoints-new-president-for-the-americas/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].person": {
+   "value": "Adam Drapczuk",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].previously_at": {
+   "value": "NEXGEL",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].current_employer": {
+   "value": "Salaera",
+   "confidence": "high",
+   "citations": [
+    "https://www.biospace.com/press-releases/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-of-the-board-of-directors"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].current_title": {
+   "value": "Chief Financial Officer",
+   "confidence": "high",
+   "citations": [
+    "https://www.biospace.com/press-releases/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-of-the-board-of-directors"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.008224,
+ "seconds": 7.8,
+ "raw_path": "results/swap/low/h-people-05.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/swap/low/traces/20261220-192245-f8775b",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 21633,
+   "outputTokens": 2121
+  },
+  "cost_split": {
+   "total": 0.008224,
+   "linkup": 0.005,
+   "model": 0.003224
+  },
+  "agent_status": "completed",
+  "exa_search_cost": 0.016,
+  "exa_searches": 4
+ }
+}

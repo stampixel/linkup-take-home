@@ -1,0 +1,179 @@
+{
+ "system": "swap",
+ "effort": "low",
+ "task_id": "h-people-06",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "person": "Dana Worth",
+    "previously_at": "Plenty",
+    "current_employer": "UPSIDE Foods",
+    "current_title": "President"
+   },
+   {
+    "person": "Zach Gates",
+    "previously_at": "Bevel Work",
+    "current_employer": "OTAVA",
+    "current_title": "Vice President of Engineering"
+   },
+   {
+    "person": "Suroor Raheemullah",
+    "previously_at": "Univar Solutions",
+    "current_employer": "Inventus Power",
+    "current_title": "Chief Human Resources Officer"
+   },
+   {
+    "person": "Ken Torre",
+    "previously_at": "Planet Home Lending",
+    "current_employer": "Cornerstone Capital Bank",
+    "current_title": "Executive Vice President of Capital Markets"
+   }
+  ]
+ },
+ "text": "Dana Worth now works at UPSIDE Foods, a different company from Plenty, as its President. Suroor Raheemullah now works at Inventus Power, a different company from Univar Solutions, as Chief Human Resources Officer. Zach Gates now works at OTAVA, a different company from Bevel Work, and his title is reported as Vice President of Engineering, but this is unconfirmed, based on one unofficial source with medium confidence. Ken Torre's current employer is reported as Cornerstone Capital Bank and his title as Executive Vice President of Capital Markets, but both are unconfirmed, based on one unofficial source each with medium confidence, and so are not verified as current.",
+ "fields": {
+  "rows[0].person": {
+   "value": "Dana Worth",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].previously_at": {
+   "value": "Plenty",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].current_employer": {
+   "value": "UPSIDE Foods",
+   "confidence": "high",
+   "citations": [
+    "https://www.meatpoultry.com/articles/34455-upside-foods-taps-dana-worth-to-lead-commercial-expansion",
+    "https://www.linkedin.com/posts/danaworth1_last-week-i-joined-the-upside-group-as-president-activity-7526357216774344704-WrrD"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].current_title": {
+   "value": "President",
+   "confidence": "high",
+   "citations": [
+    "https://www.meatpoultry.com/articles/34455-upside-foods-taps-dana-worth-to-lead-commercial-expansion",
+    "https://www.linkedin.com/posts/danaworth1_last-week-i-joined-the-upside-group-as-president-activity-7526357216774344704-WrrD"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].person": {
+   "value": "Zach Gates",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].previously_at": {
+   "value": "Bevel Work",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].current_employer": {
+   "value": "OTAVA",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/otava-appoints-zach-gates-as-vice-president-of-engineering-302960631.html",
+    "https://www.citybiz.co/article/943626/otava-appoints-cloud-infrastructure-veteran-zach-gates-as-vice-president-of-engineering/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].current_title": {
+   "value": "Vice President of Engineering",
+   "confidence": "medium",
+   "citations": [
+    "https://linkedin.com/in/zachgates"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].person": {
+   "value": "Suroor Raheemullah",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].previously_at": {
+   "value": "Univar Solutions",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].current_employer": {
+   "value": "Inventus Power",
+   "confidence": "high",
+   "citations": [
+    "https://www.tmcnet.com/usubmit/-inventus-power-expands-executive-team-with-suroor-raheemullah-/2026/12/16/10497370.htm",
+    "https://dealflow.energy/power-moves/move-2026-1341"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].current_title": {
+   "value": "Chief Human Resources Officer",
+   "confidence": "high",
+   "citations": [
+    "https://www.tmcnet.com/usubmit/-inventus-power-expands-executive-team-with-suroor-raheemullah-/2026/12/16/10497370.htm",
+    "https://www.linkedin.com/in/suroor-raheemullah-b5b3114"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].person": {
+   "value": "Ken Torre",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].previously_at": {
+   "value": "Planet Home Lending",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].current_employer": {
+   "value": "Cornerstone Capital Bank",
+   "confidence": "medium",
+   "citations": [
+    "https://linkedin.com/in/ken-torre-4b6838228"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].current_title": {
+   "value": "Executive Vice President of Capital Markets",
+   "confidence": "medium",
+   "citations": [
+    "https://www.cornerstonecapital.com/news/cornerstone-capital-bank-names-ken-torre-evp-capital-markets/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.01557,
+ "seconds": 13.78,
+ "raw_path": "results/swap/low/h-people-06.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/swap/low/traces/20261220-192247-1b71ee",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 28083,
+   "outputTokens": 3524
+  },
+  "cost_split": {
+   "total": 0.01557,
+   "linkup": 0.011,
+   "model": 0.00457
+  },
+  "agent_status": "completed",
+  "exa_search_cost": 0.02,
+  "exa_searches": 5
+ }
+}

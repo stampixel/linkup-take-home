@@ -1,0 +1,63 @@
+{
+ "system": "swap",
+ "effort": "low",
+ "task_id": "h-filings-05",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 127577000000.0,
+  "net_income_usd": 26468000000.0,
+  "fiscal_quarter_end": "2026-09-30"
+ },
+ "text": "The most recent Alphabet fiscal quarter reported on or before 30 November 2026 is confirmed to be the quarter ended 30 September 2026. Its total revenue was reported as USD 127,577 million and its GAAP net income as USD 26,468 million, but both figures rest on only one unofficial source each, so they are unconfirmed at medium confidence and should be checked against Alphabet's official earnings release.",
+ "fields": {
+  "revenue_usd": {
+   "value": 127577000000.0,
+   "confidence": "medium",
+   "citations": [
+    "https://in.marketscreener.com/news/alphabet-inc-reports-earnings-results-for-the-third-quarter-and-nine-months-ended-september-30-202-ce785cd3db8cf726"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 26468000000.0,
+   "confidence": "medium",
+   "citations": [
+    "https://in.marketscreener.com/news/alphabet-inc-reports-earnings-results-for-the-third-quarter-and-nine-months-ended-september-30-202-ce785cd3db8cf726"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-09-30",
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1652044/0001652044-26-000084-index.html"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006854,
+ "seconds": 7.84,
+ "raw_path": "results/swap/low/h-filings-05.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/swap/low/traces/20261220-192328-6901c0",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 9839,
+   "outputTokens": 1741
+  },
+  "cost_split": {
+   "total": 0.006854,
+   "linkup": 0.005,
+   "model": 0.001854
+  },
+  "agent_status": "completed",
+  "exa_search_cost": 0.012,
+  "exa_searches": 3
+ }
+}

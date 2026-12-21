@@ -1,0 +1,64 @@
+{
+ "system": "linkup-r2",
+ "effort": "low",
+ "task_id": "h-registry-06",
+ "status": "completed",
+ "structured": {
+  "register_court": "Bonn District Court (Amtsgericht Bonn)",
+  "register_number": "HRB 6794",
+  "seat_city": "Bonn"
+ },
+ "text": "The registered seat of Deutsche Telekom AG is Bonn, and its commercial register number is HRB 6794, both confirmed. The court keeping the register entry is unconfirmed: the sources suggest Bonn District Court (Amtsgericht Bonn), but they disagree and neither their dates nor their official status settles the question, so this answer has low confidence.",
+ "fields": {
+  "register_court": {
+   "value": "Bonn District Court (Amtsgericht Bonn)",
+   "confidence": "low",
+   "citations": [
+    "https://report.telekom.com/annual-report-2023/notes/summary-of-accounting-policies/general-information.html",
+    "https://www.telekom.com/de/telekom/impressum-1812",
+    "https://www.online-handelsregister.de/handelsregisterauszug/nw/Bonn/HRB/6794/Deutsche-Telekom-AG"
+   ],
+   "granularity": "field"
+  },
+  "register_number": {
+   "value": "HRB 6794",
+   "confidence": "high",
+   "citations": [
+    "https://www.telekom.com/de/allgemein/impressum",
+    "https://bericht.telekom.com/geschaeftsbericht-2018/anhang/grundlagen-und-methoden/allgemeine-angaben.html"
+   ],
+   "granularity": "field"
+  },
+  "seat_city": {
+   "value": "Bonn",
+   "confidence": "high",
+   "citations": [
+    "https://bericht.telekom.com/geschaeftsbericht-2023/anhang/grundlagen-und-methoden/allgemeine-angaben.html"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.013988,
+ "seconds": 13.25,
+ "raw_path": "results/linkup-r2/low/h-registry-06.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup-r2/low/traces/20261220-192152-b98800",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 19132,
+   "outputTokens": 2149
+  },
+  "cost_split": {
+   "total": 0.013988,
+   "linkup": 0.011,
+   "model": 0.002988
+  },
+  "agent_status": "completed"
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "system": "linkup-r3",
+ "effort": "low",
+ "task_id": "h-registry-05",
+ "status": "completed",
+ "structured": {
+  "register_court": "Amtsgericht München",
+  "register_number": "HRB 258711",
+  "seat_city": "Taufkirchen"
+ },
+ "text": "The register number of Hensoldt AG is HRB 258711, and its registered seat is in Taufkirchen. The court that keeps its commercial register entry is not confirmed: one unofficial source names the Amtsgericht München, but this is uncertain because it rests on a single unofficial source with medium confidence.",
+ "fields": {
+  "register_court": {
+   "value": "Amtsgericht München",
+   "confidence": "medium",
+   "citations": [
+    "https://www.online-handelsregister.de/handelsregisterauszug/by/Muenchen/HRB/258711/HENSOLDT-AG"
+   ],
+   "granularity": "field"
+  },
+  "register_number": {
+   "value": "HRB 258711",
+   "confidence": "high",
+   "citations": [
+    "https://www.eqs-news.com/news/agm-announcements/hensoldt-ag-bekanntmachung-der-einberufung-zur-hauptversammlung-am-22-05-2026-in-hensoldt-net-hv-mit-dem-ziel-der-europaweiten-verbreitung-gemas-c2a7121-aktg/c653e9cc-a87f-4502-a281-79e9a588526a_de",
+    "https://www.online-handelsregister.de/handelsregisterauszug/by/Muenchen/HRB/258711/HENSOLDT-AG"
+   ],
+   "granularity": "field"
+  },
+  "seat_city": {
+   "value": "Taufkirchen",
+   "confidence": "high",
+   "citations": [
+    "https://de.wikipedia.org/wiki/Hensoldt_(Unternehmensgruppe)",
+    "https://www.databyte.de/loesungen/firmensuche/firmenprofil/DE+DB85292040357+Muenchen-HRB-258711"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006691,
+ "seconds": 6.67,
+ "raw_path": "results/linkup-r3/low/h-registry-05.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-r3/low/traces/20261220-192246-efebfc",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 11278,
+   "outputTokens": 1127
+  },
+  "cost_split": {
+   "total": 0.006691,
+   "linkup": 0.005,
+   "model": 0.001691
+  },
+  "agent_status": "completed"
+ }
+}

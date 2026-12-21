@@ -1,0 +1,211 @@
+{
+ "exa": [
+  {
+   "requestId": "8f9230013ea339ed0d826663784282dd",
+   "resolvedSearchType": "",
+   "results": [
+    {
+     "id": "https://go.dev/doc/devel/release",
+     "title": "Release History - The Go Programming Language",
+     "url": "https://go.dev/doc/devel/release",
+     "highlights": [
+      "# Release History\n\nThis page summarizes the changes between official stable releases of Go. The change log has the full details.\n\nTo update to a specific release, use:\n\n```\n\n...\n\ngit checkout goX.Y.Z\n\n```\n\n## Release Policy\n\n Each major Go release is supported until there are two newer major releases. For example, Go 1.5 was supported until the Go 1.7 release, and Go 1.6 was supported until the Go 1.8 release. We fix critical problems, including critical security problems, in supported releases as needed by issuing minor revisions (for example, Go 1.6.1, Go 1.6.2, and so on). \n\n## go1.27.0 (released 2026-08-19)\n\n Go 1.27.0 is a major release of Go. Read the Go 1.27 Release Notes for more information. \n\n### Minor revisions\n\n go1.27.1 (released 2026-09-01) includes fixes to cgo, the compiler, the runtime, the `go fix` command, and the `database/sql`, `debug/elf`, `encoding/json`, `net/http`, `os`, `simd`, and `simd/archsimd` packages. See the Go 1.27.1 milestone on our issue tracker for details. \n\n go1.27.2 (released 2026-10-08) includes security fixes to the `go` command, and the `crypto/tls`, `html/template`, `net/http`, `net/textproto`, and `os` packages, as well as bug fixes to the compiler, the linker, the runtime, the `cover` tool, the `go fix` command, vet, and the `compress/flate`, `crypto/mlkem`, `encoding/json`, `encoding/json/v2`, `net/http`, and `os` packages. See the Go 1.27.2 milestone on our issue tracker for details. \n\n go1.27.3 (released 2026-10-19) includes security fixes to the `crypto/x509` package. See the Go 1.27.3 milestone on our issue tracker for details. \n\n go1.27.4 (released 2026-11-10) includes security fixes to cgo, the `go` command, the compiler, the linker, and the `net/http` package, as well as bug fixes to the assembler, the compiler, the runtime, toolchain bootstrapping, and the `crypto/fips140`, `crypto/hkdf`, `crypto/rsa`, `crypto/tls`, and `net` packages. See the Go 1.27.4 milestone on our issue tracker for details. \n\n go1.27.5 (released 2026-12-08) includes security fixes to the `encoding/json`, `encoding/json/v2`, `mime`, `mime/multipart`, and `net/http` packages, as well as bug fixes to cgo, the `go` command, the compiler, the runtime, and the `crypto/fips140`, `crypto/tls`, `encoding/json`, `net`, `net/http`, and `time` packages. See the Go 1.27.5 milestone on our issue tracker for details."
+     ],
+     "image": "https://go.dev/doc/gopher/gopher5logo.jpg"
+    },
+    {
+     "id": "https://aidb.si/d/go-releases",
+     "title": "Go programming language releases — free dataset · AIDb",
+     "url": "https://aidb.si/d/go-releases",
+     "highlights": [
+      "# Go programming language releases\n\nEvery release of the Go programming language listed in the official release history — major releases from Go 1 in 2012 to today and every minor revision — with its release date and whether it included security fixes. One row per release.\n\n#\n\nVersion Series Major release no. Minor revision Major release Release date Security fixes\n\n| Version | Series | Major release no. | Minor revision | Major release | Release date | Security fixes |\n| --- | --- | --- | --- | --- | --- | --- |\n| go1.27.4 | go1.27 | 27 | 4 | No | Nov 10, 2026 | Yes |\n| go1.26.11 | go1.26 | 26 | 11 | No | Nov 10, 2026 | Yes |\n| go1.27.3 | go1.27 | 27 | 3 | No | Oct 19, 2026 | Yes |\n| go1.26.10 | go1.26 | 26 | 10 | No | Oct 19, 2026 | Yes |\n| go1.27.2 | go1.27 | 27 | 2 | No | Oct 8, 2026 | Yes |\n| go1.26.9 | go1.26 | 26 | 9 | No | Oct 8, 2026 | Yes |\n| go1.27.1 | go1.27 | 27 | 1 | No | Sep 1, 2026 | No |\n| go1.26.8 | go1.26 | 26 | 8 | No | Sep 1, 2026 | No |\n| go1.27.0 | go1.27 | 27 | 0 | Yes | Aug 19, 2026 | |\n\n...\n\nRelease dates from the Go project's release history at go.dev.\n\nUpdated\n\nNov 14, 2026 15:18 UTC\n\n...\n\nNotes\n\nParsed from the Go project's Release History page. A major release is 1.N (written 1.N.0 from Go 1.21 on); minor revisions are 1.N.M. 'Security fixes' is true when the release-history entry says the revision includes security fixes. Release candidates and betas are not listed on that page and are not included."
+     ],
+     "image": "https://aidb.si/og/d/go-releases"
+    },
+    {
+     "id": "https://cuihairu.github.io/hello-golang/introduction/ReleaseNotes",
+     "title": "Version releases and support policy | Hello Golang",
+     "url": "https://cuihairu.github.io/hello-golang/introduction/ReleaseNotes",
+     "publishedDate": "2026-10-24T18:22:05.000Z",
+     "highlights": [
+      "Patch versions (minor revisions) are released as needed, to fix critical issues, including critical security ones.\n\n...\n\nThe current version lines ​\n\n| Version | Release date | Notes |\n| --- | --- | --- |\n| `go1.27.0` | 2026-08-19 | Current major version |\n| `go1.27.1` | 2026-09-01 | Fixes in cgo, the compiler, the runtime, `go fix`, `database/sql`, `debug/elf`, `encoding/json`, `net/http`, `os`, `simd`, and more |"
+     ]
+    },
+    {
+     "id": "https://releasealert.dev/github/golang/go",
+     "title": "golang/go on GitHub | Release Alert",
+     "url": "https://releasealert.dev/github/golang/go",
+     "highlights": [
+      "| Version | Date | Stability Stability is determined by the version string and may be inaccurate. |\n| --- | --- | --- |\n\n...\n\n| go1.27.1 Stable | Sep 1, 2026 | Stable |\n| go1.26.8 Stable | Sep 1, 2026 | Stable |\n| go1.27.0 Stable | Aug 19, 2026 | Stable |"
+     ],
+     "image": "https://releasealert.dev/og/project/github/golang/go.png?v=go1.28rc1"
+    },
+    {
+     "id": "https://dev-news.anonyfox.com/go.md",
+     "title": "Go release history: two lines patched in lockstep",
+     "url": "https://dev-news.anonyfox.com/go.md",
+     "highlights": [
+      "The only bug-fix-only days were 19 August and 1 September, either side of the 1.27.0 release.\n\n...\n\n- go1.27.1 (2026-09-01): Patch 1 on the go1.27 line, 13 days after go1.27.0.\n\n...\n\n- go1.27.0 (2026-08-19): New go1.27 line, 190 days after go1.26.0."
+     ]
+    },
+    {
+     "id": "https://lists.suse.com/pipermail/sle-updates/2026-September/050211.html",
+     "title": "SUSE-RU-2026:23657-1: moderate: Recommended update for go1.27",
+     "url": "https://lists.suse.com/pipermail/sle-updates/2026-September/050211.html",
+     "highlights": [
+      "* go1.27.1 (released 2026-09-01) includes fixes to cgo, the compiler, the\n    runtime, the go fix command, and the database/sql, debug/elf, encoding/json,\n    net/http, os, simd, and simd/archsimd packages. (boo#1272545)\n\n...\n\n* go1.27.0 (released 2026-08-19) is a major release of Go. go1.27.x minor\n    releases will be provided through August 2027."
+     ]
+    },
+    {
+     "id": "https://packagehub.suse.com/packages/go1-dot-27/1_27rc3-160000_1_1/",
+     "title": "SUSE Package Hub -",
+     "url": "https://packagehub.suse.com/packages/go1-dot-27/1_27rc3-160000_1_1/",
+     "highlights": [
+      "- go1.27.1 (released 2026-09-01) includes fixes to cgo, the\n  compiler, the runtime, the go fix command, and the database/sql,\n  debug/elf, encoding/json, net/http, os, simd, and simd/archsimd\n\n...\n\n- go1.27.0 (released 2026-08-19) is a major release of Go.\n  go1.27.x minor releases will be provided through August 2027."
+     ]
+    },
+    {
+     "id": "https://aidb.si/d/go-releases.md",
+     "title": "Go programming language releases",
+     "url": "https://aidb.si/d/go-releases.md",
+     "highlights": [
+      "# Go programming language releases\n\n| Version | Series | Major release no. | Minor revision | Major release | Release date | Security fixes |\n| --- | --- | --- | --- | --- | --- | --- |\n| go1.27.4 | go1.27 | 27 | 4 | false | 2026-11-10 | true |\n| go1.26.11 | go1.26 | 26 | 11 | false | 2026-11-10 | true |\n| go1.27.3 | go1.27 | 27 | 3 | false | 2026-10-19 | true |\n| go1.26.10 | go1.26 | 26 | 10 | false | 2026-10-19 | true |\n| go1.27.2 | go1.27 | 27 | 2 | false | 2026-10-08 | true |\n| go1.26.9 | go1.26 | 26 | 9 | false | 2026-10-08 | true |\n| go1.27.1 | go1.27 | 27 | 1 | false | 2026-09-01 | false |\n| go1.26.8 | go1.26 | 26 | 8 | false | 2026-09-01 | false |\n| go1.27.0 | go1.27 | 27 | 0 | true | 2026-08-19 | |"
+     ]
+    },
+    {
+     "id": "https://mungomash.com/software/go/versions/",
+     "title": "Go Version History — Every Release of the Go Programming Language",
+     "url": "https://mungomash.com/software/go/versions/",
+     "highlights": [
+      "Only the two latest major releases\n\n...\n\nThe same revision carries bug fixes to the compiler, the linker, the runtime, `vet`, and `encoding/json` among others; the preceding Go 1.27.1 (Sep 1, 2026) was bug-fix only. See go.dev/doc/devel/release#go1.27.2."
+     ]
+    },
+    {
+     "id": "https://verssion.one/p/Go_%28programming_language%29/",
+     "title": "Go",
+     "url": "https://verssion.one/p/Go_%28programming_language%29/",
+     "highlights": [
+      "### Version history\n\n| Spider timestamp | Version |\n| --- | --- |\n| 2026-12-09 11:15 UTC | 1.27.5 / 8 December 2026 |\n| 2026-11-13 11:59 UTC | 1.27.4 / 10 November 2026 |\n| 2026-10-20 09:32 UTC | 1.27.3 / 20 October 2026 |\n| 2026-10-09 10:58 UTC | 1.27.2 / 8 October 2026 |\n| 2026-09-02 14:19 UTC | 1.27.1 / 1 September 2026 |\n| 2026-08-20 12:32 UTC | 1.27.0 / 19 August 2026 |"
+     ]
+    }
+   ],
+   "searchTime": 127.6,
+   "costDollars": {
+    "total": 0.004,
+    "search": {
+     "neural": 0.004
+    }
+   }
+  },
+  {
+   "requestId": "54017d3c2fec7418bb1038d6d740817e",
+   "resolvedSearchType": "",
+   "results": [
+    {
+     "id": "https://go.dev/blog/go1.27",
+     "title": "Go 1.27 is released - The Go Programming Language",
+     "url": "https://go.dev/blog/go1.27",
+     "publishedDate": "2026-08-19T00:00:00.000Z",
+     "author": "Nicholas Husin, on behalf of the Go team",
+     "highlights": [
+      "Go 1.27 is released - The Go Programming Language\n\n# Go 1.27 is released\n\n Nicholas Husin, on behalf of the Go team 19 August 2026 \n\nToday the Go team is pleased to release Go 1.27. You can find its binary archives and installers on the download page.\n\nGo 1.27 brings major enhancements across the language, toolchain, runtime, and standard library. Below are some of the key highlights.\n\n## Language changes\n\nGo 1.27 introduces three notable updates to the language specification.\n\nFirst, generic methods are now supported. For example, see `math/rand/v2.Rand`:\n\n```go\n// Prior to Go 1.27, a separate method on Rand had to be added for each type\n// (unsigned integer methods omitted for brevity).\nfunc (r *Rand) Int32N(n int32) int32\nfunc (r *Rand) Int64N(n int64) int64\nfunc (r *Rand) IntN(n int) int\n\n// Go 1.27 adds a new generic method that works for all integer types.\nfunc (r *Rand) N[Int intType](n Int) Int\n\n```\n\nSecond, a key in a struct literal may now be any valid field selector for the struct type, allowing fields in nested or embedded structs to be initialized directly:\n\n```go\ntype Habitat struct {\n    Burrow string\n}\n\ntype Gopher struct {\n    Name    string\n    Habitat // Embedded struct.\n}\n\n// Go 1.27 allows using Burrow as a key directly.\ng := Gopher{\n    Name:   \"Gopher\",\n    Burrow: \"Burrow #42\",\n}\n\n```\n\nFinally, function type inference has been generalized to apply in all assignment contexts. Generic functions can now be used without explicit type arguments in composite literals, type conversions, and channel sends:\n\n```go\nfunc GenericFormatter[T any](v T) string {\n    return fmt.Sprintf(\"value: %v\", v)\n}\n\ntype IntFormatter func(int) string\n\n// Go 1.27 infers T = int in composite literals, conversions, and channel sends.\nformatters := []IntFormatter{GenericFormatter}\nfn := IntFormatter(GenericFormatter)\nch := make(chan IntFormatter, 1)\nch <- GenericFormatter\n\n```\n\n## Tool improvements\n\n- `go fix` includes several new modernizers: `atomictypes`, `embedlit`, `slicesbackward`, and `unsafefuncs`.\n- `go doc` now supports `package@version` queries such as `go doc example.com/pkg@v1.2.3`.\n- `go mod tidy` now automatically consolidates multiple `require` blocks in `go.mod` into a standard direct and indirect two-block structure.\n\n## Performance and runtime\n\n- Size-specialized memory allocation reduces small object (<80B) allocation costs by up to 30%, improving overall performance by ~1% for allocation-heavy programs.\n- The `goroutineleak` profile in `runtime/pprof` is now generally available, allowing automatic detection of permanently blocked goroutines.\n\n## Standard library additions\n\n- `encoding/json/v2` provides high-level JSON processing with configurable options and stricter defaults, alongside `encoding/json/jsontext` for low-level streaming. The existing `encoding/json` package is now backed by the v2 implementation for faster unmarshaling while maintaining backwards compatibility.\n- `crypto/mldsa` implements the post-quantum ML-DSA signature scheme (FIPS 204), integrated into `crypto/x509` and `crypto/tls`.\n- `uuid` provides native support for generating and parsing UUIDs.\n- `simd` and architecture-specific `simd/archsimd` provide experimental SIMD support.\n- `net/http/httptest` adds `NewTestServer`, providing an in-memory fake network suitable for use with the `testing/synctest` package.\n\nPlease read the Go 1.27 release notes for the complete list of changes and details.\n\nOver the next few weeks, follow-up blog posts will cover some of the topics relevant to Go 1.27 in more detail. Check back later to read those posts.\n\nThanks to everyone who contributed to this release by writing code, filing bugs, trying out experimental additions, and testing release candidates. As always, if you notice any problems, please file an issue.\n\nWe hope you enjoy using Go 1.27!"
+     ],
+     "image": "https://go.dev/doc/gopher/gopher5logo.jpg"
+    },
+    {
+     "id": "https://go.dev/doc/go1.27",
+     "title": "Go 1.27 Release Notes - The Go Programming Language",
+     "url": "https://go.dev/doc/go1.27",
+     "highlights": [
+      "# Go 1.27 Release Notes\n\n## Introduction to Go 1.27\n\nThe latest Go release, version 1.27, arrives in August 2026, six months after Go 1.26. Most of its changes are in the implementation of the toolchain, runtime, and libraries. As always, the release maintains the Go 1 promise of compatibility. We expect almost all Go programs to continue to compile and run as before.\n\n## Changes to the language\n\nGo 1.27 now supports generic methods: a method declaration may declare its own type parameters. This widely anticipated change allows adding generic functions within the namespace of a particular data type where before one had to declare such functions with a scope of the entire package. As an example, `math/rand/v2` now also declares a generic method with signature `(*Rand) N[Int intType](Int) Int`, whereas previously it had just a generic function `N[Int intType](Int) Int` (see below for details). Note that methods of interfaces may not declare type parameters nor can interface methods be implemented by generic methods.\n\nA key in a struct literal may now be any valid field selector for the struct type, not just a (top-level) field name of the struct.\n\nFunction type inference has been generalized to apply in all contexts where a generic function is assigned to a variable of (or converted to) a matching function type.\n\n...\n\n### Faster memory allocation\n\nThe compiler now generates calls to size-specialized memory allocation routines, reducing the cost of some small (<80 byte) memory allocations by up to 30%. Improvements vary depending on the workload, but the overall improvement is expected to be ~1% in real allocation-heavy programs. This causes the binary size to increase by about 60 KB (independent of the workload). Please file an issue if you notice any regressions. You may set `GOEXPERIMENT=nosizespecializedmalloc` at build time to disable it. This opt-out setting is expected to be removed in Go 1.28.\n\n### Goroutine leak profile\n\nA new profile type that reports leaked goroutines, previously available as an experiment in Go 1.26, is now generally available. The new profile type, named `goroutineleak`, is supported in the `runtime/pprof` package. It is also available as the `net/http/pprof` endpoint `/debug/pprof/goroutineleak`.\n\nA leaked goroutine is a goroutine blocked on some concurrency primitive (channels, `sync.Mutex`, `sync.Cond`, etc) that cannot possibly become unblocked. The runtime detects leaked goroutines using the garbage collector: if a goroutine G is blocked on concurrency primitive P, and P is unreachable from any runnable goroutine or any goroutine that those could unblock, then P cannot be unblocked, so goroutine G can never wake up. While it is impossible to detect permanently blocked goroutines in all cases, this approach detects a large class of such leaks.\n\nBecause this technique builds on reachability, the runtime may fail to identify leaks caused by blocking on concurrency primitives reachable through global variables or the local variables of runnable goroutines.\n\nSee Go 1.26 release notes for an example.\n\nSpecial thanks to Vlad Saioc at Uber for contributing this work.\n\n...\n\n### New encoding/json/v2 and encoding/json/jsontext packages\n\nTwo new packages are now available:\n\n- The `encoding/json/v2` package is a major revision of `encoding/json`. It provides `Marshal`, `MarshalWrite`, `MarshalEncode`, `Unmarshal`, `UnmarshalRead`, and `UnmarshalDecode`, all of which accept variadic `Options` arguments to configure marshaling and unmarshaling behavior.\n- The `encoding/json/jsontext` package provides lower-level syntactic processing of JSON. The `Encoder` and `Decoder` types operate on JSON as a sequence of `Token` and `Value`, maintaining a state machine to ensure the produced or consumed sequence is valid JSON text."
+     ],
+     "image": "https://go.dev/doc/gopher/gopher5logo.jpg"
+    },
+    {
+     "id": "https://groups.google.com/g/golang-announce/c/8gcPInd8SQE",
+     "title": "Go 1.27.0 is released",
+     "url": "https://groups.google.com/g/golang-announce/c/8gcPInd8SQE",
+     "publishedDate": "2026-08-19T00:00:00.000Z",
+     "highlights": [
+      "Go 1.27.0 is released\n\n### anno...@golang.org\n\nAug 19, 2026, 1:20:10 PM Aug 19\n\nto golan...@googlegroups.com\n\nHello gophers,\n\nWe have just released Go 1.27.0.\n\nTo find out what has changed in Go 1.27, read the release notes: https://go.dev/doc/go1.27\n\nYou can download binary and source distributions from our download page: https://go.dev/dl/#go1.27.0\n\nIf you have Go installed already, an easy way to try go1.27.0 is by using the go command:\n\n```\n$ go install golang.org/dl/go1.27.0@latest\n$ go1.27.0 download\n\n```\n\nTo compile from source using a Git clone, update to the release with `git checkout go1.27.0` and build as usual.\n\nThanks to everyone who contributed to the release!\n\nCheers, Carlos and Dmitri for the Go team"
+     ]
+    },
+    {
+     "id": "https://go.dev/blog/all",
+     "title": "Blog Index - The Go Programming Language",
+     "url": "https://go.dev/blog/all",
+     "author": "Filippo Valsorda (Geomys, Neal Patel (Google",
+     "highlights": [
+      "# Blog Index\n\n...\n\nGeneric Methods, 26 August 2026 Mark Freeman \n\n Go 1.27 adds generic methods—a highly desired language feature. \n\n Go 1.27 is released, 19 August 2026 Nicholas Husin, on behalf of the Go team \n\n Go 1.27 adds generic methods, encoding/json/v2 package, uuid package, faster memory allocation, goroutine leak profiles, and more."
+     ],
+     "image": "https://go.dev/doc/gopher/gopher5logo.jpg"
+    },
+    {
+     "id": "https://go.dev/doc/devel/release",
+     "title": "Release History - The Go Programming Language",
+     "url": "https://go.dev/doc/devel/release",
+     "highlights": [
+      "This page summarizes the changes between official stable releases of Go. The change log has the full details.\n\n...\n\n##\n\n...\n\n## go1.27.0 (released 2026-08-19)\n\n Go 1.27.0 is a major release of Go. Read the Go 1.27 Release Notes for more information."
+     ],
+     "image": "https://go.dev/doc/gopher/gopher5logo.jpg"
+    },
+    {
+     "id": "https://www.blackinopensource.org/resources/go-1-27-0-released",
+     "title": "Go 1.27.0 Released - BIOS",
+     "url": "https://www.blackinopensource.org/resources/go-1-27-0-released",
+     "publishedDate": "2026-08-19T00:00:00.000Z",
+     "author": "Olamide Kosile",
+     "highlights": [
+      "By BIOS Founding Team\n\nGo 1.27 is the latest\n\n...\n\nIt also drops support for macOS versions before Ventura, upgrades Unicode support from 15 to 17, and improves small-object allocation performance by up to 30%.\n\nFull details: https://go.dev/blog/go1.27"
+     ],
+     "image": "https://blackinopensource.org/news/go.png"
+    },
+    {
+     "id": "https://gocrazy.dev/learn/go-1-27-is-released/",
+     "title": "Go 1.27 is released · gocrazy",
+     "url": "https://gocrazy.dev/learn/go-1-27-is-released/",
+     "publishedDate": "2026-08-27T00:00:00.000Z",
+     "highlights": [
+      "27 Aug 2026 3 min read\n\n...\n\nThe Go Blog Go 1.27 is released Nicholas Husin, on behalf of the Go team 19 August 2026 Today the Go team is pleased to release Go 1.27. You can find its binary archives and installers on the download page . Go 1.27 brings"
+     ]
+    },
+    {
+     "id": "https://go.dev/blog/size-specialized-allocations",
+     "title": "Size-Specialized Memory Allocation - The Go Programming Language",
+     "url": "https://go.dev/blog/size-specialized-allocations",
+     "publishedDate": "2026-09-16T00:00:00.000Z",
+     "author": "Michael Matloob",
+     "highlights": [
+      "# Size-Specialized Memory Allocation\n\n Michael Matloob 16 September 2026 \n\nGo 1.27 includes faster memory allocation for allocations of 80 bytes or fewer. Allocations can be up to 20-30% faster, making allocation-heavy programs up to 1% faster. The Go"
+     ],
+     "image": "https://go.dev/doc/gopher/gopher5logo.jpg"
+    },
+    {
+     "id": "https://golangnews.com/stories/4952-go-1.27-released",
+     "title": "Go 1.27 released - Golang News",
+     "url": "https://golangnews.com/stories/4952-go-1.27-released",
+     "highlights": [
+      "Go 1.27 released - Golang News\n\n# ▲ 5 ▼ Go 1.27 released \n\ngo.dev posted by johnsiilver 115 days ago"
+     ]
+    },
+    {
+     "id": "https://www.lightnews.app/bsky/golang.org",
+     "title": "LightNews — News, ranked by scholars",
+     "url": "https://www.lightnews.app/bsky/golang.org",
+     "publishedDate": "2026-11-10T00:00:00.000Z",
+     "highlights": [
+      "“Go 1.27 is released” by Nicholas Husin, on behalf of the Go team — https://go.dev/blog/go1.27 #golang\n\n August 19, 2026 at 5:41 PM \n\n “Go 1.27 is released” by Nicholas Husin, on behalf of the Go team — https://go.dev/blog/go1.27 #golang\n\n...\n\n🗒️ Release"
+     ],
+     "image": "https://www.lightnews.app/og/lightnews-1200x630.jpg?v=1777476390"
+    }
+   ],
+   "searchTime": 102.2,
+   "costDollars": {
+    "total": 0.004,
+    "search": {
+     "neural": 0.004
+    }
+   }
+  }
+ ]
+}

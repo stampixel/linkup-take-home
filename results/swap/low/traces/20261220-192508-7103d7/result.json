@@ -1,0 +1,72 @@
+{
+ "id": "20261220-192508-7103d7",
+ "query": "Who is the current Chief Executive Officer of Apple, and on what date did they take up the role?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The current CEO of Apple is John Ternus, who took up the role on 2026-09-01. Both facts were confirmed against their sources.",
+  "structured": {
+   "name": "John Ternus",
+   "start_date": "2026-09-01"
+  },
+  "grounding": [
+   {
+    "field": "name",
+    "citations": [
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126015711/ef20071035_8k.htm",
+      "title": "",
+      "published": "2026-04-17",
+      "quote": "On April 17, 2026, the Board appointed John Ternus, Apple’s Senior Vice President of Hardware Engineering, as Chief Executive Officer and a member of the Board, in each case effective on the Transition Date."
+     },
+     {
+      "url": "https://www.apple.com/leadership/john-ternus/",
+      "title": "Apple Leadership - John Ternus - Apple",
+      "published": null,
+      "quote": "John Ternus is the CEO of Apple and serves on its board of directors."
+     },
+     {
+      "url": "https://linkedin.com/in/john-ternus-2392b76",
+      "title": "John Ternus",
+      "published": "2026-12-15",
+      "quote": "John Patrick Ternus (/ˈtɜːrnəs/; born May 1975) is an American engineer and business executive who has been the chief executive officer (CEO) of Apple since September 1, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: John Ternus"
+   },
+   {
+    "field": "start_date",
+    "citations": [
+     {
+      "url": "https://www.apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/",
+      "title": "Tim Cook to become Apple Executive Chairman John Ternus to become Apple CEO - Apple",
+      "published": "2026-04-20",
+      "quote": "John Ternus, senior vice president of Hardware Engineering, will become Apple's next chief executive officer effective on September 1, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.018444,
+  "linkup": 0.015,
+  "model": 0.003444
+ },
+ "usage": {
+  "searches": 3,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 20819,
+  "outputTokens": 2725
+ },
+ "seconds": 9.65,
+ "trace": "results/swap/low/traces/20261220-192508-7103d7",
+ "error": null
+}

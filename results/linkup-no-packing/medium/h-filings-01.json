@@ -1,0 +1,63 @@
+{
+ "system": "linkup-no-packing",
+ "effort": "medium",
+ "task_id": "h-filings-01",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 3325000000.0,
+  "net_income_usd": 536000000.0,
+  "fiscal_quarter_end": "September 30, 2026"
+ },
+ "text": "Hilton Worldwide's GAAP net income for the quarter ended September 30, 2026 (its most recent quarter reported on or before 30 November 2026) was $536 million, confirmed. Its total revenue for that quarter was reported as $3.325 billion, but this is unconfirmed: it comes from only one unofficial source with medium confidence, so it should be treated as uncertain.",
+ "fields": {
+  "revenue_usd": {
+   "value": 3325000000.0,
+   "confidence": "medium",
+   "citations": [
+    "https://walnutinvest.com/stocks/hlt/earnings"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 536000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://ir.hilton.com/news-events/investor-news/detail/419/hilton-reports-third-quarter-results",
+    "https://www.stocktitan.net/sec-filings/HLT/10-q-hilton-worldwide-holdings-inc-quarterly-earnings-report-f6c72e81cecc.html"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "September 30, 2026",
+   "confidence": "high",
+   "citations": [
+    "https://ir.hilton.com/news-events/investor-news/detail/419/hilton-reports-third-quarter-results",
+    "https://walnutinvest.com/stocks/hlt/earnings"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.058756,
+ "seconds": 29.79,
+ "raw_path": "results/linkup-no-packing/medium/h-filings-01.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup-no-packing/medium/traces/20261220-192530-54c445",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 6,
+   "rounds": 4,
+   "modelCalls": 14,
+   "inputTokens": 81333,
+   "outputTokens": 3538
+  },
+  "cost_split": {
+   "total": 0.058756,
+   "linkup": 0.021,
+   "model": 0.037756
+  },
+  "agent_status": "completed"
+ }
+}

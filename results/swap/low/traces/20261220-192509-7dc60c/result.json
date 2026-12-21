@@ -1,0 +1,46 @@
+{
+ "id": "20261220-192509-7dc60c",
+ "query": "Who is the current Chief Executive Officer of General Mills?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The only fact the checks returned is unconfirmed: a source labeled it as the Chief Operating Officer at General Mills, with medium confidence because the support is undated or more than 12 months old. That source does not establish who the current CEO is, nor whether the CEO has left or been replaced. So the question of who currently serves as General Mills CEO, as of 2026-12-20, has no confirmed answer based on the material provided.",
+  "structured": {
+   "name": "Chief Operating Officer"
+  },
+  "grounding": [
+   {
+    "field": "name",
+    "citations": [
+     {
+      "url": "https://www.generalmills.com/about/leadership/executive-team-mcnabb",
+      "title": "Dana McNabb, Group President, North America Retail and North America Pet | General Mills",
+      "published": null,
+      "quote": "Dana McNabb is General Mills’ chief operating officer and member of the board of directors, with responsibility for all operating segments and key operating functions."
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months; other values seen: Dana McNabb"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.013513,
+  "linkup": 0.011,
+  "model": 0.002513
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 1,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 15097,
+  "outputTokens": 2006
+ },
+ "seconds": 9.16,
+ "trace": "results/swap/low/traces/20261220-192509-7dc60c",
+ "error": null
+}

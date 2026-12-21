@@ -1,0 +1,98 @@
+{
+ "system": "swap",
+ "effort": "low",
+ "task_id": "h-lists-08",
+ "status": "completed",
+ "structured": {
+  "laureates": [
+   {
+    "name": "Tsutomu Miyasaka",
+    "field": "Electronics"
+   },
+   {
+    "name": "Farooq Azam",
+    "field": "Biological Sciences (Evolution, Behavior, Ecology, Environment)"
+   },
+   {
+    "name": "Laurie Anderson",
+    "field": "Music"
+   }
+  ]
+ },
+ "text": "The facts supplied suggest three 2026 Kyoto Prize laureates, each from one unofficial source at medium confidence: Tsutomu Miyasaka (Electronics, within Advanced Technology), Farooq Azam (Biological Sciences, Evolution, Behavior, Ecology, Environment), and Laurie Anderson (Music). None of these was confirmed against an official source, so this list may be incomplete or inaccurate, and I cannot confirm it is the full set of 2026 laureates.",
+ "fields": {
+  "laureates[0].name": {
+   "value": "Tsutomu Miyasaka",
+   "confidence": "medium",
+   "citations": [
+    "https://www.kyotoprize.org/en/260619"
+   ],
+   "granularity": "field"
+  },
+  "laureates[0].field": {
+   "value": "Electronics",
+   "confidence": "medium",
+   "citations": [
+    "https://www.kyotoprize.org/en/"
+   ],
+   "granularity": "field"
+  },
+  "laureates[1].name": {
+   "value": "Farooq Azam",
+   "confidence": "medium",
+   "citations": [
+    "https://www.kyotoprize.org/en/260619"
+   ],
+   "granularity": "field"
+  },
+  "laureates[1].field": {
+   "value": "Biological Sciences (Evolution, Behavior, Ecology, Environment)",
+   "confidence": "medium",
+   "citations": [
+    "https://fpcj.jp/en/prlisting/2026-kyoto-prize-laureates/"
+   ],
+   "granularity": "field"
+  },
+  "laureates[2].name": {
+   "value": "Laurie Anderson",
+   "confidence": "medium",
+   "citations": [
+    "https://www.kyotoprize.org/en/260619"
+   ],
+   "granularity": "field"
+  },
+  "laureates[2].field": {
+   "value": "Music",
+   "confidence": "medium",
+   "citations": [
+    "https://fpcj.jp/en/prlisting/2026-kyoto-prize-laureates/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.01402,
+ "seconds": 9.16,
+ "raw_path": "results/swap/low/h-lists-08.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/swap/low/traces/20261220-192418-4c7dd8",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 5,
+   "inputTokens": 31801,
+   "outputTokens": 1679
+  },
+  "cost_split": {
+   "total": 0.01402,
+   "linkup": 0.01,
+   "model": 0.00402
+  },
+  "agent_status": "completed",
+  "exa_search_cost": 0.024,
+  "exa_searches": 6
+ }
+}

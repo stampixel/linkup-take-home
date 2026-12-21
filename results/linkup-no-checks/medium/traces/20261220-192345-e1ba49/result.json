@@ -1,0 +1,98 @@
+{
+ "id": "20261220-192345-e1ba49",
+ "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company Chapsvision?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Chapsvision has SIREN number 851035329, its registered office (siège social) has postal code 92150, and its creation date is 2019-05-16. All three facts were confirmed against their sources.",
+  "structured": {
+   "siren": "851035329",
+   "registered_office_postal_code": "92150",
+   "creation_date": "2019-05-16"
+  },
+  "grounding": [
+   {
+    "field": "siren",
+    "citations": [
+     {
+      "url": "https://checkers.fr/entreprise/chapsvision-851035329",
+      "title": "CHAPSVISION (851035329) : téléphone, chiffre d&#x27;affaires",
+      "published": "2026-03-26",
+      "quote": "Siren851 035 329SAS92150 SURESNESCréée le 19 février 2020100 à 199"
+     },
+     {
+      "url": "https://www.societe.com/societe/chapsvision-851035329.html",
+      "title": "Société CHAPSVISION à SURESNES (92150). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 851035329",
+      "published": "2026-01-01",
+      "quote": "SIREN\n\n851 035 329"
+     },
+     {
+      "url": "https://entreprises.lefigaro.fr/chapsvision-92/entreprise-851035329",
+      "title": "CHAPSVISION (92150) : siret, siren, TVA, bilan gratuit...",
+      "published": null,
+      "quote": "Numéro Siren :\n\n851035329"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "registered_office_postal_code",
+    "citations": [
+     {
+      "url": "https://www.societe.com/societe/chapsvision-851035329.html",
+      "title": "Société CHAPSVISION à SURESNES (92150). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 851035329",
+      "published": null,
+      "quote": "Siren : 851035329. CHAPSVISION SAS au capital de 35 034 172,05 euros Siege social : 4 rue du Port aux Vins 92150 Suresnes 851 035 329 RCS NANTERRE Par Décisions du Président du 31/07/2026, il a été constaté l´augmentation du capital social de 10 370 EUR pour le porter à 35 044 542,05 EUR."
+     },
+     {
+      "url": "https://www.pappers.fr/entreprise/chapsvision-851035329",
+      "title": "Société CHAPSVISION : Chiffre d&#039;affaires, statuts, extrait d&#039;immatriculation",
+      "published": null,
+      "quote": "CHAPSVISION à SURESNES (92150) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "creation_date",
+    "citations": [
+     {
+      "url": "https://entreprises.lefigaro.fr/chapsvision-92/entreprise-851035329",
+      "title": "CHAPSVISION (92150) : siret, siren, TVA, bilan gratuit...",
+      "published": null,
+      "quote": "Date d'immatriculation :\n\n16/05/2019"
+     },
+     {
+      "url": "https://www.lumo-data.com/entreprise/chapsvision-85103532900024",
+      "title": "CHAPSVISION (SURESNES) — SIREN, CA, dirigeants | Lumo Data",
+      "published": null,
+      "quote": "- Date de création 16/05/2019"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.036837,
+  "linkup": 0.014,
+  "model": 0.022837
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 6,
+  "rounds": 3,
+  "modelCalls": 10,
+  "inputTokens": 50216,
+  "outputTokens": 3153
+ },
+ "seconds": 22.35,
+ "trace": "results/linkup-no-checks/medium/traces/20261220-192345-e1ba49",
+ "error": null
+}

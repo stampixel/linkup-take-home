@@ -1,0 +1,92 @@
+{
+ "id": "20261220-192152-8df59b",
+ "query": "For the German company Hensoldt: which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Hensoldt AG's commercial register entry is kept by the Amtsgericht München (Munich local court), under register number HRB 258711. Its registered seat is in Taufkirchen.",
+  "structured": {
+   "register_court": "Amtsgericht München",
+   "register_number": "HRB 258711",
+   "seat_city": "Taufkirchen"
+  },
+  "grounding": [
+   {
+    "field": "register_court",
+    "citations": [
+     {
+      "url": "https://www.hensoldt.net/de/legal-notice",
+      "title": "Impressum | HENSOLDT",
+      "published": null,
+      "quote": "Registergericht: Amtsgericht München, HRB 258711 Umsatzsteuer-Identifikationsnummer: DE 332 900 063 Staat der Registrierung: Deutschland"
+     },
+     {
+      "url": "https://www.online-handelsregister.de/handelsregisterauszug/by/Muenchen/HRB/258711/HENSOLDT-AG",
+      "title": "Handelsregisterauszug von HENSOLDT AG aus Taufkirchen (HRB 258711)",
+      "published": null,
+      "quote": "Die Firma HENSOLDT AG wird im Handelsregister beim Amtsgericht München in Bayern unter der Handelsregister-Nummer HRB 258711 geführt."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "register_number",
+    "citations": [
+     {
+      "url": "https://www.online-handelsregister.de/handelsregisterauszug/by/Muenchen/HRB/258711/HENSOLDT-AG",
+      "title": "Handelsregisterauszug von HENSOLDT AG aus Taufkirchen (HRB 258711)",
+      "published": null,
+      "quote": "Die Firma HENSOLDT AG wird im Handelsregister beim Amtsgericht München in Bayern unter der Handelsregister-Nummer HRB 258711 geführt."
+     },
+     {
+      "url": "https://www.databyte.de/loesungen/firmensuche/firmenprofil/DE+DB85292040357+Muenchen-HRB-258711",
+      "title": "HENSOLDT AG - Firmendaten | databyte",
+      "published": null,
+      "quote": "Die HENSOLDT AG mit Sitz in Taufkirchen (Landkreis München) ist im Handelsregister München unter der Registerblattnummer HRB 258711 als Aktiengesellschaft eingetragen."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "seat_city",
+    "citations": [
+     {
+      "url": "https://de.wikipedia.org/wiki/Hensoldt_(Unternehmensgruppe)",
+      "title": "Hensoldt (Unternehmensgruppe) – Wikipedia",
+      "published": null,
+      "quote": "Die Hensoldt AG ist ein börsennotierter Rüstungskonzern mit Sitz in Taufkirchen im Landkreis München."
+     },
+     {
+      "url": "https://www.databyte.de/loesungen/firmensuche/firmenprofil/DE+DB85292040357+Muenchen-HRB-258711",
+      "title": "HENSOLDT AG - Firmendaten | databyte",
+      "published": null,
+      "quote": "Die HENSOLDT AG mit Sitz in Taufkirchen (Landkreis München) ist im Handelsregister München unter der Registerblattnummer HRB 258711 als Aktiengesellschaft eingetragen."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006538,
+  "linkup": 0.005,
+  "model": 0.001538
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 9521,
+  "outputTokens": 1172
+ },
+ "seconds": 8.18,
+ "trace": "results/linkup-r2/low/traces/20261220-192152-8df59b",
+ "error": null
+}

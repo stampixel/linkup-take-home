@@ -1,0 +1,66 @@
+{
+ "system": "swap",
+ "effort": "low",
+ "task_id": "h-registry-04",
+ "status": "completed",
+ "structured": {
+  "siren": "819 489 626",
+  "registered_office_postal_code": "75010",
+  "creation_date": "2016-04-04"
+ },
+ "text": "Qonto SAS has SIREN number 819 489 626, its registered office (siège social) has postal code 75010, and its creation date is 2016-04-04. All three facts were confirmed against their sources.",
+ "fields": {
+  "siren": {
+   "value": "819 489 626",
+   "confidence": "high",
+   "citations": [
+    "https://www.infogreffe.fr/entreprise/2a12318e-1174-406e-8b7b-7c7687e01356",
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/qonto-qonto-819489626"
+   ],
+   "granularity": "field"
+  },
+  "registered_office_postal_code": {
+   "value": "75010",
+   "confidence": "high",
+   "citations": [
+    "https://support-fr.qonto.com/hc/fr/articles/23947682837009-Mentions-L%C3%A9gales",
+    "https://www.societe.com/societe/qonto-819489626.html"
+   ],
+   "granularity": "field"
+  },
+  "creation_date": {
+   "value": "2016-04-04",
+   "confidence": "high",
+   "citations": [
+    "https://recherche-entreprises.api.gouv.fr/search?q=819489626",
+    "https://openbase.fr/entreprise/qonto-819489626"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.014366,
+ "seconds": 9.14,
+ "raw_path": "results/swap/low/h-registry-04.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/swap/low/traces/20261220-192307-fee190",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 24155,
+   "outputTokens": 1902
+  },
+  "cost_split": {
+   "total": 0.014366,
+   "linkup": 0.011,
+   "model": 0.003367
+  },
+  "agent_status": "completed",
+  "exa_search_cost": 0.016,
+  "exa_searches": 4
+ }
+}

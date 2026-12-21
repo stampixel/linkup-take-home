@@ -1,0 +1,64 @@
+{
+ "system": "swap",
+ "effort": "low",
+ "task_id": "h-filings-04",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 11031000000.0,
+  "net_income_usd": 8101000000.0,
+  "fiscal_quarter_end": "2026-10-02"
+ },
+ "text": "Sandisk's most recent fiscal quarter reported on or before 30 November 2026 ended 2 October 2026. For that quarter, total revenue was $11,031 million and GAAP net income was $8,101 million.",
+ "fields": {
+  "revenue_usd": {
+   "value": 11031000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068243/sndkq1-27ex991xpressrelease.htm"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 8101000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://investor.sandisk.com/static-files/0ad73a63-a4f9-43bf-ae43-c3a11980abb6",
+    "https://dibsresearch.com/companies/sndk/results/q1-fy27"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-10-02",
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068243/sndkq1-27ex991xpressrelease.htm"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.007041,
+ "seconds": 5.7,
+ "raw_path": "results/swap/low/h-filings-04.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/swap/low/traces/20261220-192327-61738d",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 14035,
+   "outputTokens": 1275
+  },
+  "cost_split": {
+   "total": 0.007041,
+   "linkup": 0.005,
+   "model": 0.002041
+  },
+  "agent_status": "completed",
+  "exa_search_cost": 0.008,
+  "exa_searches": 2
+ }
+}

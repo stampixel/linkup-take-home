@@ -26,7 +26,8 @@ def strict_schema(schema: dict) -> dict:
     def walk(node: dict) -> None:
         if not isinstance(node, dict):
             return
-        node.pop("format", None)
+        for keyword in ("format", "maxItems", "minItems"):
+            node.pop(keyword, None)
         if node.get("type") == "object" or "properties" in node:
             props = node.get("properties", {})
             node["additionalProperties"] = False

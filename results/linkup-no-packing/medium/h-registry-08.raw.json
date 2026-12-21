@@ -1,0 +1,110 @@
+{
+ "id": "20261220-192516-6c7983",
+ "query": "For the German company Atoss Software: which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "The registered seat of ATOSS Software SE is confirmed as Munich (München). The court keeping its commercial register entry is reported as the Amtsgericht München, and the register number as HRB 293304, but both are unconfirmed: the sources disagree, and neither the date of the sources nor their official status resolves the conflict, so these two answers should be treated as low confidence.",
+  "structured": {
+   "register_court": "Amtsgericht München",
+   "register_number": "HRB 293304",
+   "seat_city": "München"
+  },
+  "grounding": [
+   {
+    "field": "register_court",
+    "citations": [
+     {
+      "url": "https://www.atoss.com/de/impressum",
+      "title": "Impressum und Kontakt der ATOSS Software SE",
+      "published": null,
+      "quote": "Handelsregister – Abteilung B (HRB) 29 33 04 Amtsgericht München"
+     },
+     {
+      "url": "https://firmeneintrag.creditreform.de/81671/8170493865/ATOSS_SOFTWARE_SE",
+      "title": "ATOSS Software SE, München | Firmenauskunft",
+      "published": null,
+      "quote": "Das Unternehmen wird beim Amtsgericht 80333 München unter der Handelsregister-Nummer HRB 293304 geführt."
+     },
+     {
+      "url": "https://www.atoss.fr/imprint",
+      "title": "Mentions Légales &amp; Contact",
+      "published": null,
+      "quote": "29 33 04 Amtsgericht München"
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: Munich"
+   },
+   {
+    "field": "register_number",
+    "citations": [
+     {
+      "url": "https://www.atoss.com/de/impressum",
+      "title": "Impressum und Kontakt der ATOSS Software SE",
+      "published": null,
+      "quote": "Handelsregister – Abteilung B (HRB) 29 33 04 Amtsgericht München"
+     },
+     {
+      "url": "https://backend.atoss.com/sites/default/files/2026-03/atoss-jahresfinanzbericht-2025_0.pdf",
+      "title": "Testatsexemplar ATOSS Software SE München Jahresabschluss zum 31. Dezember 2025",
+      "published": null,
+      "quote": "Haftung beschränkt. Die Gesellschaft wird beim Amtsgericht München unter der Handelsregisternummer HRB 293304 beim Amtsgericht München geführt."
+     },
+     {
+      "url": "https://firmeneintrag.creditreform.de/81671/8170493865/ATOSS_SOFTWARE_SE",
+      "title": "ATOSS Software SE, München | Firmenauskunft",
+      "published": null,
+      "quote": "Das Unternehmen wird beim Amtsgericht 80333 München unter der Handelsregister-Nummer HRB 293304 geführt."
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: HRB 124084"
+   },
+   {
+    "field": "seat_city",
+    "citations": [
+     {
+      "url": "https://www.atoss.com/de/unternehmen/investor-relations/nachrichten/atoss-se-umwandlung-erfolgreich-abgeschlossen",
+      "title": "ATOSS Software SE: SE-Umwandlung erfolgreich abgeschlossen",
+      "published": null,
+      "quote": "Die Gesellschaft wird ihren Sitz unverändert in München, Deutschland, haben."
+     },
+     {
+      "url": "https://www.boerse-online.de/dpa-afx/eqs-news-atoss-software-se-se-umwandlung-erfolgreich-abgeschlossen-umsetzung-des-aktiensplits-deutsch-376763.html",
+      "title": "BÖRSE ONLINE: Börsennachrichten &amp; Aktienanalysen",
+      "published": "2024-06-10",
+      "quote": "Die Gesellschaft wird ihren Sitz unverändert in München, Deutschland, haben."
+     },
+     {
+      "url": "https://firmeneintrag.creditreform.de/81671/8170493865/ATOSS_SOFTWARE_SE",
+      "title": "ATOSS Software SE, München | Firmenauskunft",
+      "published": null,
+      "quote": "ATOSS Software SE mit Sitz in München ist im Handelsregister mit der Rechtsform Societas Europaea eingetragen."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Munich"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.082634,
+  "linkup": 0.038,
+  "model": 0.044634
+ },
+ "usage": {
+  "searches": 6,
+  "fetches": 8,
+  "rounds": 4,
+  "modelCalls": 19,
+  "inputTokens": 113903,
+  "outputTokens": 7634
+ },
+ "seconds": 33.89,
+ "trace": "results/linkup-no-packing/medium/traces/20261220-192516-6c7983",
+ "error": null
+}

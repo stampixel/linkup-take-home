@@ -1,0 +1,66 @@
+{
+ "system": "swap",
+ "effort": "low",
+ "task_id": "h-registry-01",
+ "status": "completed",
+ "structured": {
+  "siren": "833 611 742",
+  "registered_office_postal_code": "75006",
+  "creation_date": "2017-11-20"
+ },
+ "text": "The SIREN number of GitGuardian SAS is 833 611 742, the postal code of its registered office is 75006, and its creation date is 2017-11-20.",
+ "fields": {
+  "siren": {
+   "value": "833 611 742",
+   "confidence": "high",
+   "citations": [
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/gitguardian-gitguardian-833611742",
+    "https://www.gitguardian.com/contact-us"
+   ],
+   "granularity": "field"
+  },
+  "registered_office_postal_code": {
+   "value": "75006",
+   "confidence": "high",
+   "citations": [
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/gitguardian-gitguardian-833611742",
+    "https://www.gitguardian.com/legal/legal-notice"
+   ],
+   "granularity": "field"
+  },
+  "creation_date": {
+   "value": "2017-11-20",
+   "confidence": "high",
+   "citations": [
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/gitguardian-gitguardian-833611742",
+    "https://www.manageo.fr/entreprises/833611742.html"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006426,
+ "seconds": 5.16,
+ "raw_path": "results/swap/low/h-registry-01.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/swap/low/traces/20261220-192300-09d759",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 8232,
+   "outputTokens": 1205
+  },
+  "cost_split": {
+   "total": 0.006426,
+   "linkup": 0.005,
+   "model": 0.001426
+  },
+  "agent_status": "completed",
+  "exa_search_cost": 0.012,
+  "exa_searches": 3
+ }
+}

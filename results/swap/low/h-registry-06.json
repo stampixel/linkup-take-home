@@ -1,0 +1,67 @@
+{
+ "system": "swap",
+ "effort": "low",
+ "task_id": "h-registry-06",
+ "status": "completed",
+ "structured": {
+  "register_court": "Amtsgericht Bonn",
+  "register_number": "HRB 6794",
+  "seat_city": "Bonn"
+ },
+ "text": "The registered seat of Deutsche Telekom AG is confirmed to be in Bonn, and its commercial register number is confirmed as HRB 6794. The court keeping the register entry is unconfirmed: sources point to the Amtsgericht Bonn, but they disagree and neither the date nor the official status of the source settles the question, so this answer is uncertain.",
+ "fields": {
+  "register_court": {
+   "value": "Amtsgericht Bonn",
+   "confidence": "low",
+   "citations": [
+    "https://bericht.telekom.com/geschaeftsbericht-2020/anhang/grundlagen-und-methoden/allgemeine-angaben.html",
+    "https://www.telekom.com/de/sites/pflichtangaben-dtag",
+    "https://www.online-handelsregister.de/handelsregisterauszug/nw/Bonn/HRB/6794/Deutsche-Telekom-AG"
+   ],
+   "granularity": "field"
+  },
+  "register_number": {
+   "value": "HRB 6794",
+   "confidence": "high",
+   "citations": [
+    "https://www.telekom.com/en/general/legal-notice",
+    "https://www.online-handelsregister.de/handelsregisterauszug/nw/Bonn/HRB/6794/Deutsche-Telekom-AG"
+   ],
+   "granularity": "field"
+  },
+  "seat_city": {
+   "value": "Bonn",
+   "confidence": "high",
+   "citations": [
+    "https://www.telekom.com/en/general/legal-notice",
+    "https://bericht.telekom.com/geschaeftsbericht-2020/anhang/grundlagen-und-methoden/allgemeine-angaben.html"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.014105,
+ "seconds": 10.56,
+ "raw_path": "results/swap/low/h-registry-06.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/swap/low/traces/20261220-192311-942f90",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 18210,
+   "outputTokens": 2569
+  },
+  "cost_split": {
+   "total": 0.014105,
+   "linkup": 0.011,
+   "model": 0.003105
+  },
+  "agent_status": "completed",
+  "exa_search_cost": 0.012,
+  "exa_searches": 3
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "id": "20261220-192522-c1e3a0",
+ "query": "How much did Cohere pay to acquire AISLE?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The research found one unconfirmed figure: an estimated $350 million (about 7.6 billion crowns), which is not officially disclosed. Sources disagree on it, and neither the date nor the lack of an official statement settles which figure is correct, so the price Cohere paid to acquire AISLE is unconfirmed and low confidence.",
+  "structured": {
+   "purchase_price": "350 million dollars (estimated, 7.6 billion crowns; not officially disclosed)"
+  },
+  "grounding": [
+   {
+    "field": "purchase_price",
+    "citations": [
+     {
+      "url": "https://magica.com/news/cohere-acquires-aisle-stanislav-fort-ai-security",
+      "title": "Cohere acquires AISLE; Stanislav Fort becomes AI security VP | Magica",
+      "published": "2026-11-17",
+      "quote": "A report based on anonymous people close to the transaction and the publication's calculations estimated the price at $350 million, or 7.6 billion Czech crowns."
+     },
+     {
+      "url": "https://meridianews.org/articles/cmwbf8h6j00krq3izdfxjkmhw",
+      "title": "Ondřej Vlček's Two-Year-Old Startup Sold for 7.6 Billion. And It Made Dozens of People Millionaires Through Shares – Czech Republic news in English | Meridia News",
+      "published": "2026-11-10",
+      "quote": "According to voices and calculations we gathered, admittedly also with the help of artificial intelligence, the transaction was worth 350 million dollars, or 7.6 billion crowns."
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: 7,6 miliardy korun (about 350 million dollars; estimate, not official), CZK 7.6 billion (about USD 350 million), mostly in Cohere shares; price not officially disclosed"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.013739,
+  "linkup": 0.011,
+  "model": 0.002739
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 1,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 20417,
+  "outputTokens": 1395
+ },
+ "seconds": 7.77,
+ "trace": "results/swap/low/traces/20261220-192522-c1e3a0",
+ "error": null
+}

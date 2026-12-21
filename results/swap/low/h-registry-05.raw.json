@@ -1,0 +1,80 @@
+{
+ "id": "20261220-192309-5fd259",
+ "query": "For the German company Hensoldt: which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The commercial register entry of Hensoldt AG is kept by the district court (Amtsgericht) of Munich, under register number HRB 258711. Its registered seat is in Taufkirchen.",
+  "structured": {
+   "register_court": "District court of Munich",
+   "register_number": "HRB 258711",
+   "seat_city": "Taufkirchen"
+  },
+  "grounding": [
+   {
+    "field": "register_court",
+    "citations": [
+     {
+      "url": "https://www.hensoldt.net/legal-notice",
+      "title": "Legal Notice | HENSOLDT",
+      "published": null,
+      "quote": "Registration Court: District court of Munich, HRB 258711 VAT identification number: DE 332 900 063 State of registration: Germany"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Amtsgericht München, Local Court of Munich"
+   },
+   {
+    "field": "register_number",
+    "citations": [
+     {
+      "url": "https://www.hensoldt.net/legal-notice",
+      "title": "Legal Notice | HENSOLDT",
+      "published": null,
+      "quote": "Registration Court: District court of Munich, HRB 258711 VAT identification number: DE 332 900 063 State of registration: Germany"
+     },
+     {
+      "url": "https://www.online-handelsregister.de/handelsregisterauszug/by/Muenchen/HRB/258711/HENSOLDT-AG",
+      "title": "Handelsregisterauszug von HENSOLDT AG aus Taufkirchen (HRB 258711)",
+      "published": "2026-07-02",
+      "quote": "Die Firma HENSOLDT AG wird im Handelsregister beim Amtsgericht München in Bayern unter der Handelsregister-Nummer HRB 258711 geführt."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "seat_city",
+    "citations": [
+     {
+      "url": "https://investors.hensoldt.net/media/document/c1c7e7cb-79d9-4b68-b312-f8bc17467fce/assets/HENSOLDT_AG_Articles_of_Association_2025_05_27.pdf?disposition=inline",
+      "title": "ARTICLES OF ASSOCIATION OF HENSOLDT AG",
+      "published": "2025-05-27",
+      "quote": "The Company has its registered office in Taufkirchen, administrative district of Munich, Germany."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006445,
+  "linkup": 0.005,
+  "model": 0.001445
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 7428,
+  "outputTokens": 1405
+ },
+ "seconds": 6.14,
+ "trace": "results/swap/low/traces/20261220-192309-5fd259",
+ "error": null
+}

@@ -1,0 +1,63 @@
+{
+ "system": "swap",
+ "effort": "low",
+ "task_id": "h-filings-07",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 12874000000.0,
+  "net_income_usd": 3663927000.0,
+  "fiscal_quarter_end": "2026-09-30"
+ },
+ "text": "For the quarter ended 30 September 2026, Netflix reported total revenue of $12,874 million and GAAP net income of $3,663,927 thousand (about $3.66 billion). All three facts were confirmed against their sources, so the quarter end date is 2026-09-30.",
+ "fields": {
+  "revenue_usd": {
+   "value": 12874000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 3663927000.0,
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-09-30",
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.008431,
+ "seconds": 8.87,
+ "raw_path": "results/swap/low/h-filings-07.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/swap/low/traces/20261220-192333-9f3226",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 5,
+   "inputTokens": 17048,
+   "outputTokens": 1453
+  },
+  "cost_split": {
+   "total": 0.008431,
+   "linkup": 0.006,
+   "model": 0.002431
+  },
+  "agent_status": "completed",
+  "exa_search_cost": 0.008,
+  "exa_searches": 2
+ }
+}

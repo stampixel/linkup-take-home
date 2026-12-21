@@ -1,0 +1,86 @@
+{
+ "id": "20261220-192246-9a4a0b",
+ "query": "For the German company Deutsche Telekom: which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Deutsche Telekom AG's commercial register entry is kept by the Bonn District Court (Amtsgericht Bonn). Its register number is HRB 6794. Its registered seat is in Bonn.",
+  "structured": {
+   "register_court": "Bonn District Court (Amtsgericht Bonn)",
+   "register_number": "HRB 6794",
+   "seat_city": "Bonn"
+  },
+  "grounding": [
+   {
+    "field": "register_court",
+    "citations": [
+     {
+      "url": "https://www.telekom.com/de/allgemein/impressum",
+      "title": "Impressum | Deutsche Telekom",
+      "published": "2026-09-01",
+      "quote": "Amtsgericht Bonn HRB 6794,"
+     },
+     {
+      "url": "https://report.telekom.com/annual-report-2023/notes/summary-of-accounting-policies/general-information.html",
+      "title": "General information - Deutsche Telekom Annual Report 2023",
+      "published": null,
+      "quote": "The Company was entered into the commercial register of the Bonn District Court (Amtsgericht – HRB 6794) as a stock corporation under the name Deutsche Telekom AG on January 2, 1995."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "register_number",
+    "citations": [
+     {
+      "url": "https://bericht.telekom.com/geschaeftsbericht-2018/anhang/grundlagen-und-methoden/allgemeine-angaben.html",
+      "title": "Allgemeine Angaben - Deutsche Telekom AG Geschäftsbericht 2018",
+      "published": null,
+      "quote": "Die Gesellschaft wurde am 2. Januar 1995 unter der Firma Deutsche Telekom AG in das Handelsregister beim Amtsgericht Bonn (HRB 6794) eingetragen."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "seat_city",
+    "citations": [
+     {
+      "url": "https://www.telekom.com/de/allgemein/impressum",
+      "title": "Impressum | Deutsche Telekom",
+      "published": "2026-09-01",
+      "quote": "Sitz der Gesellschaft Bonn"
+     },
+     {
+      "url": "https://report.telekom.com/annual-report-2023/notes/summary-of-accounting-policies/general-information.html",
+      "title": "General information - Deutsche Telekom Annual Report 2023",
+      "published": null,
+      "quote": "The Company has its registered office in Bonn, Germany."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006712,
+  "linkup": 0.005,
+  "model": 0.001712
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 9568,
+  "outputTokens": 1511
+ },
+ "seconds": 8.31,
+ "trace": "results/linkup-r3/low/traces/20261220-192246-9a4a0b",
+ "error": null
+}

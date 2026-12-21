@@ -1,0 +1,46 @@
+{
+ "system": "swap",
+ "effort": "low",
+ "task_id": "h-traps-07",
+ "status": "completed",
+ "structured": {
+  "purchase_price": "350 million dollars (estimated, 7.6 billion crowns; not officially disclosed)"
+ },
+ "text": "The research found one unconfirmed figure: an estimated $350 million (about 7.6 billion crowns), which is not officially disclosed. Sources disagree on it, and neither the date nor the lack of an official statement settles which figure is correct, so the price Cohere paid to acquire AISLE is unconfirmed and low confidence.",
+ "fields": {
+  "purchase_price": {
+   "value": "350 million dollars (estimated, 7.6 billion crowns; not officially disclosed)",
+   "confidence": "low",
+   "citations": [
+    "https://magica.com/news/cohere-acquires-aisle-stanislav-fort-ai-security",
+    "https://meridianews.org/articles/cmwbf8h6j00krq3izdfxjkmhw"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.013739,
+ "seconds": 7.77,
+ "raw_path": "results/swap/low/h-traps-07.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/swap/low/traces/20261220-192522-c1e3a0",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 20417,
+   "outputTokens": 1395
+  },
+  "cost_split": {
+   "total": 0.013739,
+   "linkup": 0.011,
+   "model": 0.002739
+  },
+  "agent_status": "completed",
+  "exa_search_cost": 0.008,
+  "exa_searches": 2
+ }
+}

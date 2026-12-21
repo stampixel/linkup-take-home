@@ -1,0 +1,67 @@
+{
+ "system": "linkup-no-packing",
+ "effort": "medium",
+ "task_id": "h-registry-07",
+ "status": "completed",
+ "structured": {
+  "register_court": "Montabaur",
+  "register_number": "HRB 25386",
+  "seat_city": "Montabaur"
+ },
+ "text": "The commercial register entry of IONOS Group SE is kept by the Amtsgericht (local court) of Montabaur, under register number HRB 25386. Its registered seat is in Montabaur.",
+ "fields": {
+  "register_court": {
+   "value": "Montabaur",
+   "confidence": "high",
+   "citations": [
+    "https://www.ionos-group.com/imprint.html",
+    "https://firmeneintrag.creditreform.de/56410/8171113974/IONOS_GROUP_SE",
+    "https://www.online-handelsregister.de/handelsregisterauszug/rp/Montabaur/HRB/25386/IONOS-Group-SE"
+   ],
+   "granularity": "field"
+  },
+  "register_number": {
+   "value": "HRB 25386",
+   "confidence": "high",
+   "citations": [
+    "https://www.ionos-group.com/imprint.html",
+    "https://firmeneintrag.creditreform.de/56410/8171113974/IONOS_GROUP_SE",
+    "https://www.online-handelsregister.de/handelsregisterauszug/rp/Montabaur/HRB/25386/IONOS-Group-SE"
+   ],
+   "granularity": "field"
+  },
+  "seat_city": {
+   "value": "Montabaur",
+   "confidence": "high",
+   "citations": [
+    "https://www.ionos-group.com/investor-relations/corporate-governance/voting-rights/release-according-to-article-40-section-1-of-the-wphg-the-german-securities-trading-act-with-the-objective-of-europe-wide-distribution-1.html",
+    "https://firmeneintrag.creditreform.de/56410/8171113974/IONOS_GROUP_SE",
+    "https://www.databyte.de/loesungen/firmensuche/firmenprofil/DE+DB35799090313+Montabaur-HRB-25386"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.024354,
+ "seconds": 7.53,
+ "raw_path": "results/linkup-no-packing/medium/h-registry-07.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-no-packing/medium/traces/20261220-192508-642e78",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 5,
+   "inputTokens": 28014,
+   "outputTokens": 2218
+  },
+  "cost_split": {
+   "total": 0.024354,
+   "linkup": 0.015,
+   "model": 0.009354
+  },
+  "agent_status": "completed"
+ }
+}

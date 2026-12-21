@@ -1,0 +1,240 @@
+{
+ "id": "20261220-192429-5722c2",
+ "query": "For each person, find where they work now and their current job title.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Patrick O'Kain (formerly at Borderless Capital) now works at SVRN, Inc. as Chief Operating Officer. Allan Camhi (formerly at Tanium) now works at iboss as Vice President, Americas Sales. David Cooperman (formerly at Hunter Douglas) now works at Bazooka Brands as Chief Financial Officer. Alexander Barnett (formerly at Core Education Services) is confirmed as Chief Financial Officer, but his current employer was found only in one unofficial source, National Association for Healthcare Quality (NAHQ), so that workplace is uncertain at medium confidence.",
+  "structured": {
+   "rows": [
+    {
+     "person": "Patrick O'Kain",
+     "previously_at": "Borderless Capital",
+     "current_employer": "SVRN, Inc.",
+     "current_title": "Chief Operating Officer"
+    },
+    {
+     "person": "Allan Camhi",
+     "previously_at": "Tanium",
+     "current_employer": "iboss",
+     "current_title": "Vice President, Americas Sales"
+    },
+    {
+     "person": "David Cooperman",
+     "previously_at": "Hunter Douglas",
+     "current_employer": "Bazooka Brands",
+     "current_title": "Chief Financial Officer"
+    },
+    {
+     "person": "Alexander Barnett",
+     "previously_at": "Core Education Services",
+     "current_employer": "National Association for Healthcare Quality (NAHQ)",
+     "current_title": "Chief Financial Officer"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://x.com/sal_ternullo/status/2118090061514145970",
+      "title": "Sal Ternullo on X: \"Patrick O’Kain joined SVRN this week as Chief Operating Officer. Patrick and I worked together for years at KPMG, and he’s someone I trust with the hardest parts of running a business. Before KPMG he led cryptocurrency investigations as a special agent at the DOJ, and most rece… / X",
+      "published": "2026-11-03",
+      "quote": "Patrick O’Kain joined SVRN this week as Chief Operating Officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://x.com/sal_ternullo/status/2118090061514145970",
+      "title": "Sal Ternullo on X: \"Patrick O’Kain joined SVRN this week as Chief Operating Officer. Patrick and I worked together for years at KPMG, and he’s someone I trust with the hardest parts of running a business. Before KPMG he led cryptocurrency investigations as a special agent at the DOJ, and most rece… / X",
+      "published": "2026-11-03",
+      "quote": "Patrick O’Kain joined SVRN this week as Chief Operating Officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://nynewscast.com/iboss-appoints-allan-camhi-as-vice-president-americas-sales-319095/",
+      "title": "iboss Appoints Allan Camhi as Vice President, Americas Sales &#8211; NY Newscast",
+      "published": "2026-12-04",
+      "quote": "iboss today announced the appointment of Allan Camhi as Vice President, Americas Sales."
+     },
+     {
+      "url": "https://business-news-today.com/iboss-hires-tanium-veteran-allan-camhi-as-ai-cybersecurity-market-heads-towards-4-8bn/",
+      "title": "iboss hires Tanium veteran Allan Camhi as AI cybersecurity market heads",
+      "published": "2026-12-04",
+      "quote": "American cloud cybersecurity provider iboss has appointed Allan Camhi as vice president of Americas sales, its fourth senior commercial…"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://nynewscast.com/iboss-appoints-allan-camhi-as-vice-president-americas-sales-319095/",
+      "title": "iboss Appoints Allan Camhi as Vice President, Americas Sales &#8211; NY Newscast",
+      "published": "2026-12-04",
+      "quote": "iboss today announced the appointment of Allan Camhi as Vice President, Americas Sales."
+     },
+     {
+      "url": "https://business-news-today.com/iboss-hires-tanium-veteran-allan-camhi-as-ai-cybersecurity-market-heads-towards-4-8bn/",
+      "title": "iboss hires Tanium veteran Allan Camhi as AI cybersecurity market heads",
+      "published": "2026-12-04",
+      "quote": "iboss Inc., a Boston-based cloud cybersecurity company backed by technology investors Francisco Partners and NightDragon, has appointed Allan Camhi as vice president of Americas sales as it strengthens its commercial operations to address growing demand for artificial intelligence security."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://lifestyle.successfuldaily.com/story/1046336/bazooka-brands-appoints-david-cooperman-as-chief-financial-officer/",
+      "title": "Bazooka Brands Appoints David Cooperman as Chief Financial Officer | lifestyle.successfuldaily.com",
+      "published": "2026-12-08",
+      "quote": "Bazooka Brands, the iconic confectionery company behind some of America's most beloved candy and gum brands, today announced the appointment of David Cooperman as Chief Financial Officer, effective November 10, 2026."
+     },
+     {
+      "url": "https://fairsonline.org/companies/nestle",
+      "title": "Nestlé | FairsOnline",
+      "published": "2026-12-08",
+      "quote": "Bazooka Brands has appointed David Cooperman as Chief Financial Officer, effective November 10, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://lifestyle.successfuldaily.com/story/1046336/bazooka-brands-appoints-david-cooperman-as-chief-financial-officer/",
+      "title": "Bazooka Brands Appoints David Cooperman as Chief Financial Officer | lifestyle.successfuldaily.com",
+      "published": "2026-12-08",
+      "quote": "today announced the appointment of David Cooperman as Chief Financial Officer, effective November 10, 2026."
+     },
+     {
+      "url": "https://fairsonline.org/companies/nestle",
+      "title": "Nestlé | FairsOnline",
+      "published": "2026-12-08",
+      "quote": "Bazooka Brands has appointed David Cooperman as Chief Financial Officer, effective November 10, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://fairsonline.org/nahq-names-alexander-barnett-cfo-effective-december-14-2026",
+      "title": "NAHQ names Alexander Barnett CFO, effective December 14, 2026 | FairsOnline",
+      "published": "2026-12-15",
+      "quote": "The National Association for Healthcare Quality (NAHQ) appointed Alexander Barnett as Chief Financial Officer, effective December 14, 2026, the day of the announcement."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source; other values seen: National Association for Healthcare Quality (NAHQ)"
+   },
+   {
+    "field": "rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://signalnewsbinghamton.com/press-releases/168010/nahq-welcomes-alexander-barnett-as-chief-financial-officer/",
+      "title": "NAHQ Welcomes Alexander Barnett as Chief Financial Officer - SignalNews Binghamton",
+      "published": "2026-12-14",
+      "quote": "today announced that Alexander Barnett will join the organization as Chief Financial Officer, effective December 14, 2026."
+     },
+     {
+      "url": "https://fairsonline.org/nahq-names-alexander-barnett-cfo-effective-december-14-2026",
+      "title": "NAHQ names Alexander Barnett CFO, effective December 14, 2026 | FairsOnline",
+      "published": "2026-12-15",
+      "quote": "The National Association for Healthcare Quality (NAHQ) appointed Alexander Barnett as Chief Financial Officer, effective December 14, 2026, the day of the announcement."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.08024,
+  "linkup": 0.036,
+  "model": 0.04424
+ },
+ "usage": {
+  "searches": 6,
+  "fetches": 6,
+  "rounds": 4,
+  "modelCalls": 17,
+  "inputTokens": 86685,
+  "outputTokens": 6201
+ },
+ "seconds": 27.67,
+ "trace": "results/linkup-no-packing/medium/traces/20261220-192429-5722c2",
+ "error": null
+}

@@ -1,0 +1,176 @@
+{
+ "system": "swap",
+ "effort": "low",
+ "task_id": "h-people-04",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "person": "Patrick O'Kain",
+    "previously_at": "Borderless Capital",
+    "current_employer": "SVRN",
+    "current_title": "Chief Operating Officer"
+   },
+   {
+    "person": "Allan Camhi",
+    "previously_at": "Tanium",
+    "current_employer": "iboss",
+    "current_title": "Vice President, Americas Sales"
+   },
+   {
+    "person": "David Cooperman",
+    "previously_at": "Hunter Douglas",
+    "current_employer": "Bazooka Brands",
+    "current_title": "Chief Financial Officer"
+   },
+   {
+    "person": "Alexander Barnett",
+    "previously_at": "Core Education Services",
+    "current_employer": null,
+    "current_title": "Chief Financial Officer"
+   }
+  ]
+ },
+ "text": "Patrick O'Kain now works at SVRN as Chief Operating Officer. Allan Camhi now works at iboss as Vice President, Americas Sales. David Cooperman now works at Bazooka Brands as Chief Financial Officer. For Alexander Barnett, his current job title is Chief Financial Officer, but no current employer was found: Core Education Services has been ruled out by newer evidence and no other value was found.",
+ "fields": {
+  "rows[0].person": {
+   "value": "Patrick O'Kain",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].previously_at": {
+   "value": "Borderless Capital",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].current_employer": {
+   "value": "SVRN",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/svrn-appoints-patrick-okain-as-chief-operating-officer-302929743.html",
+    "https://linkedin.com/in/patrick-okain"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].current_title": {
+   "value": "Chief Operating Officer",
+   "confidence": "high",
+   "citations": [
+    "https://linkedin.com/in/patrick-okain",
+    "https://www.rootdata.com/member/Patrick%20O'Kain?k=MzU2NjY%3D"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].person": {
+   "value": "Allan Camhi",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].previously_at": {
+   "value": "Tanium",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].current_employer": {
+   "value": "iboss",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/iboss-appoints-allan-camhi-as-vice-president-americas-sales-302958238.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].current_title": {
+   "value": "Vice President, Americas Sales",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/iboss-appoints-allan-camhi-as-vice-president-americas-sales-302958238.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].person": {
+   "value": "David Cooperman",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].previously_at": {
+   "value": "Hunter Douglas",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].current_employer": {
+   "value": "Bazooka Brands",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/bazooka-brands-appoints-david-cooperman-as-chief-financial-officer-302959798.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].current_title": {
+   "value": "Chief Financial Officer",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/bazooka-brands-appoints-david-cooperman-as-chief-financial-officer-302959798.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].person": {
+   "value": "Alexander Barnett",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].previously_at": {
+   "value": "Core Education Services",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].current_employer": {
+   "value": null,
+   "confidence": null,
+   "citations": [
+    "https://www.bentoncourier.com/online_features/press_releases/nahq-welcomes-alexander-barnett-as-chief-financial-officer/article_a42f00a1-a19c-5e3f-a6fb-709bce8b0985.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].current_title": {
+   "value": "Chief Financial Officer",
+   "confidence": "high",
+   "citations": [
+    "https://www.bentoncourier.com/online_features/press_releases/nahq-welcomes-alexander-barnett-as-chief-financial-officer/article_a42f00a1-a19c-5e3f-a6fb-709bce8b0985.html"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.01607,
+ "seconds": 15.72,
+ "raw_path": "results/swap/low/h-people-04.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/swap/low/traces/20261220-192242-03066e",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 30712,
+   "outputTokens": 3998
+  },
+  "cost_split": {
+   "total": 0.01607,
+   "linkup": 0.011,
+   "model": 0.00507
+  },
+  "agent_status": "completed",
+  "exa_search_cost": 0.02,
+  "exa_searches": 5
+ }
+}

@@ -79,3 +79,10 @@ def test_deliberate_subsets_are_not_counted_as_missing():
     assert expected_ids("linkup-no-packing", "medium", tasks, subsets) == {"t0", "t1", "t2"}
     assert expected_ids("exa-r2", "low", tasks, subsets) == {"t5"}
     assert expected_ids("exa", "high", tasks, None) == {f"t{i}" for i in range(6)}
+
+
+def test_baseline_schema_drops_keywords_the_model_api_refuses():
+    from bench.run_baseline import strict_schema
+    s = strict_schema({"type": "object", "properties": {"m": {"type": "array", "maxItems": 12, "minItems": 1, "items": {"type": "object", "properties": {"n": {"type": "string", "format": "date"}}}}}})
+    text = json.dumps(s)
+    assert "maxItems" not in text and "minItems" not in text and s["properties"]["m"]["items"]["additionalProperties"] is False

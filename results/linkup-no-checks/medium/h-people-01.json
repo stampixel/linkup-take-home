@@ -1,0 +1,173 @@
+{
+ "system": "linkup-no-checks",
+ "effort": "medium",
+ "task_id": "h-people-01",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "person": "Vikesh Gumpalli",
+    "previously_at": "NTT DATA",
+    "current_employer": "C1",
+    "current_title": "Chief Executive Officer"
+   },
+   {
+    "person": "Chris Ball",
+    "previously_at": "6sense",
+    "current_employer": "CeriFi",
+    "current_title": "Chief Executive Officer"
+   },
+   {
+    "person": "Trey Hicks",
+    "previously_at": "Visix Inc.",
+    "current_employer": "Maptician",
+    "current_title": "Vice President of Strategic Partnerships and Growth"
+   },
+   {
+    "person": "Grant Roach",
+    "previously_at": "Ares Management",
+    "current_employer": "Weatherford Capital",
+    "current_title": "Vice President"
+   }
+  ]
+ },
+ "text": "Vikesh Gumpalli, formerly at NTT DATA, now works at C1 as Chief Executive Officer. Chris Ball, formerly at 6sense, now works at CeriFi as Chief Executive Officer. Trey Hicks, formerly at Visix Inc., now works at Maptician as Vice President of Strategic Partnerships and Growth. Grant Roach, formerly at Ares Management, now works at Weatherford Capital as Vice President.",
+ "fields": {
+  "rows[0].person": {
+   "value": "Vikesh Gumpalli",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].previously_at": {
+   "value": "NTT DATA",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].current_employer": {
+   "value": "C1",
+   "confidence": "high",
+   "citations": [
+    "https://healthtechnologynet.com/2026/12/09/c1-appoints-vikesh-gumpalli-as-chief-executive-officer/"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].current_title": {
+   "value": "Chief Executive Officer",
+   "confidence": "high",
+   "citations": [
+    "https://healthtechnologynet.com/2026/12/09/c1-appoints-vikesh-gumpalli-as-chief-executive-officer/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].person": {
+   "value": "Chris Ball",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].previously_at": {
+   "value": "6sense",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].current_employer": {
+   "value": "CeriFi",
+   "confidence": "high",
+   "citations": [
+    "https://lifestyle.capitolhilltimes.com/story/1046872/cerifi-appoints-chris-ball-as-chief-executive-officer/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].current_title": {
+   "value": "Chief Executive Officer",
+   "confidence": "high",
+   "citations": [
+    "https://lifestyle.capitolhilltimes.com/story/1046872/cerifi-appoints-chris-ball-as-chief-executive-officer/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].person": {
+   "value": "Trey Hicks",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].previously_at": {
+   "value": "Visix Inc.",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].current_employer": {
+   "value": "Maptician",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/trey-hicks-joins-maptician-as-vice-president-of-strategic-partnerships-and-growth-302946463.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].current_title": {
+   "value": "Vice President of Strategic Partnerships and Growth",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/trey-hicks-joins-maptician-as-vice-president-of-strategic-partnerships-and-growth-302946463.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].person": {
+   "value": "Grant Roach",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].previously_at": {
+   "value": "Ares Management",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].current_employer": {
+   "value": "Weatherford Capital",
+   "confidence": "high",
+   "citations": [
+    "https://pr.smobserved.com/article/Weatherford-Capital-Expands-Sports-Investment-Team-Names-Grant-Roach-as-Vice-President/6afdc67ecf37ec61d091c2d3",
+    "https://www.linkedin.com/in/wwweatherford"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].current_title": {
+   "value": "Vice President",
+   "confidence": "high",
+   "citations": [
+    "https://pr.smobserved.com/article/Weatherford-Capital-Expands-Sports-Investment-Team-Names-Grant-Roach-as-Vice-President/6afdc67ecf37ec61d091c2d3"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.036898,
+ "seconds": 14.19,
+ "raw_path": "results/linkup-no-checks/medium/h-people-01.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-no-checks/medium/traces/20261220-192327-1cced6",
+  "schema_valid": true,
+  "usage": {
+   "searches": 4,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 6,
+   "inputTokens": 34470,
+   "outputTokens": 4204
+  },
+  "cost_split": {
+   "total": 0.036898,
+   "linkup": 0.02,
+   "model": 0.016898
+  },
+  "agent_status": "completed"
+ }
+}

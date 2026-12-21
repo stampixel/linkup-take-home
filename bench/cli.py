@@ -21,7 +21,7 @@ from .run_swap import run_swap
 from .score import score_task
 from .spend import AGENT_PRICE, SEARCH_PRICE, ExaSpend, SpendError
 from .store import Store
-from .tasks import load_tasks
+from .tasks import apply_corrections, load_tasks
 
 
 def _parser() -> argparse.ArgumentParser:
@@ -50,6 +50,7 @@ def _parser() -> argparse.ArgumentParser:
             c.add_argument("--dry-run", action="store_true")
         if name in ("score", "report"):
             c.add_argument("--no-citations", action="store_true")
+            c.add_argument("--corrected", action="store_true", help="also apply <tasks>-corrections.jsonl; writes separate *-corrected outputs")
     return p
 
 
@@ -219,6 +220,8 @@ def main(argv: list[str] | None = None) -> int:
             out = asyncio.run(index_task(t, store, force=args.force))
             print(t.id, {k: f"{sum(v['found'].values())}/{len(v['found'])} {v['seconds']}s" for k, v in out["engines"].items()})
         return 0
+    if args.corrected:
+        tasks = apply_corrections(tasks, pathlib.Path(args.tasks).with_name(pathlib.Path(args.tasks).stem + "-corrections.jsonl"))
     judge = Judge(store.root / "judge_cache.jsonl")
     from .records import RunRecord
     by_task = {t.id: t for t in tasks}
@@ -233,7 +236,7 @@ def main(argv: list[str] | None = None) -> int:
     scores: dict = {}
     for r in records:
         scores.setdefault((r.system, r.effort), []).append(score_task(by_task[r.task_id], r, judge))
-    stem = pathlib.Path(args.tasks).stem  # one set of outputs per task file: report-headline.md, report-samples.md, ...
+    stem = pathlib.Path(args.tasks).stem + ("-corrected" if args.corrected else "")  # one set of outputs per task file: report-headline.md, report-samples.md, ...
     (store.root / f"scores-{stem}.json").write_text(json.dumps({f"{k[0]}|{k[1]}": [s.__dict__ for s in v] for k, v in scores.items()}, indent=1))
     citations = {}
     if not args.no_citations:

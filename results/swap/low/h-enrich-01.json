@@ -1,0 +1,197 @@
+{
+ "system": "swap",
+ "effort": "low",
+ "task_id": "h-enrich-01",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Emcor",
+    "chief_executive": "Anthony J. Guzzi",
+    "head_office_city": "Norwalk"
+   },
+   {
+    "company": "Waters Corporation",
+    "chief_executive": "Udit Batra",
+    "head_office_city": null
+   },
+   {
+    "company": "C.H. Robinson",
+    "chief_executive": "Dave Bozeman",
+    "head_office_city": "Eden Prairie, MN"
+   },
+   {
+    "company": "NiSource",
+    "chief_executive": null,
+    "head_office_city": "Merrillville, Indiana"
+   },
+   {
+    "company": "Amcor",
+    "chief_executive": "Peter Konieczny",
+    "head_office_city": "Zurich"
+   },
+   {
+    "company": "Apollo Global Management",
+    "chief_executive": null,
+    "head_office_city": "New York"
+   }
+  ]
+ },
+ "text": "Emcor's head office is confirmed in Norwalk, but its CEO Anthony J. Guzzi is unconfirmed because the support is undated or older than 12 months. Waters Corporation's CEO Udit Batra is unconfirmed for the same reason, and no page supported a head office city for Waters. C.H. Robinson's head office is confirmed in Eden Prairie, MN, while CEO Dave Bozeman is unconfirmed because the support is undated or older than 12 months. For NiSource, no CEO was found, and the head office city Merrillville, Indiana is unconfirmed because it rests on one unofficial source. Amcor's head office is confirmed in Zurich, but CEO Peter Konieczny is unconfirmed because he rests on one unofficial source. For Apollo Global Management, no CEO was found, and the head office city New York is unconfirmed because it rests on one unofficial source.",
+ "fields": {
+  "rows[0].company": {
+   "value": "Emcor",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Anthony J. Guzzi",
+   "confidence": "medium",
+   "citations": [
+    "https://emcorgroup.com/about-us/executive-team/anthony-j-guzzi",
+    "https://ceotracker.co.uk/company/EME",
+    "https://www.oakmoat.com/executive/1306045"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Norwalk",
+   "confidence": "high",
+   "citations": [
+    "https://emcorgroup.com/investor-relations/directors-officers"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Waters Corporation",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Udit Batra",
+   "confidence": "medium",
+   "citations": [
+    "https://ir.waters.com/News--Events/newsroom/news-details/2020/Waters-Corporation-Names-Udit-Batra-President-and-Chief-Executive-Officer/default.aspx",
+    "https://www.waters.com/nextgen/en/about-waters/leadership.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].company": {
+   "value": "C.H. Robinson",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Dave Bozeman",
+   "confidence": "medium",
+   "citations": [
+    "https://www.chrobinson.com/en-us/about-us/leadership/dave-bozeman/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Eden Prairie, MN",
+   "confidence": "high",
+   "citations": [
+    "https://www.chrobinson.com/en-us/about-us/newsroom/press-releases/2023/06-06-23-dave-bozeman-chief-executive-officer/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "NiSource",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].head_office_city": {
+   "value": "Merrillville, Indiana",
+   "confidence": "medium",
+   "citations": [
+    "https://www.bloomberg.com/news/articles/2022-01-28/activist-elliott-discloses-nisource-stake-endorses-ceo-shift"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Amcor",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Peter Konieczny",
+   "confidence": "medium",
+   "citations": [
+    "https://stockanalysis.com/stocks/amcr/company/"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "Zurich",
+   "confidence": "high",
+   "citations": [
+    "https://www.amcor.com/news/amcor-appoints-peter-konieczny-ceo"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Apollo Global Management",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].head_office_city": {
+   "value": "New York",
+   "confidence": "medium",
+   "citations": [
+    "https://www.fidelity.co.uk/factsheet-data/factsheet/US03769M1062-apollo-global-management-inc/profile"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.01799,
+ "seconds": 18.19,
+ "raw_path": "results/swap/low/h-enrich-01.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/swap/low/traces/20261220-192418-7aa5bd",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 47671,
+   "outputTokens": 4446
+  },
+  "cost_split": {
+   "total": 0.01799,
+   "linkup": 0.011,
+   "model": 0.00699
+  },
+  "agent_status": "completed",
+  "exa_search_cost": 0.028,
+  "exa_searches": 7
+ }
+}

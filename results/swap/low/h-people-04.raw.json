@@ -1,0 +1,246 @@
+{
+ "id": "20261220-192242-03066e",
+ "query": "For each person, find where they work now and their current job title.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Patrick O'Kain now works at SVRN as Chief Operating Officer. Allan Camhi now works at iboss as Vice President, Americas Sales. David Cooperman now works at Bazooka Brands as Chief Financial Officer. For Alexander Barnett, his current job title is Chief Financial Officer, but no current employer was found: Core Education Services has been ruled out by newer evidence and no other value was found.",
+  "structured": {
+   "rows": [
+    {
+     "person": "Patrick O'Kain",
+     "previously_at": "Borderless Capital",
+     "current_employer": "SVRN",
+     "current_title": "Chief Operating Officer"
+    },
+    {
+     "person": "Allan Camhi",
+     "previously_at": "Tanium",
+     "current_employer": "iboss",
+     "current_title": "Vice President, Americas Sales"
+    },
+    {
+     "person": "David Cooperman",
+     "previously_at": "Hunter Douglas",
+     "current_employer": "Bazooka Brands",
+     "current_title": "Chief Financial Officer"
+    },
+    {
+     "person": "Alexander Barnett",
+     "previously_at": "Core Education Services",
+     "current_employer": null,
+     "current_title": "Chief Financial Officer"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/svrn-appoints-patrick-okain-as-chief-operating-officer-302929743.html",
+      "title": "SVRN Appoints Patrick O'Kain as Chief Operating Officer",
+      "published": "2026-11-04",
+      "quote": "SVRN Appoints Patrick O'Kain as Chief Operating Officer"
+     },
+     {
+      "url": "https://linkedin.com/in/patrick-okain",
+      "title": "Patrick O'Kain",
+      "published": "2026-12-09",
+      "quote": "Chief Operating Officer at SVRN"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://linkedin.com/in/patrick-okain",
+      "title": "Patrick O'Kain",
+      "published": "2026-12-09",
+      "quote": "Chief Operating Officer at SVRN"
+     },
+     {
+      "url": "https://www.rootdata.com/member/Patrick%20O'Kain?k=MzU2NjY%3D",
+      "title": "Patrick O'Kain Introduction and Work History_RootData | RootData",
+      "published": null,
+      "quote": "Patrick O'Kain is the Chief Operating Officer of SVRN, leading operations, product strategy and corporate development."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/iboss-appoints-allan-camhi-as-vice-president-americas-sales-302958238.html",
+      "title": "iboss Appoints Allan Camhi as Vice President, Americas Sales",
+      "published": "2026-12-04",
+      "quote": "iboss today announced the appointment of Allan Camhi as Vice President, Americas Sales."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/iboss-appoints-allan-camhi-as-vice-president-americas-sales-302958238.html",
+      "title": "iboss Appoints Allan Camhi as Vice President, Americas Sales",
+      "published": "2026-12-04",
+      "quote": "iboss today announced the appointment of Allan Camhi as Vice President, Americas Sales."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/bazooka-brands-appoints-david-cooperman-as-chief-financial-officer-302959798.html",
+      "title": "Bazooka Brands Appoints David Cooperman as Chief Financial Officer",
+      "published": "2026-12-08",
+      "quote": "Bazooka Brands, the iconic confectionery company behind some of America's most beloved candy and gum brands, today announced the appointment of David Cooperman as Chief Financial Officer, effective November 10, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/bazooka-brands-appoints-david-cooperman-as-chief-financial-officer-302959798.html",
+      "title": "Bazooka Brands Appoints David Cooperman as Chief Financial Officer",
+      "published": "2026-12-08",
+      "quote": "Bazooka Brands, the iconic confectionery company behind some of America's most beloved candy and gum brands, today announced the appointment of David Cooperman as Chief Financial Officer, effective November 10, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://www.bentoncourier.com/online_features/press_releases/nahq-welcomes-alexander-barnett-as-chief-financial-officer/article_a42f00a1-a19c-5e3f-a6fb-709bce8b0985.html",
+      "title": "NAHQ Welcomes Alexander Barnett as Chief Financial Officer | Press Releases | bentoncourier.com",
+      "published": "2026-12-14",
+      "quote": "Barnett most recently served as Executive Vice President of Finance and Administration at Core Education Services, where he partnered with executive leadership on financial strategy, corporate development, and organizational growth."
+     }
+    ],
+    "confidence": null,
+    "note": "Core Education ruled out by newer evidence; no other value found",
+    "checked": [
+     "https://linkedin.com/in/patrick-okain",
+     "https://www.prnewswire.com/news-releases/svrn-appoints-patrick-okain-as-chief-operating-officer-302929743.html",
+     "https://www.rootdata.com/member/Patrick%20O'Kain?k=MzU2NjY%3D",
+     "https://app.dealroom.co/news/feed/svrn-appoints-ex-borderless-capital-partner-patrick-o-kain-as-chief-operating-officer",
+     "https://www.tokenpost.com/news/people/50022",
+     "https://in.investing.com/news/stock-market-news/svrn-appoints-patrick-okain-as-chief-operating-officer-93CH-5680820",
+     "https://www.linkedin.com/posts/patrick-okain_venture-stablecoins-tokenization-activity-7422643203826384896-jByD",
+     "https://www.panabee.com/news/svrn-appoints-patrick-o-kain-as-coo-amid-operational-pivot",
+     "https://cryptolately.com/people/patrick-okain",
+     "https://www.streetinsider.com/Management+Changes/SVRN+names+Patrick+OKain+as+chief+operating+officer/27290337.html",
+     "https://www.prnewswire.com/news-releases/iboss-appoints-allan-camhi-as-vice-president-americas-sales-302958238.html",
+     "https://www.linkedin.com/posts/allancamhi_i-spent-two-and-a-half-years-at-tanium-and-activity-7530607404812587008-ntIU",
+     "https://linkedin.com/in/allancamhi",
+     "https://app.dealroom.co/news/feed/iboss-hires-tanium-and-tibco-veteran-allan-camhi-to-lead-americas-sales",
+     "https://people.equilar.com/bio/org/iboss-inc/4344061",
+     "https://www.linkedin.com/posts/allancamhi_tanium-atlas-now-generally-available-for-activity-7508197178285150229-CeP3",
+     "https://www.linkedin.com/posts/allancamhi_autonomousit-unstoppablebusiness-exposuremanagement-activity-7503184648651522048-mTrz",
+     "https://siliconvalleyinvestclub.com/de/companies/tanium/team/orion-hindawi/",
+     "https://www.linkedin.com/posts/allancamhi_thrilled-to-welcome-ben-schultz-to-tanium-activity-7425490586608136192-pKcg",
+     "https://www.tanium.com/leadership"
+    ]
+   },
+   {
+    "field": "rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://www.bentoncourier.com/online_features/press_releases/nahq-welcomes-alexander-barnett-as-chief-financial-officer/article_a42f00a1-a19c-5e3f-a6fb-709bce8b0985.html",
+      "title": "NAHQ Welcomes Alexander Barnett as Chief Financial Officer | Press Releases | bentoncourier.com",
+      "published": "2026-12-14",
+      "quote": "today announced that Alexander Barnett will join the organization as Chief Financial Officer, effective December 14, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: EVP, Finance & Administration, Senior Vice President"
+   }
+  ],
+  "unfilled": [
+   "rows[3].current_employer"
+  ]
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.01607,
+  "linkup": 0.011,
+  "model": 0.00507
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 1,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 30712,
+  "outputTokens": 3998
+ },
+ "seconds": 15.72,
+ "trace": "results/swap/low/traces/20261220-192242-03066e",
+ "error": null
+}

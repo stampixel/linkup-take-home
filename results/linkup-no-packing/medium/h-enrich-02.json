@@ -1,0 +1,209 @@
+{
+ "system": "linkup-no-packing",
+ "effort": "medium",
+ "task_id": "h-enrich-02",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Steel Dynamics",
+    "chief_executive": "Mark D. Millett",
+    "head_office_city": "Fort Wayne"
+   },
+   {
+    "company": "Kinder Morgan",
+    "chief_executive": "Kimberly A. Dang",
+    "head_office_city": "Houston"
+   },
+   {
+    "company": "Atmos Energy",
+    "chief_executive": "J. Kevin Akers",
+    "head_office_city": "Dallas"
+   },
+   {
+    "company": "FedEx",
+    "chief_executive": "Raj Subramaniam",
+    "head_office_city": "Memphis"
+   },
+   {
+    "company": "Marsh McLennan",
+    "chief_executive": "John Doyle",
+    "head_office_city": "New York City"
+   },
+   {
+    "company": "Veralto",
+    "chief_executive": null,
+    "head_office_city": null
+   }
+  ]
+ },
+ "text": "Steel Dynamics is headquartered in Fort Wayne (confirmed), and its CEO is reported as Mark D. Millett, but this is unconfirmed: the support is undated or older than 12 months, so it may be out of date. Kinder Morgan is headquartered in Houston (confirmed), and its CEO is reported as Kimberly A. Dang, unconfirmed because the support is undated or older than 12 months. Atmos Energy is headquartered in Dallas (confirmed), and its CEO is reported as J. Kevin Akers, unconfirmed because it rests on one unofficial source. FedEx is headquartered in Memphis (confirmed), and its CEO is reported as Raj Subramaniam, but sources disagree and neither date nor officialness settles it, so this is low confidence. Marsh McLennan's CEO is John Doyle and its head office is in New York City, both confirmed. No answer could be found for Veralto's CEO or head office city, because no page supported a value.",
+ "fields": {
+  "rows[0].company": {
+   "value": "Steel Dynamics",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Mark D. Millett",
+   "confidence": "medium",
+   "citations": [
+    "https://www.steeldynamics.com/mark-d-millett/"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Fort Wayne",
+   "confidence": "high",
+   "citations": [
+    "https://fwnbc.marketminute.com/quote/NQ:STLD/faq",
+    "https://www.ibisworld.com/united-states/company/steel-dynamics-inc/411657/",
+    "https://sg.finance.yahoo.com/quote/STLD/profile/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Kinder Morgan",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Kimberly A. Dang",
+   "confidence": "medium",
+   "citations": [
+    "https://ir.kindermorgan.com/news/news-details/2025/Kinder-Morgan-Announces-2026-Financial-Expectations/default.aspx",
+    "https://koalagains.com/stocks/XETRA/2KD/management-team"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Houston",
+   "confidence": "high",
+   "citations": [
+    "https://ir.kindermorgan.com/news/news-details/2014/Company-Profile-for-Kinder-Morgan/default.aspx",
+    "https://graphiq.ai/dossier/kinder-morgan",
+    "https://www.sonicwallet.com/companies/kinder-morgan"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Atmos Energy",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "J. Kevin Akers",
+   "confidence": "medium",
+   "citations": [
+    "https://ceotracker.co.uk/company/ATO"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Dallas",
+   "confidence": "high",
+   "citations": [
+    "https://www.sonicwallet.com/companies/atmos-energy",
+    "https://aktiencheck.de/pflichtmeldungen/us/0000731802-26-000131",
+    "https://www.globaldata.com/company-profile/atmos-energy-corp/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "FedEx",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Raj Subramaniam",
+   "confidence": "low",
+   "citations": [
+    "https://www.fedex.com/en-us/about/leadership/raj-subramaniam.html",
+    "https://ceotracker.co.uk/company/FDX",
+    "https://exa.ai/exapedia/fedex"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Memphis",
+   "confidence": "high",
+   "citations": [
+    "https://en.wikipedia.org/wiki/FedEx",
+    "https://www.zoominfo.com/hq/fedex-office-address/14155984",
+    "https://exa.ai/exapedia/fedex"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Marsh McLennan",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "John Doyle",
+   "confidence": "high",
+   "citations": [
+    "https://ceotracker.co.uk/company/MRSH",
+    "https://geo.sig.ai/brands/marsh-mclennan",
+    "https://www.globaldata.com/company-profile/marsh-mclennan-companies-inc/executives/"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "New York City",
+   "confidence": "high",
+   "citations": [
+    "https://www.marshmclennan.com/news-events/2025/december/marsh-mclennan-appoints-mike-mathews-digital-infrastructure-leader.html",
+    "https://corpdigest.com/company/marsh-mclennan",
+    "https://en.wikipedia.org/wiki/Marsh_McLennan"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Veralto",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].head_office_city": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  }
+ },
+ "cost": 0.077123,
+ "seconds": 17.75,
+ "raw_path": "results/linkup-no-packing/medium/h-enrich-02.raw.json",
+ "error": null,
+ "stop_reason": "budget",
+ "extra": {
+  "trace": "results/linkup-no-packing/medium/traces/20261220-192701-ff4d6e",
+  "schema_valid": true,
+  "usage": {
+   "searches": 10,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 12,
+   "inputTokens": 77447,
+   "outputTokens": 7893
+  },
+  "cost_split": {
+   "total": 0.077123,
+   "linkup": 0.05,
+   "model": 0.027123
+  },
+  "agent_status": "completed"
+ }
+}

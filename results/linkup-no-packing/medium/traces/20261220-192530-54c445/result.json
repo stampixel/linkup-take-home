@@ -1,0 +1,86 @@
+{
+ "id": "20261220-192530-54c445",
+ "query": "What were Hilton Worldwide's total revenue and GAAP net income for its most recent fiscal quarter reported on or before 30 November 2026? Answer in US dollars.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Hilton Worldwide's GAAP net income for the quarter ended September 30, 2026 (its most recent quarter reported on or before 30 November 2026) was $536 million, confirmed. Its total revenue for that quarter was reported as $3.325 billion, but this is unconfirmed: it comes from only one unofficial source with medium confidence, so it should be treated as uncertain.",
+  "structured": {
+   "revenue_usd": 3325000000.0,
+   "net_income_usd": 536000000.0,
+   "fiscal_quarter_end": "September 30, 2026"
+  },
+  "grounding": [
+   {
+    "field": "revenue_usd",
+    "citations": [
+     {
+      "url": "https://walnutinvest.com/stocks/hlt/earnings",
+      "title": "Hilton Worldwide Holdings (HLT) Earnings: Q3 2026 Results and Next Report Date - Walnut AI Investing App",
+      "published": "2026-11-08",
+      "quote": "| Revenue | $3,325 million | $3,120 million | up 7% |"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "net_income_usd",
+    "citations": [
+     {
+      "url": "https://ir.hilton.com/news-events/investor-news/detail/419/hilton-reports-third-quarter-results",
+      "title": "Hilton Reports Third Quarter Results :: Investor Relations Hilton Worldwide Holdings Inc. (HLT)",
+      "published": "2026-10-27",
+      "quote": "**Net income was $536 million for the third quarter**"
+     },
+     {
+      "url": "https://www.stocktitan.net/sec-filings/HLT/10-q-hilton-worldwide-holdings-inc-quarterly-earnings-report-f6c72e81cecc.html",
+      "title": "Hilton Q3 2026 earnings: profit climbs to $536M | HLT Quarterly Report (10-Q)",
+      "published": "2026-10-27",
+      "quote": "Hilton Worldwide Holdings Inc. reported third-quarter 2026 revenue of $3.325 billion, versus $3.120 billion a year earlier, and net income attributable to Hilton stockholders of $536 million, versus $420 million."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "fiscal_quarter_end",
+    "citations": [
+     {
+      "url": "https://ir.hilton.com/news-events/investor-news/detail/419/hilton-reports-third-quarter-results",
+      "title": "Hilton Reports Third Quarter Results :: Investor Relations Hilton Worldwide Holdings Inc. (HLT)",
+      "published": "2026-10-27",
+      "quote": "For the three months ended September 30, 2026, diluted EPS was $2.37 and diluted EPS, adjusted for special items, was $2.45, compared to $1.78 and $2.11, respectively, for the three months ended September 30, 2025."
+     },
+     {
+      "url": "https://walnutinvest.com/stocks/hlt/earnings",
+      "title": "Hilton Worldwide Holdings (HLT) Earnings: Q3 2026 Results and Next Report Date - Walnut AI Investing App",
+      "published": "2026-11-08",
+      "quote": "Hilton reported revenue of $3,325 million for Q3 2026, the quarter ended September 30, 2026, against $3,120 million in Q3 2025 (up 7%)."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.058756,
+  "linkup": 0.021,
+  "model": 0.037756
+ },
+ "usage": {
+  "searches": 3,
+  "fetches": 6,
+  "rounds": 4,
+  "modelCalls": 14,
+  "inputTokens": 81333,
+  "outputTokens": 3538
+ },
+ "seconds": 29.79,
+ "trace": "results/linkup-no-packing/medium/traces/20261220-192530-54c445",
+ "error": null
+}

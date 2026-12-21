@@ -133,3 +133,31 @@ def test_tasks_with_no_graded_field_do_not_count_as_zero():
     scores = [TaskScore("a", {"x": "correct"}, 1.0), TaskScore("b", {}, 0.0)]
     s = summarize(scores, [_rec("linkup", "low", "a"), _rec("linkup", "low", "b")])
     assert s["task_score"] == 1.0 and s["tasks"] == 1 and s["ungraded_tasks"] == 1
+
+
+def test_citation_pages_are_fetched_in_parallel_once_each():
+    import asyncio
+    from bench.citations import check_citations
+
+    class Slow:
+        def __init__(self):
+            self.now = self.peak = 0
+            self.urls = []
+
+        async def get(self, url):
+            self.urls.append(url)
+            self.now += 1
+            self.peak = max(self.peak, self.now)
+            await asyncio.sleep(0.01)
+            self.now -= 1
+            return "Jane Doe runs Acme"
+
+    recs = []
+    for i in range(12):
+        r = rec("Jane Doe")
+        r.effort, r.fields = f"e{i}", {"name": FieldOut("Jane Doe", "high", [f"https://x.example/{i}", "https://shared.example"], "field")}
+        recs.append(r)
+    slow = Slow()
+    out = asyncio.run(check_citations([TASK], recs, slow))
+    assert len(out) == 12 and set(out.values()) == {"supported"}
+    assert 1 < slow.peak <= 8 and slow.urls.count("https://shared.example") == 1
