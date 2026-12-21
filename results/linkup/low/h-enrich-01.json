@@ -1,0 +1,187 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "h-enrich-01",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Emcor",
+    "chief_executive": "Anthony J. Guzzi",
+    "head_office_city": "Norwalk, Connecticut"
+   },
+   {
+    "company": "Waters Corporation",
+    "chief_executive": null,
+    "head_office_city": "Milford, Massachusetts"
+   },
+   {
+    "company": "C.H. Robinson",
+    "chief_executive": "Dave Bozeman",
+    "head_office_city": null
+   },
+   {
+    "company": "NiSource",
+    "chief_executive": "Lloyd Yates",
+    "head_office_city": null
+   },
+   {
+    "company": "Amcor",
+    "chief_executive": null,
+    "head_office_city": null
+   },
+   {
+    "company": "Apollo Global Management",
+    "chief_executive": null,
+    "head_office_city": null
+   }
+  ]
+ },
+ "text": "Waters Corporation's head office is confirmed in Milford, Massachusetts, but no page supported a value for its CEO. For Emcor, Anthony J. Guzzi is the CEO and Norwalk, Connecticut the head office, both unconfirmed: the CEO support is undated or older than 12 months (medium confidence), and the city rests on one unofficial source (medium confidence). For C.H. Robinson and NiSource, Dave Bozeman and Lloyd Yates are the CEOs, unconfirmed because their support is undated or older than 12 months (medium confidence), and no page supported a head office city for either. No page supported a value for the CEO or head office city of Amcor or Apollo Global Management, so these have no answer.",
+ "fields": {
+  "rows[0].company": {
+   "value": "Emcor",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Anthony J. Guzzi",
+   "confidence": "medium",
+   "citations": [
+    "https://newyork.citybuzz.co/article/484283/anthony-j-guzzi-elected-chairman-of-the-board-of-directors-of-emcor-group",
+    "https://emcorgroup.com/investor-relations",
+    "https://ceotracker.co.uk/company/EME"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Norwalk, Connecticut",
+   "confidence": "medium",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Emcor"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Waters Corporation",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].head_office_city": {
+   "value": "Milford, Massachusetts",
+   "confidence": "high",
+   "citations": [
+    "https://whomakethis.com/who-owns-waters-corporation/",
+    "https://finranks.com/stock/wat/profile"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "C.H. Robinson",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Dave Bozeman",
+   "confidence": "medium",
+   "citations": [
+    "https://www.chrobinson.com/en-us/about-us/leadership/dave-bozeman/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].company": {
+   "value": "NiSource",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Lloyd Yates",
+   "confidence": "medium",
+   "citations": [
+    "https://www.nisource.com/company/leadership/lloyd-yates"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].company": {
+   "value": "Amcor",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].head_office_city": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].company": {
+   "value": "Apollo Global Management",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].head_office_city": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  }
+ },
+ "cost": 0.019395,
+ "seconds": 20.7,
+ "raw_path": "results/linkup/low/h-enrich-01.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-190958-85a1db",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 23043,
+   "outputTokens": 4182
+  },
+  "cost_split": {
+   "total": 0.019395,
+   "linkup": 0.015,
+   "model": 0.004395
+  },
+  "agent_status": "completed"
+ }
+}

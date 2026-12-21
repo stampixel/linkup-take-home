@@ -1,0 +1,240 @@
+{
+ "id": "20261220-191206-7e5247",
+ "query": "For each person, find where they work now and their current job title.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Chuck Shehadi (formerly at Solugen) now works at unspun as Chief Executive Officer. Simon Kendall (formerly at TOM FORD FASHION) now works at Rhone as President. Brian Matthews (formerly at itel) now works at Cisive as Chief Executive Officer. Kevin Marcus (formerly at WestCap) now works at Green Street as Chief Executive Officer.",
+  "structured": {
+   "rows": [
+    {
+     "person": "Chuck Shehadi",
+     "previously_at": "Solugen",
+     "current_employer": "unspun",
+     "current_title": "Chief Executive Officer"
+    },
+    {
+     "person": "Simon Kendall",
+     "previously_at": "TOM FORD FASHION",
+     "current_employer": "Rhone",
+     "current_title": "President"
+    },
+    {
+     "person": "Brian Matthews",
+     "previously_at": "itel",
+     "current_employer": "Cisive",
+     "current_title": "Chief Executive Officer"
+    },
+    {
+     "person": "Kevin Marcus",
+     "previously_at": "WestCap",
+     "current_employer": "Green Street",
+     "current_title": "Chief Executive Officer"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://finance.yahoo.com/technology/articles/unspun-appoints-chuck-shehadi-chief-140000509.html",
+      "title": "unspun Appoints Chuck Shehadi as Chief Executive Officer",
+      "published": "2026-11-16",
+      "quote": "unspun, the B Corp behind OneWeave™ 3D weaving, has named Chuck Shehadi as Chief Executive Officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://finance.yahoo.com/technology/articles/unspun-appoints-chuck-shehadi-chief-140000509.html",
+      "title": "unspun Appoints Chuck Shehadi as Chief Executive Officer",
+      "published": "2026-11-16",
+      "quote": "16, 2026 /PRNewswire/ -- unspun, the B Corp behind OneWeave™ 3D weaving, has named Chuck Shehadi as Chief Executive Officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: CEO"
+   },
+   {
+    "field": "rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://www.webull.com/news/16024408258978816",
+      "title": "Rhone Appoints Simon Kendall as Its First-Ever President",
+      "published": "2026-12-02",
+      "quote": "Rhone, the performance-led lifestyle brand built to drive sustained progress, today announced the appointment of Simon Kendall as its first-ever President."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://www.webull.com/news/16024408258978816",
+      "title": "Rhone Appoints Simon Kendall as Its First-Ever President",
+      "published": "2026-12-02",
+      "quote": "Rhone, the performance-led lifestyle brand built to drive sustained progress, today announced the appointment of Simon Kendall as its first-ever President."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/cisive-appoints-brian-matthews-as-chief-executive-officer-302925442.html",
+      "title": "Cisive Appoints Brian Matthews as Chief Executive Officer",
+      "published": "2026-11-02",
+      "quote": "He previously served as CEO of itel, where he led the strategic transformation of the business, evolving the company from a services-focused offering to a premier data and analytics platform serving the P&C insurance industry."
+     },
+     {
+      "url": "https://pulse2.com/cisive-appoints-brian-matthews-as-ceo-to-expand-background-screening-and-workforce-risk-management/",
+      "title": "Cisive Appoints Brian Matthews As CEO To Expand Background Screening And Workforce Risk Management",
+      "published": null,
+      "quote": "Cisive, a provider of background screening, workforce risk management, and compliance technology, has appointed Brian Matthews as Chief Executive Officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://techrseries.com/hrtechnology/cisive-appoints-brian-matthews-as-chief-executive-officer/",
+      "title": "Cisive Appoints Brian Matthews as Chief Executive Officer",
+      "published": "2026-11-03",
+      "quote": "Cisive, a leading provider of technology and compliance-driven background screening, workforce risk management, and data services, announced it has appointed Brian Matthews as Chief Executive Officer."
+     },
+     {
+      "url": "https://www.linkedin.com/in/bdmatthews99",
+      "title": "Brian Matthews",
+      "published": null,
+      "quote": "We’re excited to welcome Brian Matthews as Cisive’s new Chief Executive Officer!"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://locationdecision.com/p/movers-shakers-hot-jobs-nov-25-2026",
+      "title": "Movers, Shakers &amp; Hot Jobs: Fort Worth Lands Frisco&#x27;s Top Recruiter, Sacramento Picks a GO-Biz Veteran and Xcel Hires From Microsoft",
+      "published": "2026-11-25",
+      "quote": "Real estate data and analytics firm **Green Street** has named **Kevin Marcus** CEO."
+     },
+     {
+      "url": "https://www.greenstreet.com/kevin-marcus/",
+      "title": "Kevin Marcus - Green Street",
+      "published": "2026-11-17",
+      "quote": "Kevin Marcus is the Chief Executive Officer of Green Street and a financial technology executive with three decades of experience…"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://worldlifestyler.com/green-street-appoints-kevin-marcus-as-chief-executive-officer/",
+      "title": "Green Street Appoints Kevin Marcus as Chief Executive Officer - World Lifestyler",
+      "published": "2026-11-17",
+      "quote": "Nov. 17, 2026 /PRNewswire/ — Green Street, a premier provider of independent data, research, analytics, news and advisory services for the global real assets industry, today announced that its Board of Directors has appointed Kevin Marcus as Chief Executive Officer."
+     },
+     {
+      "url": "https://faribai.com/2026/11/28/green-street-ceo/",
+      "title": "Kevin Marcus Takes Charge of Green Street’s Next Phase - Faribai",
+      "published": "2026-11-28",
+      "quote": "Kevin Marcus has been appointed chief executive officer."
+     },
+     {
+      "url": "https://www.greenstreet.com/kevin-marcus/",
+      "title": "Kevin Marcus - Green Street",
+      "published": "2026-11-17",
+      "quote": "Kevin Marcus is the Chief Executive Officer of Green Street and a financial technology executive with three decades of experience…"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: CEO"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.067043,
+  "linkup": 0.031,
+  "model": 0.036043
+ },
+ "usage": {
+  "searches": 5,
+  "fetches": 7,
+  "rounds": 3,
+  "modelCalls": 15,
+  "inputTokens": 68545,
+  "outputTokens": 6039
+ },
+ "seconds": 41.93,
+ "trace": "results/linkup/medium/traces/20261220-191206-7e5247",
+ "error": null
+}

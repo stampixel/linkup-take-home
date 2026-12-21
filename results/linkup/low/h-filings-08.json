@@ -1,0 +1,61 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "h-filings-08",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 114477000000.0,
+  "net_income_usd": 30711000000.0,
+  "fiscal_quarter_end": "2026-09-26"
+ },
+ "text": "Apple's most recent fiscal quarter reported on or before 30 November 2026 ended 2026-09-26, which is confirmed. Total revenue of $114,477 million and GAAP net income of $30,711 million were found, but each rests on only one unofficial source with medium confidence, so they are unverified and should not be treated as confirmed figures.",
+ "fields": {
+  "revenue_usd": {
+   "value": 114477000000.0,
+   "confidence": "medium",
+   "citations": [
+    "https://www.ventureatlas.org/news/2026-11-02-apple-q4-results"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 30711000000.0,
+   "confidence": "medium",
+   "citations": [
+    "https://www.ventureatlas.org/news/2026-11-02-apple-q4-results"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-09-26",
+   "confidence": "high",
+   "citations": [
+    "https://investor.apple.com/investor-relations/default.aspx?amp=&amp="
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006426,
+ "seconds": 6.41,
+ "raw_path": "results/linkup/low/h-filings-08.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-190854-1a82df",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 9251,
+   "outputTokens": 1002
+  },
+  "cost_split": {
+   "total": 0.006426,
+   "linkup": 0.005,
+   "model": 0.001426
+  },
+  "agent_status": "completed"
+ }
+}

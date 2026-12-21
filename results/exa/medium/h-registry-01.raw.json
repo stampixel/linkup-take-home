@@ -1,0 +1,104 @@
+{
+ "id": "agent_run_a299502e784d4c5384d39395a44e2f6d",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "GitGuardian : SIREN 833611742, code postal du siège 75006, date de création 2017-11-20.",
+  "grounding": [
+   {
+    "field": "structured.siren",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/gitguardian-gitguardian-833611742",
+      "title": "L’Annuaire des Entreprises — GITGUARDIAN"
+     },
+     {
+      "url": "https://www.gitguardian.com/legal/legal-notice",
+      "title": "GitGuardian — Legal Notice"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.registered_office_postal_code",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/gitguardian-gitguardian-833611742",
+      "title": "L’Annuaire des Entreprises — GITGUARDIAN"
+     },
+     {
+      "url": "https://www.gitguardian.com/legal/legal-notice",
+      "title": "GitGuardian — Legal Notice"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.creation_date",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/gitguardian-gitguardian-833611742",
+      "title": "L’Annuaire des Entreprises — GITGUARDIAN"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "siren": "833611742",
+   "creation_date": "2017-11-20",
+   "registered_office_postal_code": "75006"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company GitGuardian?",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "siren",
+    "registered_office_postal_code",
+    "creation_date"
+   ],
+   "properties": {
+    "siren": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "9 digits"
+    },
+    "creation_date": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "YYYY-MM-DD"
+    },
+    "registered_office_postal_code": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:10:24.604Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:10:36.997Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "id": "agent_run_e9ed24672c524014826a51e55afebfdc",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Deutsche Telekom AG’s commercial register entry is kept by Amtsgericht Bonn under HRB 6794; its registered seat is Bonn.",
+  "grounding": [
+   {
+    "field": "structured.register_court",
+    "citations": [
+     {
+      "url": "https://www.telekom.com/de/allgemein/impressum",
+      "title": "Impressum | Deutsche Telekom"
+     },
+     {
+      "url": "https://bericht.telekom.com/geschaeftsbericht-2025/anhang/grundlagen-und-methoden/allgemeine-angaben.html",
+      "title": "Allgemeine Angaben - Deutsche Telekom Geschäftsbericht 2025"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.register_number",
+    "citations": [
+     {
+      "url": "https://www.telekom.com/de/allgemein/impressum",
+      "title": "Impressum | Deutsche Telekom"
+     },
+     {
+      "url": "https://bericht.telekom.com/geschaeftsbericht-2025/anhang/grundlagen-und-methoden/allgemeine-angaben.html",
+      "title": "Allgemeine Angaben - Deutsche Telekom Geschäftsbericht 2025"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.seat_city",
+    "citations": [
+     {
+      "url": "https://www.telekom.com/de/allgemein/impressum",
+      "title": "Impressum | Deutsche Telekom"
+     },
+     {
+      "url": "https://bericht.telekom.com/geschaeftsbericht-2025/anhang/grundlagen-und-methoden/allgemeine-angaben.html",
+      "title": "Allgemeine Angaben - Deutsche Telekom Geschäftsbericht 2025"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "seat_city": "Bonn",
+   "register_court": "Amtsgericht Bonn",
+   "register_number": "HRB 6794"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "For the German company Deutsche Telekom: which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "register_court",
+    "register_number",
+    "seat_city"
+   ],
+   "properties": {
+    "seat_city": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "register_court": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "register_number": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "for example HRB 12345"
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:11:19.115Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:11:30.896Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

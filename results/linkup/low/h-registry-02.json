@@ -1,0 +1,63 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "h-registry-02",
+ "status": "completed",
+ "structured": {
+  "siren": "851035329",
+  "registered_office_postal_code": "92150",
+  "creation_date": "2019-05-16"
+ },
+ "text": "The SIREN number of Chapsvision is 851035329, and the postal code of its registered office is 92150. The creation date is unconfirmed: a single unofficial source gives 2019-05-16, but this is only medium confidence and could not be verified against an official register.",
+ "fields": {
+  "siren": {
+   "value": "851035329",
+   "confidence": "high",
+   "citations": [
+    "https://www.chapsvision.com/fr/mentions-legales/",
+    "https://fr.wikipedia.org/wiki/ChapsVision"
+   ],
+   "granularity": "field"
+  },
+  "registered_office_postal_code": {
+   "value": "92150",
+   "confidence": "high",
+   "citations": [
+    "https://www.chapsvision.com/fr/mentions-legales/",
+    "https://www.contract-factory.com/infosocietes/chapsvision-851035329"
+   ],
+   "granularity": "field"
+  },
+  "creation_date": {
+   "value": "2019-05-16",
+   "confidence": "medium",
+   "citations": [
+    "https://france.welipro.com/entreprise/chapsvision-851035329"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006658,
+ "seconds": 7.76,
+ "raw_path": "results/linkup/low/h-registry-02.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-190808-b62802",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 10655,
+   "outputTokens": 1184
+  },
+  "cost_split": {
+   "total": 0.006658,
+   "linkup": 0.005,
+   "model": 0.001658
+  },
+  "agent_status": "completed"
+ }
+}

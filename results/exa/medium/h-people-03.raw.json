@@ -1,0 +1,207 @@
+{
+ "id": "agent_run_2eeabb8291394526b8e66b0d369fede6",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Current employers and titles as of December 21, 2026.",
+  "grounding": [
+   {
+    "field": "structured.rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://www.linkedin.com/posts/envestnet_excited-to-share-that-jane-graham-has-joined-activity-7523427786255048704-Ogad",
+      "title": "Envestnet announcement"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://www.linkedin.com/posts/envestnet_excited-to-share-that-jane-graham-has-joined-activity-7523427786255048704-Ogad",
+      "title": "Envestnet announcement"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/fabric-appoints-chuck-hector-chief-revenue-officer-302970394.html",
+      "title": "Fabric Appoints Chuck Hector Chief Revenue Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/fabric-appoints-chuck-hector-chief-revenue-officer-302970394.html",
+      "title": "Fabric Appoints Chuck Hector Chief Revenue Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://www.morningstar.com/news/pr-newswire/20261214cg18268/introhive-strengthens-executive-leadership-team-to-advance-relationship-intelligence-in-the-ai-era",
+      "title": "Introhive executive leadership announcement"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://www.morningstar.com/news/pr-newswire/20261214cg18268/introhive-strengthens-executive-leadership-team-to-advance-relationship-intelligence-in-the-ai-era",
+      "title": "Introhive executive leadership announcement"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://synova.global/",
+      "title": "Synova Global"
+     },
+     {
+      "url": "https://fxnewsgroup.com/forex-news/executives/synova-hires-crypto-com-exec-neda-parliaros-as-coo/",
+      "title": "Synova hires Crypto.com executive Neda Parliaros as COO"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://synova.global/",
+      "title": "Synova Global"
+     },
+     {
+      "url": "https://fxnewsgroup.com/forex-news/executives/synova-hires-crypto-com-exec-neda-parliaros-as-coo/",
+      "title": "Synova hires Crypto.com executive Neda Parliaros as COO"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "person": "Jane Graham",
+     "current_title": "Senior Vice President, Client Experience",
+     "previously_at": "UKG",
+     "current_employer": "Envestnet"
+    },
+    {
+     "person": "Chuck Hector",
+     "current_title": "Chief Revenue Officer",
+     "previously_at": "Upside",
+     "current_employer": "Fabric"
+    },
+    {
+     "person": "Michelle Bradbury",
+     "current_title": "Chief Product Officer",
+     "previously_at": "6sense",
+     "current_employer": "Introhive"
+    },
+    {
+     "person": "Neda Parliaros",
+     "current_title": "Chief Operating Officer and Head of Capital Markets",
+     "previously_at": "Crypto.com",
+     "current_employer": "Synova Global"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "person": "Jane Graham",
+     "previously_at": "UKG"
+    },
+    {
+     "person": "Chuck Hector",
+     "previously_at": "Upside"
+    },
+    {
+     "person": "Michelle Bradbury",
+     "previously_at": "6sense"
+    },
+    {
+     "person": "Neda Parliaros",
+     "previously_at": "Crypto.com"
+    }
+   ]
+  },
+  "query": "For each person, find where they work now and their current job title.",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "rows"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "person",
+       "previously_at",
+       "current_employer",
+       "current_title"
+      ],
+      "properties": {
+       "person": {
+        "type": "string"
+       },
+       "current_title": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "previously_at": {
+        "type": "string"
+       },
+       "current_employer": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:09:28.205Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:09:52.311Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

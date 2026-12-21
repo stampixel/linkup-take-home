@@ -1,0 +1,378 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_46afaa88376e43ff936f0b01639e04af",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:11:46.328Z"
+  },
+  "t": 0.237
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_46afaa88376e43ff936f0b01639e04af",
+   "status": "running"
+  },
+  "t": 0.237
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_46afaa88376e43ff936f0b01639e04af_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "c3ff37f9-be4e-4337-b153-b10cc89306ab",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_46afaa88376e43ff936f0b01639e04af",
+   "output_index": 0
+  },
+  "t": 5.657
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_46afaa88376e43ff936f0b01639e04af_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_46afaa88376e43ff936f0b01639e04af",
+   "output_index": 0
+  },
+  "t": 5.657
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/55785/000162828026070754/kmb-20260930.htm",
+    "title": "KIMBERLY CLARK CORP Form 10-Q for the period ended September 30, 2026",
+    "callId": "c3ff37f9-be4e-4337-b153-b10cc89306ab"
+   }
+  },
+  "t": 5.657
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/55785/000162828026070754/R2.htm",
+    "callId": "c3ff37f9-be4e-4337-b153-b10cc89306ab"
+   }
+  },
+  "t": 5.658
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/55785/000162828026070514/kmbq32026ex-991.htm",
+    "title": "KIMBERLY CLARK CORP Form 8-K filed November 5, 2026: Exhibit 99.1, EARNINGS RELEASE",
+    "callId": "c3ff37f9-be4e-4337-b153-b10cc89306ab"
+   }
+  },
+  "t": 5.658
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.investor.kimberly-clark.com/static-files/b0e86920-2eed-4608-9031-42cb888317b2",
+    "callId": "c3ff37f9-be4e-4337-b153-b10cc89306ab"
+   }
+  },
+  "t": 5.658
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://kimberlyclark.gcs-web.com/static-files/73ca8b3d-5554-41a1-9040-bb374a80221f",
+    "callId": "c3ff37f9-be4e-4337-b153-b10cc89306ab"
+   }
+  },
+  "t": 5.658
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.investor.kimberly-clark.com/events-and-presentations",
+    "title": "Events & Presentations | Kimberly-Clark Corporation",
+    "callId": "c3ff37f9-be4e-4337-b153-b10cc89306ab"
+   }
+  },
+  "t": 5.658
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.investor.kimberly-clark.com/static-files/d175a759-48fe-47e7-8f99-566179f48137",
+    "callId": "c3ff37f9-be4e-4337-b153-b10cc89306ab"
+   }
+  },
+  "t": 5.658
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.investor.kimberly-clark.com/financial",
+    "title": "Financial | Kimberly-Clark Corporation",
+    "callId": "c3ff37f9-be4e-4337-b153-b10cc89306ab"
+   }
+  },
+  "t": 5.658
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.investor.kimberly-clark.com/press-releases",
+    "title": "Press Releases | Kimberly-Clark Corporation",
+    "callId": "c3ff37f9-be4e-4337-b153-b10cc89306ab"
+   }
+  },
+  "t": 5.658
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Kimberly-Clark's Q3 2026 financial results",
+   "tool": "search",
+   "callId": "c3ff37f9-be4e-4337-b153-b10cc89306ab"
+  },
+  "t": 5.658
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_46afaa88376e43ff936f0b01639e04af_1",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "d8ec4c88-2a31-4611-98dd-2bd9b040a1ba",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_46afaa88376e43ff936f0b01639e04af",
+   "output_index": 1
+  },
+  "t": 9.707
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_46afaa88376e43ff936f0b01639e04af_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_46afaa88376e43ff936f0b01639e04af",
+   "output_index": 1
+  },
+  "t": 9.707
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_46afaa88376e43ff936f0b01639e04af_2",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "eabbef26-4a8a-4eb7-b81a-53b8ce4bc425",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_46afaa88376e43ff936f0b01639e04af",
+   "output_index": 2
+  },
+  "t": 9.707
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_46afaa88376e43ff936f0b01639e04af_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_46afaa88376e43ff936f0b01639e04af",
+   "output_index": 2
+  },
+  "t": 9.707
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting contents on Kimberly-Clark’s Q3 2026 financials",
+   "tool": "contents",
+   "callId": "d8ec4c88-2a31-4611-98dd-2bd9b040a1ba"
+  },
+  "t": 9.708
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/55785/000162828026070514/kmbq32026ex-991.htm",
+    "title": "Document",
+    "callId": "d8ec4c88-2a31-4611-98dd-2bd9b040a1ba"
+   }
+  },
+  "t": 9.708
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/55785/000162828026070754/kmb-20260930.htm",
+    "title": "kmb-20260930",
+    "callId": "d8ec4c88-2a31-4611-98dd-2bd9b040a1ba"
+   }
+  },
+  "t": 9.708
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.investor.kimberly-clark.com/static-files/b0e86920-2eed-4608-9031-42cb888317b2",
+    "title": "b0e86920-2eed-4608-9031-42cb888317b2",
+    "callId": "eabbef26-4a8a-4eb7-b81a-53b8ce4bc425"
+   }
+  },
+  "t": 9.708
+ },
+ {
+  "event": "agent_run.tool.code_started",
+  "data": {
+   "callId": "2a550264-305f-4a3b-aa2f-463e693ef433"
+  },
+  "t": 15.345
+ },
+ {
+  "event": "agent_run.tool.code_finished",
+  "data": {
+   "callId": "2a550264-305f-4a3b-aa2f-463e693ef433",
+   "status": "ok",
+   "fetches": 0,
+   "searches": 0,
+   "durationMs": 8,
+   "stdoutBytes": 3
+  },
+  "t": 15.345
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Validating Kimberly-Clark’s third-quarter 2026 financial figures",
+   "tool": "code",
+   "callId": "2a550264-305f-4a3b-aa2f-463e693ef433"
+  },
+  "t": 15.345
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_46afaa88376e43ff936f0b01639e04af",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Kimberly-Clark's most recent fiscal quarter reported by November 30, 2026 was the quarter ended September 30, 2026. Reported total net sales were $4,134 million and GAAP net income was $1,800 million.",
+    "grounding": [
+     {
+      "field": "structured.revenue_usd",
+      "citations": [
+       {
+        "url": "https://www.sec.gov/Archives/edgar/data/55785/000162828026070514/kmbq32026ex-991.htm",
+        "title": "Kimberly-Clark Announces Third Quarter Results"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.net_income_usd",
+      "citations": [
+       {
+        "url": "https://www.sec.gov/Archives/edgar/data/55785/000162828026070514/kmbq32026ex-991.htm",
+        "title": "Kimberly-Clark Announces Third Quarter Results"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.fiscal_quarter_end",
+      "citations": [
+       {
+        "url": "https://www.sec.gov/Archives/edgar/data/55785/000162828026070754/kmb-20260930.htm",
+        "title": "Kimberly-Clark Form 10-Q for the quarter ended September 30, 2026"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "revenue_usd": 4134000000,
+     "net_income_usd": 1800000000,
+     "fiscal_quarter_end": "2026-09-30"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "What were Kimberly-Clark's total revenue and GAAP net income for its most recent fiscal quarter reported on or before 30 November 2026? Answer in US dollars.",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "revenue_usd",
+      "net_income_usd",
+      "fiscal_quarter_end"
+     ],
+     "properties": {
+      "revenue_usd": {
+       "type": [
+        "number",
+        "null"
+       ],
+       "description": "total revenue for the quarter, in US dollars"
+      },
+      "net_income_usd": {
+       "type": [
+        "number",
+        "null"
+       ],
+       "description": "GAAP net income for the quarter, in US dollars; negative for a loss"
+      },
+      "fiscal_quarter_end": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "YYYY-MM-DD"
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:11:46.328Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:12:03.043Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 17.531
+ }
+]

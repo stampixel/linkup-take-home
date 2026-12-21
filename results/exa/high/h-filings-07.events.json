@@ -1,0 +1,275 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_bf274409db7242b2a5c63d2cd070fc7a",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:16:28.244Z"
+  },
+  "t": 0.231
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_bf274409db7242b2a5c63d2cd070fc7a",
+   "status": "running"
+  },
+  "t": 0.231
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_bf274409db7242b2a5c63d2cd070fc7a_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "349c2f5b-5f55-470a-8941-55a05d8824db",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_bf274409db7242b2a5c63d2cd070fc7a",
+   "output_index": 0
+  },
+  "t": 4.152
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_bf274409db7242b2a5c63d2cd070fc7a_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_bf274409db7242b2a5c63d2cd070fc7a",
+   "output_index": 0
+  },
+  "t": 4.152
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm",
+    "title": "nflx-20260930",
+    "callId": "349c2f5b-5f55-470a-8941-55a05d8824db"
+   }
+  },
+  "t": 4.152
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm",
+    "title": "NETFLIX INC Form 8-K filed October 20, 2026: Exhibit 99.1",
+    "callId": "349c2f5b-5f55-470a-8941-55a05d8824db"
+   }
+  },
+  "t": 4.152
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.cnbc.com/2026/10/20/netflix-nflx-earnings-q3-2026.html",
+    "title": "Netflix (NFLX) earnings Q3 2026",
+    "callId": "349c2f5b-5f55-470a-8941-55a05d8824db"
+   }
+  },
+  "t": 4.152
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://ir.netflix.net/financials/sec-filings/sec-filings-details/default.aspx?FilingId=19863734",
+    "title": "Netflix - Financials - SEC Filings - SEC Filings Details",
+    "callId": "349c2f5b-5f55-470a-8941-55a05d8824db"
+   }
+  },
+  "t": 4.153
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1065280/0001065280-26-000290.txt",
+    "callId": "349c2f5b-5f55-470a-8941-55a05d8824db"
+   }
+  },
+  "t": 4.153
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Netflix's Q3 2026 earnings figures",
+   "tool": "search",
+   "callId": "349c2f5b-5f55-470a-8941-55a05d8824db"
+  },
+  "t": 4.153
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_bf274409db7242b2a5c63d2cd070fc7a_1",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "ea7ac768-538f-4f9e-a605-f6662396b3b4",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_bf274409db7242b2a5c63d2cd070fc7a",
+   "output_index": 1
+  },
+  "t": 4.153
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_bf274409db7242b2a5c63d2cd070fc7a_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_bf274409db7242b2a5c63d2cd070fc7a",
+   "output_index": 1
+  },
+  "t": 4.153
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm",
+    "title": "nflx-20260930",
+    "callId": "ea7ac768-538f-4f9e-a605-f6662396b3b4"
+   }
+  },
+  "t": 4.153
+ },
+ {
+  "event": "agent_run.tool.code_started",
+  "data": {
+   "callId": "8a9a6f65-21b3-4aaf-a3c9-1f71ad3fb7f6"
+  },
+  "t": 6.544
+ },
+ {
+  "event": "agent_run.tool.code_finished",
+  "data": {
+   "callId": "8a9a6f65-21b3-4aaf-a3c9-1f71ad3fb7f6",
+   "status": "ok",
+   "fetches": 0,
+   "searches": 0,
+   "durationMs": 7,
+   "stdoutBytes": 3
+  },
+  "t": 6.544
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Checking Netflix's third-quarter 2026 financial figures",
+   "tool": "code",
+   "callId": "8a9a6f65-21b3-4aaf-a3c9-1f71ad3fb7f6"
+  },
+  "t": 6.544
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_bf274409db7242b2a5c63d2cd070fc7a",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 60,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 2
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "",
+    "grounding": [
+     {
+      "field": "structured.revenue_usd",
+      "citations": [
+       {
+        "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.net_income_usd",
+      "citations": [
+       {
+        "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.fiscal_quarter_end",
+      "citations": [
+       {
+        "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "revenue_usd": 12874176000,
+     "net_income_usd": 3663927000,
+     "fiscal_quarter_end": "2026-09-30"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "What were Netflix's total revenue and GAAP net income for its most recent fiscal quarter reported on or before 30 November 2026? Answer in US dollars.",
+    "effort": "high",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "revenue_usd",
+      "net_income_usd",
+      "fiscal_quarter_end"
+     ],
+     "properties": {
+      "revenue_usd": {
+       "type": [
+        "number",
+        "null"
+       ],
+       "description": "total revenue for the quarter, in US dollars"
+      },
+      "net_income_usd": {
+       "type": [
+        "number",
+        "null"
+       ],
+       "description": "GAAP net income for the quarter, in US dollars; negative for a loss"
+      },
+      "fiscal_quarter_end": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "YYYY-MM-DD"
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:16:28.244Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:16:34.545Z",
+   "costDollars": {
+    "total": 0.5,
+    "emails": 0,
+    "search": 0.3,
+    "agentCompute": 0.2,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 6.683
+ }
+]

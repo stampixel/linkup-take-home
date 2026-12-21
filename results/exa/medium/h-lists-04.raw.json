@@ -1,0 +1,192 @@
+{
+ "id": "agent_run_79b0c44e3d0b4ae69fbb996e39e52ce8",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "The official curl release table lists seven public curl releases from January 7 through December 9, 2026; all are on or before December 20, 2026.",
+  "grounding": [
+   {
+    "field": "structured.releases[0]",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/releases.html",
+      "title": "curl - Release Table"
+     },
+     {
+      "url": "https://curl.se/docs/releases.csv",
+      "title": "curl release data"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.releases[1]",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/releases.html",
+      "title": "curl - Release Table"
+     },
+     {
+      "url": "https://curl.se/docs/releases.csv",
+      "title": "curl release data"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.releases[2]",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/releases.html",
+      "title": "curl - Release Table"
+     },
+     {
+      "url": "https://curl.se/docs/releases.csv",
+      "title": "curl release data"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.releases[3]",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/releases.html",
+      "title": "curl - Release Table"
+     },
+     {
+      "url": "https://curl.se/docs/releases.csv",
+      "title": "curl release data"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.releases[4]",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/releases.html",
+      "title": "curl - Release Table"
+     },
+     {
+      "url": "https://curl.se/docs/releases.csv",
+      "title": "curl release data"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.releases[5]",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/releases.html",
+      "title": "curl - Release Table"
+     },
+     {
+      "url": "https://curl.se/docs/releases.csv",
+      "title": "curl release data"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.releases[6]",
+    "citations": [
+     {
+      "url": "https://curl.se/docs/releases.html",
+      "title": "curl - Release Table"
+     },
+     {
+      "url": "https://curl.se/docs/releases.csv",
+      "title": "curl release data"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "releases": [
+    {
+     "version": "8.18.0",
+     "release_date": "2026-01-07"
+    },
+    {
+     "version": "8.19.0",
+     "release_date": "2026-03-11"
+    },
+    {
+     "version": "8.20.0",
+     "release_date": "2026-04-29"
+    },
+    {
+     "version": "8.21.0",
+     "release_date": "2026-06-24"
+    },
+    {
+     "version": "8.22.0",
+     "release_date": "2026-09-02"
+    },
+    {
+     "version": "8.23.0",
+     "release_date": "2026-10-14"
+    },
+    {
+     "version": "8.24.0",
+     "release_date": "2026-12-09"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "List every curl release published in calendar year 2026 (up to 20 December 2026), with the release date of each.",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "releases"
+   ],
+   "properties": {
+    "releases": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "version",
+       "release_date"
+      ],
+      "properties": {
+       "version": {
+        "type": "string"
+       },
+       "release_date": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "Release date, YYYY-MM-DD"
+       }
+      }
+     },
+     "maxItems": 12
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:12:43.528Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:13:00.291Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

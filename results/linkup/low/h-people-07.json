@@ -1,0 +1,174 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "h-people-07",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "person": "Chuck Shehadi",
+    "previously_at": "Solugen",
+    "current_employer": "unspun",
+    "current_title": "Chief Executive Officer"
+   },
+   {
+    "person": "Simon Kendall",
+    "previously_at": "TOM FORD FASHION",
+    "current_employer": "Rhone",
+    "current_title": "President"
+   },
+   {
+    "person": "Brian Matthews",
+    "previously_at": "itel",
+    "current_employer": "Cisive",
+    "current_title": "Chief Executive Officer"
+   },
+   {
+    "person": "Kevin Marcus",
+    "previously_at": "WestCap",
+    "current_employer": "Green Street",
+    "current_title": "CEO"
+   }
+  ]
+ },
+ "text": "Chuck Shehadi now works at unspun as Chief Executive Officer. Simon Kendall now works at Rhone as President. Brian Matthews now works at Cisive as Chief Executive Officer. For Kevin Marcus, one unofficial source suggests he works at Green Street as CEO, but this is only medium confidence because it rests on a single unofficial source and was not independently verified.",
+ "fields": {
+  "rows[0].person": {
+   "value": "Chuck Shehadi",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].previously_at": {
+   "value": "Solugen",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].current_employer": {
+   "value": "unspun",
+   "confidence": "high",
+   "citations": [
+    "https://finance.yahoo.com/technology/articles/unspun-appoints-chuck-shehadi-chief-140000509.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].current_title": {
+   "value": "Chief Executive Officer",
+   "confidence": "high",
+   "citations": [
+    "https://finance.yahoo.com/technology/articles/unspun-appoints-chuck-shehadi-chief-140000509.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].person": {
+   "value": "Simon Kendall",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].previously_at": {
+   "value": "TOM FORD FASHION",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].current_employer": {
+   "value": "Rhone",
+   "confidence": "high",
+   "citations": [
+    "https://www.webull.com/news/16024408258978816"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].current_title": {
+   "value": "President",
+   "confidence": "high",
+   "citations": [
+    "https://www.webull.com/news/16024408258978816"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].person": {
+   "value": "Brian Matthews",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].previously_at": {
+   "value": "itel",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].current_employer": {
+   "value": "Cisive",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/cisive-appoints-brian-matthews-as-chief-executive-officer-302925442.html",
+    "https://pulse2.com/cisive-appoints-brian-matthews-as-ceo-to-expand-background-screening-and-workforce-risk-management/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].current_title": {
+   "value": "Chief Executive Officer",
+   "confidence": "high",
+   "citations": [
+    "https://hrtechedge.com/hr-technology/cisive-names-brian-matthews-ceo-to-drive-hrtech-growth/",
+    "https://www.cisive.com/blog/welcoming-brian-matthews"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].person": {
+   "value": "Kevin Marcus",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].previously_at": {
+   "value": "WestCap",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].current_employer": {
+   "value": "Green Street",
+   "confidence": "medium",
+   "citations": [
+    "https://www.commercialsearch.com/news/cre-people-on-the-move/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].current_title": {
+   "value": "CEO",
+   "confidence": "medium",
+   "citations": [
+    "https://www.commercialsearch.com/news/cre-people-on-the-move/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.018597,
+ "seconds": 14.57,
+ "raw_path": "results/linkup/low/h-people-07.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-190753-634465",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 20918,
+   "outputTokens": 3011
+  },
+  "cost_split": {
+   "total": 0.018597,
+   "linkup": 0.015,
+   "model": 0.003597
+  },
+  "agent_status": "completed"
+ }
+}

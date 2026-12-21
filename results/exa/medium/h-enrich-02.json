@@ -1,0 +1,200 @@
+{
+ "system": "exa",
+ "effort": "medium",
+ "task_id": "h-enrich-02",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Steel Dynamics",
+    "chief_executive": "Mark D. Millett",
+    "head_office_city": "Fort Wayne"
+   },
+   {
+    "company": "Kinder Morgan",
+    "chief_executive": "Kimberly Allen Dang",
+    "head_office_city": "Houston"
+   },
+   {
+    "company": "Atmos Energy",
+    "chief_executive": "Kevin Akers",
+    "head_office_city": "Dallas"
+   },
+   {
+    "company": "FedEx",
+    "chief_executive": "Raj Subramaniam",
+    "head_office_city": "Memphis"
+   },
+   {
+    "company": "Marsh McLennan",
+    "chief_executive": "John Q. Doyle",
+    "head_office_city": "New York City"
+   },
+   {
+    "company": "Veralto",
+    "chief_executive": "Jennifer L. Honeycutt",
+    "head_office_city": "Waltham"
+   }
+  ]
+ },
+ "text": "Current chief executives and head-office cities for the six companies, based on official company leadership, contact, investor-relations, and regulatory pages.",
+ "fields": {
+  "rows[0].company": {
+   "value": "Steel Dynamics",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Mark D. Millett",
+   "confidence": "high",
+   "citations": [
+    "https://www.steeldynamics.com/leadership/",
+    "https://www.steeldynamics.com/contact-us/"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Fort Wayne",
+   "confidence": "high",
+   "citations": [
+    "https://www.steeldynamics.com/leadership/",
+    "https://www.steeldynamics.com/contact-us/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Kinder Morgan",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Kimberly Allen Dang",
+   "confidence": "high",
+   "citations": [
+    "https://kindermorgan.com/About-Us/Management"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Houston",
+   "confidence": "high",
+   "citations": [
+    "https://kindermorgan.com/About-Us/Management"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Atmos Energy",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Kevin Akers",
+   "confidence": "high",
+   "citations": [
+    "https://www.investors.atmosenergy.com/governance/executive-management/default.aspx",
+    "https://www.atmosenergy.com/company/contact-us/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Dallas",
+   "confidence": "high",
+   "citations": [
+    "https://www.investors.atmosenergy.com/governance/executive-management/default.aspx",
+    "https://www.atmosenergy.com/company/contact-us/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "FedEx",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Raj Subramaniam",
+   "confidence": "high",
+   "citations": [
+    "https://www.fedex.com/en-us/about/leadership.html",
+    "https://investors.fedex.com/shareowner-services/ir-contacts/default.aspx"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Memphis",
+   "confidence": "high",
+   "citations": [
+    "https://www.fedex.com/en-us/about/leadership.html",
+    "https://investors.fedex.com/shareowner-services/ir-contacts/default.aspx"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Marsh McLennan",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "John Q. Doyle",
+   "confidence": "high",
+   "citations": [
+    "https://www.marsh.com/content/mmc-web/mmc-v2/en/about/leadership.html",
+    "https://www.sec.gov/Archives/edgar/data/62709/000006270926000022/mrsh-20251231.htm"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "New York City",
+   "confidence": "high",
+   "citations": [
+    "https://www.marsh.com/content/mmc-web/mmc-v2/en/about/leadership.html",
+    "https://www.sec.gov/Archives/edgar/data/62709/000006270926000022/mrsh-20251231.htm"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Veralto",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Jennifer L. Honeycutt",
+   "confidence": "high",
+   "citations": [
+    "https://www.veralto.com/leadership/",
+    "https://www.veralto.com/contact/"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Waltham",
+   "confidence": "high",
+   "citations": [
+    "https://www.veralto.com/leadership/",
+    "https://www.veralto.com/contact/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.1,
+ "seconds": 38.85064729186706,
+ "raw_path": "results/exa/medium/h-enrich-02.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_1cbc4065a2d94ffdb4585c8cb0b8f99f",
+  "usage": {
+   "emails": 0,
+   "searches": 12,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.4
+  },
+  "events_path": "results/exa/medium/h-enrich-02.events.json"
+ }
+}

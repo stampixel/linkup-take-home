@@ -1,0 +1,59 @@
+{
+ "system": "exa",
+ "effort": "low",
+ "task_id": "h-registry-05",
+ "status": "completed",
+ "structured": {
+  "seat_city": "Taufkirchen",
+  "register_court": "Amtsgericht München",
+  "register_number": "HRB 258711"
+ },
+ "text": "Hensoldt AG's commercial register entry is kept by the District Court of Munich (Amtsgericht München) under register number HRB 258711, with its registered seat in Taufkirchen, Germany.",
+ "fields": {
+  "seat_city": {
+   "value": "Taufkirchen",
+   "confidence": "high",
+   "citations": [
+    "https://www.hensoldt.net/legal-notice",
+    "https://handelsregister-online.de/firma/hensoldt-ag-muenchen-hrb-258711",
+    "https://opencorpdata.com/lei/894500686FYLLZD3M624"
+   ],
+   "granularity": "field"
+  },
+  "register_court": {
+   "value": "Amtsgericht München",
+   "confidence": "high",
+   "citations": [
+    "https://www.hensoldt.net/legal-notice",
+    "https://handelsregister-online.de/firma/hensoldt-ag-muenchen-hrb-258711",
+    "https://opencorpdata.com/lei/894500686FYLLZD3M624"
+   ],
+   "granularity": "field"
+  },
+  "register_number": {
+   "value": "HRB 258711",
+   "confidence": "high",
+   "citations": [
+    "https://www.hensoldt.net/legal-notice",
+    "https://handelsregister-online.de/firma/hensoldt-ag-muenchen-hrb-258711",
+    "https://opencorpdata.com/lei/894500686FYLLZD3M624"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.025,
+ "seconds": 3.4155211669858545,
+ "raw_path": "results/exa/low/h-registry-05.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_07ef9842aefd4e7a9062450bf1847d22",
+  "usage": {
+   "emails": 0,
+   "searches": 3,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.1
+  },
+  "events_path": "results/exa/low/h-registry-05.events.json"
+ }
+}

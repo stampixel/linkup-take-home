@@ -1,0 +1,62 @@
+{
+ "id": "agent_run_e08c776a319846a79fa9601b38bf270f",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Jeff Harmening is the current Chief Executive Officer of General Mills as of December 21, 2026. Dana McNabb is scheduled to succeed him effective January 1, 2027.",
+  "grounding": [
+   {
+    "field": "structured.name",
+    "citations": [
+     {
+      "url": "https://www.generalmills.com/news-and-stories/press-releases/general-mills-reports-fiscal-2027-second-quarter-results-and-reaffirms-full-year-outlook",
+      "title": "General Mills Reports Fiscal 2027 Second-quarter Results and Reaffirms Full-year Outlook"
+     },
+     {
+      "url": "https://www.generalmills.com/news-and-stories/press-releases/general-mills-announces-dana-mcnabb-as-chief-executive-officer",
+      "title": "General Mills Announces Dana McNabb as Chief Executive Officer"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "name": "Jeff Harmening"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Who is the current Chief Executive Officer of General Mills?",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "name"
+   ],
+   "properties": {
+    "name": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:15:19.007Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:15:29.849Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

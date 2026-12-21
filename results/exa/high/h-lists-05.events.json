@@ -1,0 +1,888 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_450d44a2a7bd40bd9d244329c8f36998",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:16:30.951Z"
+  },
+  "t": 0.267
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_450d44a2a7bd40bd9d244329c8f36998",
+   "status": "running"
+  },
+  "t": 0.267
+ },
+ {
+  "event": "agent_run.list_items.schema",
+  "data": {
+   "schema": {
+    "type": "object",
+    "required": [
+     "name"
+    ],
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "role": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "President, First Deputy Governor, or Member"
+     }
+    },
+    "additionalProperties": false
+   },
+   "arrayPath": [
+    "members"
+   ],
+   "schemaVersion": 1
+  },
+  "t": 2.834
+ },
+ {
+  "event": "agent_run.tool.code_started",
+  "data": {
+   "callId": "a103fdab-af35-4b24-8e07-e8bd8c6a8484"
+  },
+  "t": 2.834
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Identifying current Deutsche Bundesbank Executive Board members",
+   "tool": "code",
+   "callId": "a103fdab-af35-4b24-8e07-e8bd8c6a8484"
+  },
+  "t": 2.834
+ },
+ {
+  "event": "agent_run.tool.code_finished",
+  "data": {
+   "callId": "a103fdab-af35-4b24-8e07-e8bd8c6a8484",
+   "status": "ok",
+   "fetches": 0,
+   "searches": 0,
+   "durationMs": 728,
+   "stdoutBytes": 106
+  },
+  "t": 2.834
+ },
+ {
+  "event": "agent_run.tool.code_started",
+  "data": {
+   "callId": "829be646-9c6f-4c9f-93fd-42a288ae891f"
+  },
+  "t": 6.529
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_450d44a2a7bd40bd9d244329c8f36998_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "3a8f361f-c0d6-4e50-b7ca-55fc73dd0044",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_450d44a2a7bd40bd9d244329c8f36998",
+   "output_index": 0
+  },
+  "t": 6.529
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_450d44a2a7bd40bd9d244329c8f36998_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_450d44a2a7bd40bd9d244329c8f36998",
+   "output_index": 0
+  },
+  "t": 6.529
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bundesbank.de/en/bundesbank/organisation/executive-board/executive-board-of-the-deutsche-bundesbank-618210",
+    "title": "Executive Board of the Deutsche Bundesbank | Deutsche Bundesbank",
+    "callId": "829be646-9c6f-4c9f-93fd-42a288ae891f"
+   }
+  },
+  "t": 6.529
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bundesbank.de/resource/blob/618334/ba851d6be77b31b957b8919cfa085b77/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf",
+    "title": "Englischer Organisationsplan Zentrale",
+    "callId": "829be646-9c6f-4c9f-93fd-42a288ae891f"
+   }
+  },
+  "t": 6.529
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bundesbank.de/en/press/press-materials/pictures-archive/executive-board-646944",
+    "title": "Executive Board | Deutsche Bundesbank",
+    "callId": "829be646-9c6f-4c9f-93fd-42a288ae891f"
+   }
+  },
+  "t": 6.529
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://publikationen.bundesbank.de/publikationen-en/reports-studies/annual-reports/annual-report-2025-974388?article=executive-board-and-commemorations-974396",
+    "title": "Executive Board and commemorations | Bundesbank publications",
+    "callId": "829be646-9c6f-4c9f-93fd-42a288ae891f"
+   }
+  },
+  "t": 6.529
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bundesbank.de/en/bundesbank/organisation/executive-board/sabine-mauderer-758366",
+    "title": "Dr Sabine Mauderer | Deutsche Bundesbank",
+    "callId": "829be646-9c6f-4c9f-93fd-42a288ae891f"
+   }
+  },
+  "t": 6.529
+ },
+ {
+  "event": "agent_run.tool.code_finished",
+  "data": {
+   "callId": "829be646-9c6f-4c9f-93fd-42a288ae891f",
+   "status": "ok",
+   "fetches": 0,
+   "searches": 1,
+   "durationMs": 125,
+   "stdoutBytes": 9139
+  },
+  "t": 6.529
+ },
+ {
+  "event": "agent_run.tool.code_started",
+  "data": {
+   "callId": "9b1e4266-4e41-4316-aab8-f71e24fb786c"
+  },
+  "t": 6.529
+ },
+ {
+  "event": "agent_run.tool.code_finished",
+  "data": {
+   "callId": "9b1e4266-4e41-4316-aab8-f71e24fb786c",
+   "status": "ok",
+   "fetches": 0,
+   "searches": 0,
+   "durationMs": 5,
+   "stdoutBytes": 4523
+  },
+  "t": 6.529
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Displaying Deutsche Bundesbank Executive Board research findings",
+   "tool": "code",
+   "callId": "9b1e4266-4e41-4316-aab8-f71e24fb786c"
+  },
+  "t": 6.529
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_450d44a2a7bd40bd9d244329c8f36998_1",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "8d99833f-da6e-4e5b-b56f-ae8308e7fe02",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_450d44a2a7bd40bd9d244329c8f36998",
+   "output_index": 1
+  },
+  "t": 9.115
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_450d44a2a7bd40bd9d244329c8f36998_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_450d44a2a7bd40bd9d244329c8f36998",
+   "output_index": 1
+  },
+  "t": 9.115
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bundesbank.de/en/bundesbank/organisation/executive-board/executive-board-of-the-deutsche-bundesbank-618210",
+    "title": "Executive Board of the Deutsche Bundesbank | Deutsche Bundesbank",
+    "callId": "8d99833f-da6e-4e5b-b56f-ae8308e7fe02"
+   }
+  },
+  "t": 9.115
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bundesbank.de/resource/blob/618334/ba851d6be77b31b957b8919cfa085b77/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf",
+    "title": "Englischer Organisationsplan Zentrale",
+    "callId": "8d99833f-da6e-4e5b-b56f-ae8308e7fe02"
+   }
+  },
+  "t": 9.115
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:joachim nagel",
+   "item": {
+    "name": "Joachim Nagel",
+    "role": "President"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.bundesbank.de/en/bundesbank/organisation/executive-board/executive-board-of-the-deutsche-bundesbank-618210",
+     "title": "Executive Board of the Deutsche Bundesbank | Deutsche Bundesbank"
+    },
+    {
+     "url": "https://www.bundesbank.de/resource/blob/618334/ba851d6be77b31b957b8919cfa085b77/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf",
+     "title": "Englischer Organisationsplan Zentrale"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 9.117
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 1
+  },
+  "t": 9.117
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:sabine mauderer",
+   "item": {
+    "name": "Sabine Mauderer",
+    "role": "First Deputy Governor"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.bundesbank.de/en/bundesbank/organisation/executive-board/executive-board-of-the-deutsche-bundesbank-618210",
+     "title": "Executive Board of the Deutsche Bundesbank | Deutsche Bundesbank"
+    },
+    {
+     "url": "https://www.bundesbank.de/resource/blob/618334/ba851d6be77b31b957b8919cfa085b77/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf",
+     "title": "Englischer Organisationsplan Zentrale"
+    }
+   ],
+   "listItemId": 2,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 9.117
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 2
+  },
+  "t": 9.117
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:lutz lienenkämper",
+   "item": {
+    "name": "Lutz Lienenkämper",
+    "role": "Member"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.bundesbank.de/resource/blob/618334/ba851d6be77b31b957b8919cfa085b77/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf",
+     "title": "Englischer Organisationsplan Zentrale"
+    }
+   ],
+   "listItemId": 3,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 9.117
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 3
+  },
+  "t": 9.117
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:michael theurer",
+   "item": {
+    "name": "Michael Theurer",
+    "role": "Member"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.bundesbank.de/resource/blob/618334/ba851d6be77b31b957b8919cfa085b77/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf",
+     "title": "Englischer Organisationsplan Zentrale"
+    }
+   ],
+   "listItemId": 4,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 9.117
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 4
+  },
+  "t": 9.117
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:fritzi köhler geib",
+   "item": {
+    "name": "Fritzi Köhler-Geib",
+    "role": "Member"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.bundesbank.de/resource/blob/618334/ba851d6be77b31b957b8919cfa085b77/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf",
+     "title": "Englischer Organisationsplan Zentrale"
+    }
+   ],
+   "listItemId": 5,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 9.118
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 5
+  },
+  "t": 9.118
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:philipp nimmermann",
+   "item": {
+    "name": "Philipp Nimmermann",
+    "role": "Member"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.bundesbank.de/resource/blob/618334/ba851d6be77b31b957b8919cfa085b77/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf",
+     "title": "Englischer Organisationsplan Zentrale"
+    }
+   ],
+   "listItemId": 6,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 9.118
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 6
+  },
+  "t": 9.118
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_450d44a2a7bd40bd9d244329c8f36998_2",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "438ad285-e46a-489a-ba93-6dcf820b1b1b",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_450d44a2a7bd40bd9d244329c8f36998",
+   "output_index": 2
+  },
+  "t": 9.118
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_450d44a2a7bd40bd9d244329c8f36998_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_450d44a2a7bd40bd9d244329c8f36998",
+   "output_index": 2
+  },
+  "t": 9.118
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bundesbank.de/en/tasks/topics/philipp-nimmermann-joins-bundesbank-as-new-executive-board-member-1013704",
+    "title": "Philipp Nimmermann joins Bundesbank as new Executive Board member | Deutsche Bundesbank",
+    "callId": "438ad285-e46a-489a-ba93-6dcf820b1b1b"
+   }
+  },
+  "t": 9.118
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/neue-geschaeftsverteilung-im-vorstand-der-deutschen-bundesbank-1013792",
+    "title": "Neue Geschäftsverteilung im Vorstand der Deutschen Bundesbank | Deutsche Bundesbank",
+    "callId": "438ad285-e46a-489a-ba93-6dcf820b1b1b"
+   }
+  },
+  "t": 9.118
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bundesbank.de/en/bundesbank/organisation/executive-board/dr-philipp-nimmermann-758356",
+    "title": "Dr Philipp Nimmermann | Deutsche Bundesbank",
+    "callId": "438ad285-e46a-489a-ba93-6dcf820b1b1b"
+   }
+  },
+  "t": 9.118
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bundesbank.de/en/press/press-releases/executive-board-consultation-regarding-the-recommendation-by-the-bundesrat-s-financial-committee-964520",
+    "title": "Executive Board consultation regarding the recommendation by the Bundesrat's Financial Committee | Deutsche Bundesbank",
+    "callId": "438ad285-e46a-489a-ba93-6dcf820b1b1b"
+   }
+  },
+  "t": 9.118
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/ein-neues-gesicht-fuer-den-digitalen-euro-201648154.html",
+    "title": "Ein neues Gesicht für den digitalen Euro | FAZ",
+    "callId": "438ad285-e46a-489a-ba93-6dcf820b1b1b"
+   }
+  },
+  "t": 9.118
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bundesbank.de/de/bundesbank/organisation/vorstand/dr-philipp-nimmermann-758294",
+    "title": "Dr. Philipp Nimmermann | Deutsche Bundesbank",
+    "callId": "438ad285-e46a-489a-ba93-6dcf820b1b1b"
+   }
+  },
+  "t": 9.118
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bundesbank.de/de/aufgaben/themen/finanzstabilitaetsbericht-1013622",
+    "title": "Philipp Nimmermann ist neues Vorstandsmitglied der Bundesbank | Deutsche Bundesbank",
+    "callId": "438ad285-e46a-489a-ba93-6dcf820b1b1b"
+   }
+  },
+  "t": 9.118
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bundesbank.de/de/bundesbank/organisation/vorstand/vorstand-der-deutschen-bundesbank-604132",
+    "title": "Vorstand der Deutschen Bundesbank | Deutsche Bundesbank",
+    "callId": "438ad285-e46a-489a-ba93-6dcf820b1b1b"
+   }
+  },
+  "t": 9.118
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bundesbank.de/resource/blob/604160/762fe843976a7996ee497e961b9efe07/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf",
+    "title": "Organisationsplan Zentrale",
+    "callId": "438ad285-e46a-489a-ba93-6dcf820b1b1b"
+   }
+  },
+  "t": 9.118
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Bundesbank leadership in December 2026",
+   "tool": "search",
+   "callId": "438ad285-e46a-489a-ba93-6dcf820b1b1b"
+  },
+  "t": 9.118
+ },
+ {
+  "event": "agent_run.tool.code_started",
+  "data": {
+   "callId": "af8e0813-976d-4972-8436-f3b9a614bedd"
+  },
+  "t": 12.986
+ },
+ {
+  "event": "agent_run.tool.code_finished",
+  "data": {
+   "callId": "af8e0813-976d-4972-8436-f3b9a614bedd",
+   "status": "ok",
+   "fetches": 0,
+   "searches": 0,
+   "durationMs": 7,
+   "stdoutBytes": 3
+  },
+  "t": 12.986
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Checking Bundesbank Executive Board membership and roles",
+   "tool": "code",
+   "callId": "af8e0813-976d-4972-8436-f3b9a614bedd"
+  },
+  "t": 12.986
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:joachim nagel",
+   "item": {
+    "name": "Joachim Nagel",
+    "role": "President"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.bundesbank.de/resource/blob/618334/ba851d6be77b31b957b8919cfa085b77/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 12.986
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:sabine mauderer",
+   "item": {
+    "name": "Sabine Mauderer",
+    "role": "First Deputy Governor"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.bundesbank.de/resource/blob/618334/ba851d6be77b31b957b8919cfa085b77/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf"
+    }
+   ],
+   "listItemId": 2,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 12.986
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:lutz lienenkämper",
+   "item": {
+    "name": "Lutz Lienenkämper",
+    "role": "Member"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.bundesbank.de/resource/blob/618334/ba851d6be77b31b957b8919cfa085b77/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf"
+    }
+   ],
+   "listItemId": 3,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 12.987
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:michael theurer",
+   "item": {
+    "name": "Michael Theurer",
+    "role": "Member"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.bundesbank.de/resource/blob/618334/ba851d6be77b31b957b8919cfa085b77/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf"
+    }
+   ],
+   "listItemId": 4,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 12.987
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:fritzi köhler geib",
+   "item": {
+    "name": "Fritzi Köhler-Geib",
+    "role": "Member"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.bundesbank.de/resource/blob/618334/ba851d6be77b31b957b8919cfa085b77/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf"
+    }
+   ],
+   "listItemId": 5,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 12.987
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:philipp nimmermann",
+   "item": {
+    "name": "Philipp Nimmermann",
+    "role": "Member"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.bundesbank.de/resource/blob/618334/ba851d6be77b31b957b8919cfa085b77/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf"
+    }
+   ],
+   "listItemId": 6,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 12.987
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_450d44a2a7bd40bd9d244329c8f36998",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 60,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 2
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "",
+    "grounding": [
+     {
+      "field": "structured.members[0]",
+      "citations": [
+       {
+        "url": "https://www.bundesbank.de/resource/blob/618334/ba851d6be77b31b957b8919cfa085b77/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[1]",
+      "citations": [
+       {
+        "url": "https://www.bundesbank.de/resource/blob/618334/ba851d6be77b31b957b8919cfa085b77/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[2]",
+      "citations": [
+       {
+        "url": "https://www.bundesbank.de/resource/blob/618334/ba851d6be77b31b957b8919cfa085b77/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[3]",
+      "citations": [
+       {
+        "url": "https://www.bundesbank.de/resource/blob/618334/ba851d6be77b31b957b8919cfa085b77/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[4]",
+      "citations": [
+       {
+        "url": "https://www.bundesbank.de/resource/blob/618334/ba851d6be77b31b957b8919cfa085b77/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[5]",
+      "citations": [
+       {
+        "url": "https://www.bundesbank.de/resource/blob/618334/ba851d6be77b31b957b8919cfa085b77/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "members": [
+      {
+       "name": "Joachim Nagel",
+       "role": "President"
+      },
+      {
+       "name": "Sabine Mauderer",
+       "role": "First Deputy Governor"
+      },
+      {
+       "name": "Lutz Lienenkämper",
+       "role": "Member"
+      },
+      {
+       "name": "Michael Theurer",
+       "role": "Member"
+      },
+      {
+       "name": "Fritzi Köhler-Geib",
+       "role": "Member"
+      },
+      {
+       "name": "Philipp Nimmermann",
+       "role": "Member"
+      }
+     ]
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "Who are the current members of the Executive Board of the Deutsche Bundesbank as of 20 December 2026? Give each member and their role on the board (President, First Deputy Governor, or Member).",
+    "effort": "high",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "members"
+     ],
+     "properties": {
+      "members": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "name",
+         "role"
+        ],
+        "properties": {
+         "name": {
+          "type": "string"
+         },
+         "role": {
+          "type": [
+           "string",
+           "null"
+          ],
+          "description": "President, First Deputy Governor, or Member"
+         }
+        }
+       },
+       "maxItems": 12
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:16:30.951Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:16:43.657Z",
+   "costDollars": {
+    "total": 0.5,
+    "emails": 0,
+    "search": 0.3,
+    "agentCompute": 0.2,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 13.133
+ }
+]

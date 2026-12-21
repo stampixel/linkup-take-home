@@ -1,0 +1,357 @@
+{
+ "id": "20261220-191636-f2dfd0",
+ "query": "For each company, find the name of its chief executive and the city of its head office.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Confirmed: MTU Aero Engines is headquartered in Munich, Symrise's CEO is Jean-Yves Parisot and its head office is in Holzminden, RWE's CEO is Markus Krebber with its head office in Essen, and Fresenius SE's CEO is Michael Sen with its head office in Bad Homburg vor der Höhe. Siemens AG's head office is Munich (confirmed), but no page supported a value for its CEO, so that question has no answer. For MTU Aero Engines, Johannes Bussmann is named as CEO but this is unconfirmed: the support is undated or older than 12 months, so it may be out of date. For Airbus, Guillaume Faury is named as CEO, also unconfirmed for the same reason (medium confidence), and its head office city is given as Blagnac, which is unconfirmed because sources disagree and neither date nor officialness settles it.",
+  "structured": {
+   "rows": [
+    {
+     "company": "MTU Aero Engines",
+     "chief_executive": "Johannes Bussmann",
+     "head_office_city": "Munich"
+    },
+    {
+     "company": "Symrise",
+     "chief_executive": "Jean-Yves Parisot",
+     "head_office_city": "Holzminden"
+    },
+    {
+     "company": "RWE",
+     "chief_executive": "Markus Krebber",
+     "head_office_city": "Essen"
+    },
+    {
+     "company": "Fresenius",
+     "chief_executive": "Michael Sen",
+     "head_office_city": "Bad Homburg vor der Höhe"
+    },
+    {
+     "company": "Siemens",
+     "chief_executive": null,
+     "head_office_city": "Munich"
+    },
+    {
+     "company": "Airbus",
+     "chief_executive": "Guillaume Faury",
+     "head_office_city": "Blagnac"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[4].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[5].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.mtu.de/newsroom/press/press-archive/press-archive-detail/dr-johannes-bussmann-to-become-new-ceo-of-mtu-aero-engines-ag/",
+      "title": "Dr Johannes Bussmann to become new CEO of MTU Aero Engines AG - MTU Aero Engines",
+      "published": "2024-12-18",
+      "quote": "Dr Johannes Bussmann (55) is to become the new CEO of MTU Aero Engines AG."
+     },
+     {
+      "url": "https://www.boersen-zeitung.de/unternehmen-branchen/mtu-lotet-milliardenkauf-von-britischem-rivalen-aus",
+      "title": "MTU lotet Milliardenkauf von britischem Rivalen aus | Börsen-Zeitung",
+      "published": "2026-12-20",
+      "quote": "Der Vorstoß in Großbritannien ist der erste Pflock, den der neue Vorstandschef Johannes Bussmann einschlägt."
+     },
+     {
+      "url": "https://aeromorning.com/en/mtu-aero-engines-gives-the-future-of-aviation-a-new-home/",
+      "title": "MTU Aero Engines gives the future of aviation a new home - AeroMorning.com",
+      "published": "2026-11-17",
+      "quote": "“For decades, we have been making an important contribution to global mobility and to the security of Germany and Europe. Now, we want to shape the next generation of commercial and military aerospace,” said Dr. Johannes Bussmann, CEO of MTU Aero Engines."
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months"
+   },
+   {
+    "field": "rows[0].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.militaryperiscope.com/defense-companies/mtu-aero-engines/",
+      "title": "MTU Aero Engines — Defense Companies — Military Periscope",
+      "published": null,
+      "quote": "MTU Aero Engines GmbH  \nDachauer Strasse 665  \n80995 Munich, Germany"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/MTU_Aero_Engines",
+      "title": "MTU Aero Engines",
+      "published": null,
+      "quote": "- headquarters location: Munich, Germany"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.symrise.com/newsroom/press-releases/",
+      "title": "Press releases - Keep up to date - Symrise",
+      "published": "2026-12-14",
+      "quote": "CEO Dr Jean-Yves Parisot reports on solid growth and increased profitability in the 2025 financial year and progress in transformation"
+     },
+     {
+      "url": "https://www.unifygtm.com/insights/executives/symrise-ceo",
+      "title": "Who is the CEO of Symrise in 2026? Jean-Yves Parisot | Unify",
+      "published": "2026-09-01",
+      "quote": "Jean-Yves Parisot is the Chief Executive Officer of Symrise, in the seat since 2024."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].head_office_city",
+    "citations": [
+     {
+      "url": "https://petfood.symrise.com/newsroom/detail/symrise-acquisition-of-wing-pet-food-in-apac-now-completed-1/",
+      "title": "Symrise acquisition of Wing Pet Food in APAC now completed - Symrise",
+      "published": "2022-07-04",
+      "quote": "Headquartered in Holzminden, Germany, the Group is represented by more than 100 locations in Europe, Africa, the Middle East, Asia, the United States and Latin America."
+     },
+     {
+      "url": "https://www.symrise.com/newsroom/media-contacts/",
+      "title": "Media contacts -We answer your questions - Symrise",
+      "published": null,
+      "quote": "## Reach out at our corporate headquarters in Holzminden at: Telephone: +49 (0) 5531/90-0 E-mail: [info@symrise.com.](https://www.symrise.com/newsroom/media-contacts/mailto:info@symrise.com)"
+     },
+     {
+      "url": "https://www.cbinsights.com/company/symrise",
+      "title": "Symrise - Products, Competitors, Financials, Employees, Headquarters Locations",
+      "published": null,
+      "quote": "Symrise's headquarters is located at Mühlenfeldstrasse 1, Holzminden."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.fairsonline.org/rwe-americas-ceo-flanagan-leaves-dec-31-ritzenhofen-steps",
+      "title": "RWE Americas CEO Flanagan leaves Dec. 31; Ritzenhofen steps in | FairsOnline",
+      "published": "2026-11-25",
+      "quote": "Under his leadership the U.S. fleet in operation grew from 4 gigawatts to 14 gigawatts, according to RWE AG CEO Markus Krebber."
+     },
+     {
+      "url": "https://www.modernpowersystems.com/news/rwe-americas-announces-leadership-changes/",
+      "title": "RWE Americas announces leadership changes - Modern Power Systems",
+      "published": "2026-11-18",
+      "quote": "RWE chief executive Markus Krebber credited Flanagan with helping expand the company's US operating portfolio from 4 GW to 14 GW during his leadership."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.cbinsights.com/company/rwe",
+      "title": "RWE - Products, Competitors, Financials, Employees, Headquarters Locations",
+      "published": null,
+      "quote": "RWE's headquarters is located at RWE Platz 1, Essen."
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/RWE",
+      "title": "RWE - Wikipedia",
+      "published": null,
+      "quote": "RWE AG is a German multinational energy company headquartered in Essen."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.fresenius.com/node/7311",
+      "title": "Fresenius Supervisory Board extends ahead of schedule CEO Michael Sen’s contract by five years --- Christian Pawlu to join Management Board for Fresenius Helios effective July 1, 2026 | FSE",
+      "published": "2026-07-01",
+      "quote": "Michael Sen (57) has been CEO of Fresenius since October 1, 2022."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.fresenius.com/group-overview",
+      "title": "Group Overview | FSE",
+      "published": null,
+      "quote": "Fresenius SE & Co. KGaA Else-Kröner-Str. 1 61352 Bad Homburg Germany T: +49 6172 608-0 pr-fre@fresenius.com · Fresenius is a global healthcare company headquartered in Bad Homburg v. d. Höhe, Germany."
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Fresenius_(company)",
+      "title": "Fresenius (company)",
+      "published": null,
+      "quote": "Fresenius SE & Co. KGaA is a German multinational health care company based in Bad Homburg vor der Höhe."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[4].chief_executive",
+    "citations": [],
+    "confidence": null,
+    "note": "no page supported a value; other values seen: Roland Busch",
+    "checked": [
+     "https://www.fresenius.com/overview",
+     "https://www.marketscreener.com/news/fresenius-targets-further-growth-a-ceo-sen-to-remain-until-2031-ce7e5cdbdb81fe24",
+     "https://www.webdisclosure.com/article/fresenius-se-co-kgaa-etr-fre-fresenius-extends-ceo-contract-and-announces-new-board-appointment-4jb6i4p9JuD",
+     "https://www.pharma-marketing.com/fresenius-extends-ceo-michael-sens-contract-to-2031-appoints-pawlu-to-the-management-board/",
+     "https://pharmaphorum.com/news/fresenius-new-ceo-starts-strategic-review-as-pressure-rises",
+     "https://simplywall.st/stocks/us/healthcare/otc-fsnu.f/fresenius-se-kgaa/management",
+     "https://www.fresenius.com/node/7311",
+     "https://press.siemens.com/global/en/pressrelease/siemens-ag-supervisory-board-announces-executive-leadership-appointments-accelerate",
+     "https://press.siemens.com/global/en/pressrelease/supervisory-board-siemens-ag-announces-further-steps-orderly-succession-planning",
+     "https://www.sandiegouniontribune.com/2013/07/27/german-engineering-firm-siemens-to-replace-ceo/",
+     "https://news.siemens.co.uk/news/siemens-plc-ceo-carl-ennis-to-retire",
+     "https://www.unifygtm.com/insights/executives/siemens-ceo",
+     "https://economictimes.indiatimes.com/topic/siemens-international-holding",
+     "https://corpdigest.com/compare/hitachi-vs-siemens/leadership-and-history",
+     "https://www.historyoasis.com/post/airbus-ceo-history",
+     "https://www.globaldata.com/company-profile/airbus-se/executives/",
+     "https://hr.economictimes.indiatimes.com/news/industry/airbus-board-appointments-herald-ceo-decision-next-year-sources-say/134653814",
+     "https://moatmap.ai/deep-dive/AIR.MC",
+     "https://www.airbus.com/en/about-us/our-governance/guillaume-faury",
+     "https://simplywall.st/stocks/us/capital-goods/otc-eads.f/airbus/management"
+    ]
+   },
+   {
+    "field": "rows[4].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.companieshistory.com/siemens/",
+      "title": "Siemens",
+      "published": null,
+      "quote": "Siemens AG headquarters is located in Munich, Germany, at Werner-von-Siemens-Straße 1."
+     },
+     {
+      "url": "https://www.globaldata.com/company-profile/siemens-ag/",
+      "title": "Siemens AG Company Profile - Overview - GlobalData",
+      "published": null,
+      "quote": "Siemens AG is headquartered in Munich, Germany."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[5].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.airbus.com/en/about-us/our-governance/guillaume-faury",
+      "title": "Guillaume Faury | Airbus",
+      "published": null,
+      "quote": "Guillaume Faury was appointed Airbus Chief Executive Officer (CEO) in April 2019 and re-appointed in 2025."
+     },
+     {
+      "url": "https://stockanalysis.com/quote/epa/AIR/company/",
+      "title": "Airbus SE (EPA:AIR) Company Profile &amp; Description",
+      "published": "2026-12-18",
+      "quote": "CEO Guillaume M. J. Faury"
+     },
+     {
+      "url": "https://tvinvestment.ch/koepfe/guillaume-faury.html",
+      "title": "Guillaume Faury: CEO von Airbus (seit April 2019) | TVinvestment",
+      "published": "2026-12-05",
+      "quote": "Im April 2025 bestätigten ihn die Aktionäre für weitere drei Jahre, sein Mandat läuft bis zur Generalversammlung 2028."
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months"
+   },
+   {
+    "field": "rows[5].head_office_city",
+    "citations": [
+     {
+      "url": "https://ifann.net/wiki/airbus",
+      "title": "Airbus | Founder, Revenue &amp; Products | iFANN",
+      "published": "2026-08-18",
+      "quote": "Headquarters  \nBlagnac, France"
+     },
+     {
+      "url": "https://www.militaryperiscope.com/defense-companies/airbus/",
+      "title": "Airbus — Defense Companies — Military Periscope",
+      "published": null,
+      "quote": "Airbus SE  (Main Office)  2 Rond-point Dewoitine, BP 90112  31703 Blagnac Cedex, Toulouse, France"
+     },
+     {
+      "url": "https://www.wikiwand.com/en/Airbus",
+      "title": "Airbus - Wikiwand",
+      "published": null,
+      "quote": "[Blagnac](/en/Blagnac \"Blagnac\"), Greater Toulouse, France (operational headquarters)"
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: Leiden"
+   }
+  ],
+  "unfilled": [
+   "rows[4].chief_executive"
+  ]
+ },
+ "stopReason": "budget",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.086336,
+  "linkup": 0.051,
+  "model": 0.035336
+ },
+ "usage": {
+  "searches": 10,
+  "fetches": 1,
+  "rounds": 2,
+  "modelCalls": 14,
+  "inputTokens": 73417,
+  "outputTokens": 8526
+ },
+ "seconds": 22.31,
+ "trace": "results/linkup/medium/traces/20261220-191636-f2dfd0",
+ "error": null
+}

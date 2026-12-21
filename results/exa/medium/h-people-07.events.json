@@ -1,0 +1,1569 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_35c94ce14f4e4b8dbbc292ac5da8f396",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:10:13.652Z"
+  },
+  "t": 0.237
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_35c94ce14f4e4b8dbbc292ac5da8f396",
+   "status": "running"
+  },
+  "t": 0.237
+ },
+ {
+  "event": "agent_run.list_items.schema",
+  "data": {
+   "schema": {
+    "type": "object",
+    "required": [
+     "person"
+    ],
+    "properties": {
+     "person": {
+      "type": "string"
+     },
+     "current_title": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "previously_at": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "current_employer": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    },
+    "additionalProperties": false
+   },
+   "arrayPath": [
+    "rows"
+   ],
+   "schemaVersion": 1
+  },
+  "t": 2.84
+ },
+ {
+  "event": "agent_run.worker.started",
+  "data": {
+   "workerId": "worker-1"
+  },
+  "t": 8.198
+ },
+ {
+  "event": "agent_run.worker.started",
+  "data": {
+   "workerId": "worker-2"
+  },
+  "t": 8.198
+ },
+ {
+  "event": "agent_run.worker.started",
+  "data": {
+   "workerId": "worker-3"
+  },
+  "t": 8.198
+ },
+ {
+  "event": "agent_run.worker.started",
+  "data": {
+   "workerId": "worker-4"
+  },
+  "t": 8.198
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Researching current roles of former executives in parallel",
+   "tool": "workers",
+   "callId": "127ea4b6-6559-49e9-a8ab-c806a0d907ab"
+  },
+  "t": 8.198
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/bdmatthews99",
+    "title": "Brian Matthews",
+    "callId": "c193c9d6-fe32-4be9-822a-c58c62dbe841"
+   }
+  },
+  "t": 8.198
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/brian-matthews-775b29b1",
+    "title": "Brian Matthews",
+    "callId": "c193c9d6-fe32-4be9-822a-c58c62dbe841"
+   }
+  },
+  "t": 8.198
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/brianatjunipernetworks",
+    "title": "Brian Matthews",
+    "callId": "c193c9d6-fe32-4be9-822a-c58c62dbe841"
+   }
+  },
+  "t": 8.198
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/brianmatthews2021",
+    "title": "Brian Matthews, PMP",
+    "callId": "c193c9d6-fe32-4be9-822a-c58c62dbe841"
+   }
+  },
+  "t": 8.198
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/brian-matthews-55156411",
+    "title": "Brian Matthews",
+    "callId": "c193c9d6-fe32-4be9-822a-c58c62dbe841"
+   }
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/brian-matthews-43553311",
+    "title": "Brian Matthews",
+    "callId": "c193c9d6-fe32-4be9-822a-c58c62dbe841"
+   }
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/brianmatthews555",
+    "title": "Brian Matthews",
+    "callId": "c193c9d6-fe32-4be9-822a-c58c62dbe841"
+   }
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/brian-matthews-22a05735",
+    "title": "Brian Matthews",
+    "callId": "c193c9d6-fe32-4be9-822a-c58c62dbe841"
+   }
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/brian-matthews-b7231725",
+    "title": "Brian Matthews",
+    "callId": "c193c9d6-fe32-4be9-822a-c58c62dbe841"
+   }
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/robert-logan-30b159",
+    "title": "Robert Logan",
+    "callId": "c193c9d6-fe32-4be9-822a-c58c62dbe841"
+   }
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "c193c9d6-fe32-4be9-822a-c58c62dbe841"
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/bdmatthews99",
+    "title": "Brian Matthews",
+    "callId": "00c7974a-9726-4a0a-bef3-61366367779f"
+   }
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://cf.nmws.nearmap.com/newsroom/nearmap-to-acquire-itel",
+    "title": "Nearmap acquires itel | Nearmap",
+    "callId": "00c7974a-9726-4a0a-bef3-61366367779f"
+   }
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.mascience.com/about/brian-matthews",
+    "title": "Brian Matthews",
+    "callId": "00c7974a-9726-4a0a-bef3-61366367779f"
+   }
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.mascience.com/podcast/how-to-create-a-value-chain-ecosystem",
+    "title": "How to Create a Value Chain Ecosystem",
+    "callId": "00c7974a-9726-4a0a-bef3-61366367779f"
+   }
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.nearmap.com/blog/solutions-for-a-stronger-ecosystem",
+    "title": "Bringing solutions together for a stronger ecosystem | Nearmap",
+    "callId": "00c7974a-9726-4a0a-bef3-61366367779f"
+   }
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/sipcom_please-welcome-brian-matthews-to-the-sipcom-activity-7525920230959677440-R541",
+    "title": "Please welcome Brian Matthews to the Sipcom team 👋 | Sipcom",
+    "callId": "00c7974a-9726-4a0a-bef3-61366367779f"
+   }
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/brian-m-a515122",
+    "title": "Brian M.",
+    "callId": "00c7974a-9726-4a0a-bef3-61366367779f"
+   }
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/brian-m-a515122_sipcom-advania-leadership-activity-7523774579757174785-EIFu",
+    "title": "I’m excited to share that I’ve joined Sipcom, an Advania company, as Vice President of North America Sales, helping lead our growth and expansion across the North American market. | Brian M.",
+    "callId": "00c7974a-9726-4a0a-bef3-61366367779f"
+   }
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/brianatjunipernetworks",
+    "title": "Brian Matthews",
+    "callId": "00c7974a-9726-4a0a-bef3-61366367779f"
+   }
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/simon-kendall-a478b52",
+    "title": "Simon Kendall",
+    "callId": "cf872e27-62f7-4016-9bed-d76012a14fed"
+   }
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/carl-haney-0b925a4",
+    "title": "Carl Haney",
+    "callId": "cf872e27-62f7-4016-9bed-d76012a14fed"
+   }
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/salvatore-zullo-67550365",
+    "title": "Salvatore Zullo",
+    "callId": "cf872e27-62f7-4016-9bed-d76012a14fed"
+   }
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/simone-marchetti-39399b21",
+    "title": "Simone Marchetti",
+    "callId": "cf872e27-62f7-4016-9bed-d76012a14fed"
+   }
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/jean-claude-dowden",
+    "title": "Jean-Claude Dowden",
+    "callId": "cf872e27-62f7-4016-9bed-d76012a14fed"
+   }
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/simon-kendall-92215336",
+    "title": "Simon Kendall",
+    "callId": "cf872e27-62f7-4016-9bed-d76012a14fed"
+   }
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/kendallsimon",
+    "title": "Simon Kendall",
+    "callId": "cf872e27-62f7-4016-9bed-d76012a14fed"
+   }
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/simon-kendall-5a144b8",
+    "title": "Simon Kendall",
+    "callId": "cf872e27-62f7-4016-9bed-d76012a14fed"
+   }
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/simon-kendall-8791781a",
+    "title": "Simon Kendall",
+    "callId": "cf872e27-62f7-4016-9bed-d76012a14fed"
+   }
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/jeff-kendall-6406656",
+    "title": "Jeff Kendall",
+    "callId": "cf872e27-62f7-4016-9bed-d76012a14fed"
+   }
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/in/simon-kendall-a478b52",
+    "title": "Simon Kendall",
+    "callId": "03c86bdc-0e0a-42ee-be96-ea11c6047deb"
+   }
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/in/laura-bopp-58117a2a",
+    "title": "Laura Bopp",
+    "callId": "03c86bdc-0e0a-42ee-be96-ea11c6047deb"
+   }
+  },
+  "t": 8.199
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/krizia-phillips",
+    "title": "Krizia Phillips",
+    "callId": "03c86bdc-0e0a-42ee-be96-ea11c6047deb"
+   }
+  },
+  "t": 8.2
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/sarah-matouchi-a0749177",
+    "title": "Sarah Matouchi",
+    "callId": "03c86bdc-0e0a-42ee-be96-ea11c6047deb"
+   }
+  },
+  "t": 8.2
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/silmijariwalla",
+    "title": "Silmi Jariwalla",
+    "callId": "03c86bdc-0e0a-42ee-be96-ea11c6047deb"
+   }
+  },
+  "t": 8.2
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://theorg.com/org/tom-ford/person/simon-kendall",
+    "title": "Simon Kendall - President, Americas at Tom Ford | The Org",
+    "callId": "03c86bdc-0e0a-42ee-be96-ea11c6047deb"
+   }
+  },
+  "t": 8.2
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://theorg.com/org/tom-ford",
+    "title": "Tom Ford | The Org",
+    "callId": "03c86bdc-0e0a-42ee-be96-ea11c6047deb"
+   }
+  },
+  "t": 8.2
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://theorg.com/org/swiss-automotive-group/teams/sales-and-marketing-team",
+    "title": "Swiss Automotive Group - Sales and Marketing Team | The Org",
+    "callId": "03c86bdc-0e0a-42ee-be96-ea11c6047deb"
+   }
+  },
+  "t": 8.2
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://theorg.com/org/faithfulplusgould-limited/teams/regional-management",
+    "title": "Faithful+Gould Limited - Regional Management | The Org",
+    "callId": "03c86bdc-0e0a-42ee-be96-ea11c6047deb"
+   }
+  },
+  "t": 8.2
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://theorg.com/org/oscar-de-la-renta-llc/org-chart/simon-de-beaupre",
+    "title": "Simon de Beaupre - Director Of Design at Oscar de la Renta | The Org",
+    "callId": "03c86bdc-0e0a-42ee-be96-ea11c6047deb"
+   }
+  },
+  "t": 8.2
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "03c86bdc-0e0a-42ee-be96-ea11c6047deb"
+  },
+  "t": 8.2
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/kevin-marcus-770ab07",
+    "title": "Kevin Marcus",
+    "callId": "49ebf773-183a-4d7d-a7f2-b897fd9a52f4"
+   }
+  },
+  "t": 8.2
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/adi-hemrajani-bb7397b7",
+    "title": "Adi Hemrajani",
+    "callId": "49ebf773-183a-4d7d-a7f2-b897fd9a52f4"
+   }
+  },
+  "t": 8.2
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/andrew-cal",
+    "title": "Andrew Cal",
+    "callId": "49ebf773-183a-4d7d-a7f2-b897fd9a52f4"
+   }
+  },
+  "t": 8.2
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/karndasgupta",
+    "title": "Karn Dasgupta",
+    "callId": "49ebf773-183a-4d7d-a7f2-b897fd9a52f4"
+   }
+  },
+  "t": 8.2
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/kmarcus",
+    "title": "Kevin Marcus",
+    "callId": "49ebf773-183a-4d7d-a7f2-b897fd9a52f4"
+   }
+  },
+  "t": 8.2
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/kevin-marcus-038400139",
+    "title": "Kevin Marcus",
+    "callId": "49ebf773-183a-4d7d-a7f2-b897fd9a52f4"
+   }
+  },
+  "t": 8.2
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/kevin-marcus-770ab07",
+    "title": "Kevin Marcus",
+    "callId": "fbe31942-3da6-4401-a7f9-7cc7860013a0"
+   }
+  },
+  "t": 8.2
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/ryanmclennan",
+    "title": "Ryan McLennan",
+    "callId": "fbe31942-3da6-4401-a7f9-7cc7860013a0"
+   }
+  },
+  "t": 8.2
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/gkochmann",
+    "title": "Grant Kochmann",
+    "callId": "fbe31942-3da6-4401-a7f9-7cc7860013a0"
+   }
+  },
+  "t": 8.2
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/karndasgupta",
+    "title": "Karn Dasgupta",
+    "callId": "fbe31942-3da6-4401-a7f9-7cc7860013a0"
+   }
+  },
+  "t": 8.2
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/beaumontvance",
+    "title": "Beaumont Vance",
+    "callId": "fbe31942-3da6-4401-a7f9-7cc7860013a0"
+   }
+  },
+  "t": 8.2
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:brian matthews",
+   "item": {
+    "person": "Brian Matthews",
+    "current_title": "Chief Executive Officer",
+    "previously_at": "Nearmap; itel",
+    "current_employer": "Cisive"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "person",
+    "properties": {
+     "name": "Brian Matthews",
+     "location": "Naples, Florida, United States",
+     "education": [
+      {
+       "degree": "MBA Finance and International Business",
+       "institution": "NYU Stern School of Business"
+      },
+      {
+       "degree": "BA Accounting and PreLaw",
+       "institution": "Ohio University"
+      }
+     ],
+     "workHistory": [
+      {
+       "from": "2026-11-01",
+       "title": "Chief Executive Officer",
+       "company": "Cisive"
+      },
+      {
+       "to": "2026-11-01",
+       "from": "2025-08-01",
+       "title": "Independent Board Member",
+       "company": "Nearmap"
+      },
+      {
+       "to": "2025-08-01",
+       "from": "2022-10-01",
+       "title": "Chief Executive Officer",
+       "company": "itel"
+      },
+      {
+       "to": "2022-09-01",
+       "from": "2021-10-01",
+       "title": "SVP & General Manager, Appriss Insights (an Equifax Company)",
+       "company": "Equifax"
+      },
+      {
+       "to": "2021-10-01",
+       "from": "2017-04-01",
+       "title": "President & General Manager, Appriss Insights",
+       "company": "Appriss"
+      }
+     ]
+    }
+   },
+   "sources": [
+    {
+     "url": "https://linkedin.com/in/bdmatthews99",
+     "title": "Brian Matthews"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 10.501
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 1
+  },
+  "t": 10.501
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:brian matthews#2",
+   "item": {
+    "person": "Brian Matthews",
+    "current_title": "CEO",
+    "previously_at": null,
+    "current_employer": "Technology Solutions Consulting"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "person",
+    "properties": {
+     "name": "Brian Matthews",
+     "location": "Greater Mansfield Area",
+     "education": [
+      {
+       "to": "2010",
+       "from": "2000",
+       "degree": "Masters, Technology Solutions Consultant for SMB",
+       "institution": "School of Do It Yourself"
+      },
+      {
+       "to": "2003",
+       "from": "2000",
+       "degree": "Business Data Communications, Managed Service Provider for SMB",
+       "institution": "North Central State College"
+      },
+      {
+       "degree": "Associate’s Degree, Licensed Physical Therapist Assistant",
+       "institution": "North Central State College"
+      }
+     ],
+     "workHistory": [
+      {
+       "from": "2005-04-01",
+       "title": "CEO",
+       "company": "Technology Solutions Consulting"
+      },
+      {
+       "to": "2008-01-01",
+       "from": "2004-01-01",
+       "title": "3rd Tier Help Desk Specialists",
+       "company": "MT Business Technologies"
+      }
+     ]
+    }
+   },
+   "sources": [
+    {
+     "url": "https://linkedin.com/in/brian-matthews-775b29b1",
+     "title": "Brian Matthews"
+    }
+   ],
+   "listItemId": 2,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 10.501
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 2
+  },
+  "t": 10.501
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:brian matthews#3",
+   "item": {
+    "person": "Brian Matthews",
+    "current_title": "Director Sales Engineering - Cloud Provider Vertical & AI Network Providers",
+    "previously_at": "Juniper Networks",
+    "current_employer": "Hewlett Packard Enterprise"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "person",
+    "properties": {
+     "name": "Brian Matthews",
+     "location": "Chino Hills, California, United States",
+     "education": [
+      {
+       "degree": "Bachelor of Science - BS Computer Information Systems",
+       "institution": "California State Polytechnic University-Pomona"
+      }
+     ],
+     "workHistory": [
+      {
+       "from": "2025-11-01",
+       "title": "Director Sales Engineering - Cloud Provider Vertical & AI Network Providers",
+       "company": "Hewlett Packard Enterprise"
+      },
+      {
+       "to": "2025-11-01",
+       "from": "2024-07-01",
+       "title": "Director Sales Engineering - Enterprise West Area",
+       "company": "Juniper Networks"
+      },
+      {
+       "to": "2024-07-01",
+       "from": "2015-02-01",
+       "title": "Systems Engineering Manager",
+       "company": "Juniper Networks"
+      },
+      {
+       "to": "2015-02-01",
+       "from": "2009-01-01",
+       "title": "Sr. Systems Engineer",
+       "company": "Juniper Networks"
+      },
+      {
+       "to": "2009-01-01",
+       "from": "1997-08-01",
+       "title": "Security Architect",
+       "company": "Nortel Networks"
+      }
+     ]
+    }
+   },
+   "sources": [
+    {
+     "url": "https://linkedin.com/in/brianatjunipernetworks",
+     "title": "Brian Matthews"
+    }
+   ],
+   "listItemId": 3,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 10.501
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 3
+  },
+  "t": 10.501
+ },
+ {
+  "event": "agent_run.worker.finished",
+  "data": {
+   "status": "completed",
+   "workerId": "worker-1",
+   "durationMs": 5433,
+   "citationCount": 3
+  },
+  "t": 13.657
+ },
+ {
+  "event": "agent_run.worker.finished",
+  "data": {
+   "status": "completed",
+   "workerId": "worker-2",
+   "durationMs": 6017,
+   "citationCount": 3
+  },
+  "t": 13.657
+ },
+ {
+  "event": "agent_run.worker.finished",
+  "data": {
+   "status": "completed",
+   "workerId": "worker-3",
+   "durationMs": 6236,
+   "citationCount": 4
+  },
+  "t": 13.657
+ },
+ {
+  "event": "agent_run.worker.finished",
+  "data": {
+   "status": "completed",
+   "workerId": "worker-4",
+   "durationMs": 7659,
+   "citationCount": 3
+  },
+  "t": 16.327
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_35c94ce14f4e4b8dbbc292ac5da8f396_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "08cd1ec6-6d82-44ee-ba3e-508adc8f3903",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_35c94ce14f4e4b8dbbc292ac5da8f396",
+   "output_index": 0
+  },
+  "t": 19.593
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_35c94ce14f4e4b8dbbc292ac5da8f396_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_35c94ce14f4e4b8dbbc292ac5da8f396",
+   "output_index": 0
+  },
+  "t": 19.593
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for four executives’ current roles",
+   "tool": "search",
+   "callId": "08cd1ec6-6d82-44ee-ba3e-508adc8f3903"
+  },
+  "t": 19.593
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_35c94ce14f4e4b8dbbc292ac5da8f396_1",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "8bb5f25c-729c-4e96-a9af-5bc4f3b6e64b",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_35c94ce14f4e4b8dbbc292ac5da8f396",
+   "output_index": 1
+  },
+  "t": 22.372
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_35c94ce14f4e4b8dbbc292ac5da8f396_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_35c94ce14f4e4b8dbbc292ac5da8f396",
+   "output_index": 1
+  },
+  "t": 22.372
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:brian matthews",
+   "item": {
+    "person": "Brian Matthews",
+    "current_title": "Chief Executive Officer",
+    "previously_at": "itel",
+    "current_employer": "Cisive"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.cisive.com/blog/welcoming-brian-matthews",
+     "title": "Cisive Appoints Brian Matthews as Chief Executive Officer | Cisive"
+    },
+    {
+     "url": "https://www.cisive.com/about",
+     "title": "About Cisive | Cisive"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": true,
+   "entityVersion": 2
+  },
+  "t": 22.372
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:simon kendall",
+   "item": {
+    "person": "Simon Kendall",
+    "current_title": "President",
+    "previously_at": "TOM FORD FASHION",
+    "current_employer": "Rhone"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "person",
+    "properties": {
+     "name": "Simon Kendall",
+     "location": "New York City Metropolitan Area"
+    }
+   },
+   "sources": [
+    {
+     "url": "https://www.linkedin.com/in/simon-kendall-a478b52",
+     "title": "Simon Kendall"
+    }
+   ],
+   "listItemId": 4,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 22.372
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 4
+  },
+  "t": 22.372
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:kevin marcus",
+   "item": {
+    "person": "Kevin Marcus",
+    "current_title": "Chief Executive Officer",
+    "previously_at": "WestCap",
+    "current_employer": "Green Street"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.greenstreet.com/green-street-appoints-kevin-marcus-as-chief-executive-officer/",
+     "title": "Green Street Appoints Kevin Marcus as Chief Executive Officer - Green Street"
+    },
+    {
+     "url": "https://www.greenstreet.com/kevin-marcus/",
+     "title": "Kevin Marcus - Green Street"
+    }
+   ],
+   "listItemId": 5,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 22.372
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 5
+  },
+  "t": 22.372
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:chuck shehadi",
+   "item": {
+    "person": "Chuck Shehadi",
+    "current_title": "Chief Executive Officer",
+    "previously_at": "Solugen",
+    "current_employer": "unspun"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "person",
+    "properties": {
+     "name": "Chuck Shehadi",
+     "location": "San Francisco Bay Area",
+     "education": [
+      {
+       "degree": "Master of Engineering Logistics and Supply Chain Management",
+       "institution": "Massachusetts Institute of Technology"
+      },
+      {
+       "degree": "Bachelor of Science Quantitative Economics, Awarded with Merit",
+       "institution": "United States Naval Academy"
+      }
+     ],
+     "workHistory": [
+      {
+       "from": "2026-10-01",
+       "title": "Chief Executive Officer",
+       "company": "unspun™"
+      },
+      {
+       "from": "2026-05-01",
+       "title": "Advisor",
+       "company": "Volta Audio"
+      },
+      {
+       "from": "2026-01-01",
+       "title": "Managing Director",
+       "company": "Shadow Advisors"
+      },
+      {
+       "from": "2026-03-01",
+       "title": "Expert",
+       "company": "Primary Venture Partners"
+      },
+      {
+       "to": "2026-02-01",
+       "from": "2024-08-01",
+       "title": "Chief Operating Officer",
+       "company": "Solugen"
+      }
+     ]
+    }
+   },
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/unspun-appoints-chuck-shehadi-as-chief-executive-officer-302939995.html",
+     "title": "unspun Appoints Chuck Shehadi as Chief Executive Officer"
+    },
+    {
+     "url": "https://linkedin.com/in/cshehadi",
+     "title": "Chuck Shehadi"
+    }
+   ],
+   "listItemId": 6,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 22.372
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 6
+  },
+  "t": 22.372
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting current leadership titles across four companies",
+   "tool": "contents",
+   "callId": "8bb5f25c-729c-4e96-a9af-5bc4f3b6e64b"
+  },
+  "t": 22.372
+ },
+ {
+  "event": "agent_run.tool.code_started",
+  "data": {
+   "callId": "10c791f2-3d46-4408-890d-ab763e32bfef"
+  },
+  "t": 25.085
+ },
+ {
+  "event": "agent_run.tool.code_finished",
+  "data": {
+   "callId": "10c791f2-3d46-4408-890d-ab763e32bfef",
+   "status": "ok",
+   "fetches": 0,
+   "searches": 0,
+   "durationMs": 5,
+   "stdoutBytes": 6038
+  },
+  "t": 25.085
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Cross-checking current executive roles for four leaders",
+   "tool": "code",
+   "callId": "10c791f2-3d46-4408-890d-ab763e32bfef"
+  },
+  "t": 25.085
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:chuck shehadi",
+   "item": {
+    "person": "Chuck Shehadi",
+    "current_title": "Chief Executive Officer",
+    "previously_at": "Solugen",
+    "current_employer": "unspun"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.unspun.io/leadership",
+     "title": "unspun - leadership"
+    },
+    {
+     "url": "https://www.prnewswire.com/news-releases/unspun-appoints-chuck-shehadi-as-chief-executive-officer-302939995.html",
+     "title": "unspun Appoints Chuck Shehadi as Chief Executive Officer"
+    }
+   ],
+   "listItemId": 6,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 35.793
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:simon kendall",
+   "item": {
+    "person": "Simon Kendall",
+    "current_title": "President",
+    "previously_at": "TOM FORD FASHION",
+    "current_employer": "Rhone"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/rhone-appoints-simon-kendall-as-its-first-ever-president-302952943.html",
+     "title": "Rhone Appoints Simon Kendall as Its First-Ever President"
+    }
+   ],
+   "listItemId": 4,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 35.793
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:brian matthews",
+   "item": {
+    "person": "Brian Matthews",
+    "current_title": "Chief Executive Officer",
+    "previously_at": "itel",
+    "current_employer": "Cisive"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.cisive.com/about",
+     "title": "About Cisive | Cisive"
+    },
+    {
+     "url": "https://www.cisive.com/blog/welcoming-brian-matthews",
+     "title": "Cisive Appoints Brian Matthews as Chief Executive Officer"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": false,
+   "entityVersion": 3
+  },
+  "t": 35.794
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:kevin marcus",
+   "item": {
+    "person": "Kevin Marcus",
+    "current_title": "Chief Executive Officer",
+    "previously_at": "WestCap",
+    "current_employer": "Green Street"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.greenstreet.com/kevin-marcus/",
+     "title": "Kevin Marcus - Green Street"
+    },
+    {
+     "url": "https://www.greenstreet.com/green-street-appoints-kevin-marcus-as-chief-executive-officer/",
+     "title": "Green Street Appoints Kevin Marcus as Chief Executive Officer"
+    }
+   ],
+   "listItemId": 5,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 35.794
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 2,
+   "entityVersion": 2
+  },
+  "t": 35.794
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 5
+  },
+  "t": 35.794
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 3,
+   "entityVersion": 2
+  },
+  "t": 35.794
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 4
+  },
+  "t": 35.794
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_35c94ce14f4e4b8dbbc292ac5da8f396",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Current employers and titles verified against company leadership pages and recent appointment announcements available as of 2026-12-21.",
+    "grounding": [
+     {
+      "field": "structured.rows[0].current_employer",
+      "citations": [
+       {
+        "url": "https://www.unspun.io/leadership",
+        "title": "unspun - leadership"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[0].current_title",
+      "citations": [
+       {
+        "url": "https://www.unspun.io/leadership",
+        "title": "unspun - leadership"
+       },
+       {
+        "url": "https://www.prnewswire.com/news-releases/unspun-appoints-chuck-shehadi-as-chief-executive-officer-302939995.html",
+        "title": "unspun Appoints Chuck Shehadi as Chief Executive Officer"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[1].current_employer",
+      "citations": [
+       {
+        "url": "https://www.prnewswire.com/news-releases/rhone-appoints-simon-kendall-as-its-first-ever-president-302952943.html",
+        "title": "Rhone Appoints Simon Kendall as Its First-Ever President"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[1].current_title",
+      "citations": [
+       {
+        "url": "https://www.prnewswire.com/news-releases/rhone-appoints-simon-kendall-as-its-first-ever-president-302952943.html",
+        "title": "Rhone Appoints Simon Kendall as Its First-Ever President"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[2].current_employer",
+      "citations": [
+       {
+        "url": "https://www.cisive.com/about",
+        "title": "About Cisive | Cisive"
+       },
+       {
+        "url": "https://www.cisive.com/blog/welcoming-brian-matthews",
+        "title": "Cisive Appoints Brian Matthews as Chief Executive Officer"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[2].current_title",
+      "citations": [
+       {
+        "url": "https://www.cisive.com/about",
+        "title": "About Cisive | Cisive"
+       },
+       {
+        "url": "https://www.cisive.com/blog/welcoming-brian-matthews",
+        "title": "Cisive Appoints Brian Matthews as Chief Executive Officer"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[3].current_employer",
+      "citations": [
+       {
+        "url": "https://www.greenstreet.com/kevin-marcus/",
+        "title": "Kevin Marcus - Green Street"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[3].current_title",
+      "citations": [
+       {
+        "url": "https://www.greenstreet.com/kevin-marcus/",
+        "title": "Kevin Marcus - Green Street"
+       },
+       {
+        "url": "https://www.greenstreet.com/green-street-appoints-kevin-marcus-as-chief-executive-officer/",
+        "title": "Green Street Appoints Kevin Marcus as Chief Executive Officer"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "rows": [
+      {
+       "person": "Chuck Shehadi",
+       "current_title": "Chief Executive Officer",
+       "previously_at": "Solugen",
+       "current_employer": "unspun"
+      },
+      {
+       "person": "Simon Kendall",
+       "current_title": "President",
+       "previously_at": "TOM FORD FASHION",
+       "current_employer": "Rhone"
+      },
+      {
+       "person": "Brian Matthews",
+       "current_title": "Chief Executive Officer",
+       "previously_at": "itel",
+       "current_employer": "Cisive"
+      },
+      {
+       "person": "Kevin Marcus",
+       "current_title": "Chief Executive Officer",
+       "previously_at": "WestCap",
+       "current_employer": "Green Street"
+      }
+     ]
+    }
+   },
+   "status": "completed",
+   "request": {
+    "input": {
+     "data": [
+      {
+       "person": "Chuck Shehadi",
+       "previously_at": "Solugen"
+      },
+      {
+       "person": "Simon Kendall",
+       "previously_at": "TOM FORD FASHION"
+      },
+      {
+       "person": "Brian Matthews",
+       "previously_at": "itel"
+      },
+      {
+       "person": "Kevin Marcus",
+       "previously_at": "WestCap"
+      }
+     ]
+    },
+    "query": "For each person, find where they work now and their current job title.",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "rows"
+     ],
+     "properties": {
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "person",
+         "previously_at",
+         "current_employer",
+         "current_title"
+        ],
+        "properties": {
+         "person": {
+          "type": "string"
+         },
+         "current_title": {
+          "type": [
+           "string",
+           "null"
+          ]
+         },
+         "previously_at": {
+          "type": "string"
+         },
+         "current_employer": {
+          "type": [
+           "string",
+           "null"
+          ]
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:10:13.652Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:10:48.353Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 35.794
+ }
+]

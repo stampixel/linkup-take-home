@@ -1,0 +1,550 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_f3be94e5d18b431285644c9eca7f262e",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:08:34.570Z"
+  },
+  "t": 0.248
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_f3be94e5d18b431285644c9eca7f262e",
+   "status": "running"
+  },
+  "t": 0.248
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_f3be94e5d18b431285644c9eca7f262e_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "6d432607-7989-423d-9847-173655b23c68",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_f3be94e5d18b431285644c9eca7f262e",
+   "output_index": 0
+  },
+  "t": 3.552
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_f3be94e5d18b431285644c9eca7f262e_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_f3be94e5d18b431285644c9eca7f262e",
+   "output_index": 0
+  },
+  "t": 3.553
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_f3be94e5d18b431285644c9eca7f262e_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "93b22762-986c-49f5-b975-3f7a91d08cab",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_f3be94e5d18b431285644c9eca7f262e",
+   "output_index": 1
+  },
+  "t": 3.553
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_f3be94e5d18b431285644c9eca7f262e_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_f3be94e5d18b431285644c9eca7f262e",
+   "output_index": 1
+  },
+  "t": 3.553
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.hsbc.com/contact-us",
+    "title": "Contact us and FAQs | Who we are| HSBC Holdings plc",
+    "callId": "6d432607-7989-423d-9847-173655b23c68"
+   }
+  },
+  "t": 3.553
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.forbes.com/companies/hsbc-holdings/",
+    "title": "HSBC Holdings | Company Overview & News",
+    "callId": "6d432607-7989-423d-9847-173655b23c68"
+   }
+  },
+  "t": 3.553
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.hsbc.com/who-we-are/our-people/senior-management",
+    "title": "Senior management | Our people | HSBC Holdings plc",
+    "callId": "6d432607-7989-423d-9847-173655b23c68"
+   }
+  },
+  "t": 3.553
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://stockanalysis.com/quote/lon/HSBA/company/",
+    "title": "HSBC Holdings (LON:HSBA) Company Profile & Description",
+    "callId": "6d432607-7989-423d-9847-173655b23c68"
+   }
+  },
+  "t": 3.553
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://finance.yahoo.com/quote/HSBC/profile/",
+    "title": "HSBC Holdings plc (HSBC) Company Profile & Facts - Yahoo Finance",
+    "callId": "6d432607-7989-423d-9847-173655b23c68"
+   }
+  },
+  "t": 3.553
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://en.wikipedia.org/wiki/HSBC",
+    "title": "HSBC",
+    "callId": "6d432607-7989-423d-9847-173655b23c68"
+   }
+  },
+  "t": 3.553
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.hsbc.com/-/files/hsbc/investors/results-and-announcements/stock-exchange-announcements/2026/may/sea-080526-e-hsbc-holdings-plc-2026-agm-statements.pdf",
+    "title": "AGM statements - Announcement made to the HK stock exchange - English",
+    "callId": "6d432607-7989-423d-9847-173655b23c68"
+   }
+  },
+  "t": 3.554
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.hsbc.com/-/files/hsbc/investors/hsbc-results/2025/annual/pdfs/hsbc-holdings-plc/sea-260225-annual-results-2025-zoom-meeting.pdf",
+    "title": "Annual Results 2025 Zoom meeting - Announcement made to the HK stock exchange",
+    "callId": "6d432607-7989-423d-9847-173655b23c68"
+   }
+  },
+  "t": 3.554
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.fidelity.co.uk/factsheet-data/factsheet/GB0005405286-hsbc-holdings-plc/profile",
+    "title": "HSBC Holdings PLC Company Profile | HSBA | GB0005405286 | Fidelity",
+    "callId": "6d432607-7989-423d-9847-173655b23c68"
+   }
+  },
+  "t": 3.554
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426001529/0001654954-26-001529.txt",
+    "callId": "6d432607-7989-423d-9847-173655b23c68"
+   }
+  },
+  "t": 3.554
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "6d432607-7989-423d-9847-173655b23c68"
+  },
+  "t": 3.554
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.angloamerican.com/investors/investor-relations-contacts",
+    "title": "Investor Relations contacts | Anglo American",
+    "callId": "93b22762-986c-49f5-b975-3f7a91d08cab"
+   }
+  },
+  "t": 3.554
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.angloamerican.com/~/media/Files/A/Anglo-American-Group-v9/PLC/investors/annual-reporting/2026/agm-2026-address-to-shareholders.pdf",
+    "title": "AGM 2026 – Address to Shareholders",
+    "callId": "93b22762-986c-49f5-b975-3f7a91d08cab"
+   }
+  },
+  "t": 3.554
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.forbes.com/companies/anglo-american/",
+    "title": "Anglo American | Company Overview & News",
+    "callId": "93b22762-986c-49f5-b975-3f7a91d08cab"
+   }
+  },
+  "t": 3.554
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.angloamerican.com/about-us/chief-executive",
+    "callId": "93b22762-986c-49f5-b975-3f7a91d08cab"
+   }
+  },
+  "t": 3.554
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.angloamerican.com/our-stories/trusted-corporate-leader/gm-forum-2026-brings-global-leadership-together-in-london",
+    "title": "GM Forum 2026 brings global leadership together in London",
+    "callId": "93b22762-986c-49f5-b975-3f7a91d08cab"
+   }
+  },
+  "t": 3.554
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/duncan-wanblad-freng-b4a46b14",
+    "title": "Duncan Wanblad FREng",
+    "callId": "93b22762-986c-49f5-b975-3f7a91d08cab"
+   }
+  },
+  "t": 3.554
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.angloamerican.com/~/media/Files/A/Anglo-American-Group-v9/PLC/investors/annual-reporting/2026/notice-of-2026-annual-general-meeting.pdf",
+    "title": "Notice of 2026 Annual General Meeting",
+    "callId": "93b22762-986c-49f5-b975-3f7a91d08cab"
+   }
+  },
+  "t": 3.554
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://fortune.com/company/anglo-american/",
+    "title": "Anglo American (NGLOY): Company Profile, Stock Price, News, Rankings | Fortune",
+    "callId": "93b22762-986c-49f5-b975-3f7a91d08cab"
+   }
+  },
+  "t": 3.554
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://en.wikipedia.org/wiki/Anglo_American_plc",
+    "title": "Anglo American plc",
+    "callId": "93b22762-986c-49f5-b975-3f7a91d08cab"
+   }
+  },
+  "t": 3.554
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://stockanalysis.com/quote/lon/AAL/company/",
+    "title": "Anglo American (LON:AAL) Company Profile & Description",
+    "callId": "93b22762-986c-49f5-b975-3f7a91d08cab"
+   }
+  },
+  "t": 3.554
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "93b22762-986c-49f5-b975-3f7a91d08cab"
+  },
+  "t": 3.554
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for UK companies' leadership and headquarters locations",
+   "tool": "search",
+   "callId": "6d432607-7989-423d-9847-173655b23c68"
+  },
+  "t": 3.554
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_f3be94e5d18b431285644c9eca7f262e",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "All six companies are headquartered in London, with current chief executives identified from recent corporate and market sources.",
+    "grounding": [
+     {
+      "field": "structured.rows[0]",
+      "citations": [
+       {
+        "url": "https://www.hsbc.com/contact-us",
+        "title": "Contact us and FAQs | Who we are| HSBC Holdings plc"
+       },
+       {
+        "url": "https://www.hsbc.com/who-we-are/our-people/senior-management",
+        "title": "Senior management | Our people | HSBC Holdings plc"
+       },
+       {
+        "url": "https://stockanalysis.com/quote/lon/HSBA/company/",
+        "title": "HSBC Holdings (LON:HSBA) Company Profile & Description"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[1]",
+      "citations": [
+       {
+        "url": "https://stockanalysis.com/stocks/bti/company/",
+        "title": "British American Tobacco p.l.c. (BTI) Company Profile & Description"
+       },
+       {
+        "url": "https://en.wikipedia.org/wiki/British_American_Tobacco",
+        "title": "British American Tobacco"
+       },
+       {
+        "url": "https://www.bat.com/latestresults",
+        "title": "British American Tobacco - Results centre"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[2]",
+      "citations": [
+       {
+        "url": "https://www.informa.com/about-us/executivemanagement/stephen-carter/",
+        "title": "Stephen A. Carter CBE"
+       },
+       {
+        "url": "https://www.informa.com/about-us/board-of-directors/",
+        "title": "Board of Directors"
+       },
+       {
+        "url": "https://www.fidelity.co.uk/factsheet-data/factsheet/GB00BMJ6DW54-informa-plc/profile",
+        "title": "Informa PLC Company Profile | INF | GB00BMJ6DW54 | Fidelity"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[3]",
+      "citations": [
+       {
+        "url": "https://www.forbes.com/companies/segro/",
+        "title": "Segro | Company Overview & News"
+       },
+       {
+        "url": "https://www.segro.com/en/about/leadership/the-board",
+        "title": "The board | SEGRO"
+       },
+       {
+        "url": "https://www.fidelity.co.uk/factsheet-data/factsheet/GB00B5ZN1N88-segro-plc/profile",
+        "title": "Segro PLC Company Profile | SGRO | GB00B5ZN1N88 | Fidelity"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[4]",
+      "citations": [
+       {
+        "url": "https://www.angloamerican.com/investors/investor-relations-contacts",
+        "title": "Investor Relations contacts | Anglo American"
+       },
+       {
+        "url": "https://www.angloamerican.com/~/media/Files/A/Anglo-American-Group-v9/PLC/investors/annual-reporting/2026/agm-2026-address-to-shareholders.pdf",
+        "title": "AGM 2026 – Address to Shareholders"
+       },
+       {
+        "url": "https://www.angloamerican.com/about-us/chief-executive"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[5]",
+      "citations": [
+       {
+        "url": "https://www.reuters.com/markets/companies/NGG/",
+        "title": "(NGG) | Stock Price & Latest News | Reuters"
+       },
+       {
+        "url": "https://www.nationalgrid.com/document/579781/download",
+        "title": "NG plc 20-F Filing FY26-2026-06-03-11-33"
+       },
+       {
+        "url": "https://www.nationalgrid.com/about-us/our-leadership-team/the-executive-committee/zoe-yujnovich",
+        "title": "Zoë Yujnovich | National Grid"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "rows": [
+      {
+       "company": "HSBC",
+       "chief_executive": "Georges Elhedery",
+       "head_office_city": "London"
+      },
+      {
+       "company": "British American Tobacco",
+       "chief_executive": "Tadeu Marroco",
+       "head_office_city": "London"
+      },
+      {
+       "company": "Informa",
+       "chief_executive": "Stephen A. Carter",
+       "head_office_city": "London"
+      },
+      {
+       "company": "Segro",
+       "chief_executive": "David Sleath",
+       "head_office_city": "London"
+      },
+      {
+       "company": "Anglo American",
+       "chief_executive": "Duncan Wanblad",
+       "head_office_city": "London"
+      },
+      {
+       "company": "National Grid",
+       "chief_executive": "Zoë Yujnovich",
+       "head_office_city": "London"
+      }
+     ]
+    }
+   },
+   "status": "completed",
+   "request": {
+    "input": {
+     "data": [
+      {
+       "company": "HSBC"
+      },
+      {
+       "company": "British American Tobacco"
+      },
+      {
+       "company": "Informa"
+      },
+      {
+       "company": "Segro"
+      },
+      {
+       "company": "Anglo American"
+      },
+      {
+       "company": "National Grid"
+      }
+     ]
+    },
+    "query": "For each company, find the name of its chief executive and the city of its head office.",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "rows"
+     ],
+     "properties": {
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "company",
+         "chief_executive",
+         "head_office_city"
+        ],
+        "properties": {
+         "company": {
+          "type": "string"
+         },
+         "chief_executive": {
+          "type": [
+           "string",
+           "null"
+          ]
+         },
+         "head_office_city": {
+          "type": [
+           "string",
+           "null"
+          ]
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:08:34.570Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:08:38.011Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 3.839
+ }
+]

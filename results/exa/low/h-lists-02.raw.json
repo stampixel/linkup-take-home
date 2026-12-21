@@ -1,0 +1,112 @@
+{
+ "id": "agent_run_bc954abb3c1149438e0b74f04764552c",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "dsm-firmenich’s Executive Committee as of 20 December 2026 comprises nine members: Dimitri de Vreeze, Ralf Schmeitz, Emmanuel Butstraen, Laetitia Pictet, Nikeisha van Sleeuwen, Philip Eykerman, Alessandre Keller, Maurizio Clementi, and Dr. Sarah Reisinger, with the roles listed above.",
+  "grounding": [
+   {
+    "field": "structured.members",
+    "citations": [
+     {
+      "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+      "title": "Executive Committee"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "members": [
+    {
+     "name": "Dimitri de Vreeze",
+     "role": "Chief Executive Officer"
+    },
+    {
+     "name": "Ralf Schmeitz",
+     "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Emmanuel Butstraen",
+     "role": "BU President Perfumery & Beauty, Chief Operating Officer"
+    },
+    {
+     "name": "Laetitia Pictet",
+     "role": "Chief Legal, Risk and Compliance Officer"
+    },
+    {
+     "name": "Nikeisha van Sleeuwen",
+     "role": "Chief HR Officer"
+    },
+    {
+     "name": "Philip Eykerman",
+     "role": "Chief Strategy, M&A and Transformation Officer"
+    },
+    {
+     "name": "Alessandre Keller",
+     "role": "BU President Health, Nutrition & Care"
+    },
+    {
+     "name": "Maurizio Clementi",
+     "role": "BU President Taste, Texture & Health"
+    },
+    {
+     "name": "Dr. Sarah Reisinger",
+     "role": "Chief Science & Research Officer"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Who are the current members of the Executive Committee of dsm-firmenich as of 20 December 2026? Give every member and their role.",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "members"
+   ],
+   "properties": {
+    "members": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "name",
+       "role"
+      ],
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "role": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "The member's role as dsm-firmenich states it"
+       }
+      }
+     },
+     "maxItems": 12
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:08:21.753Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:08:26.632Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

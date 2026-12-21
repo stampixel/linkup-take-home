@@ -1,0 +1,72 @@
+{
+ "id": "20261220-191056-2f49fa",
+ "query": "Who is the current Chief Executive Officer of Apple, and on what date did they take up the role?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The current CEO of Apple is John Ternus, who took up the role on September 1, 2026.",
+  "structured": {
+   "name": "John Ternus",
+   "start_date": "2026-09-01"
+  },
+  "grounding": [
+   {
+    "field": "name",
+    "citations": [
+     {
+      "url": "https://invezz.com/en-ae/news/2026/12/02/review-2026-apple-after-tim-cook-ternus-and-a-changing-of-the-guard/",
+      "title": "Review 2026: Apple after Tim Cook, Ternus and a changing of the guard",
+      "published": "2026-12-02",
+      "quote": "On September 1, John Ternus became chief executive of Apple, and Tim Cook became executive chairman, ending a 15-year run in the top job."
+     },
+     {
+      "url": "https://www.cnbc.com/john-ternus/",
+      "title": "Apple CEO John Ternus",
+      "published": null,
+      "quote": "John Ternus became CEO of Apple in in 2026, taking over for Tim Cook, who is now the company's executive chairman."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "start_date",
+    "citations": [
+     {
+      "url": "https://nightowlschool.com/learn/tim-cook-steps-down-john-ternus-apple-ceo",
+      "title": "Tim Cook steps down: who is John Ternus, Apple's new CEO? | Night Owl School",
+      "published": "2026-11-27",
+      "quote": "On 1 September 2026, John Ternus became only the third CEO of Apple in the modern era, after Steve Jobs and Tim Cook."
+     },
+     {
+      "url": "https://tech-insider.org/tim-cook-steps-down-apple-ceo-2026/",
+      "title": "Tim Cook Steps Down as Apple CEO, Ternus Takes Over",
+      "published": "2026-08-31",
+      "quote": "John Ternus became CEO effective September 1, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006367,
+  "linkup": 0.005,
+  "model": 0.001367
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 9336,
+  "outputTokens": 866
+ },
+ "seconds": 7.71,
+ "trace": "results/linkup/low/traces/20261220-191056-2f49fa",
+ "error": null
+}

@@ -1,0 +1,91 @@
+{
+ "id": "agent_run_a980a71889a448e4855c2520bc44f849",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Apple's current CEO is John Ternus, who took up the role on September 1, 2026, succeeding Tim Cook (who became executive chairman).",
+  "grounding": [
+   {
+    "field": "structured.name",
+    "citations": [
+     {
+      "url": "https://www.apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/",
+      "title": "Tim Cook to become Apple Executive Chairman John Ternus to become Apple CEO - Apple"
+     },
+     {
+      "url": "https://www.apple.com/leadership/john-ternus/",
+      "title": "Apple Leadership - John Ternus - Apple"
+     },
+     {
+      "url": "https://english.news.cn/20260902/ded98c55c78f4b4d85731281b6912177/c.html",
+      "title": "John Ternus succeeds Tim Cook as Apple CEO-Xinhua"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.start_date",
+    "citations": [
+     {
+      "url": "https://www.apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/",
+      "title": "Tim Cook to become Apple Executive Chairman John Ternus to become Apple CEO - Apple"
+     },
+     {
+      "url": "https://english.news.cn/20260902/ded98c55c78f4b4d85731281b6912177/c.html",
+      "title": "John Ternus succeeds Tim Cook as Apple CEO-Xinhua"
+     },
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126015711/ef20071035_8k.htm"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "name": "John Ternus",
+   "start_date": "2026-09-01"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Who is the current Chief Executive Officer of Apple, and on what date did they take up the role?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "name",
+    "start_date"
+   ],
+   "properties": {
+    "name": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "start_date": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:09:01.131Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:09:05.744Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

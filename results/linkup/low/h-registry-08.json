@@ -1,0 +1,62 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "h-registry-08",
+ "status": "completed",
+ "structured": {
+  "register_court": "Amtsgericht München",
+  "register_number": "HRB 293304",
+  "seat_city": "München"
+ },
+ "text": "The register number of Atoss Software AG is HRB 293304, which is confirmed. The court keeping the entry is reported as Amtsgericht München, and the registered seat as München, but these are unconfirmed because sources disagree and neither the date nor the official status of the sources settles the question.",
+ "fields": {
+  "register_court": {
+   "value": "Amtsgericht München",
+   "confidence": "low",
+   "citations": [
+    "https://www.atoss.com/de/impressum"
+   ],
+   "granularity": "field"
+  },
+  "register_number": {
+   "value": "HRB 293304",
+   "confidence": "high",
+   "citations": [
+    "https://www.atoss.com/de/impressum"
+   ],
+   "granularity": "field"
+  },
+  "seat_city": {
+   "value": "München",
+   "confidence": "low",
+   "citations": [
+    "https://backend.atoss.com/sites/default/files/2024-10/atoss-software-se-satzung-10102024_0.pdf",
+    "https://www.northdata.de/Scherf,+Burkhard,+Uedem/psp"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.014737,
+ "seconds": 16.0,
+ "raw_path": "results/linkup/low/h-registry-08.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-190826-d2dc01",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 20132,
+   "outputTokens": 3447
+  },
+  "cost_split": {
+   "total": 0.014737,
+   "linkup": 0.011,
+   "model": 0.003737
+  },
+  "agent_status": "completed"
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "system": "linkup",
+ "effort": "high",
+ "task_id": "h-lists-05",
+ "status": "completed",
+ "structured": {
+  "members": [
+   {
+    "name": "Dr Philipp Nimmermann",
+    "role": "Member"
+   },
+   {
+    "name": "Prof. Dr. Fritzi Köhler-Geib",
+    "role": "Member"
+   },
+   {
+    "name": "Burkhard Balz",
+    "role": null
+   },
+   {
+    "name": "Lutz Lienenkämper",
+    "role": "Member"
+   },
+   {
+    "name": "Michael Theurer",
+    "role": "Member"
+   },
+   {
+    "name": "Prof. Dr. Joachim Nagel",
+    "role": "President"
+   },
+   {
+    "name": "Dr. Sabine Mauderer",
+    "role": "First Deputy Governor"
+   }
+  ]
+ },
+ "text": "As of 20 December 2026, the confirmed members of the Deutsche Bundesbank Executive Board are: Prof. Dr. Joachim Nagel as President (confirmed role, though his name rests on one unofficial source), Dr Philipp Nimmermann as Member, Prof. Dr. Fritzi Köhler-Geib as Member, Lutz Lienenkämper as Member, Michael Theurer as Member, and Burkhard Balz as a member whose role could not be confirmed by any source. Dr. Sabine Mauderer is listed as First Deputy Governor, but that role is low confidence because sources disagree and I could not settle it on date or officialness. No source confirmed a role for Burkhard Balz, so his role is unanswered.",
+ "fields": {
+  "members[0].name": {
+   "value": "Dr Philipp Nimmermann",
+   "confidence": "high",
+   "citations": [
+    "https://www.bundesbank.de/action/en/723378/bbksearch?pageNumString=15"
+   ],
+   "granularity": "field"
+  },
+  "members[0].role": {
+   "value": "Member",
+   "confidence": "high",
+   "citations": [
+    "https://www.bundesbank.de/en/bundesbank/organisation/executive-board"
+   ],
+   "granularity": "field"
+  },
+  "members[1].name": {
+   "value": "Prof. Dr. Fritzi Köhler-Geib",
+   "confidence": "high",
+   "citations": [
+    "https://publikationen.bundesbank.de/publikationen-de/berichte-studien/geschaeftsberichte/geschaeftsbericht-2025-953698?article=vorstand-und-ehrentafel-967398"
+   ],
+   "granularity": "field"
+  },
+  "members[1].role": {
+   "value": "Member",
+   "confidence": "high",
+   "citations": [
+    "https://www.bundesbank.de/en/bundesbank/organisation/executive-board"
+   ],
+   "granularity": "field"
+  },
+  "members[2].name": {
+   "value": "Burkhard Balz",
+   "confidence": "high",
+   "citations": [
+    "https://publikationen.bundesbank.de/content/944024"
+   ],
+   "granularity": "field"
+  },
+  "members[2].role": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "members[3].name": {
+   "value": "Lutz Lienenkämper",
+   "confidence": "high",
+   "citations": [
+    "https://www.bundesbank.de/en/press/press-materials/pictures-archive/executive-board-646944"
+   ],
+   "granularity": "field"
+  },
+  "members[3].role": {
+   "value": "Member",
+   "confidence": "high",
+   "citations": [
+    "https://www.bundesbank.de/en/bundesbank/organisation/executive-board"
+   ],
+   "granularity": "field"
+  },
+  "members[4].name": {
+   "value": "Michael Theurer",
+   "confidence": "high",
+   "citations": [
+    "https://www.bundesbank.de/en/press/press-materials/pictures-archive/executive-board-646944"
+   ],
+   "granularity": "field"
+  },
+  "members[4].role": {
+   "value": "Member",
+   "confidence": "high",
+   "citations": [
+    "https://www.bundesbank.de/en/bundesbank/organisation/executive-board"
+   ],
+   "granularity": "field"
+  },
+  "members[5].name": {
+   "value": "Prof. Dr. Joachim Nagel",
+   "confidence": "medium",
+   "citations": [
+    "https://tradersunion.com/de/news/central-banks/show/4075570-bundesbank-vorstand-neuordnung-nimmermann/"
+   ],
+   "granularity": "field"
+  },
+  "members[5].role": {
+   "value": "President",
+   "confidence": "high",
+   "citations": [
+    "https://www.bundesbank.de/en/press/press-materials/pictures-archive/executive-board-646944",
+    "https://en.wikipedia.org/wiki/Deutsche_Bundesbank"
+   ],
+   "granularity": "field"
+  },
+  "members[6].name": {
+   "value": "Dr. Sabine Mauderer",
+   "confidence": "medium",
+   "citations": [
+    "https://tradersunion.com/de/news/central-banks/show/4075570-bundesbank-vorstand-neuordnung-nimmermann/"
+   ],
+   "granularity": "field"
+  },
+  "members[6].role": {
+   "value": "First Deputy Governor",
+   "confidence": "low",
+   "citations": [
+    "https://www.bundesbank.de/en/press/press-materials/pictures-archive/executive-board-646944"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.143847,
+ "seconds": 133.32,
+ "raw_path": "results/linkup/high/h-lists-05.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup/high/traces/20261220-191915-df05c0",
+  "schema_valid": true,
+  "usage": {
+   "searches": 9,
+   "fetches": 16,
+   "rounds": 8,
+   "modelCalls": 34,
+   "inputTokens": 164109,
+   "outputTokens": 19287
+  },
+  "cost_split": {
+   "total": 0.143847,
+   "linkup": 0.058,
+   "model": 0.085847
+  },
+  "agent_status": "completed"
+ }
+}

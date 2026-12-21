@@ -1,0 +1,205 @@
+{
+ "system": "linkup",
+ "effort": "medium",
+ "task_id": "h-enrich-08",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "TotalEnergies",
+    "chief_executive": null,
+    "head_office_city": "Paris La Défense"
+   },
+   {
+    "company": "Safran",
+    "chief_executive": "Olivier ANDRIES",
+    "head_office_city": "Paris"
+   },
+   {
+    "company": "Société Générale",
+    "chief_executive": "Slawomir Krupa",
+    "head_office_city": "Paris"
+   },
+   {
+    "company": "Air Liquide",
+    "chief_executive": "François Jackow",
+    "head_office_city": "Paris"
+   },
+   {
+    "company": "Airbus",
+    "chief_executive": "Guillaume Faury",
+    "head_office_city": "Toulouse"
+   },
+   {
+    "company": "Bureau Veritas",
+    "chief_executive": "Hinda Gharbi",
+    "head_office_city": "Neuilly-sur-Seine"
+   }
+  ]
+ },
+ "text": "TotalEnergies: no answer for the CEO, since no page supported a value; its head office is confirmed in Paris La Défense. Safran: CEO Olivier Andries and head office Paris, both confirmed. Société Générale: CEO Slawomir Krupa and head office Paris, both confirmed. Air Liquide: head office Paris is confirmed, but the CEO François Jackow is only medium confidence because the support is undated or older than 12 months. Airbus: CEO Guillaume Faury is confirmed, but the head office city Toulouse is low confidence because sources disagree and neither date nor officialness settles it. Bureau Veritas: CEO Hinda Gharbi is medium confidence because the support is undated or older than 12 months, and head office Neuilly-sur-Seine is low confidence because sources disagree and neither date nor officialness settles it.",
+ "fields": {
+  "rows[0].company": {
+   "value": "TotalEnergies",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].head_office_city": {
+   "value": "Paris La Défense",
+   "confidence": "high",
+   "citations": [
+    "https://fondation.totalenergies.com/en/legal"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Safran",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Olivier ANDRIES",
+   "confidence": "high",
+   "citations": [
+    "https://www.safran-group.com/pressroom/safran-governance-board-directors-decisions-concerning-chairman-and-chief-executive-officer-2026-12-02"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Paris",
+   "confidence": "high",
+   "citations": [
+    "https://graphiq.ai/dossier/safran",
+    "https://energydigital.com/company/safran"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Société Générale",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Slawomir Krupa",
+   "confidence": "high",
+   "citations": [
+    "https://investors.societegenerale.com/fr/sg_gouvernance_member/slawomir-krupa",
+    "https://www.societegenerale.com/en/group/governance/general-management"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Paris",
+   "confidence": "high",
+   "citations": [
+    "https://www.societegenerale.com/en/legal-information"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "Air Liquide",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "François Jackow",
+   "confidence": "medium",
+   "citations": [
+    "https://www.airliquide.com/group/executive-committee"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Paris",
+   "confidence": "high",
+   "citations": [
+    "https://www.airliquide.com/about-air-liquide"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Airbus",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Guillaume Faury",
+   "confidence": "high",
+   "citations": [
+    "https://www.airbus.com/en/newsroom/press-releases/2026-10-airbus-announces-nominations-to-its-board-of-directors",
+    "https://migflug.com/afterburner/airbus-delivery-targets-faury-engines-no-longer-limiting-pratt-whitney-2026/",
+    "https://tvinvestment.ch/koepfe/guillaume-faury.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "Toulouse",
+   "confidence": "low",
+   "citations": [
+    "https://www.airbus.com/en/about-us/our-worldwide-presence/airbus-in-europe/airbus-in-france",
+    "https://www.militaryperiscope.com/defense-companies/airbus/"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Bureau Veritas",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Hinda Gharbi",
+   "confidence": "medium",
+   "citations": [
+    "https://group.bureauveritas.com/newsroom/changes-bureau-veritas-corporate-governance",
+    "https://www.financialcontent.com/article/bizwire-2026-12-16-bureau-veritas-acquires-a-leading-technical-due-diligence-and-advisory-platform-strengthening-the-renewables-stronghold",
+    "https://www.lesechos.fr/finance-marches/le-radar-des-marches/bureau-veritas-le-test-de-la-rumeur-2264665"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Neuilly-sur-Seine",
+   "confidence": "low",
+   "citations": [
+    "https://au.investing.com/equities/bureau-verita-company-profile",
+    "https://climatesort.com/vendors/bureau-veritas/",
+    "https://handwiki.org/wiki/Organization:Bureau_Veritas"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.08631,
+ "seconds": 21.86,
+ "raw_path": "results/linkup/medium/h-enrich-08.raw.json",
+ "error": null,
+ "stop_reason": "budget",
+ "extra": {
+  "trace": "results/linkup/medium/traces/20261220-191652-d754c8",
+  "schema_valid": true,
+  "usage": {
+   "searches": 10,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 13,
+   "inputTokens": 71963,
+   "outputTokens": 7977
+  },
+  "cost_split": {
+   "total": 0.08631,
+   "linkup": 0.05,
+   "model": 0.03631
+  },
+  "agent_status": "completed"
+ }
+}

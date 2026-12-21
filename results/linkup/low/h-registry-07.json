@@ -1,0 +1,64 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "h-registry-07",
+ "status": "completed",
+ "structured": {
+  "register_court": "Montabaur",
+  "register_number": "HRB 25386",
+  "seat_city": "Montabaur"
+ },
+ "text": "IONOS Group SE is registered with the Montabaur local court (Amtsgericht Montabaur, Registergericht), under commercial register number HRB 25386. Its registered seat is in Montabaur.",
+ "fields": {
+  "register_court": {
+   "value": "Montabaur",
+   "confidence": "high",
+   "citations": [
+    "https://www.ionos-group.com/imprint.html",
+    "https://www.online-handelsregister.de/handelsregisterauszug/rp/Montabaur/HRB/25386/IONOS-Group-SE"
+   ],
+   "granularity": "field"
+  },
+  "register_number": {
+   "value": "HRB 25386",
+   "confidence": "high",
+   "citations": [
+    "https://www.ionos-group.com/imprint.html",
+    "https://firmeneintrag.creditreform.de/56410/8171113974/IONOS_GROUP_SE"
+   ],
+   "granularity": "field"
+  },
+  "seat_city": {
+   "value": "Montabaur",
+   "confidence": "high",
+   "citations": [
+    "https://firmeneintrag.creditreform.de/56410/8171113974/IONOS_GROUP_SE",
+    "https://www.northdata.de/IONOS+Group+SE,+Montabaur/HRB+25386"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006478,
+ "seconds": 6.79,
+ "raw_path": "results/linkup/low/h-registry-07.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-190825-4355ff",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 9307,
+   "outputTokens": 1094
+  },
+  "cost_split": {
+   "total": 0.006478,
+   "linkup": 0.005,
+   "model": 0.001478
+  },
+  "agent_status": "completed"
+ }
+}

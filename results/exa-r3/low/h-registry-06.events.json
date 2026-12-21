@@ -1,0 +1,427 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_0f7a73d8c6bf4e609f7e7f9c0a1de1d3",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:17:26.698Z"
+  },
+  "t": 0.239
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_0f7a73d8c6bf4e609f7e7f9c0a1de1d3",
+   "status": "running"
+  },
+  "t": 0.239
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_0f7a73d8c6bf4e609f7e7f9c0a1de1d3_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "6d0daf94-aa6b-481e-ba4f-7d968a2f5bf0",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_0f7a73d8c6bf4e609f7e7f9c0a1de1d3",
+   "output_index": 0
+  },
+  "t": 2.513
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_0f7a73d8c6bf4e609f7e7f9c0a1de1d3_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_0f7a73d8c6bf4e609f7e7f9c0a1de1d3",
+   "output_index": 0
+  },
+  "t": 2.513
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/deutsche-telekom-uk-limited",
+    "title": "Deutsche Telekom UK Limited",
+    "callId": "6d0daf94-aa6b-481e-ba4f-7d968a2f5bf0"
+   }
+  },
+  "t": 2.513
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/kkbkcp6fdqz",
+    "title": "DEUTSCHE TELEKOM AG",
+    "callId": "6d0daf94-aa6b-481e-ba4f-7d968a2f5bf0"
+   }
+  },
+  "t": 2.513
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://myt-systems.sk/",
+    "title": "Deutsche Telekom",
+    "callId": "6d0daf94-aa6b-481e-ba4f-7d968a2f5bf0"
+   }
+  },
+  "t": 2.513
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/dq3zhwn5qhw",
+    "title": "Deutsche Telekom AG",
+    "callId": "6d0daf94-aa6b-481e-ba4f-7d968a2f5bf0"
+   }
+  },
+  "t": 2.514
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/kommunalbeirat-deutsche-telekom-ag",
+    "title": "Kommunalbeirat Deutsche Telekom AG",
+    "callId": "6d0daf94-aa6b-481e-ba4f-7d968a2f5bf0"
+   }
+  },
+  "t": 2.514
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/945tsjkkp0f",
+    "title": "Deutsche Telekom Europe Holding",
+    "callId": "6d0daf94-aa6b-481e-ba4f-7d968a2f5bf0"
+   }
+  },
+  "t": 2.514
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/5605c5vxx62",
+    "title": "Telekom Deutschland",
+    "callId": "6d0daf94-aa6b-481e-ba4f-7d968a2f5bf0"
+   }
+  },
+  "t": 2.514
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/deutsche-telekom-technik",
+    "title": "Deutsche Telekom Technik GmbH",
+    "callId": "6d0daf94-aa6b-481e-ba4f-7d968a2f5bf0"
+   }
+  },
+  "t": 2.514
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://iot.telekom.com/",
+    "title": "Deutsche Telekom IoT",
+    "callId": "6d0daf94-aa6b-481e-ba4f-7d968a2f5bf0"
+   }
+  },
+  "t": 2.514
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/deutsche-telekom-au%C3%9Fendienst",
+    "title": "Deutsche Telekom Außendienst GmbH",
+    "callId": "6d0daf94-aa6b-481e-ba4f-7d968a2f5bf0"
+   }
+  },
+  "t": 2.514
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Deutsche Telekom's register details",
+   "tool": "search",
+   "callId": "6d0daf94-aa6b-481e-ba4f-7d968a2f5bf0"
+  },
+  "t": 2.514
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_0f7a73d8c6bf4e609f7e7f9c0a1de1d3_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "f2444d52-541e-4c6f-beea-b6fce81757c1",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_0f7a73d8c6bf4e609f7e7f9c0a1de1d3",
+   "output_index": 1
+  },
+  "t": 2.514
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_0f7a73d8c6bf4e609f7e7f9c0a1de1d3_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_0f7a73d8c6bf4e609f7e7f9c0a1de1d3",
+   "output_index": 1
+  },
+  "t": 2.514
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.telekom.com/de/allgemein/impressum",
+    "title": "Impressum | Deutsche Telekom",
+    "callId": "f2444d52-541e-4c6f-beea-b6fce81757c1"
+   }
+  },
+  "t": 2.514
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.telekom.com/de/ueber-uns/unternehmensprofil",
+    "title": "Unternehmensprofil | Deutsche Telekom",
+    "callId": "f2444d52-541e-4c6f-beea-b6fce81757c1"
+   }
+  },
+  "t": 2.514
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://bericht.telekom.com/geschaeftsbericht-2025/anhang/grundlagen-und-methoden/allgemeine-angaben.html",
+    "title": "Allgemeine Angaben - Deutsche Telekom Geschäftsbericht 2025",
+    "callId": "f2444d52-541e-4c6f-beea-b6fce81757c1"
+   }
+  },
+  "t": 2.514
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.telekom.com/de/sites/pflichtangaben-dtag",
+    "title": "Pflichtangaben DTAG | Deutsche Telekom",
+    "callId": "f2444d52-541e-4c6f-beea-b6fce81757c1"
+   }
+  },
+  "t": 2.514
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://handelsregister-online.de/firma/deutsche-telekom-ag-bonn-hrb-6794",
+    "title": "Deutsche Telekom AG – Handelsregisterauszug HRB 6794 Bonn",
+    "callId": "f2444d52-541e-4c6f-beea-b6fce81757c1"
+   }
+  },
+  "t": 2.514
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.online-handelsregister.de/handelsregisterauszug/nw/Bonn/HRB/6794/Deutsche-Telekom-AG",
+    "title": "Handelsregisterauszug von Deutsche Telekom AG aus Bonn (HRB 6794)",
+    "callId": "f2444d52-541e-4c6f-beea-b6fce81757c1"
+   }
+  },
+  "t": 2.514
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.telekom.com/en/general/legal-notice",
+    "title": "Legal Notice | Deutsche Telekom",
+    "callId": "f2444d52-541e-4c6f-beea-b6fce81757c1"
+   }
+  },
+  "t": 2.514
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://report.telekom.com/annual-report-2025/notes/summary-of-accounting-policies/general-information.html",
+    "title": "General information - Deutsche Telekom Annual Report 2025",
+    "callId": "f2444d52-541e-4c6f-beea-b6fce81757c1"
+   }
+  },
+  "t": 2.514
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.telekom.com/de/investor-relations/aktie",
+    "title": "Aktie | Deutsche Telekom",
+    "callId": "f2444d52-541e-4c6f-beea-b6fce81757c1"
+   }
+  },
+  "t": 2.515
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://handelsregister.live/hrb/nordrhein-westfalen/ag-bonn/6794/deutsche-telekom-ag",
+    "title": "Deutsche Telekom AG · HRB 6794 · Chronologischer Auszug",
+    "callId": "f2444d52-541e-4c6f-beea-b6fce81757c1"
+   }
+  },
+  "t": 2.515
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_0f7a73d8c6bf4e609f7e7f9c0a1de1d3",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Deutsche Telekom AG’s commercial register entry is kept at the Amtsgericht Bonn, under register number HRB 6794, with its registered seat in Bonn.",
+    "grounding": [
+     {
+      "field": "structured.register_court",
+      "citations": [
+       {
+        "url": "https://www.telekom.com/de/allgemein/impressum",
+        "title": "Impressum | Deutsche Telekom"
+       },
+       {
+        "url": "https://bericht.telekom.com/geschaeftsbericht-2025/anhang/grundlagen-und-methoden/allgemeine-angaben.html",
+        "title": "Allgemeine Angaben - Deutsche Telekom Geschäftsbericht 2025"
+       },
+       {
+        "url": "https://handelsregister-online.de/firma/deutsche-telekom-ag-bonn-hrb-6794",
+        "title": "Deutsche Telekom AG – Handelsregisterauszug HRB 6794 Bonn"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.register_number",
+      "citations": [
+       {
+        "url": "https://www.telekom.com/de/allgemein/impressum",
+        "title": "Impressum | Deutsche Telekom"
+       },
+       {
+        "url": "https://bericht.telekom.com/geschaeftsbericht-2025/anhang/grundlagen-und-methoden/allgemeine-angaben.html",
+        "title": "Allgemeine Angaben - Deutsche Telekom Geschäftsbericht 2025"
+       },
+       {
+        "url": "https://handelsregister-online.de/firma/deutsche-telekom-ag-bonn-hrb-6794",
+        "title": "Deutsche Telekom AG – Handelsregisterauszug HRB 6794 Bonn"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.seat_city",
+      "citations": [
+       {
+        "url": "https://www.telekom.com/de/allgemein/impressum",
+        "title": "Impressum | Deutsche Telekom"
+       },
+       {
+        "url": "https://bericht.telekom.com/geschaeftsbericht-2025/anhang/grundlagen-und-methoden/allgemeine-angaben.html",
+        "title": "Allgemeine Angaben - Deutsche Telekom Geschäftsbericht 2025"
+       },
+       {
+        "url": "https://handelsregister-online.de/firma/deutsche-telekom-ag-bonn-hrb-6794",
+        "title": "Deutsche Telekom AG – Handelsregisterauszug HRB 6794 Bonn"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "seat_city": "Bonn",
+     "register_court": "Amtsgericht Bonn",
+     "register_number": "HRB 6794"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "For the German company Deutsche Telekom: which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "register_court",
+      "register_number",
+      "seat_city"
+     ],
+     "properties": {
+      "seat_city": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "register_court": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "register_number": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "for example HRB 12345"
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:17:26.698Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:17:29.082Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 2.799
+ }
+]

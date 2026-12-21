@@ -1,0 +1,442 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_6932c42108aa4651acff585134495975",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:07:53.599Z"
+  },
+  "t": 0.27
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_6932c42108aa4651acff585134495975",
+   "status": "running"
+  },
+  "t": 0.27
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_6932c42108aa4651acff585134495975_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "fc8c5bd4-c757-4c4f-855d-78435446b209",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_6932c42108aa4651acff585134495975",
+   "output_index": 0
+  },
+  "t": 3.706
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_6932c42108aa4651acff585134495975_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_6932c42108aa4651acff585134495975",
+   "output_index": 0
+  },
+  "t": 3.706
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.pappers.fr/entreprise/i-ten-538712894",
+    "title": "Société I-TEN (538712894) : Chiffre d'affaires, statuts, extrait d'immatriculation",
+    "callId": "fc8c5bd4-c757-4c4f-855d-78435446b209"
+   }
+  },
+  "t": 3.706
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.societe.com/societe/i-ten-538712894.html",
+    "title": "Société I-TEN à DARDILLY (69570). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 538712894",
+    "callId": "fc8c5bd4-c757-4c4f-855d-78435446b209"
+   }
+  },
+  "t": 3.706
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://entreprises.lefigaro.fr/i-ten-69/entreprise-538712894",
+    "title": "I-TEN (69570) : siret, siren, TVA, bilan gratuit...",
+    "callId": "fc8c5bd4-c757-4c4f-855d-78435446b209"
+   }
+  },
+  "t": 3.707
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.abosociete.fr/entreprise/538712894",
+    "title": "I-TEN - Extrait KBIS et Informations légales",
+    "callId": "fc8c5bd4-c757-4c4f-855d-78435446b209"
+   }
+  },
+  "t": 3.707
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.pagesjaunes.fr/pros/55746734",
+    "title": "I-Ten SA à Dardilly - Matériel d'électricité (adresse, horaires)",
+    "callId": "fc8c5bd4-c757-4c4f-855d-78435446b209"
+   }
+  },
+  "t": 3.707
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://app.dataprospects.fr/entreprises/I-TEN/538712894",
+    "title": "Entreprise I-TEN à DARDILLY (69570) - SIREN 538712894",
+    "callId": "fc8c5bd4-c757-4c4f-855d-78435446b209"
+   }
+  },
+  "t": 3.707
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://infonet.fr/entreprises/53871289400046-i-ten/",
+    "title": "I-TEN à Dardilly | Chiffre d'Affaires, Statuts et Bilans",
+    "callId": "fc8c5bd4-c757-4c4f-855d-78435446b209"
+   }
+  },
+  "t": 3.707
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.iten.com/legal/legal-notice",
+    "title": "ITEN Legal Notice for Use of Website and Content",
+    "callId": "fc8c5bd4-c757-4c4f-855d-78435446b209"
+   }
+  },
+  "t": 3.707
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.iten.com/contact",
+    "title": "Contact ITEN for Solid-State Energy Storage Solutions and Support",
+    "callId": "fc8c5bd4-c757-4c4f-855d-78435446b209"
+   }
+  },
+  "t": 3.707
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://corpinfo.fr/societe/i-ten-538712894",
+    "title": "I-TEN — 538 712 894 — corpinfo.fr",
+    "callId": "fc8c5bd4-c757-4c4f-855d-78435446b209"
+   }
+  },
+  "t": 3.707
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "fc8c5bd4-c757-4c4f-855d-78435446b209"
+  },
+  "t": 3.707
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for ITEN company registration details",
+   "tool": "search",
+   "callId": "fc8c5bd4-c757-4c4f-855d-78435446b209"
+  },
+  "t": 3.707
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_6932c42108aa4651acff585134495975_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "ff630f58-1826-41e2-8a12-8598f2576c67",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_6932c42108aa4651acff585134495975",
+   "output_index": 1
+  },
+  "t": 5.869
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_6932c42108aa4651acff585134495975_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_6932c42108aa4651acff585134495975",
+   "output_index": 1
+  },
+  "t": 5.869
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/438791899",
+    "title": "ITEN",
+    "callId": "ff630f58-1826-41e2-8a12-8598f2576c67"
+   }
+  },
+  "t": 5.869
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.pappers.fr/entreprise/iten-438791899",
+    "title": "Société ITEN (438791899) : Chiffre d'affaires, statuts, extrait d'immatriculation",
+    "callId": "ff630f58-1826-41e2-8a12-8598f2576c67"
+   }
+  },
+  "t": 5.869
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.societe.com/societe/iten-438791899.html",
+    "title": "Société ITEN à PARIS (75009). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 438791899",
+    "callId": "ff630f58-1826-41e2-8a12-8598f2576c67"
+   }
+  },
+  "t": 5.869
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://app.dataprospects.fr/entreprises/ITEN/438791899",
+    "title": "Entreprise ITEN à PARIS (75009) - SIREN 438791899",
+    "callId": "ff630f58-1826-41e2-8a12-8598f2576c67"
+   }
+  },
+  "t": 5.869
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.registrius.com/entreprise/iten-438791899",
+    "title": "ITEN à Paris – SIREN 438 791 899 | Registrius",
+    "callId": "ff630f58-1826-41e2-8a12-8598f2576c67"
+   }
+  },
+  "t": 5.869
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.deedz.fr/entreprise/iten-438791899",
+    "title": "Société ITEN à Paris (438791899) : SIRET",
+    "callId": "ff630f58-1826-41e2-8a12-8598f2576c67"
+   }
+  },
+  "t": 5.869
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.infogreffe.fr/entreprise/c07767d9-e4eb-4f4f-9ec7-02f7d85e1c28",
+    "title": "ITEN (438791899) à paris - SARLh | Infogreffe",
+    "callId": "ff630f58-1826-41e2-8a12-8598f2576c67"
+   }
+  },
+  "t": 5.869
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://opencompanydatabase.com/fr2458673",
+    "title": "ITEN - \nOpen Company Database - Company Information System",
+    "callId": "ff630f58-1826-41e2-8a12-8598f2576c67"
+   }
+  },
+  "t": 5.869
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.leguichetdesformalites.fr/entreprise/438791899-iten",
+    "title": "ITEN (75009 Paris 9) : dirigeants, SIREN et documents",
+    "callId": "ff630f58-1826-41e2-8a12-8598f2576c67"
+   }
+  },
+  "t": 5.869
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://services.esrifrance.fr/arcgis/rest/services/GEOCODAGE/Sirene_FranceDOM_Batiment/GeocodeServer",
+    "title": "GEOCODAGE/Sirene_FranceDOM_Batiment (GeocodeServer)",
+    "callId": "ff630f58-1826-41e2-8a12-8598f2576c67"
+   }
+  },
+  "t": 5.869
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "ff630f58-1826-41e2-8a12-8598f2576c67"
+  },
+  "t": 5.869
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_6932c42108aa4651acff585134495975",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "The French company ITEN has SIREN 438791899, its registered office postal code is 75009 (Paris), and its creation date is 2001-07-20.",
+    "grounding": [
+     {
+      "field": "structured.siren",
+      "citations": [
+       {
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/438791899",
+        "title": "ITEN"
+       },
+       {
+        "url": "https://www.pappers.fr/entreprise/iten-438791899",
+        "title": "Société ITEN (438791899) : Chiffre d'affaires, statuts, extrait d'immatriculation"
+       },
+       {
+        "url": "https://www.societe.com/societe/iten-438791899.html",
+        "title": "Société ITEN à PARIS (75009). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 438791899"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.registered_office_postal_code",
+      "citations": [
+       {
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/438791899",
+        "title": "ITEN"
+       },
+       {
+        "url": "https://www.pappers.fr/entreprise/iten-438791899",
+        "title": "Société ITEN (438791899) : Chiffre d'affaires, statuts, extrait d'immatriculation"
+       },
+       {
+        "url": "https://www.societe.com/societe/iten-438791899.html",
+        "title": "Société ITEN à PARIS (75009). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 438791899"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.creation_date",
+      "citations": [
+       {
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/438791899",
+        "title": "ITEN"
+       },
+       {
+        "url": "https://www.pappers.fr/entreprise/iten-438791899",
+        "title": "Société ITEN (438791899) : Chiffre d'affaires, statuts, extrait d'immatriculation"
+       },
+       {
+        "url": "https://www.societe.com/societe/iten-438791899.html",
+        "title": "Société ITEN à PARIS (75009). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 438791899"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "siren": "438791899",
+     "creation_date": "2001-07-20",
+     "registered_office_postal_code": "75009"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company ITEN?",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "siren",
+      "registered_office_postal_code",
+      "creation_date"
+     ],
+     "properties": {
+      "siren": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "9 digits"
+      },
+      "creation_date": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "YYYY-MM-DD"
+      },
+      "registered_office_postal_code": {
+       "type": [
+        "string",
+        "null"
+       ]
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:07:53.599Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:07:59.220Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 6.032
+ }
+]

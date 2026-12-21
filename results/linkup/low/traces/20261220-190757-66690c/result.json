@@ -1,0 +1,249 @@
+{
+ "id": "20261220-190757-66690c",
+ "query": "For each person, find where they work now and their current job title.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Tim West now works at Paessler as Chief Revenue Officer, confirmed by the sources checked. Jon Gregoire's current title is confirmed as Chief Executive Officer, but his employer, listed as Parkview Dental Partners, is unconfirmed because the only support is undated or older than 12 months. Dave McCann's employer (Zafin) and title (Chief Revenue Officer) are unconfirmed, each resting on a single unofficial source with medium confidence. No answer was found for Randy Guy's employer or job title, because no page supported a value for either.",
+  "structured": {
+   "rows": [
+    {
+     "person": "Dave McCann",
+     "previously_at": "IBM Consulting",
+     "current_employer": "Zafin",
+     "current_title": "Chief Revenue Officer"
+    },
+    {
+     "person": "Randy Guy",
+     "previously_at": "FIS",
+     "current_employer": null,
+     "current_title": null
+    },
+    {
+     "person": "Jon Gregoire",
+     "previously_at": "P1 Dental Partners",
+     "current_employer": "Parkview Dental Partners",
+     "current_title": "Chief Executive Officer"
+    },
+    {
+     "person": "Tim West",
+     "previously_at": "ConnectWise",
+     "current_employer": "Paessler",
+     "current_title": "Chief Revenue Officer"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://claveprep.com/news/p/zafin-appoints-former-ibm-executive-dave-mccann-as-chief-revenue-officer",
+      "title": "Zafin Appoints Former IBM Executive Dave… | ClavePrep",
+      "published": "2026-12-09",
+      "quote": "Zafin appointed former IBM Global Consulting executive Dave McCann as chief revenue officer on 9 December 2026 to lead its global revenue organization and expand enterprise AI adoption."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://claveprep.com/news/p/zafin-appoints-former-ibm-executive-dave-mccann-as-chief-revenue-officer",
+      "title": "Zafin Appoints Former IBM Executive Dave… | ClavePrep",
+      "published": "2026-12-09",
+      "quote": "Zafin announced the appointment of Dave McCann as chief revenue officer on 9 December 2026 in Toronto."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[1].current_employer",
+    "citations": [],
+    "confidence": null,
+    "note": "no page supported a value",
+    "checked": [
+     "https://claveprep.com/news/p/zafin-appoints-former-ibm-executive-dave-mccann-as-chief-revenue-officer",
+     "https://www.movefm.com.au/zafin-appoints-former-ibm-global-consulting-executive-dave-mccann-as-chief-revenue-officer/",
+     "https://theqldr.com.au/press-release/2026/12/09/prnewswire-2457/",
+     "https://www.lospecialegiornale.it/2026/12/09/zafin-appoints-former-ibm-global-consulting-executive-dave-mccann-as-chief-revenue-officer/",
+     "https://smb.vicnews.com/article/Zafin-Appoints-Former-IBM-Global-Consulting-Executive-Dave-McCann-as-Chief-Revenue-Officer/6b19507d3db28a20d58c3fce",
+     "https://fairsonline.org/stavtar-hires-ex-fis-capital-markets-cto-randy-guy-cto",
+     "https://www.tradersmagazine.com/xtra/stavtar-appoints-fis-veteran-randy-guy-as-cto/",
+     "https://www.wallstreet-online.de/nachricht/21816947-stavtar-appoints-former-fis-capital-markets-cto-randy-guy-as-chief-technology-officer",
+     "https://uknewshour.com/stavtar-appoints-former-fis-capital-markets-cto-randy-guy-as-chief-technology-officer/2026/277322/",
+     "https://lifestyle.capitolhilltimes.com/story/1060037/stavtar-appoints-former-fis-capital-markets-cto-randy-guy-as-chief-technology-officer/",
+     "https://p1dentalpartners.com/about/leadership/",
+     "https://www.linkedin.com/in/jon-gregoire-1a4179123",
+     "https://rocketreach.co/jon-gregoire-email_11097757",
+     "https://rocketreach.co/es/correo-electr%C3%B3nico-y-tel%C3%A9fono-de-jon-gregoire_11097757",
+     "https://www.citybiz.co/article/928930/parkview-dental-partners-appoints-jon-gregoire-as-ceo-to-lead-florida-expansion/",
+     "https://www.prnewswire.com/news-releases/paessler-appoints-tim-west-as-chief-revenue-officer-and-darren-yetzer-as-channel-chief-to-lead-partner-first-growth-302967634.html",
+     "https://www.zoominfo.com/p/Timothy-West/1837210284",
+     "https://rocketreach.co/pt/email-e-telefone-de-tim-west_13982852",
+     "https://prospeo.io/p/tim-west-email-and-phone",
+     "https://workremotely.eu/companies/connectwise"
+    ]
+   },
+   {
+    "field": "rows[1].current_title",
+    "citations": [],
+    "confidence": null,
+    "note": "no page supported a value",
+    "checked": [
+     "https://claveprep.com/news/p/zafin-appoints-former-ibm-executive-dave-mccann-as-chief-revenue-officer",
+     "https://www.movefm.com.au/zafin-appoints-former-ibm-global-consulting-executive-dave-mccann-as-chief-revenue-officer/",
+     "https://theqldr.com.au/press-release/2026/12/09/prnewswire-2457/",
+     "https://www.lospecialegiornale.it/2026/12/09/zafin-appoints-former-ibm-global-consulting-executive-dave-mccann-as-chief-revenue-officer/",
+     "https://smb.vicnews.com/article/Zafin-Appoints-Former-IBM-Global-Consulting-Executive-Dave-McCann-as-Chief-Revenue-Officer/6b19507d3db28a20d58c3fce",
+     "https://fairsonline.org/stavtar-hires-ex-fis-capital-markets-cto-randy-guy-cto",
+     "https://www.tradersmagazine.com/xtra/stavtar-appoints-fis-veteran-randy-guy-as-cto/",
+     "https://www.wallstreet-online.de/nachricht/21816947-stavtar-appoints-former-fis-capital-markets-cto-randy-guy-as-chief-technology-officer",
+     "https://uknewshour.com/stavtar-appoints-former-fis-capital-markets-cto-randy-guy-as-chief-technology-officer/2026/277322/",
+     "https://lifestyle.capitolhilltimes.com/story/1060037/stavtar-appoints-former-fis-capital-markets-cto-randy-guy-as-chief-technology-officer/",
+     "https://p1dentalpartners.com/about/leadership/",
+     "https://www.linkedin.com/in/jon-gregoire-1a4179123",
+     "https://rocketreach.co/jon-gregoire-email_11097757",
+     "https://rocketreach.co/es/correo-electr%C3%B3nico-y-tel%C3%A9fono-de-jon-gregoire_11097757",
+     "https://www.citybiz.co/article/928930/parkview-dental-partners-appoints-jon-gregoire-as-ceo-to-lead-florida-expansion/",
+     "https://www.prnewswire.com/news-releases/paessler-appoints-tim-west-as-chief-revenue-officer-and-darren-yetzer-as-channel-chief-to-lead-partner-first-growth-302967634.html",
+     "https://www.zoominfo.com/p/Timothy-West/1837210284",
+     "https://rocketreach.co/pt/email-e-telefone-de-tim-west_13982852",
+     "https://prospeo.io/p/tim-west-email-and-phone",
+     "https://workremotely.eu/companies/connectwise"
+    ]
+   },
+   {
+    "field": "rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://www.linkedin.com/in/jon-gregoire-1a4179123",
+      "title": "Jon Gregoire",
+      "published": "2022-01-01",
+      "quote": "### Chief Executive Officer at Parkview Dental Partners · Sarasota, FL (2026-09-01 – Present)"
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months"
+   },
+   {
+    "field": "rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/parkview-dental-partners-appoints-jon-gregoire-as-chief-executive-officer-302927258.html",
+      "title": "Parkview Dental Partners Appoints Jon Gregoire as Chief Executive Officer",
+      "published": "2026-11-03",
+      "quote": "today announced the appointment of Jon Gregoire as Chief Executive Officer."
+     },
+     {
+      "url": "https://www.linkedin.com/in/jon-gregoire-1a4179123",
+      "title": "Jon Gregoire",
+      "published": "2022-01-01",
+      "quote": "### Chief Executive Officer at Parkview Dental Partners · Sarasota, FL (2026-09-01 – Present)"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: CEO"
+   },
+   {
+    "field": "rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/paessler-appoints-tim-west-as-chief-revenue-officer-and-darren-yetzer-as-channel-chief-to-lead-partner-first-growth-302967634.html",
+      "title": "Paessler Appoints Tim West as Chief Revenue Officer and Darren Yetzer as Channel Chief to Lead Partner-First Growth",
+      "published": "2026-12-15",
+      "quote": "Paessler Appoints Tim West as Chief Revenue Officer and Darren Yetzer as Channel Chief to Lead Partner-First Growth"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/paessler-appoints-tim-west-as-chief-revenue-officer-and-darren-yetzer-as-channel-chief-to-lead-partner-first-growth-302967634.html",
+      "title": "Paessler Appoints Tim West as Chief Revenue Officer and Darren Yetzer as Channel Chief to Lead Partner-First Growth",
+      "published": "2026-12-15",
+      "quote": "NUREMBERG, Germany, Dec. 15, 2026 /PRNewswire/ -- Paessler, a leading provider of IT and OT monitoring solutions, today announced two leadership appointments that put partners at the center of its growth: Tim West joins as Chief Revenue Officer and Darren Yetzer as Channel Chief."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": [
+   "rows[1].current_employer",
+   "rows[1].current_title"
+  ]
+ },
+ "stopReason": "budget",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.018996,
+  "linkup": 0.015,
+  "model": 0.003996
+ },
+ "usage": {
+  "searches": 3,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 5,
+  "inputTokens": 25214,
+  "outputTokens": 2949
+ },
+ "seconds": 15.51,
+ "trace": "results/linkup/low/traces/20261220-190757-66690c",
+ "error": null
+}

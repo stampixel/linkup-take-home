@@ -1,0 +1,92 @@
+{
+ "id": "20261220-191237-7c36fa",
+ "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company GitGuardian?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "The SIREN number of GitGuardian is 833611742, the postal code of its registered office is 75006, and its creation date is 2017-11-20. All three facts were confirmed against their sources.",
+  "structured": {
+   "siren": "833611742",
+   "registered_office_postal_code": "75006",
+   "creation_date": "2017-11-20"
+  },
+  "grounding": [
+   {
+    "field": "siren",
+    "citations": [
+     {
+      "url": "https://www.societe.com/societe/gitguardian-833611742.html",
+      "title": "Société GITGUARDIAN à PARIS (75006). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 833611742",
+      "published": "2026-01-19",
+      "quote": "GITGUARDIAN à PARIS (833611742). RCS, K-BIS, RNE, SIREN, SIRET, bilans, statuts, chiffre d'affaires, valeur, valorisation, dirigeants, alertes, annonces légales, IA, APE, NAF, TVA intracommunautaire"
+     },
+     {
+      "url": "https://www.pappers.fr/entreprise/gitguardian-833611742",
+      "title": "Société GITGUARDIAN : Chiffre d'affaires, statuts, extrait d'immatriculation",
+      "published": null,
+      "quote": "SIREN\n\n833 611 742"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "registered_office_postal_code",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/gitguardian-gitguardian-833611742",
+      "title": "Société GITGUARDIAN (GITGUARDIAN) à 75006 PARIS - SIREN 833 611 742 | L’Annuaire des Entreprises",
+      "published": "2017-11-20",
+      "quote": "Son siège social est domicilié au 54 RUE DE SEINE 75006 PARIS."
+     },
+     {
+      "url": "https://www.societe.com/societe/gitguardian-833611742.html",
+      "title": "Société GITGUARDIAN à PARIS (75006). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 833611742",
+      "published": "2026-01-19",
+      "quote": "Dénomination : GitGuardian. Siren : 833611742. GitGuardian Societé par actions simplifiée au capital de 2.478,97 EUR Siège social : 54 rue de Seine 75006 PARIS 833 611 742 R.C.S. Paris"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "creation_date",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/gitguardian-gitguardian-833611742",
+      "title": "Société GITGUARDIAN (GITGUARDIAN) à 75006 PARIS - SIREN 833 611 742 | L’Annuaire des Entreprises",
+      "published": "2017-11-20",
+      "quote": "La société GITGUARDIAN (GITGUARDIAN) a été créée le 20 novembre 2017, il y a 9 ans."
+     },
+     {
+      "url": "https://www.pappers.fr/entreprise/gitguardian-833611742",
+      "title": "Société GITGUARDIAN : Chiffre d'affaires, statuts, extrait d'immatriculation",
+      "published": null,
+      "quote": "Création · 20/11/2017 · Dirigeant · Eric Fourrier · Suivre · Voir les statuts · Voir les comptes · Solvabilité · Mentions pour contrat · GitGuardian · SIREN · 833 611 742"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.018149,
+  "linkup": 0.006,
+  "model": 0.012149
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 2,
+  "rounds": 2,
+  "modelCalls": 5,
+  "inputTokens": 17921,
+  "outputTokens": 1365
+ },
+ "seconds": 20.22,
+ "trace": "results/linkup/medium/traces/20261220-191237-7c36fa",
+ "error": null
+}

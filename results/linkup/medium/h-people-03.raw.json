@@ -1,0 +1,246 @@
+{
+ "id": "20261220-191136-b24fba",
+ "query": "For each person, find where they work now and their current job title.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Jane Graham, formerly at UKG, now works at Envestnet as senior vice president, client experience. Chuck Hector, formerly at Upside, now works at Fabric as Chief Revenue Officer. Michelle Bradbury, formerly at 6sense, now works at Introhive as Chief Product Officer. Neda Parliaros, formerly at Crypto.com, now works at Synova Global as Chief Operating Officer and Head of Capital Markets.",
+  "structured": {
+   "rows": [
+    {
+     "person": "Jane Graham",
+     "previously_at": "UKG",
+     "current_employer": "Envestnet",
+     "current_title": "senior vice president, client experience"
+    },
+    {
+     "person": "Chuck Hector",
+     "previously_at": "Upside",
+     "current_employer": "Fabric",
+     "current_title": "Chief Revenue Officer"
+    },
+    {
+     "person": "Michelle Bradbury",
+     "previously_at": "6sense",
+     "current_employer": "Introhive",
+     "current_title": "Chief Product Officer"
+    },
+    {
+     "person": "Neda Parliaros",
+     "previously_at": "Crypto.com",
+     "current_employer": "Synova Global",
+     "current_title": "Chief Operating Officer and Head of Capital Markets"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://www.citybiz.co/article/928683/envestnet-appoints-jane-graham-senior-vice-president-of-client-experience/",
+      "title": "Envestnet Appoints Jane Graham Senior Vice President of Client Experience | citybiz",
+      "published": "2026-11-03",
+      "quote": "[Envestnet](https://www.envestnet.com/) has appointed [Jane Graham](https://www.linkedin.com/in/jane-graham-b4354b9/) as Senior Vice President of Client Experience, creating a new executive leadership position as the wealth management technology company advances its $1 billion, five-year investment in platform modernization and client services."
+     },
+     {
+      "url": "https://envestnet.com/leadership/jane-graham",
+      "title": "JANE GRAHAM | Envestnet",
+      "published": null,
+      "quote": "Jane Graham is senior vice president, client experience for Envestnet, the Adaptive WealthTech company that helps advisors meet the moment with…"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://www.citybiz.co/article/928683/envestnet-appoints-jane-graham-senior-vice-president-of-client-experience/",
+      "title": "Envestnet Appoints Jane Graham Senior Vice President of Client Experience | citybiz",
+      "published": "2026-11-03",
+      "quote": "[Envestnet](https://www.envestnet.com/) has appointed [Jane Graham](https://www.linkedin.com/in/jane-graham-b4354b9/) as Senior Vice President of Client Experience, creating a new executive leadership position as the wealth management technology company advances its $1 billion, five-year investment in platform modernization and client services."
+     },
+     {
+      "url": "https://envestnet.com/leadership/jane-graham",
+      "title": "JANE GRAHAM | Envestnet",
+      "published": null,
+      "quote": "Jane Graham is senior vice president, client experience for Envestnet, the Adaptive WealthTech company that helps advisors meet the moment with…"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://signalnewsbinghamton.com/press-releases/173009/fabric-appoints-chuck-hector-chief-revenue-officer/",
+      "title": "Fabric Appoints Chuck Hector Chief Revenue Officer - SignalNews Binghamton",
+      "published": "2026-12-17",
+      "quote": "NEW YORK, Dec. 17, 2026 /PRNewswire/ — Fabric, a care delivery system built for personalized care at population scale, today announced the appointment of Chuck Hector as Chief Revenue Officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://signalnewsbinghamton.com/press-releases/173009/fabric-appoints-chuck-hector-chief-revenue-officer/",
+      "title": "Fabric Appoints Chuck Hector Chief Revenue Officer - SignalNews Binghamton",
+      "published": "2026-12-17",
+      "quote": "NEW YORK, Dec. 17, 2026 /PRNewswire/ — Fabric, a care delivery system built for personalized care at population scale, today announced the appointment of Chuck Hector as Chief Revenue Officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/introhive-strengthens-executive-leadership-team-to-advance-relationship-intelligence-in-the-ai-era-302966145.html",
+      "title": "Introhive Strengthens Executive Leadership Team to Advance Relationship Intelligence in the AI Era",
+      "published": "2026-12-14",
+      "quote": "Michelle Bradbury named Chief Product Officer, joining Chief Technology Officer Brian Austin to accelerate innovation and deliver greater customer value"
+     },
+     {
+      "url": "https://legaltech.ca/2026/12/14/introhive-taps-6sense-michelle-bradbury-to-lead-product/",
+      "title": "Introhive Taps 6sense’s Michelle Bradbury to Lead Product as It Expands AI Tools for Law Firms - LegalTech.ca",
+      "published": "2026-12-14",
+      "quote": "Fredericton-based [Introhive](https://www.introhive.com/) has [named Michelle Bradbury chief product officer](https://www.newswire.ca/news-releases/introhive-strengthens-executive-leadership-team-to-advance-relationship-intelligence-in-the-ai-era-821564638.html), bringing in an executive who helped launch the kind of AI integration the company expanded for law firms last week."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/introhive-strengthens-executive-leadership-team-to-advance-relationship-intelligence-in-the-ai-era-302966145.html",
+      "title": "Introhive Strengthens Executive Leadership Team to Advance Relationship Intelligence in the AI Era",
+      "published": "2026-12-14",
+      "quote": "today announced the appointment of Michelle Bradbury as Chief Product Officer."
+     },
+     {
+      "url": "https://legaltech.ca/2026/12/14/introhive-taps-6sense-michelle-bradbury-to-lead-product/",
+      "title": "Introhive Taps 6sense’s Michelle Bradbury to Lead Product as It Expands AI Tools for Law Firms - LegalTech.ca",
+      "published": "2026-12-14",
+      "quote": "Fredericton-based [Introhive](https://www.introhive.com/) has [named Michelle Bradbury chief product officer](https://www.newswire.ca/news-releases/introhive-strengthens-executive-leadership-team-to-advance-relationship-intelligence-in-the-ai-era-821564638.html), bringing in an executive who helped launch the kind of AI integration the company expanded for law firms last week."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://lifestyle.articlerich.com/story/557190/synova-global-appoints-neda-parliaros-as-chief-operating-officer-and-head-of-capital-markets/",
+      "title": "Synova Global Appoints Neda Parliaros as Chief Operating Officer and Head of Capital Markets - Article Rich - Lifestyle",
+      "published": "2026-12-14",
+      "quote": "Synova Global, a provider of exchange infrastructure as a service and creator of NATIVX, today appointed Neda Parliaros as Chief Operating Officer and Head of Capital Markets."
+     },
+     {
+      "url": "https://ancstockinvestments.com/blog/2026/12/17/new-leadership-appointments-coindcx-synova-infinox-threetrader/",
+      "title": "New Leadership Appointments: 6 Leaders to Watch | ANC",
+      "published": "2026-12-17",
+      "quote": "Synova Global, a provider of hosted exchange infrastructure, announced on 14 December 2026 that Neda Parliaros has joined as Chief Operating Officer and Head of Capital Markets."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://lifestyle.articlerich.com/story/557190/synova-global-appoints-neda-parliaros-as-chief-operating-officer-and-head-of-capital-markets/",
+      "title": "Synova Global Appoints Neda Parliaros as Chief Operating Officer and Head of Capital Markets - Article Rich - Lifestyle",
+      "published": "2026-12-14",
+      "quote": "Synova Global, a provider of exchange infrastructure as a service and creator of NATIVX, today appointed Neda Parliaros as Chief Operating Officer and Head of Capital Markets."
+     },
+     {
+      "url": "https://ancstockinvestments.com/blog/2026/12/17/new-leadership-appointments-coindcx-synova-infinox-threetrader/",
+      "title": "New Leadership Appointments: 6 Leaders to Watch | ANC",
+      "published": "2026-12-17",
+      "quote": "Synova Global, a provider of hosted exchange infrastructure, announced on 14 December 2026 that Neda Parliaros has joined as Chief Operating Officer and Head of Capital Markets."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.048549,
+  "linkup": 0.022,
+  "model": 0.026549
+ },
+ "usage": {
+  "searches": 4,
+  "fetches": 2,
+  "rounds": 2,
+  "modelCalls": 9,
+  "inputTokens": 55147,
+  "outputTokens": 3791
+ },
+ "seconds": 15.5,
+ "trace": "results/linkup/medium/traces/20261220-191136-b24fba",
+ "error": null
+}

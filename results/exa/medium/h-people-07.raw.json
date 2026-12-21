@@ -1,0 +1,215 @@
+{
+ "id": "agent_run_35c94ce14f4e4b8dbbc292ac5da8f396",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Current employers and titles verified against company leadership pages and recent appointment announcements available as of 2026-12-21.",
+  "grounding": [
+   {
+    "field": "structured.rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://www.unspun.io/leadership",
+      "title": "unspun - leadership"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://www.unspun.io/leadership",
+      "title": "unspun - leadership"
+     },
+     {
+      "url": "https://www.prnewswire.com/news-releases/unspun-appoints-chuck-shehadi-as-chief-executive-officer-302939995.html",
+      "title": "unspun Appoints Chuck Shehadi as Chief Executive Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/rhone-appoints-simon-kendall-as-its-first-ever-president-302952943.html",
+      "title": "Rhone Appoints Simon Kendall as Its First-Ever President"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/rhone-appoints-simon-kendall-as-its-first-ever-president-302952943.html",
+      "title": "Rhone Appoints Simon Kendall as Its First-Ever President"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://www.cisive.com/about",
+      "title": "About Cisive | Cisive"
+     },
+     {
+      "url": "https://www.cisive.com/blog/welcoming-brian-matthews",
+      "title": "Cisive Appoints Brian Matthews as Chief Executive Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://www.cisive.com/about",
+      "title": "About Cisive | Cisive"
+     },
+     {
+      "url": "https://www.cisive.com/blog/welcoming-brian-matthews",
+      "title": "Cisive Appoints Brian Matthews as Chief Executive Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://www.greenstreet.com/kevin-marcus/",
+      "title": "Kevin Marcus - Green Street"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://www.greenstreet.com/kevin-marcus/",
+      "title": "Kevin Marcus - Green Street"
+     },
+     {
+      "url": "https://www.greenstreet.com/green-street-appoints-kevin-marcus-as-chief-executive-officer/",
+      "title": "Green Street Appoints Kevin Marcus as Chief Executive Officer"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "person": "Chuck Shehadi",
+     "current_title": "Chief Executive Officer",
+     "previously_at": "Solugen",
+     "current_employer": "unspun"
+    },
+    {
+     "person": "Simon Kendall",
+     "current_title": "President",
+     "previously_at": "TOM FORD FASHION",
+     "current_employer": "Rhone"
+    },
+    {
+     "person": "Brian Matthews",
+     "current_title": "Chief Executive Officer",
+     "previously_at": "itel",
+     "current_employer": "Cisive"
+    },
+    {
+     "person": "Kevin Marcus",
+     "current_title": "Chief Executive Officer",
+     "previously_at": "WestCap",
+     "current_employer": "Green Street"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "person": "Chuck Shehadi",
+     "previously_at": "Solugen"
+    },
+    {
+     "person": "Simon Kendall",
+     "previously_at": "TOM FORD FASHION"
+    },
+    {
+     "person": "Brian Matthews",
+     "previously_at": "itel"
+    },
+    {
+     "person": "Kevin Marcus",
+     "previously_at": "WestCap"
+    }
+   ]
+  },
+  "query": "For each person, find where they work now and their current job title.",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "rows"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "person",
+       "previously_at",
+       "current_employer",
+       "current_title"
+      ],
+      "properties": {
+       "person": {
+        "type": "string"
+       },
+       "current_title": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "previously_at": {
+        "type": "string"
+       },
+       "current_employer": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:10:13.652Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:10:48.353Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

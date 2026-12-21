@@ -1,0 +1,199 @@
+{
+ "id": "agent_run_9514c64803954efba5fdc76418421e09",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Current employers and titles verified against recent company announcements and leadership pages available by 2026-12-21.",
+  "grounding": [
+   {
+    "field": "structured.rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://gomspace.com/executive-management/",
+      "title": "Management & Board - GomSpace"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://gomspace.com/executive-management/",
+      "title": "Management & Board - GomSpace"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/aventria-health-group-names-michael-bettini-as-chief-commercial-officer-302963623.html",
+      "title": "Aventria Health Group Names Michael Bettini as Chief Commercial Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/aventria-health-group-names-michael-bettini-as-chief-commercial-officer-302963623.html",
+      "title": "Aventria Health Group Names Michael Bettini as Chief Commercial Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://trinetx.com/press-releases/trinetx-names-carnell-elliott-chief-commercial-officer/",
+      "title": "TriNetX Names Carnell Elliott Chief Commercial Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://trinetx.com/press-releases/trinetx-names-carnell-elliott-chief-commercial-officer/",
+      "title": "TriNetX Names Carnell Elliott Chief Commercial Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://www.solvewithvia.com/via-taps-david-vanuch-to-lead-government-affairs/",
+      "title": "VIA Taps David Vanuch to Lead Government Affairs"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://www.solvewithvia.com/via-taps-david-vanuch-to-lead-government-affairs/",
+      "title": "VIA Taps David Vanuch to Lead Government Affairs"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "person": "Anand Iqbal Gulati",
+     "current_title": "Vice President of Sales & Business Development, APAC",
+     "previously_at": "Rheinmetall",
+     "current_employer": "GomSpace"
+    },
+    {
+     "person": "Michael Bettini",
+     "current_title": "Chief Commercial Officer",
+     "previously_at": "RedSail Technologies",
+     "current_employer": "Aventria Health Group"
+    },
+    {
+     "person": "Carnell Elliott",
+     "current_title": "Chief Commercial Officer",
+     "previously_at": "Henry Schein One",
+     "current_employer": "TriNetX"
+    },
+    {
+     "person": "David Vanuch",
+     "current_title": "Senior Vice President of Contracts and Government Affairs",
+     "previously_at": "C3.ai",
+     "current_employer": "VIA Science, Inc."
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "person": "Anand Iqbal Gulati",
+     "previously_at": "Rheinmetall"
+    },
+    {
+     "person": "Michael Bettini",
+     "previously_at": "RedSail Technologies"
+    },
+    {
+     "person": "Carnell Elliott",
+     "previously_at": "Henry Schein One"
+    },
+    {
+     "person": "David Vanuch",
+     "previously_at": "C3.ai"
+    }
+   ]
+  },
+  "query": "For each person, find where they work now and their current job title.",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "rows"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "person",
+       "previously_at",
+       "current_employer",
+       "current_title"
+      ],
+      "properties": {
+       "person": {
+        "type": "string"
+       },
+       "current_title": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "previously_at": {
+        "type": "string"
+       },
+       "current_employer": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:09:28.206Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:09:45.134Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

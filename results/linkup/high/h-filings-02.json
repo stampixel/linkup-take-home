@@ -1,0 +1,66 @@
+{
+ "system": "linkup",
+ "effort": "high",
+ "task_id": "h-filings-02",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 8893000000.0,
+  "net_income_usd": 2717000000.0,
+  "fiscal_quarter_end": "2026-09-30"
+ },
+ "text": "Booking Holdings's total revenue for the quarter ended 30 September 2026 (its most recent quarter reported on or before 30 November 2026) was $8.893 billion. Its GAAP net income for that quarter was reported as $2.717 billion, but this figure is unconfirmed: sources disagree, and neither the reporting date nor whether the source was official settles it, so treat it as low confidence.",
+ "fields": {
+  "revenue_usd": {
+   "value": 8893000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://www.minichart.com.sg/2026/11/04/booking-holdings-q3-revenue-slips-to-8-89b-after-900m-ftc-charge/",
+    "https://www.gurufocus.com/news/9166704/booking-holdings-reports-q3-earnings-gaap-eps-at-361-and-revenue-of-89b-miss-estimates",
+    "https://s25.q4cdn.com/383369491/files/content_files/BKNG-Q3-2026-Earnings-Release.pdf"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 2717000000.0,
+   "confidence": "low",
+   "citations": [
+    "https://www.minichart.com.sg/2026/11/04/booking-holdings-q3-revenue-slips-to-8-89b-after-900m-ftc-charge/",
+    "https://s25.q4cdn.com/383369491/files/content_files/BKNG-Q3-2026-Earnings-Release.pdf",
+    "https://stocksavvy.ai/filings/booking-holdings-inc-nasdaq/booking-holdings-q3-2026-revenue-up-but-legal-clouds-loom"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-09-30",
+   "confidence": "high",
+   "citations": [
+    "https://www.stocktitan.net/sec-filings/BKNG/10-q-booking-holdings-inc-quarterly-earnings-report-594d0fb89457.html",
+    "https://thefinancial.ai/stocks/bkng"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.102935,
+ "seconds": 43.9,
+ "raw_path": "results/linkup/high/h-filings-02.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup/high/traces/20261220-191853-1abe98",
+  "schema_valid": true,
+  "usage": {
+   "searches": 5,
+   "fetches": 12,
+   "rounds": 8,
+   "modelCalls": 26,
+   "inputTokens": 131588,
+   "outputTokens": 6931
+  },
+  "cost_split": {
+   "total": 0.102935,
+   "linkup": 0.037,
+   "model": 0.065935
+  },
+  "agent_status": "completed"
+ }
+}

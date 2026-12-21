@@ -1,0 +1,97 @@
+{
+ "id": "agent_run_46afaa88376e43ff936f0b01639e04af",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Kimberly-Clark's most recent fiscal quarter reported by November 30, 2026 was the quarter ended September 30, 2026. Reported total net sales were $4,134 million and GAAP net income was $1,800 million.",
+  "grounding": [
+   {
+    "field": "structured.revenue_usd",
+    "citations": [
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/55785/000162828026070514/kmbq32026ex-991.htm",
+      "title": "Kimberly-Clark Announces Third Quarter Results"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.net_income_usd",
+    "citations": [
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/55785/000162828026070514/kmbq32026ex-991.htm",
+      "title": "Kimberly-Clark Announces Third Quarter Results"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.fiscal_quarter_end",
+    "citations": [
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/55785/000162828026070754/kmb-20260930.htm",
+      "title": "Kimberly-Clark Form 10-Q for the quarter ended September 30, 2026"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "revenue_usd": 4134000000,
+   "net_income_usd": 1800000000,
+   "fiscal_quarter_end": "2026-09-30"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What were Kimberly-Clark's total revenue and GAAP net income for its most recent fiscal quarter reported on or before 30 November 2026? Answer in US dollars.",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "revenue_usd",
+    "net_income_usd",
+    "fiscal_quarter_end"
+   ],
+   "properties": {
+    "revenue_usd": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "total revenue for the quarter, in US dollars"
+    },
+    "net_income_usd": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "GAAP net income for the quarter, in US dollars; negative for a loss"
+    },
+    "fiscal_quarter_end": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "YYYY-MM-DD"
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:11:46.328Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:12:03.043Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

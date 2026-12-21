@@ -1,0 +1,64 @@
+{
+ "system": "linkup",
+ "effort": "high",
+ "task_id": "h-registry-01",
+ "status": "completed",
+ "structured": {
+  "siren": "833 611 742",
+  "registered_office_postal_code": "75006",
+  "creation_date": "2017-11-20"
+ },
+ "text": "The SIREN number of GitGuardian is 833 611 742, the postal code of its registered office is 75006, and its creation date is 2017-11-20. All three facts were confirmed against their sources.",
+ "fields": {
+  "siren": {
+   "value": "833 611 742",
+   "confidence": "high",
+   "citations": [
+    "https://www.societe.com/societe/gitguardian-833611742.html",
+    "https://www.pappers.fr/entreprise/gitguardian-833611742"
+   ],
+   "granularity": "field"
+  },
+  "registered_office_postal_code": {
+   "value": "75006",
+   "confidence": "high",
+   "citations": [
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/gitguardian-gitguardian-833611742",
+    "https://www.societe.com/societe/gitguardian-833611742.html"
+   ],
+   "granularity": "field"
+  },
+  "creation_date": {
+   "value": "2017-11-20",
+   "confidence": "high",
+   "citations": [
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/gitguardian-gitguardian-833611742",
+    "https://www.pappers.fr/entreprise/gitguardian-833611742"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.012522,
+ "seconds": 9.08,
+ "raw_path": "results/linkup/high/h-registry-01.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/high/traces/20261220-191829-766b53",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 10858,
+   "outputTokens": 1329
+  },
+  "cost_split": {
+   "total": 0.012522,
+   "linkup": 0.005,
+   "model": 0.007522
+  },
+  "agent_status": "completed"
+ }
+}

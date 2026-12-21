@@ -1,0 +1,291 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_f3eee25d94c748aaa9bd338c6d3c5537",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:08:26.320Z"
+  },
+  "t": 0.253
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_f3eee25d94c748aaa9bd338c6d3c5537",
+   "status": "running"
+  },
+  "t": 0.253
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_f3eee25d94c748aaa9bd338c6d3c5537_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "064c5b94-81bc-41c6-9385-791094d10262",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_f3eee25d94c748aaa9bd338c6d3c5537",
+   "output_index": 0
+  },
+  "t": 3.315
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_f3eee25d94c748aaa9bd338c6d3c5537_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_f3eee25d94c748aaa9bd338c6d3c5537",
+   "output_index": 0
+  },
+  "t": 3.315
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://curl.se/docs/releases.html",
+    "title": "curl - Release Table",
+    "callId": "064c5b94-81bc-41c6-9385-791094d10262"
+   }
+  },
+  "t": 3.315
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://curl.se/changes.html",
+    "title": "curl - Changes",
+    "callId": "064c5b94-81bc-41c6-9385-791094d10262"
+   }
+  },
+  "t": 3.315
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://github.com/curl/curl/releases",
+    "title": "Releases · curl/curl · GitHub",
+    "callId": "064c5b94-81bc-41c6-9385-791094d10262"
+   }
+  },
+  "t": 3.315
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://curl.se/docs/versions.html",
+    "title": "curl - Versions",
+    "callId": "064c5b94-81bc-41c6-9385-791094d10262"
+   }
+  },
+  "t": 3.315
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://daniel.haxx.se/blog/tag/release/",
+    "title": "release | daniel.haxx.se",
+    "callId": "064c5b94-81bc-41c6-9385-791094d10262"
+   }
+  },
+  "t": 3.315
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://curl.se/docs/releases.csv",
+    "callId": "064c5b94-81bc-41c6-9385-791094d10262"
+   }
+  },
+  "t": 3.315
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://curl.se/docs/reldocs.html",
+    "title": "curl - Release Documentation",
+    "callId": "064c5b94-81bc-41c6-9385-791094d10262"
+   }
+  },
+  "t": 3.315
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://curl.se/mail/archive-2026-10/0000.html",
+    "title": "curl: [RELEASE] curl 8.23.0",
+    "callId": "064c5b94-81bc-41c6-9385-791094d10262"
+   }
+  },
+  "t": 3.315
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://whatsnew.fyi/product/curl/releases/8.24.0",
+    "title": "curl 8.24.0 release notes · What's New",
+    "callId": "064c5b94-81bc-41c6-9385-791094d10262"
+   }
+  },
+  "t": 3.315
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://daniel.haxx.se/blog/2026/01/07/curl-8-18-0/",
+    "title": "curl 8.18.0 | daniel.haxx.se",
+    "callId": "064c5b94-81bc-41c6-9385-791094d10262"
+   }
+  },
+  "t": 3.315
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "064c5b94-81bc-41c6-9385-791094d10262"
+  },
+  "t": 3.315
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for curl's 2026 release schedule",
+   "tool": "search",
+   "callId": "064c5b94-81bc-41c6-9385-791094d10262"
+  },
+  "t": 3.315
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_f3eee25d94c748aaa9bd338c6d3c5537",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "curl published seven stable releases in calendar year 2026 through 21 December 2026: 8.18.0, 8.19.0, 8.20.0, 8.21.0, 8.22.0, 8.23.0, and 8.24.0.",
+    "grounding": [
+     {
+      "field": "structured.releases",
+      "citations": [
+       {
+        "url": "https://curl.se/docs/releases.html",
+        "title": "curl - Release Table"
+       },
+       {
+        "url": "https://curl.se/changes.html",
+        "title": "curl - Changes"
+       },
+       {
+        "url": "https://curl.se/docs/versions.html",
+        "title": "curl - Versions"
+       },
+       {
+        "url": "https://curl.se/docs/releases.csv"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "releases": [
+      {
+       "version": "8.18.0",
+       "release_date": "2026-01-07"
+      },
+      {
+       "version": "8.19.0",
+       "release_date": "2026-03-11"
+      },
+      {
+       "version": "8.20.0",
+       "release_date": "2026-04-29"
+      },
+      {
+       "version": "8.21.0",
+       "release_date": "2026-06-24"
+      },
+      {
+       "version": "8.22.0",
+       "release_date": "2026-09-02"
+      },
+      {
+       "version": "8.23.0",
+       "release_date": "2026-10-14"
+      },
+      {
+       "version": "8.24.0",
+       "release_date": "2026-12-09"
+      }
+     ]
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "List every curl release published in calendar year 2026 (up to 20 December 2026), with the release date of each.",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "releases"
+     ],
+     "properties": {
+      "releases": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "version",
+         "release_date"
+        ],
+        "properties": {
+         "version": {
+          "type": "string"
+         },
+         "release_date": {
+          "type": [
+           "string",
+           "null"
+          ],
+          "description": "Release date, YYYY-MM-DD"
+         }
+        }
+       },
+       "maxItems": 12
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:08:26.320Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:08:29.733Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 3.752
+ }
+]

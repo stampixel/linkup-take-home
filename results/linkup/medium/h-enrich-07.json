@@ -1,0 +1,211 @@
+{
+ "system": "linkup",
+ "effort": "medium",
+ "task_id": "h-enrich-07",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "L'Oréal",
+    "chief_executive": "Nicolas Hieronimus",
+    "head_office_city": "Clichy"
+   },
+   {
+    "company": "Carrefour",
+    "chief_executive": "Alexandre Bompard",
+    "head_office_city": "Massy"
+   },
+   {
+    "company": "Pernod Ricard",
+    "chief_executive": "Alexandre Ricard",
+    "head_office_city": "Paris"
+   },
+   {
+    "company": "Axa",
+    "chief_executive": "Thomas Buberl",
+    "head_office_city": "Paris"
+   },
+   {
+    "company": "Stellantis",
+    "chief_executive": "Antonio Filosa",
+    "head_office_city": "Hoofddorp"
+   },
+   {
+    "company": "Michelin",
+    "chief_executive": "Florent Menegaux",
+    "head_office_city": "Clermont-Ferrand"
+   }
+  ]
+ },
+ "text": "Confirmed: L'Oréal's CEO is Nicolas Hieronimus and its head office is in Clichy; Carrefour's head office is in Massy; Pernod Ricard's CEO is Alexandre Ricard and its head office is in Paris; Stellantis's head office is in Hoofddorp; Michelin's head office is in Clermont-Ferrand. Unconfirmed: Carrefour's CEO is reported as Alexandre Bompard, but the support is undated or older than 12 months, so this is uncertain. Axa's CEO is reported as Thomas Buberl, also with undated or outdated support, and its head office city is reported as Paris based on one unofficial source, so it is uncertain. Stellantis's CEO is reported as Antonio Filosa, with undated or outdated support, so it is uncertain. Michelin's chief executive is reported as Florent Menegaux, with undated or outdated support, so it is uncertain. No question is left without an answer, but the four unconfirmed CEO names and the Axa city rest on weak or dated evidence.",
+ "fields": {
+  "rows[0].company": {
+   "value": "L'Oréal",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Nicolas Hieronimus",
+   "confidence": "high",
+   "citations": [
+    "https://www.loreal.com/en/press-release/group/nominations/",
+    "https://exa.ai/exapedia/l-oreal"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Clichy",
+   "confidence": "high",
+   "citations": [
+    "https://www.britannica.com/money/LOreal",
+    "https://en.wikipedia.org/wiki/L'Or%C3%A9al"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Carrefour",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Alexandre Bompard",
+   "confidence": "medium",
+   "citations": [
+    "https://www.carrefour.com/en/group/governance"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Massy",
+   "confidence": "high",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Carrefour",
+    "https://www.forbes.com/companies/carrefour/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Pernod Ricard",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Alexandre Ricard",
+   "confidence": "high",
+   "citations": [
+    "https://www.pernod-ricard.com/fr/media/assemblee-generale-mixte-annuelle-du-20-novembre-2026",
+    "https://app.parqet.com/en/stocks/pernod-ricard-FR0000120693",
+    "https://www.unifygtm.com/insights/executives/pernod-ricard-ceo"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Paris",
+   "confidence": "high",
+   "citations": [
+    "https://www.pernod-ricard.com/en/contact",
+    "https://sustainabilitymag.com/company/pernod-ricard"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "Axa",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Thomas Buberl",
+   "confidence": "medium",
+   "citations": [
+    "https://www.axa.com/press/press-releases/axa-s-board-of-directors-announces-its-decision-to-propose-the-renewal-of-thomas-buberl-s-mandate-in-2026",
+    "https://community.insurtechamsterdam.com/news/axa-proposes-renewal-of-ceo-thomas-buberls-mandate-in-2026/",
+    "https://www.finanzwire.com/press-release/axa-epa-cs-axa-announces-the-results-of-its-shareholders-meeting-vCjhJB5gRIg"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Paris",
+   "confidence": "medium",
+   "citations": [
+    "https://graphiq.ai/dossier/axa"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Stellantis",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Antonio Filosa",
+   "confidence": "medium",
+   "citations": [
+    "https://www.stellantis.com/en/news/press-releases/2025/june/antonio-filosa-announces-new-stellantis-leadership-team",
+    "https://motorsactu.com/stellantis-pablo-di-si-amerique-du-nord-quatre-nominations/",
+    "https://evmagz.com/antonio-filosa-begins-tenure-as-stellantis-ceo-announces-new-executive-team/"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "Hoofddorp",
+   "confidence": "high",
+   "citations": [
+    "https://www.stellantis.com/en/legal-notes"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Michelin",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Florent Menegaux",
+   "confidence": "medium",
+   "citations": [
+    "https://www.michelin.com/en/group/corporate-governance/management",
+    "https://craft.co/michelin/executives",
+    "https://tvinvestment.ch/firmen/michelin.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Clermont-Ferrand",
+   "confidence": "high",
+   "citations": [
+    "https://www.zoominfo.com/hq/michelin-office-address/93505925",
+    "https://lightsource.ai/m/suppliers/michelin"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.086367,
+ "seconds": 23.59,
+ "raw_path": "results/linkup/medium/h-enrich-07.raw.json",
+ "error": null,
+ "stop_reason": "budget",
+ "extra": {
+  "trace": "results/linkup/medium/traces/20261220-191652-87282a",
+  "schema_valid": true,
+  "usage": {
+   "searches": 10,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 13,
+   "inputTokens": 69567,
+   "outputTokens": 7687
+  },
+  "cost_split": {
+   "total": 0.086367,
+   "linkup": 0.051,
+   "model": 0.035367
+  },
+  "agent_status": "completed"
+ }
+}

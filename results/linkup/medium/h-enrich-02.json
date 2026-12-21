@@ -1,0 +1,203 @@
+{
+ "system": "linkup",
+ "effort": "medium",
+ "task_id": "h-enrich-02",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Steel Dynamics",
+    "chief_executive": null,
+    "head_office_city": "Fort Wayne"
+   },
+   {
+    "company": "Kinder Morgan",
+    "chief_executive": "Kim Dang",
+    "head_office_city": "Houston"
+   },
+   {
+    "company": "Atmos Energy",
+    "chief_executive": null,
+    "head_office_city": "Dallas"
+   },
+   {
+    "company": "FedEx",
+    "chief_executive": null,
+    "head_office_city": "Memphis"
+   },
+   {
+    "company": "Marsh McLennan",
+    "chief_executive": "John Q. Doyle",
+    "head_office_city": "New York City"
+   },
+   {
+    "company": "Veralto",
+    "chief_executive": "Jennifer L. Honeycutt",
+    "head_office_city": "Waltham"
+   }
+  ]
+ },
+ "text": "Steel Dynamics is headquartered in Fort Wayne, but no page supported a value for its chief executive, so that question has no answer. Kinder Morgan is headquartered in Houston; its CEO is listed as Kim Dang, but that support is undated or older than 12 months, so this is uncertain. Atmos Energy is headquartered in Dallas, but no CEO answer was found. FedEx is headquartered in Memphis, but no CEO answer was found. Marsh McLennan's CEO is John Q. Doyle and its head office is New York City. Veralto is headquartered in Waltham; its CEO is listed as Jennifer L. Honeycutt, but that support is undated or older than 12 months, so this is uncertain.",
+ "fields": {
+  "rows[0].company": {
+   "value": "Steel Dynamics",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].head_office_city": {
+   "value": "Fort Wayne",
+   "confidence": "high",
+   "citations": [
+    "https://www.steeldynamics.com/contact-us/",
+    "https://fwnbc.marketminute.com/quote/NQ:STLD/faq",
+    "https://www.zoominfo.com/hq/steel-dynamics-inc-office-address/165855498"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Kinder Morgan",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Kim Dang",
+   "confidence": "medium",
+   "citations": [
+    "https://www.kindermorgan.com/About-Us/Governance",
+    "https://ceotracker.co.uk/company/KMI",
+    "https://yespress.io/kinder-morgan-inc"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Houston",
+   "confidence": "high",
+   "citations": [
+    "https://ir.kindermorgan.com/events-and-presentations/presentations/presentation-details/2026/4Q-2026-Investor-Presentation---December-Update-2026-NTUsP731WH/default.aspx",
+    "https://mergr.com/company/kinder-morgan"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Atmos Energy",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].head_office_city": {
+   "value": "Dallas",
+   "confidence": "high",
+   "citations": [
+    "https://www.cience.com/company/atmos-energy/-4367971000133911302",
+    "https://pitchbook.com/profiles/company/41068-09"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "FedEx",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].head_office_city": {
+   "value": "Memphis",
+   "confidence": "high",
+   "citations": [
+    "https://www.fedex.com/en-us/about/company-structure.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Marsh McLennan",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "John Q. Doyle",
+   "confidence": "high",
+   "citations": [
+    "https://rallies.ai/news/marsh-mclennan-ceo-john-q-doyle-sells-358-million-in-common-shares-85b906f603751794",
+    "https://corpdigest.com/company/marsh-mclennan/ceo-history"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "New York City",
+   "confidence": "high",
+   "citations": [
+    "https://corpdigest.com/company/marsh-mclennan",
+    "https://newikis.com/en/Marsh_McLennan"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Veralto",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Jennifer L. Honeycutt",
+   "confidence": "medium",
+   "citations": [
+    "https://www.veralto.com/leadership/",
+    "https://ceotracker.co.uk/company/VLTO",
+    "https://ca.investing.com/equities/veralto-company-profile"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Waltham",
+   "confidence": "high",
+   "citations": [
+    "https://www.veralto.com/contact/",
+    "https://newikis.com/en/Veralto"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.086236,
+ "seconds": 22.27,
+ "raw_path": "results/linkup/medium/h-enrich-02.raw.json",
+ "error": null,
+ "stop_reason": "budget",
+ "extra": {
+  "trace": "results/linkup/medium/traces/20261220-191605-fd0d5e",
+  "schema_valid": true,
+  "usage": {
+   "searches": 10,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 13,
+   "inputTokens": 66838,
+   "outputTokens": 8174
+  },
+  "cost_split": {
+   "total": 0.086236,
+   "linkup": 0.05,
+   "model": 0.036237
+  },
+  "agent_status": "completed"
+ }
+}

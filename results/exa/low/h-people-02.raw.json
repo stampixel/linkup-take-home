@@ -1,0 +1,199 @@
+{
+ "id": "agent_run_5e73738578494271b7a22e705088892f",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Current employer and title information as of December 21, 2026, based on announcements and professional updates published in 2026.",
+  "grounding": [
+   {
+    "field": "structured.rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/apac/news-releases/gomspace-strengthens-global-commercial-organization-with-appointment-of-new-vice-presidents-of-sales-for-apac-and-emea-302929046.html",
+      "title": "GomSpace Strengthens Global Commercial Organization with Appointment of New Vice Presidents of Sales for APAC and EMEA"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/apac/news-releases/gomspace-strengthens-global-commercial-organization-with-appointment-of-new-vice-presidents-of-sales-for-apac-and-emea-302929046.html",
+      "title": "GomSpace Strengthens Global Commercial Organization with Appointment of New Vice Presidents of Sales for APAC and EMEA"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/aventria-health-group-names-michael-bettini-as-chief-commercial-officer-302963623.html",
+      "title": "Aventria Health Group Names Michael Bettini as Chief Commercial Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/aventria-health-group-names-michael-bettini-as-chief-commercial-officer-302963623.html",
+      "title": "Aventria Health Group Names Michael Bettini as Chief Commercial Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://trinetx.com/press-releases/trinetx-names-carnell-elliott-chief-commercial-officer/",
+      "title": "TriNetX Names Carnell Elliott Chief Commercial Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://trinetx.com/press-releases/trinetx-names-carnell-elliott-chief-commercial-officer/",
+      "title": "TriNetX Names Carnell Elliott Chief Commercial Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://www.solvewithvia.com/via-taps-david-vanuch-to-lead-government-affairs/",
+      "title": "VIA Taps David Vanuch to Lead Government Affairs"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://www.solvewithvia.com/via-taps-david-vanuch-to-lead-government-affairs/",
+      "title": "VIA Taps David Vanuch to Lead Government Affairs"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "person": "Anand Iqbal Gulati",
+     "current_title": "Vice President Sales, APAC",
+     "previously_at": "Rheinmetall",
+     "current_employer": "GomSpace"
+    },
+    {
+     "person": "Michael Bettini",
+     "current_title": "Chief Commercial Officer",
+     "previously_at": "RedSail Technologies",
+     "current_employer": "Aventria Health Group"
+    },
+    {
+     "person": "Carnell Elliott",
+     "current_title": "Chief Commercial Officer",
+     "previously_at": "Henry Schein One",
+     "current_employer": "TriNetX"
+    },
+    {
+     "person": "David Vanuch",
+     "current_title": "Senior Vice President of Contracts and Government Affairs",
+     "previously_at": "C3.ai",
+     "current_employer": "VIA Science, Inc."
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "person": "Anand Iqbal Gulati",
+     "previously_at": "Rheinmetall"
+    },
+    {
+     "person": "Michael Bettini",
+     "previously_at": "RedSail Technologies"
+    },
+    {
+     "person": "Carnell Elliott",
+     "previously_at": "Henry Schein One"
+    },
+    {
+     "person": "David Vanuch",
+     "previously_at": "C3.ai"
+    }
+   ]
+  },
+  "query": "For each person, find where they work now and their current job title.",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "rows"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "person",
+       "previously_at",
+       "current_employer",
+       "current_title"
+      ],
+      "properties": {
+       "person": {
+        "type": "string"
+       },
+       "current_title": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "previously_at": {
+        "type": "string"
+       },
+       "current_employer": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:07:24.720Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:07:34.075Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

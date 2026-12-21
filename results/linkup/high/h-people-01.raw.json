@@ -1,0 +1,258 @@
+{
+ "id": "20261220-191829-21e30e",
+ "query": "For each person, find where they work now and their current job title.",
+ "effort": "high",
+ "status": "completed",
+ "output": {
+  "text": "Vikesh Gumpalli (formerly at NTT DATA) now works at C1 as Chief Executive Officer. Chris Ball (formerly at 6sense) now works at CeriFi as Chief Executive Officer. Trey Hicks (formerly at Visix Inc.) now works at Maptician as Vice President of Strategic Partnerships and Growth. Grant Roach (formerly at Ares Management) now works at Weatherford Capital as Vice President.",
+  "structured": {
+   "rows": [
+    {
+     "person": "Vikesh Gumpalli",
+     "previously_at": "NTT DATA",
+     "current_employer": "C1",
+     "current_title": "Chief Executive Officer"
+    },
+    {
+     "person": "Chris Ball",
+     "previously_at": "6sense",
+     "current_employer": "CeriFi",
+     "current_title": "Chief Executive Officer"
+    },
+    {
+     "person": "Trey Hicks",
+     "previously_at": "Visix Inc.",
+     "current_employer": "Maptician",
+     "current_title": "Vice President of Strategic Partnerships and Growth"
+    },
+    {
+     "person": "Grant Roach",
+     "previously_at": "Ares Management",
+     "current_employer": "Weatherford Capital",
+     "current_title": "Vice President"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://portland.newsnetmedia.com/story/626329/c1-appoints-vikesh-gumpalli-as-chief-executive-officer/",
+      "title": "C1 Appoints Vikesh Gumpalli as Chief Executive Officer &#8211; NEWSnet Portland",
+      "published": "2026-12-09",
+      "quote": "C1, a global technology solutions provider, today announced that its board of directors has appointed Vikesh Gumpalli as Chief Executive Officer, effective immediately."
+     },
+     {
+      "url": "https://claveprep.com/news/p/c1-names-vikesh-gumpalli-chief-executive-officer-as-jeffrey-russell-reti",
+      "title": "C1 Names Vikesh Gumpalli Chief Executive… | ClavePrep",
+      "published": "2026-12-09",
+      "quote": "Global technology solutions provider C1 has appointed Vikesh Gumpalli as Chief Executive Officer, succeeding retiring CEO Jeffrey Russell."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://portland.newsnetmedia.com/story/626329/c1-appoints-vikesh-gumpalli-as-chief-executive-officer/",
+      "title": "C1 Appoints Vikesh Gumpalli as Chief Executive Officer &#8211; NEWSnet Portland",
+      "published": "2026-12-09",
+      "quote": "C1, a global technology solutions provider, today announced that its board of directors has appointed Vikesh Gumpalli as Chief Executive Officer, effective immediately."
+     },
+     {
+      "url": "https://claveprep.com/news/p/c1-names-vikesh-gumpalli-chief-executive-officer-as-jeffrey-russell-reti",
+      "title": "C1 Names Vikesh Gumpalli Chief Executive… | ClavePrep",
+      "published": "2026-12-09",
+      "quote": "Vikesh Gumpalli appointed Chief Executive Officer of C1, effective immediately on December 9, 2026."
+     },
+     {
+      "url": "https://www.linkedin.com/in/syed-noor-mohammad-283b6163",
+      "title": "Syed Noor Mohammad - C1 Global Innovation & Capability Center | LinkedIn",
+      "published": "2026-12-09",
+      "quote": "Vikesh Gumpalli has been appointed as Chief Executive Officer (CEO) at C1, bringing extensive leadership experience in enterprise technology, infrastructure solutions, revenue strategy and business transformation."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://lifestyle.womensconference.org/story/1048636/cerifi-appoints-chris-ball-as-chief-executive-officer/",
+      "title": "CeriFi Appoints Chris Ball as Chief Executive Officer | lifestyle.womensconference.org",
+      "published": "2026-12-02",
+      "quote": "CeriFi, a leading provider of professional education and certification solutions for the wealth management, legal, tax and accounting industries, announced the appointment of Chris Ball as Chief Executive Officer."
+     },
+     {
+      "url": "https://www.citybiz.co/article/941220/cerifi-appoints-former-6sense-ceo-chris-ball-as-chief-executive-officer/",
+      "title": "CeriFi Appoints Former 6sense CEO Chris Ball as Chief Executive Officer | citybiz",
+      "published": "2026-12-03",
+      "quote": "CeriFi, a provider of professional education and certification solutions for the wealth management, legal, tax and accounting industries, has appointed Chris Ball as chief executive officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://lifestyle.womensconference.org/story/1048636/cerifi-appoints-chris-ball-as-chief-executive-officer/",
+      "title": "CeriFi Appoints Chris Ball as Chief Executive Officer | lifestyle.womensconference.org",
+      "published": "2026-12-02",
+      "quote": "CeriFi, a leading provider of professional education and certification solutions for the wealth management, legal, tax and accounting industries, announced the appointment of Chris Ball as Chief Executive Officer."
+     },
+     {
+      "url": "https://www.citybiz.co/article/941220/cerifi-appoints-former-6sense-ceo-chris-ball-as-chief-executive-officer/",
+      "title": "CeriFi Appoints Former 6sense CEO Chris Ball as Chief Executive Officer | citybiz",
+      "published": "2026-12-03",
+      "quote": "CeriFi, a provider of professional education and certification solutions for the wealth management, legal, tax and accounting industries, has appointed Chris Ball as chief executive officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/trey-hicks-joins-maptician-as-vice-president-of-strategic-partnerships-and-growth-302946463.html",
+      "title": "Trey Hicks Joins Maptician as Vice President of Strategic Partnerships and Growth",
+      "published": "2026-11-23",
+      "quote": "Trey Hicks has joined the company as Vice President of Strategic Partnerships and Growth."
+     },
+     {
+      "url": "https://www.linkedin.com/in/trey-hicks-62030b3",
+      "title": "Trey Hicks",
+      "published": null,
+      "quote": "I'm thrilled to share that I've joined Maptician as Vice President of Strategic Partnerships and Growth!"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/trey-hicks-joins-maptician-as-vice-president-of-strategic-partnerships-and-growth-302946463.html",
+      "title": "Trey Hicks Joins Maptician as Vice President of Strategic Partnerships and Growth",
+      "published": "2026-11-23",
+      "quote": "Maptician, the workplace management platform built for how modern organizations work, is proud to announce that Trey Hicks has joined the company as Vice President of Strategic Partnerships and Growth."
+     },
+     {
+      "url": "https://www.linkedin.com/in/trey-hicks-62030b3",
+      "title": "Trey Hicks",
+      "published": null,
+      "quote": "I'm thrilled to share that I've joined Maptician as Vice President of Strategic Partnerships and Growth!"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://finance.yahoo.com/media-advertising/articles/weatherford-capital-expands-sports-investment-153500065.html",
+      "title": "Weatherford Capital Expands Sports Investment Team, Names Grant Roach as Vice President",
+      "published": "2026-11-18",
+      "quote": "has appointed Grant Roach as a Vice President on the sports investment team."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://pr.millismedwaynews.com/article/Weatherford-Capital-Expands-Sports-Investment-Team-Names-Grant-Roach-as-Vice-President/6afdc67ecf37ec61d091c2d3",
+      "title": "Weatherford Capital Expands Sports Investment Team, Names Grant Roach as Vice President PR Newswire",
+      "published": "2026-11-18",
+      "quote": "has appointed Grant Roach as a Vice President on the sports investment team."
+     },
+     {
+      "url": "https://www.linkedin.com/in/grantroach",
+      "title": "Grant Roach",
+      "published": "2021-12-01",
+      "quote": "### Vice President at Weatherford Capital · Tampa, FL (2026-11-01 – Present)"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Vice President"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.104201,
+  "linkup": 0.038,
+  "model": 0.066201
+ },
+ "usage": {
+  "searches": 6,
+  "fetches": 10,
+  "rounds": 7,
+  "modelCalls": 22,
+  "inputTokens": 117461,
+  "outputTokens": 7046
+ },
+ "seconds": 46.0,
+ "trace": "results/linkup/high/traces/20261220-191829-21e30e",
+ "error": null
+}

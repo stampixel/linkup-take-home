@@ -1,0 +1,190 @@
+{
+ "system": "exa",
+ "effort": "low",
+ "task_id": "h-enrich-08",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "TotalEnergies",
+    "chief_executive": "Patrick Pouyanné",
+    "head_office_city": "Courbevoie"
+   },
+   {
+    "company": "Safran",
+    "chief_executive": "Olivier Andriès",
+    "head_office_city": "Paris"
+   },
+   {
+    "company": "Société Générale",
+    "chief_executive": "Slawomir Krupa",
+    "head_office_city": "Paris"
+   },
+   {
+    "company": "Air Liquide",
+    "chief_executive": "François Jackow",
+    "head_office_city": "Paris"
+   },
+   {
+    "company": "Airbus",
+    "chief_executive": "Guillaume Faury",
+    "head_office_city": "Blagnac"
+   },
+   {
+    "company": "Bureau Veritas",
+    "chief_executive": "Hinda Gharbi",
+    "head_office_city": "Courbevoie"
+   }
+  ]
+ },
+ "text": "Current chief executives and head-office cities for all six requested companies, as of December 21, 2026. For Airbus, Blagnac is the main operational headquarters; its registered office is in Leiden, Netherlands.",
+ "fields": {
+  "rows[0].company": {
+   "value": "TotalEnergies",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Patrick Pouyanné",
+   "confidence": "high",
+   "citations": [
+    "https://totalenergies.com/company/identity/governance/patrick-pouyanne"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Courbevoie",
+   "confidence": "high",
+   "citations": [
+    "https://totalenergies.com/system/files/documents/totalenergies_convening-notice-2026-combined-shareholders-meeting_2026_en.pdf"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Safran",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Olivier Andriès",
+   "confidence": "high",
+   "citations": [
+    "https://www.safran-group.com/group/profile/governance"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Paris",
+   "confidence": "high",
+   "citations": [
+    "https://safran-group.com/download/media/450818"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Société Générale",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Slawomir Krupa",
+   "confidence": "high",
+   "citations": [
+    "https://www.societegenerale.com/en/group/governance/general-management"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Paris",
+   "confidence": "high",
+   "citations": [
+    "https://www.societegenerale.com/sites/default/files/documents/General-meeting/agm-2026-convening-brochure.pdf"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "Air Liquide",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "François Jackow",
+   "confidence": "high",
+   "citations": [
+    "https://www.airliquide.com/group/executive-committee"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Paris",
+   "confidence": "high",
+   "citations": [
+    "https://www.airliquide.com/sites/airliquide.com/files/2024-03/air-liquide-governance-2024.pdf"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Airbus",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Guillaume Faury",
+   "confidence": "high",
+   "citations": [
+    "https://www.airbus.com/en/about-us/our-governance/guillaume-faury"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "Blagnac",
+   "confidence": "high",
+   "citations": [
+    "https://www.airbus.com/en/airbus-contact-us"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Bureau Veritas",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Hinda Gharbi",
+   "confidence": "high",
+   "citations": [
+    "https://group.bureauveritas.com/about-us/governance/our-executive-committee"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Courbevoie",
+   "confidence": "high",
+   "citations": [
+    "https://group.bureauveritas.com/investors/stay-connected/agenda-contacts"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.025,
+ "seconds": 8.961448041955009,
+ "raw_path": "results/exa/low/h-enrich-08.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_b13f98a43d0e410a88c8ef33b62dc04e",
+  "usage": {
+   "emails": 0,
+   "searches": 3,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.1
+  },
+  "events_path": "results/exa/low/h-enrich-08.events.json"
+ }
+}

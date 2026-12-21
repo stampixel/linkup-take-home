@@ -1,0 +1,84 @@
+{
+ "results": [
+  {
+   "name": "r/golang on Reddit: Go 1.27.4 is released",
+   "url": "https://www.reddit.com/r/golang/comments/1xst1yi/go_1274_is_released/",
+   "content": "Its a minor version bump ofcourse they will work · 123 votes, 15 comments. You can download binary and source distributions from the Go…\ngo1.27.4 (released 2026-11-10) includes security fixes to cgo, the go command, the compiler, the linker, and the net/http package, as well as bug fixes to the assembler, the compiler, the runtime, toolchain bootstrapping, and the\ncrypto/fips140, crypto/hkdf, crypto/rsa, crypto/tls, and net packages. See the Go 1.27.4 milestone on our issue tracker for details.",
+   "favicon": "https://favicons.linkup.so?domain=www.reddit.com",
+   "publishedAt": "2026-11-10",
+   "type": "text"
+  },
+  {
+   "name": "Go Newsletter – Issue #133: Go 1.27.4 and 1.26.11 ship with 12 security fixes | GoDaily",
+   "url": "https://godaily.dev/issues/2026-11-11/",
+   "content": "Go 1.27.4 and 1.26.11 are out, point releases carrying twelve security fixes across the standard library and toolchain, so patching comes before anything else this week. Alongside the releases, the encoding proposal for ScalarMarshaler and ScalarUnmarshaler has been accepted, giving opaque scalar wrappers like atomic.Bool a proper interface to lean on.\n🌟 Go 1.27.4 and 1.26.11 are released! 🔐 Security: Includes 12 security fixes to the standard library and the toolchain. 📡 Announcement: https:// groups.google.com/g/golang-ann ounce/c/iY8TY0w\nHello gophers, We have just released Go versions 1.27.4 and 1.26.11, minor point releases. These releases include 12 security fixes following the security policy &lt; https://go.dev/doc/security/policy &gt;",
+   "favicon": "https://favicons.linkup.so?domain=godaily.dev",
+   "publishedAt": "2026-11-11",
+   "type": "text"
+  },
+  {
+   "name": "Go 1.27 Release Guide: Features, Performance, Upgrades",
+   "url": "https://iotdigitaltwinplm.com/go-1-27-release-guide-new-features-performance-changes-and-how-to-upgrade-production-services-2026/",
+   "content": "The official [release history](https://go.dev/doc/devel/release) lists go1.27.0 on 2026-08-19, followed by go1.27.1 (1 September), go1.27.2 (8 October, with security fixes to the `go` command, `crypto/tls`, `html/template`, `net/http`, `net/textproto` and `os`), go1.27.3 (19 October, a `crypto/x509` security fix) and go1.27.4 (10 November, security fixes touching cgo, the `go` command, the compiler, the linker and `net/http`). The [go.dev VERSION endpoint](https://go.dev/VERSION?m=text) reports go1.27.4 as the latest stable release at the time of writing. There is no Go 1.28 yet; by the usual cadence it is expected in February 2027.\nGo 1.26 remains supported, with go1.26.11 published on the same day as go1.27.4, and it will stay supported until Go 1.28 ships.",
+   "favicon": "https://favicons.linkup.so?domain=iotdigitaltwinplm.com",
+   "publishedAt": "2026-11-17",
+   "type": "text"
+  },
+  {
+   "name": "Go: aktuelle Version &amp; Changelog — patchletter",
+   "url": "https://patchletter.com/de/software/go",
+   "content": "Die aktuelle Version von Go ist 1.27.5 (Stand 08.12.2026).\nGo ist Googles Programmiersprache und die Grundlage vieler Infrastruktur-Tools (Docker, Kubernetes, Terraform und viele mehr) — auf Build-Systemen und in Container-Images allgegenwärtig. Das Team veröffentlicht etwa zweimal jährlich eine neue Minor-Version; jeweils die letzten beiden werden mit Sicherheits- und Bugfix-Releases gepflegt.\n| Version | Channel | Datum | Notes |\n| 1.27.4 | STABLE | 10.11.2026 | [Release Notes →](https://go.dev/doc/go1.27) |",
+   "favicon": "https://favicons.linkup.so?domain=patchletter.com",
+   "publishedAt": "2026-11-20",
+   "type": "text"
+  },
+  {
+   "name": "Go 1.27.4 and Go 1.26.11 are released with 12 security fixes – The Morning Dev",
+   "url": "https://themorning.dev/story/go-1-27-4-and-go-1-26-11-are-released-with-12-security-fixes-0d2f8496c7c04e29",
+   "content": "- Go 1.27.4 and Go 1.26.11 were released on 2026-11-10.\n- The releases include fixes for 12 security issues.\n- The announcement was posted to the oss-sec and golang-nuts mailing lists.\n1. Upgrade to Go 1.27.4 or Go 1.26.11",
+   "favicon": "https://favicons.linkup.so?domain=themorning.dev",
+   "publishedAt": "2026-11-10",
+   "type": "text"
+  },
+  {
+   "name": "Go 1.27.4 and 1.26.11 Fix 12 Security Flaws Including Cgo Build-Time Code Execution",
+   "url": "https://securityonline.info/go-security-fixes-1-27-4/",
+   "content": "Go 1.27.4 and 1.26.11 deliver 12 Go security fixes, blocking cgo code execution at build time (CVE-2026-97033) and an HTTP/1 server crash.\nTL;DR The Go team released Go 1.27.4 and 1.26.11 on November 10, 2026, with 12 security fixes. Eleven of these Go security fixes target the toolchain. They stop malicious packages that use cgo fro…\nThe Go team released Go 1.27.4 and 1.26.11 on November 10, 2026, with 12 security fixes. Eleven of these Go security fixes target the toolchain. They stop malicious packages that use cgo from running code while a developer builds them.\nTo check your setup, run “go version” on every build host. Also review the “toolchain” line in each go.mod file, because it can pin an older release. Install Go 1.27.4 or 1.26.11 from the official Go downloads page, then rebuild your binaries. Update CI images and build containers too.\nA malicious Go package could abuse cgo directives, linker flags or crafted object files to run code at build time. Go 1.27.4 and 1.26.11 close these gaps and fix a net/http race. Upgrade your Go toolchain and rebuild.",
+   "favicon": "https://favicons.linkup.so?domain=securityonline.info",
+   "publishedAt": "2026-11-12",
+   "type": "text"
+  },
+  {
+   "name": "Quotes",
+   "url": "https://hackers.pub/@golang@hachyderm.io/01a1c675-c9aa-7115-8abb-1e77b5bcf2ea/quotes",
+   "content": "🌟 Go 1.27.4 and 1.26.11 are released!  \n🔐 Security: Includes 12 security fixes to the standard library and the toolchain.  \n📡 Announcement: [https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM/m/KsU1KfWgAQAJ](https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM/m/KsU1KfWgAQAJ)  \n🗃 Download: [https://go.dev/dl/#go1.27.4](https://go.dev/dl/#go1.27.4)",
+   "favicon": "https://favicons.linkup.so?domain=hackers.pub",
+   "publishedAt": "2026-11-10",
+   "type": "text"
+  },
+  {
+   "name": "Go: latest version &amp; changelog — patchletter",
+   "url": "https://patchletter.com/en/software/go",
+   "content": "The latest version of Go is 1.27.5 (as of 08/12/2026).\n| Version | Channel | Date | Notes |\n| 1.27.4 | STABLE | 10/11/2026 | [Release notes →](https://go.dev/doc/go1.27) |",
+   "favicon": "https://favicons.linkup.so?domain=patchletter.com",
+   "publishedAt": "2026-11-17",
+   "type": "text"
+  },
+  {
+   "name": "Go 1.27.5 - Simple, fast language for servers and tools. | FPTWaze",
+   "url": "https://fptwaze.com/software/golang",
+   "content": "## Version history  \n| Version | Release date | Notes |\n| **1.27.5** | Dec 8, 2026 |  |\n| **1.27.4** | Nov 10, 2026 |  |",
+   "favicon": "https://favicons.linkup.so?domain=fptwaze.com",
+   "publishedAt": "2026-11-10",
+   "type": "text"
+  },
+  {
+   "name": "Go 1.27.4 and 1.26.11: 12 Security Fixes Explained",
+   "url": "https://go-tutorial.com/go-1-27-4-security-release",
+   "content": "Go 1.27.4 and 1.26.11 fix 12 security issues, 11 in cgo builds and one in net/http. What it means for beginners, plus a note on Go turning 17.\nGo 1.27.4 and Go 1.26.11 came out on November 10, 2026, and they fix 12 security issues. According to the release history, the security fixes are in cgo, the go command, the compiler, the linker and the net/http package.\nIf you see anything older than go1.27.4 or go1.26.11, get the new release from go.dev/dl. That takes care of the eleven build-time issues. If you run an HTTP server that uses MaxBytesReader or MaxBytesHandler, rebuild and redeploy it too.\nNovember 10 was also the 17th anniversary of Go’s open source release. The Go team marked it with a long blog post, Go Turns 17, that looks back at Go 1.26 and 1.27 and ahead to next year.",
+   "favicon": "https://favicons.linkup.so?domain=go-tutorial.com",
+   "publishedAt": "2026-11-17",
+   "type": "text"
+  }
+ ]
+}

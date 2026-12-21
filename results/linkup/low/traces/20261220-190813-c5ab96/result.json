@@ -1,0 +1,86 @@
+{
+ "id": "20261220-190813-c5ab96",
+ "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company Qonto?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Le numéro SIREN de Qonto est 819489626, et le code postal de son siège social est 75010. Sa date de création est le 20 avril 2016 (2016-04-20). Ces trois informations ont été confirmées par vérification auprès de leurs sources.",
+  "structured": {
+   "siren": "819489626",
+   "registered_office_postal_code": "75010",
+   "creation_date": "2016-04-20"
+  },
+  "grounding": [
+   {
+    "field": "siren",
+    "citations": [
+     {
+      "url": "https://legal.qonto.com",
+      "title": "Qonto Legal Center",
+      "published": null,
+      "quote": "1. : OLINDA SAS, nom commercial QONTO, société par actions simplifiée au capital de 298 160,71 euros, SIREN 819 489 626 – 18 rue de Navarin, 75009 Paris.Identification de la société"
+     },
+     {
+      "url": "https://qonto.pactsafe.io/versions/6afc4e7d5884e32b402adb88.pdf",
+      "title": "Mentions Legales - FR",
+      "published": null,
+      "quote": "Raison sociale : QONTO SA Capital social : 301 195,43 euros Siège social : 6 impasse Bonne Nouvelle, 75010 Paris (France) SIREN : 819 489 626 - (RCS de Paris)"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "registered_office_postal_code",
+    "citations": [
+     {
+      "url": "https://qonto.pactsafe.io/versions/6afc4e7d5884e32b402adb88.pdf",
+      "title": "Mentions Legales - FR",
+      "published": null,
+      "quote": "Raison sociale : QONTO SA Capital social : 301 195,43 euros Siège social : 6 impasse Bonne Nouvelle, 75010 Paris (France) SIREN : 819 489 626 - (RCS de Paris)"
+     },
+     {
+      "url": "https://www.comparabanques.fr/banque-pro/qonto/contact",
+      "title": "Contact Qonto : numéro de téléphone, email et adresse du service client",
+      "published": null,
+      "quote": "Le siège social de Qonto se trouve au **Qonto, 6 impasse Bonne Nouvelle, 75010 Paris**."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "creation_date",
+    "citations": [
+     {
+      "url": "https://www.infogreffe.fr/entreprise/2a12318e-1174-406e-8b7b-7c7687e01356",
+      "title": "Qonto (819489626) à Paris - SACAh | Infogreffe",
+      "published": null,
+      "quote": "Informations complémentaires: Première immatriculation le 20/04/2016 · Personnes physiques détenant l’entreprise"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: 2016-04-04"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.007098,
+  "linkup": 0.005,
+  "model": 0.002098
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 9104,
+  "outputTokens": 2375
+ },
+ "seconds": 12.27,
+ "trace": "results/linkup/low/traces/20261220-190813-c5ab96",
+ "error": null
+}

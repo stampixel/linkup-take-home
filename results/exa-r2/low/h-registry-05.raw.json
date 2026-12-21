@@ -1,0 +1,123 @@
+{
+ "id": "agent_run_0c1e9f6b612a429d8471260fcdf982b3",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Hensoldt AG's commercial register entry is kept by the Amtsgericht München under register number HRB 258711, with its registered seat in Taufkirchen.",
+  "grounding": [
+   {
+    "field": "structured.register_court",
+    "citations": [
+     {
+      "url": "https://www.hensoldt.net/legal-notice",
+      "title": "Legal Notice | HENSOLDT"
+     },
+     {
+      "url": "https://www.online-handelsregister.de/handelsregisterauszug/by/Muenchen/HRB/258711/HENSOLDT-AG",
+      "title": "Handelsregisterauszug von HENSOLDT AG aus Taufkirchen (HRB 258711)"
+     },
+     {
+      "url": "https://www.hensoldt.net/de/legal-notice",
+      "title": "Impressum | HENSOLDT"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.register_number",
+    "citations": [
+     {
+      "url": "https://www.hensoldt.net/legal-notice",
+      "title": "Legal Notice | HENSOLDT"
+     },
+     {
+      "url": "https://www.online-handelsregister.de/handelsregisterauszug/by/Muenchen/HRB/258711/HENSOLDT-AG",
+      "title": "Handelsregisterauszug von HENSOLDT AG aus Taufkirchen (HRB 258711)"
+     },
+     {
+      "url": "https://www.hensoldt.net/de/legal-notice",
+      "title": "Impressum | HENSOLDT"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.seat_city",
+    "citations": [
+     {
+      "url": "https://www.hensoldt.net/legal-notice",
+      "title": "Legal Notice | HENSOLDT"
+     },
+     {
+      "url": "https://www.online-handelsregister.de/handelsregisterauszug/by/Muenchen/HRB/258711/HENSOLDT-AG",
+      "title": "Handelsregisterauszug von HENSOLDT AG aus Taufkirchen (HRB 258711)"
+     },
+     {
+      "url": "https://investors.hensoldt.net/media/document/c1c7e7cb-79d9-4b68-b312-f8bc17467fce/assets/HENSOLDT_AG_Articles_of_Association_2025_05_27.pdf?disposition=inline",
+      "title": "ARTICLES OF ASSOCIATION OF HENSOLDT AG"
+     },
+     {
+      "url": "https://www.hensoldt.net/de/legal-notice",
+      "title": "Impressum | HENSOLDT"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "seat_city": "Taufkirchen",
+   "register_court": "Amtsgericht München",
+   "register_number": "HRB 258711"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "For the German company Hensoldt: which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "register_court",
+    "register_number",
+    "seat_city"
+   ],
+   "properties": {
+    "seat_city": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "register_court": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "register_number": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "for example HRB 12345"
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:17:13.979Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:17:16.266Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

@@ -1,0 +1,940 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_79b0c44e3d0b4ae69fbb996e39e52ce8",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:12:43.528Z"
+  },
+  "t": 0.248
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_79b0c44e3d0b4ae69fbb996e39e52ce8",
+   "status": "running"
+  },
+  "t": 0.248
+ },
+ {
+  "event": "agent_run.list_items.schema",
+  "data": {
+   "schema": {
+    "type": "object",
+    "required": [
+     "version"
+    ],
+    "properties": {
+     "version": {
+      "type": "string"
+     },
+     "release_date": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "Release date, YYYY-MM-DD"
+     }
+    },
+    "additionalProperties": false
+   },
+   "arrayPath": [
+    "releases"
+   ],
+   "schemaVersion": 1
+  },
+  "t": 3.973
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_79b0c44e3d0b4ae69fbb996e39e52ce8_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "4fd8c5c0-23d8-49dc-b91f-a86b7638003b",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_79b0c44e3d0b4ae69fbb996e39e52ce8",
+   "output_index": 0
+  },
+  "t": 6.121
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_79b0c44e3d0b4ae69fbb996e39e52ce8_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_79b0c44e3d0b4ae69fbb996e39e52ce8",
+   "output_index": 0
+  },
+  "t": 6.121
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://curl.se/docs/releases.html",
+    "title": "curl - Release Table",
+    "callId": "4fd8c5c0-23d8-49dc-b91f-a86b7638003b"
+   }
+  },
+  "t": 6.121
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://curl.se/docs/versions.html",
+    "title": "curl - Versions",
+    "callId": "4fd8c5c0-23d8-49dc-b91f-a86b7638003b"
+   }
+  },
+  "t": 6.121
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://github.com/curl/curl/releases",
+    "title": "Releases · curl/curl · GitHub",
+    "callId": "4fd8c5c0-23d8-49dc-b91f-a86b7638003b"
+   }
+  },
+  "t": 6.121
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://curl.se/docs/releases.csv",
+    "callId": "4fd8c5c0-23d8-49dc-b91f-a86b7638003b"
+   }
+  },
+  "t": 6.121
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://daniel.haxx.se/blog/tag/release/",
+    "title": "release | daniel.haxx.se",
+    "callId": "4fd8c5c0-23d8-49dc-b91f-a86b7638003b"
+   }
+  },
+  "t": 6.122
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for curl’s 2026 releases",
+   "tool": "search",
+   "callId": "4fd8c5c0-23d8-49dc-b91f-a86b7638003b"
+  },
+  "t": 6.122
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:8 24 0",
+   "item": {
+    "version": "8.24.0",
+    "release_date": "2026-12-09"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://curl.se/docs/releases.html",
+     "title": "curl - Release Table"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 6.122
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 1
+  },
+  "t": 6.122
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:8 23 0",
+   "item": {
+    "version": "8.23.0",
+    "release_date": "2026-10-14"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://curl.se/docs/releases.html",
+     "title": "curl - Release Table"
+    }
+   ],
+   "listItemId": 2,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 6.122
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 2
+  },
+  "t": 6.122
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:8 22 0",
+   "item": {
+    "version": "8.22.0",
+    "release_date": "2026-09-02"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://curl.se/docs/releases.html",
+     "title": "curl - Release Table"
+    }
+   ],
+   "listItemId": 3,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 6.122
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 3
+  },
+  "t": 6.122
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:8 21 0",
+   "item": {
+    "version": "8.21.0",
+    "release_date": "2026-06-24"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://curl.se/docs/releases.html",
+     "title": "curl - Release Table"
+    }
+   ],
+   "listItemId": 4,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 6.122
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 4
+  },
+  "t": 6.122
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:8 20 0",
+   "item": {
+    "version": "8.20.0",
+    "release_date": "2026-04-29"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://curl.se/docs/releases.html",
+     "title": "curl - Release Table"
+    }
+   ],
+   "listItemId": 5,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 6.122
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 5
+  },
+  "t": 6.122
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:8 19 0",
+   "item": {
+    "version": "8.19.0",
+    "release_date": "2026-03-11"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://curl.se/docs/releases.html",
+     "title": "curl - Release Table"
+    }
+   ],
+   "listItemId": 6,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 6.122
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 6
+  },
+  "t": 6.122
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:8 18 0",
+   "item": {
+    "version": "8.18.0",
+    "release_date": "2026-01-07"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://curl.se/docs/releases.html",
+     "title": "curl - Release Table"
+    }
+   ],
+   "listItemId": 7,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 6.123
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 7
+  },
+  "t": 6.123
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_79b0c44e3d0b4ae69fbb996e39e52ce8_1",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "2840173d-e855-4b63-b7ba-daf518f1175b",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_79b0c44e3d0b4ae69fbb996e39e52ce8",
+   "output_index": 1
+  },
+  "t": 10.576
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_79b0c44e3d0b4ae69fbb996e39e52ce8_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_79b0c44e3d0b4ae69fbb996e39e52ce8",
+   "output_index": 1
+  },
+  "t": 10.577
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_79b0c44e3d0b4ae69fbb996e39e52ce8_2",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "d2f0476b-7413-4197-8c29-4e4fe371bdf9",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_79b0c44e3d0b4ae69fbb996e39e52ce8",
+   "output_index": 2
+  },
+  "t": 10.577
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_79b0c44e3d0b4ae69fbb996e39e52ce8_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_79b0c44e3d0b4ae69fbb996e39e52ce8",
+   "output_index": 2
+  },
+  "t": 10.577
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://curl.se/info",
+    "callId": "d2f0476b-7413-4197-8c29-4e4fe371bdf9"
+   }
+  },
+  "t": 10.577
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://curl.se/mail/lib-2026-12/0008.html",
+    "title": "curl: [RELEASE] curl 8.24.0",
+    "callId": "d2f0476b-7413-4197-8c29-4e4fe371bdf9"
+   }
+  },
+  "t": 10.577
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://curl.se/download.html",
+    "title": "curl - Download",
+    "callId": "d2f0476b-7413-4197-8c29-4e4fe371bdf9"
+   }
+  },
+  "t": 10.577
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://curl.se/windows/",
+    "title": "curl for Windows",
+    "callId": "d2f0476b-7413-4197-8c29-4e4fe371bdf9"
+   }
+  },
+  "t": 10.577
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://curl.se/mail/lib-2026-12/0009.html",
+    "title": "curl: [SECURITY ADVISORIES] curl 8.24.0",
+    "callId": "d2f0476b-7413-4197-8c29-4e4fe371bdf9"
+   }
+  },
+  "t": 10.577
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://curl.se/docs/versions.html",
+    "title": "curl - Versions",
+    "callId": "d2f0476b-7413-4197-8c29-4e4fe371bdf9"
+   }
+  },
+  "t": 10.577
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://curl.se/docs/videos/",
+    "title": "curl - video presentations",
+    "callId": "d2f0476b-7413-4197-8c29-4e4fe371bdf9"
+   }
+  },
+  "t": 10.577
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://curl.se/docs/audit/aisle-security-report.pdf",
+    "title": "curl Security Audit",
+    "callId": "d2f0476b-7413-4197-8c29-4e4fe371bdf9"
+   }
+  },
+  "t": 10.577
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://curl.se/docs/releases.html",
+    "title": "curl - Release Table",
+    "callId": "d2f0476b-7413-4197-8c29-4e4fe371bdf9"
+   }
+  },
+  "t": 10.577
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://curl.se/docs/reldocs.html",
+    "title": "curl - Release Documentation",
+    "callId": "d2f0476b-7413-4197-8c29-4e4fe371bdf9"
+   }
+  },
+  "t": 10.577
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting contents on curl's 2026 release dates",
+   "tool": "contents",
+   "callId": "2840173d-e855-4b63-b7ba-daf518f1175b"
+  },
+  "t": 10.577
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://curl.se/docs/releases.html",
+    "title": "curl - Release Table",
+    "callId": "2840173d-e855-4b63-b7ba-daf518f1175b"
+   }
+  },
+  "t": 10.577
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://curl.se/docs/versions.html",
+    "title": "curl - Versions",
+    "callId": "2840173d-e855-4b63-b7ba-daf518f1175b"
+   }
+  },
+  "t": 10.577
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://curl.se/docs/releases.csv",
+    "callId": "2840173d-e855-4b63-b7ba-daf518f1175b"
+   }
+  },
+  "t": 10.577
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:8 18 0",
+   "item": {
+    "version": "8.18.0",
+    "release_date": "2026-01-07"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://curl.se/docs/releases.html",
+     "title": "curl - Release Table"
+    },
+    {
+     "url": "https://curl.se/docs/releases.csv",
+     "title": "curl release data"
+    }
+   ],
+   "listItemId": 7,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 16.982
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:8 19 0",
+   "item": {
+    "version": "8.19.0",
+    "release_date": "2026-03-11"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://curl.se/docs/releases.html",
+     "title": "curl - Release Table"
+    },
+    {
+     "url": "https://curl.se/docs/releases.csv",
+     "title": "curl release data"
+    }
+   ],
+   "listItemId": 6,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 16.982
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:8 20 0",
+   "item": {
+    "version": "8.20.0",
+    "release_date": "2026-04-29"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://curl.se/docs/releases.html",
+     "title": "curl - Release Table"
+    },
+    {
+     "url": "https://curl.se/docs/releases.csv",
+     "title": "curl release data"
+    }
+   ],
+   "listItemId": 5,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 16.982
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:8 21 0",
+   "item": {
+    "version": "8.21.0",
+    "release_date": "2026-06-24"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://curl.se/docs/releases.html",
+     "title": "curl - Release Table"
+    },
+    {
+     "url": "https://curl.se/docs/releases.csv",
+     "title": "curl release data"
+    }
+   ],
+   "listItemId": 4,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 16.982
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:8 22 0",
+   "item": {
+    "version": "8.22.0",
+    "release_date": "2026-09-02"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://curl.se/docs/releases.html",
+     "title": "curl - Release Table"
+    },
+    {
+     "url": "https://curl.se/docs/releases.csv",
+     "title": "curl release data"
+    }
+   ],
+   "listItemId": 3,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 16.982
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:8 23 0",
+   "item": {
+    "version": "8.23.0",
+    "release_date": "2026-10-14"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://curl.se/docs/releases.html",
+     "title": "curl - Release Table"
+    },
+    {
+     "url": "https://curl.se/docs/releases.csv",
+     "title": "curl release data"
+    }
+   ],
+   "listItemId": 2,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 16.982
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:8 24 0",
+   "item": {
+    "version": "8.24.0",
+    "release_date": "2026-12-09"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://curl.se/docs/releases.html",
+     "title": "curl - Release Table"
+    },
+    {
+     "url": "https://curl.se/docs/releases.csv",
+     "title": "curl release data"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 16.982
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_79b0c44e3d0b4ae69fbb996e39e52ce8",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "The official curl release table lists seven public curl releases from January 7 through December 9, 2026; all are on or before December 20, 2026.",
+    "grounding": [
+     {
+      "field": "structured.releases[0]",
+      "citations": [
+       {
+        "url": "https://curl.se/docs/releases.html",
+        "title": "curl - Release Table"
+       },
+       {
+        "url": "https://curl.se/docs/releases.csv",
+        "title": "curl release data"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.releases[1]",
+      "citations": [
+       {
+        "url": "https://curl.se/docs/releases.html",
+        "title": "curl - Release Table"
+       },
+       {
+        "url": "https://curl.se/docs/releases.csv",
+        "title": "curl release data"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.releases[2]",
+      "citations": [
+       {
+        "url": "https://curl.se/docs/releases.html",
+        "title": "curl - Release Table"
+       },
+       {
+        "url": "https://curl.se/docs/releases.csv",
+        "title": "curl release data"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.releases[3]",
+      "citations": [
+       {
+        "url": "https://curl.se/docs/releases.html",
+        "title": "curl - Release Table"
+       },
+       {
+        "url": "https://curl.se/docs/releases.csv",
+        "title": "curl release data"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.releases[4]",
+      "citations": [
+       {
+        "url": "https://curl.se/docs/releases.html",
+        "title": "curl - Release Table"
+       },
+       {
+        "url": "https://curl.se/docs/releases.csv",
+        "title": "curl release data"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.releases[5]",
+      "citations": [
+       {
+        "url": "https://curl.se/docs/releases.html",
+        "title": "curl - Release Table"
+       },
+       {
+        "url": "https://curl.se/docs/releases.csv",
+        "title": "curl release data"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.releases[6]",
+      "citations": [
+       {
+        "url": "https://curl.se/docs/releases.html",
+        "title": "curl - Release Table"
+       },
+       {
+        "url": "https://curl.se/docs/releases.csv",
+        "title": "curl release data"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "releases": [
+      {
+       "version": "8.18.0",
+       "release_date": "2026-01-07"
+      },
+      {
+       "version": "8.19.0",
+       "release_date": "2026-03-11"
+      },
+      {
+       "version": "8.20.0",
+       "release_date": "2026-04-29"
+      },
+      {
+       "version": "8.21.0",
+       "release_date": "2026-06-24"
+      },
+      {
+       "version": "8.22.0",
+       "release_date": "2026-09-02"
+      },
+      {
+       "version": "8.23.0",
+       "release_date": "2026-10-14"
+      },
+      {
+       "version": "8.24.0",
+       "release_date": "2026-12-09"
+      }
+     ]
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "List every curl release published in calendar year 2026 (up to 20 December 2026), with the release date of each.",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "releases"
+     ],
+     "properties": {
+      "releases": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "version",
+         "release_date"
+        ],
+        "properties": {
+         "version": {
+          "type": "string"
+         },
+         "release_date": {
+          "type": [
+           "string",
+           "null"
+          ],
+          "description": "Release date, YYYY-MM-DD"
+         }
+        }
+       },
+       "maxItems": 12
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:12:43.528Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:13:00.291Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 17.509
+ }
+]

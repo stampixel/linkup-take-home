@@ -1,0 +1,220 @@
+{
+ "id": "agent_run_19b805c2768143778e39a9f189774cc9",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Official Go release history lists six stable Go 1.27 releases through 20 December 2026; betas and release candidates are excluded.",
+  "grounding": [
+   {
+    "field": "structured.releases",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.releases[0].version",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.releases[0].release_date",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.releases[1].version",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.releases[1].release_date",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.releases[2].version",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.releases[2].release_date",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.releases[3].version",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.releases[3].release_date",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.releases[4].version",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.releases[4].release_date",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.releases[5].version",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.releases[5].release_date",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "releases": [
+    {
+     "version": "go1.27.0",
+     "release_date": "2026-08-19"
+    },
+    {
+     "version": "go1.27.1",
+     "release_date": "2026-09-01"
+    },
+    {
+     "version": "go1.27.2",
+     "release_date": "2026-10-08"
+    },
+    {
+     "version": "go1.27.3",
+     "release_date": "2026-10-19"
+    },
+    {
+     "version": "go1.27.4",
+     "release_date": "2026-11-10"
+    },
+    {
+     "version": "go1.27.5",
+     "release_date": "2026-12-08"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "List every release of Go 1.27 published up to 20 December 2026 (go1.27.0 and all of its minor revisions; exclude betas and release candidates), with the release date of each.",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "releases"
+   ],
+   "properties": {
+    "releases": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "version",
+       "release_date"
+      ],
+      "properties": {
+       "version": {
+        "type": "string"
+       },
+       "release_date": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "Release date, YYYY-MM-DD"
+       }
+      }
+     },
+     "maxItems": 12
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:12:27.407Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:12:46.219Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "system": "exa",
+ "effort": "medium",
+ "task_id": "h-enrich-05",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Heidelberg Materials",
+    "chief_executive": "Dominik von Achten",
+    "head_office_city": "Heidelberg"
+   },
+   {
+    "company": "Continental",
+    "chief_executive": "Christian Kötz",
+    "head_office_city": "Hanover"
+   },
+   {
+    "company": "BASF",
+    "chief_executive": "Markus Kamieth",
+    "head_office_city": "Ludwigshafen"
+   },
+   {
+    "company": "BMW",
+    "chief_executive": "Milan Nedeljković",
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Siemens Energy",
+    "chief_executive": "Christian Bruch",
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Beiersdorf",
+    "chief_executive": "Vincent Warnery",
+    "head_office_city": "Hamburg"
+   }
+  ]
+ },
+ "text": "",
+ "fields": {
+  "rows[0].company": {
+   "value": "Heidelberg Materials",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Dominik von Achten",
+   "confidence": "high",
+   "citations": [
+    "https://www.heidelbergmaterials.com/en/company/managing-board/dominik-von-achten"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Heidelberg",
+   "confidence": "high",
+   "citations": [
+    "https://www.heidelbergmaterials.com/en/imprint"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Continental",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Christian Kötz",
+   "confidence": "high",
+   "citations": [
+    "https://www.continental.com/en/press/press-releases/20251217-supervisory-board-meeting/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Hanover",
+   "confidence": "high",
+   "citations": [
+    "https://www.continental.com/en/general/site-notice/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "BASF",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Markus Kamieth",
+   "confidence": "high",
+   "citations": [
+    "https://www.basf.com/global/en/who-we-are/organization/management/board-of-executive-directors/dr-markus-kamieth"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Ludwigshafen",
+   "confidence": "high",
+   "citations": [
+    "https://www.basf.com/global/en/who-we-are/organization/management/board-of-executive-directors/dr-markus-kamieth"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "BMW",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Milan Nedeljković",
+   "confidence": "high",
+   "citations": [
+    "https://www.bmwgroup.com/en/company/leadership-and-governance.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Munich",
+   "confidence": "high",
+   "citations": [
+    "https://www.bmwgroup.com/en/general/approach-headquarters.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Siemens Energy",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Christian Bruch",
+   "confidence": "high",
+   "citations": [
+    "https://www.siemens-energy.com/content/siemensenergy-aem/global/en/home/general/corporate-information-se.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "Munich",
+   "confidence": "high",
+   "citations": [
+    "https://www.siemens-energy.com/content/siemensenergy-aem/global/en/home/general/corporate-information-se.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Beiersdorf",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Vincent Warnery",
+   "confidence": "high",
+   "citations": [
+    "https://www.beiersdorf.com/newsroom/press-information/all-press-releases/2023/09/11-official-opening-of-the-beiersdorf-campus"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Hamburg",
+   "confidence": "high",
+   "citations": [
+    "https://www.beiersdorf.com/newsroom/press-information/all-press-releases/2023/09/11-official-opening-of-the-beiersdorf-campus"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.1,
+ "seconds": 31.629134791204706,
+ "raw_path": "results/exa/medium/h-enrich-05.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_342b019be17141c9a326aceaea8554db",
+  "usage": {
+   "emails": 0,
+   "searches": 12,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.4
+  },
+  "events_path": "results/exa/medium/h-enrich-05.events.json"
+ }
+}

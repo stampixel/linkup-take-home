@@ -1,0 +1,63 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "h-filings-03",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 4134000000.0000005,
+  "net_income_usd": 1793000000.0,
+  "fiscal_quarter_end": "2026-09-30"
+ },
+ "text": "Kimberly-Clark's most recent fiscal quarter reported on or before 30 November 2026 ended 2026-09-30. Its total net sales (revenue) for that quarter were $4.134 billion, and its GAAP net income was $1,793 million.",
+ "fields": {
+  "revenue_usd": {
+   "value": 4134000000.0000005,
+   "confidence": "high",
+   "citations": [
+    "https://kalkine.com/news/consumer/breaking-down-the-third-quarter-2026-results-of-kimberly-clark-nasdaqkmb-an-undervalued-growth-stock",
+    "https://www.securities.io/kimberly-clark-q3-adjusted-operating-profit-slips-as-sales-fall/"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 1793000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://ca.marketscreener.com/news/kimberly-clark-kmb-3q-2026-earnings-press-release-66277d-ce785fdcdf88fe24",
+    "https://www.rttnews.com/3710638/kimberly-clark-q3-profit-surges-reaffirms-fy26-outlook.aspx"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-09-30",
+   "confidence": "high",
+   "citations": [
+    "https://www.investor.kimberly-clark.com/static-files/fcc07fae-3748-4ab2-b695-3559ef88911a"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.013321,
+ "seconds": 12.34,
+ "raw_path": "results/linkup/low/h-filings-03.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-190838-c5b0da",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 5,
+   "inputTokens": 23063,
+   "outputTokens": 2030
+  },
+  "cost_split": {
+   "total": 0.013321,
+   "linkup": 0.01,
+   "model": 0.003321
+  },
+  "agent_status": "completed"
+ }
+}

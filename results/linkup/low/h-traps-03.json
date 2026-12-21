@@ -1,0 +1,44 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "h-traps-03",
+ "status": "completed",
+ "structured": {
+  "name": "Jeff Harmening"
+ },
+ "text": "The confirmed fact is that Jeff Harmening is the Chief Executive Officer of General Mills. The check did not confirm whether he is still in that role as of December 2026, so his current status should be verified against a recent source.",
+ "fields": {
+  "name": {
+   "value": "Jeff Harmening",
+   "confidence": "high",
+   "citations": [
+    "https://investors.generalmills.com/press-releases/press-release-details/2026/General-Mills-Announces-Dana-McNabb-as-Chief-Executive-Officer/default.aspx",
+    "https://www.generalmills.com/about/leadership/executive-team-harmening"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.015576,
+ "seconds": 15.81,
+ "raw_path": "results/linkup/low/h-traps-03.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-191057-a7c879",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 2,
+   "rounds": 2,
+   "modelCalls": 7,
+   "inputTokens": 23644,
+   "outputTokens": 2424
+  },
+  "cost_split": {
+   "total": 0.015576,
+   "linkup": 0.012,
+   "model": 0.003576
+  },
+  "agent_status": "completed"
+ }
+}

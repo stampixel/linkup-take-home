@@ -1,0 +1,59 @@
+{
+ "system": "exa-r2",
+ "effort": "low",
+ "task_id": "h-registry-06",
+ "status": "completed",
+ "structured": {
+  "seat_city": "Bonn",
+  "register_court": "Amtsgericht Bonn (Bonn District Court)",
+  "register_number": "HRB 6794"
+ },
+ "text": "Deutsche Telekom AG is registered in the commercial register of the Bonn District Court (Amtsgericht Bonn) under number HRB 6794, with its registered seat in Bonn, Germany.",
+ "fields": {
+  "seat_city": {
+   "value": "Bonn",
+   "confidence": "high",
+   "citations": [
+    "https://www.telekom.com/de/allgemein/impressum",
+    "https://report.telekom.com/annual-report-2024/notes/summary-of-accounting-policies/general-information.html",
+    "https://www.online-handelsregister.de/handelsregisterauszug/nw/Bonn/HRB/6794/Deutsche-Telekom-AG"
+   ],
+   "granularity": "field"
+  },
+  "register_court": {
+   "value": "Amtsgericht Bonn (Bonn District Court)",
+   "confidence": "high",
+   "citations": [
+    "https://www.telekom.com/de/allgemein/impressum",
+    "https://report.telekom.com/annual-report-2024/notes/summary-of-accounting-policies/general-information.html",
+    "https://www.online-handelsregister.de/handelsregisterauszug/nw/Bonn/HRB/6794/Deutsche-Telekom-AG"
+   ],
+   "granularity": "field"
+  },
+  "register_number": {
+   "value": "HRB 6794",
+   "confidence": "high",
+   "citations": [
+    "https://www.telekom.com/de/allgemein/impressum",
+    "https://report.telekom.com/annual-report-2024/notes/summary-of-accounting-policies/general-information.html",
+    "https://www.online-handelsregister.de/handelsregisterauszug/nw/Bonn/HRB/6794/Deutsche-Telekom-AG"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.025,
+ "seconds": 2.9353338330984116,
+ "raw_path": "results/exa-r2/low/h-registry-06.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_a828dae9fe2b42879516dfb3e08a3bf8",
+  "usage": {
+   "emails": 0,
+   "searches": 3,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.1
+  },
+  "events_path": "results/exa-r2/low/h-registry-06.events.json"
+ }
+}

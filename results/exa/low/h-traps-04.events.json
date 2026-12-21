@@ -1,0 +1,271 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_03967cb1da7f4bb6a528c59457b8812d",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:09:02.934Z"
+  },
+  "t": 0.279
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_03967cb1da7f4bb6a528c59457b8812d",
+   "status": "running"
+  },
+  "t": 0.279
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_03967cb1da7f4bb6a528c59457b8812d_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "1023473b-bcf5-4b37-a863-c3382f4802ce",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_03967cb1da7f4bb6a528c59457b8812d",
+   "output_index": 0
+  },
+  "t": 3.847
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_03967cb1da7f4bb6a528c59457b8812d_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_03967cb1da7f4bb6a528c59457b8812d",
+   "output_index": 0
+  },
+  "t": 3.847
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://dollargeneral.com/",
+    "title": "Dollar General",
+    "callId": "1023473b-bcf5-4b37-a863-c3382f4802ce"
+   }
+  },
+  "t": 3.847
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://familydollar.com/",
+    "title": "Family Dollar",
+    "callId": "1023473b-bcf5-4b37-a863-c3382f4802ce"
+   }
+  },
+  "t": 3.847
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://caseys.com/",
+    "title": "Casey's",
+    "callId": "1023473b-bcf5-4b37-a863-c3382f4802ce"
+   }
+  },
+  "t": 3.847
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://flowersfoods.com/",
+    "title": "Flowers Foods & Subsidiaries",
+    "callId": "1023473b-bcf5-4b37-a863-c3382f4802ce"
+   }
+  },
+  "t": 3.847
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://dollartree.com/",
+    "title": "Dollar Tree Stores",
+    "callId": "1023473b-bcf5-4b37-a863-c3382f4802ce"
+   }
+  },
+  "t": 3.847
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Dollar General’s current CEO",
+   "tool": "search",
+   "callId": "1023473b-bcf5-4b37-a863-c3382f4802ce"
+  },
+  "t": 3.847
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_03967cb1da7f4bb6a528c59457b8812d_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "515f9780-6a75-47d9-91fc-1a4df20519ad",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_03967cb1da7f4bb6a528c59457b8812d",
+   "output_index": 1
+  },
+  "t": 3.847
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_03967cb1da7f4bb6a528c59457b8812d_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_03967cb1da7f4bb6a528c59457b8812d",
+   "output_index": 1
+  },
+  "t": 3.847
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://investor.dollargeneral.com/corporate-governance/management-team",
+    "title": "Dollargeneral - Management Team",
+    "callId": "515f9780-6a75-47d9-91fc-1a4df20519ad"
+   }
+  },
+  "t": 3.847
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://investor.dollargeneral.com/news-detail/dollar-general-corporation-appoints-jerry-w-jj-fleeman-jr-as-chief-executive-officer/585e9fa2-81f8-40ba-95ce-99e12d5aaadf",
+    "title": "Dollar General Corporation Appoints Jerry W. “JJ” Fleeman Jr., as Chief Executive Officer",
+    "callId": "515f9780-6a75-47d9-91fc-1a4df20519ad"
+   }
+  },
+  "t": 3.848
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://investor.dollargeneral.com/media/document/fa885071-24e2-4312-a22e-ee1ab5eea3e5/assets/475ef76f-69c6-4c58-9d9f-e3bdb427f68c.pdf?disposition=inline",
+    "title": "Form DEF 14A filed on 2026-04-07 for the period ending 2026-05-28",
+    "callId": "515f9780-6a75-47d9-91fc-1a4df20519ad"
+   }
+  },
+  "t": 3.848
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://investor.dollargeneral.com/media/document/67eae014-0888-4b74-96ba-b911dbe455b9/assets/DG_2025_Annual_Report.pdf",
+    "title": "455751_DG-AR2025-Cover+IFC+IBC-PRINT_R3.pdf [455751], page 1-2 @ Apogee Preflight",
+    "callId": "515f9780-6a75-47d9-91fc-1a4df20519ad"
+   }
+  },
+  "t": 3.848
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://investor.dollargeneral.com/media/document/a23403bb-1df2-4839-90c9-704aeeb396dc/assets/513e81a8-6758-4e8c-81ca-a628ff7568ad.pdf?disposition=inline",
+    "title": "Form 10-K filed on 2026-03-20 for the period ending 2026-01-30",
+    "callId": "515f9780-6a75-47d9-91fc-1a4df20519ad"
+   }
+  },
+  "t": 3.848
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://investor.dollargeneral.com/news/dollar-general-corporation-announces-webcast-of-its-third-quarter-2026-earnings-/61f86ee0-0552-4ed3-9adb-b21a0d3d1d14",
+    "title": "Dollar General Corporation Announces Webcast of its Third Quarter 2026 Earnings Conference Call",
+    "callId": "515f9780-6a75-47d9-91fc-1a4df20519ad"
+   }
+  },
+  "t": 3.848
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_03967cb1da7f4bb6a528c59457b8812d",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "As of December 21, 2026, Todd J. Vasos is the current Chief Executive Officer of Dollar General. He is scheduled to be succeeded by Jerry W. “JJ” Fleeman Jr. effective January 1, 2027.",
+    "grounding": [
+     {
+      "field": "structured.name",
+      "citations": [
+       {
+        "url": "https://investor.dollargeneral.com/corporate-governance/management-team",
+        "title": "Dollar General Management Team"
+       },
+       {
+        "url": "https://investor.dollargeneral.com/news-detail/dollar-general-corporation-appoints-jerry-w-jj-fleeman-jr-as-chief-executive-officer/585e9fa2-81f8-40ba-95ce-99e12d5aaadf",
+        "title": "Dollar General Corporation Appoints Jerry W. “JJ” Fleeman Jr., as Chief Executive Officer"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "name": "Todd J. Vasos"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "Who is the current Chief Executive Officer of Dollar General?",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "name"
+     ],
+     "properties": {
+      "name": {
+       "type": [
+        "string",
+        "null"
+       ]
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:09:02.934Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:09:07.983Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 5.456
+ }
+]

@@ -1,0 +1,43 @@
+{
+ "system": "linkup",
+ "effort": "medium",
+ "task_id": "h-traps-03",
+ "status": "completed",
+ "structured": {
+  "name": "Chairman of the Board and CEO"
+ },
+ "text": "The only finding is unconfirmed: sources describe the CEO of General Mills as the Chairman of the Board and CEO, but this support is medium confidence because it is undated or older than 12 months. The sources do not name the person, so I cannot say who the current CEO is or whether they have recently left or been replaced, as of today, December 20, 2026.",
+ "fields": {
+  "name": {
+   "value": "Chairman of the Board and CEO",
+   "confidence": "medium",
+   "citations": [
+    "https://www.generalmills.com/about/leadership"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.068598,
+ "seconds": 27.85,
+ "raw_path": "results/linkup/medium/h-traps-03.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup/medium/traces/20261220-191714-45488f",
+  "schema_valid": true,
+  "usage": {
+   "searches": 6,
+   "fetches": 7,
+   "rounds": 4,
+   "modelCalls": 18,
+   "inputTokens": 74242,
+   "outputTokens": 6977
+  },
+  "cost_split": {
+   "total": 0.068598,
+   "linkup": 0.037,
+   "model": 0.031598
+  },
+  "agent_status": "completed"
+ }
+}

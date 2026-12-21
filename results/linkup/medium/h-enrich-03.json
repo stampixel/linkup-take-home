@@ -1,0 +1,199 @@
+{
+ "system": "linkup",
+ "effort": "medium",
+ "task_id": "h-enrich-03",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "HSBC",
+    "chief_executive": null,
+    "head_office_city": "London"
+   },
+   {
+    "company": "British American Tobacco",
+    "chief_executive": null,
+    "head_office_city": "London"
+   },
+   {
+    "company": "Informa",
+    "chief_executive": "Stephen Carter",
+    "head_office_city": "London"
+   },
+   {
+    "company": "Segro",
+    "chief_executive": "David Sleath",
+    "head_office_city": "London"
+   },
+   {
+    "company": "Anglo American",
+    "chief_executive": null,
+    "head_office_city": "London"
+   },
+   {
+    "company": "National Grid",
+    "chief_executive": null,
+    "head_office_city": "London"
+   }
+  ]
+ },
+ "text": "Informa's chief executive is Stephen Carter and its head office is in London, and Segro's head office is in London, with David Sleath named as its chief executive but that is unconfirmed because the supporting sources are undated or more than 12 months old. Anglo American and National Grid both have head offices in London, but no page supported a chief executive for either. HSBC's head office city is given as London with low confidence because sources disagree, and no page supported a current chief executive for HSBC. British American Tobacco's head office is listed as London based on one unofficial source, and no page supported its chief executive.",
+ "fields": {
+  "rows[0].company": {
+   "value": "HSBC",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].head_office_city": {
+   "value": "London",
+   "confidence": "low",
+   "citations": [
+    "https://www.hsbc.com/who-we-are",
+    "https://fintech-intelligence.com/company/hsbc/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "British American Tobacco",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].head_office_city": {
+   "value": "London",
+   "confidence": "medium",
+   "citations": [
+    "https://en.wikipedia.org/wiki/British_American_Tobacco"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Informa",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Stephen Carter",
+   "confidence": "high",
+   "citations": [
+    "https://www.informa.com/globalassets/documents/investor-relations/2026/informa-plc---appointment-of-tom-glocer-as-chair-elect.pdf",
+    "https://www.tsnn.com/trade-shows-conferences/informa-seals-2-96b-clarion-deal-bets-big-on-2027-with-new-divisional-overhaul"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://www.zoominfo.com/hq/informa-plc-office-address/48204092",
+    "https://en.wikipedia.org/wiki/Informa"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "Segro",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "David Sleath",
+   "confidence": "medium",
+   "citations": [
+    "https://www.segro.com/about/leadership/the-board",
+    "https://www.ticker.app/lse/SGRO/rns/2026-12-11/segro-and-psp-investments-form-uk-joint-venture/8407G",
+    "https://ph.investing.com/equities/segro-company-profile"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://ph.investing.com/equities/segro-company-profile",
+    "https://connectsafely.ai/investors/segro-plc",
+    "https://www.globaldata.com/company-profile/segro-plc/locations/"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Anglo American",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://www.pindula.co.zw/Anglo_American?refcheck=1",
+    "https://uk.finance.yahoo.com/quote/NGL0.F/profile/"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "National Grid",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://www.investing.com/equities/national-grid-company-profile",
+    "https://www.zoominfo.com/hq/national-grid-plc-office-address/26591345"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.086748,
+ "seconds": 22.71,
+ "raw_path": "results/linkup/medium/h-enrich-03.raw.json",
+ "error": null,
+ "stop_reason": "budget",
+ "extra": {
+  "trace": "results/linkup/medium/traces/20261220-191613-207965",
+  "schema_valid": true,
+  "usage": {
+   "searches": 10,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 13,
+   "inputTokens": 76393,
+   "outputTokens": 7620
+  },
+  "cost_split": {
+   "total": 0.086748,
+   "linkup": 0.05,
+   "model": 0.036748
+  },
+  "agent_status": "completed"
+ }
+}

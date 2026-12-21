@@ -1,0 +1,74 @@
+{
+ "id": "20261220-190854-1a82df",
+ "query": "What were Apple's total revenue and GAAP net income for its most recent fiscal quarter reported on or before 30 November 2026? Answer in US dollars.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Apple's most recent fiscal quarter reported on or before 30 November 2026 ended 2026-09-26, which is confirmed. Total revenue of $114,477 million and GAAP net income of $30,711 million were found, but each rests on only one unofficial source with medium confidence, so they are unverified and should not be treated as confirmed figures.",
+  "structured": {
+   "revenue_usd": 114477000000.0,
+   "net_income_usd": 30711000000.0,
+   "fiscal_quarter_end": "2026-09-26"
+  },
+  "grounding": [
+   {
+    "field": "revenue_usd",
+    "citations": [
+     {
+      "url": "https://www.ventureatlas.org/news/2026-11-02-apple-q4-results",
+      "title": "Apple reports fiscal Q4 revenue of $114.5 billion - Venture Atlas",
+      "published": "2026-11-03",
+      "quote": "The financial statement shows $114,477 million of net sales, diluted earnings of $2.10 a share, and net income of $30,711 million."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "net_income_usd",
+    "citations": [
+     {
+      "url": "https://www.ventureatlas.org/news/2026-11-02-apple-q4-results",
+      "title": "Apple reports fiscal Q4 revenue of $114.5 billion - Venture Atlas",
+      "published": "2026-11-03",
+      "quote": "The financial statement shows $114,477 million of net sales, diluted earnings of $2.10 a share, and net income of $30,711 million."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "fiscal_quarter_end",
+    "citations": [
+     {
+      "url": "https://investor.apple.com/investor-relations/default.aspx?amp=&amp=",
+      "title": "Investor Relations - Apple",
+      "published": "2026-09-26",
+      "quote": "Apple announced results and business updates for the quarter ended September 26, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006426,
+  "linkup": 0.005,
+  "model": 0.001426
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 9251,
+  "outputTokens": 1002
+ },
+ "seconds": 6.41,
+ "trace": "results/linkup/low/traces/20261220-190854-1a82df",
+ "error": null
+}

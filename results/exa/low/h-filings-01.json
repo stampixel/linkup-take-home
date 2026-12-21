@@ -1,0 +1,56 @@
+{
+ "system": "exa",
+ "effort": "low",
+ "task_id": "h-filings-01",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 3325000000,
+  "net_income_usd": 536000000,
+  "fiscal_quarter_end": "2026-09-30"
+ },
+ "text": "Hilton Worldwide's most recent fiscal quarter reported on or before 30 November 2026 was the third quarter ended September 30, 2026. Total revenue was $3,325,000,000, and GAAP net income was $536,000,000.",
+ "fields": {
+  "revenue_usd": {
+   "value": 3325000000,
+   "confidence": "high",
+   "citations": [
+    "https://ir.hilton.com/news-events/investor-news/detail/419/hilton-reports-third-quarter-results",
+    "https://ir.hilton.com/sec-filings/all-sec-filings/content/0001585689-26-000054/0001585689-26-000054.pdf"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 536000000,
+   "confidence": "high",
+   "citations": [
+    "https://ir.hilton.com/news-events/investor-news/detail/419/hilton-reports-third-quarter-results",
+    "https://ir.hilton.com/sec-filings/all-sec-filings/content/0001585689-26-000054/0001585689-26-000054.pdf"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-09-30",
+   "confidence": "high",
+   "citations": [
+    "https://ir.hilton.com/news-events/investor-news/detail/419/hilton-reports-third-quarter-results",
+    "https://ir.hilton.com/sec-filings/all-sec-filings/content/0001585689-26-000054/0001585689-26-000054.pdf"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.025,
+ "seconds": 4.697956916876137,
+ "raw_path": "results/exa/low/h-filings-01.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_f3acf2ef26354944979bba2d0a3acf62",
+  "usage": {
+   "emails": 0,
+   "searches": 3,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.1
+  },
+  "events_path": "results/exa/low/h-filings-01.events.json"
+ }
+}

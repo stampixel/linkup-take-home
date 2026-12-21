@@ -1,0 +1,276 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_8832e8f158fd461487b892c8afe5e035",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:08:22.614Z"
+  },
+  "t": 0.244
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_8832e8f158fd461487b892c8afe5e035",
+   "status": "running"
+  },
+  "t": 0.244
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_8832e8f158fd461487b892c8afe5e035_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "4accf298-5566-4c84-9e0c-e31003389574",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_8832e8f158fd461487b892c8afe5e035",
+   "output_index": 0
+  },
+  "t": 3.398
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_8832e8f158fd461487b892c8afe5e035_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_8832e8f158fd461487b892c8afe5e035",
+   "output_index": 0
+  },
+  "t": 3.398
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://go.dev/doc/devel/release",
+    "title": "Release History - The Go Programming Language",
+    "callId": "4accf298-5566-4c84-9e0c-e31003389574"
+   }
+  },
+  "t": 3.398
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://go.dev/blog/go1.27",
+    "title": "Go 1.27 is released - The Go Programming Language",
+    "callId": "4accf298-5566-4c84-9e0c-e31003389574"
+   }
+  },
+  "t": 3.398
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://go.dev/doc/go1.27",
+    "title": "Go 1.27 Release Notes - The Go Programming Language",
+    "callId": "4accf298-5566-4c84-9e0c-e31003389574"
+   }
+  },
+  "t": 3.398
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://go.dev/dl/",
+    "title": "All releases - The Go Programming Language",
+    "callId": "4accf298-5566-4c84-9e0c-e31003389574"
+   }
+  },
+  "t": 3.398
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://pkg.go.dev/golang.org/dl/go1.27.2",
+    "title": "go1.27.2 command - golang.org/dl/go1.27.2 - Go Packages",
+    "callId": "4accf298-5566-4c84-9e0c-e31003389574"
+   }
+  },
+  "t": 3.398
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://pkg.go.dev/golang.org/x/website/internal/history",
+    "title": "history package - golang.org/x/website/internal/history - Go Packages",
+    "callId": "4accf298-5566-4c84-9e0c-e31003389574"
+   }
+  },
+  "t": 3.398
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://pkg.go.dev/golang.org/dl/go1.27.1",
+    "title": "go1.27.1 command - golang.org/dl/go1.27.1 - Go Packages",
+    "callId": "4accf298-5566-4c84-9e0c-e31003389574"
+   }
+  },
+  "t": 3.398
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://pkg.go.dev/golang.org/dl/go1.27.0",
+    "title": "go1.27.0 command - golang.org/dl/go1.27.0 - Go Packages",
+    "callId": "4accf298-5566-4c84-9e0c-e31003389574"
+   }
+  },
+  "t": 3.398
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://go.dev/dl/?mode=json",
+    "callId": "4accf298-5566-4c84-9e0c-e31003389574"
+   }
+  },
+  "t": 3.398
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://go.dev/blog/all",
+    "title": "Blog Index - The Go Programming Language",
+    "callId": "4accf298-5566-4c84-9e0c-e31003389574"
+   }
+  },
+  "t": 3.398
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "4accf298-5566-4c84-9e0c-e31003389574"
+  },
+  "t": 3.398
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Go 1.27 release dates",
+   "tool": "search",
+   "callId": "4accf298-5566-4c84-9e0c-e31003389574"
+  },
+  "t": 3.398
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_8832e8f158fd461487b892c8afe5e035",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Go 1.27 had six stable releases published through 20 December 2026: go1.27.0 through go1.27.5, with dates from 19 August 2026 to 8 December 2026.",
+    "grounding": [
+     {
+      "field": "structured.releases",
+      "citations": [
+       {
+        "url": "https://go.dev/doc/devel/release",
+        "title": "Release History - The Go Programming Language"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "releases": [
+      {
+       "version": "go1.27.0",
+       "release_date": "2026-08-19"
+      },
+      {
+       "version": "go1.27.1",
+       "release_date": "2026-09-01"
+      },
+      {
+       "version": "go1.27.2",
+       "release_date": "2026-10-08"
+      },
+      {
+       "version": "go1.27.3",
+       "release_date": "2026-10-19"
+      },
+      {
+       "version": "go1.27.4",
+       "release_date": "2026-11-10"
+      },
+      {
+       "version": "go1.27.5",
+       "release_date": "2026-12-08"
+      }
+     ]
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "List every release of Go 1.27 published up to 20 December 2026 (go1.27.0 and all of its minor revisions; exclude betas and release candidates), with the release date of each.",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "releases"
+     ],
+     "properties": {
+      "releases": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "version",
+         "release_date"
+        ],
+        "properties": {
+         "version": {
+          "type": "string"
+         },
+         "release_date": {
+          "type": [
+           "string",
+           "null"
+          ],
+          "description": "Release date, YYYY-MM-DD"
+         }
+        }
+       },
+       "maxItems": 12
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:08:22.614Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:08:25.871Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 3.687
+ }
+]

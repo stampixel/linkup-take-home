@@ -1,0 +1,56 @@
+{
+ "system": "exa-r3",
+ "effort": "low",
+ "task_id": "h-filings-07",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 12874176000,
+  "net_income_usd": 3663927000,
+  "fiscal_quarter_end": "2026-09-30"
+ },
+ "text": "Netflix's most recent fiscal quarter reported on or before 30 November 2026 was Q3 2026, ended September 30, 2026. Total revenue was $12,874,176,000 and GAAP net income was $3,663,927,000.",
+ "fields": {
+  "revenue_usd": {
+   "value": 12874176000,
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 3663927000,
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-09-30",
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.025,
+ "seconds": 2.9818866250570863,
+ "raw_path": "results/exa-r3/low/h-filings-07.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_9566fb000b444bc3802d836bbde52629",
+  "usage": {
+   "emails": 0,
+   "searches": 3,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.1
+  },
+  "events_path": "results/exa-r3/low/h-filings-07.events.json"
+ }
+}

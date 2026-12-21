@@ -1,0 +1,167 @@
+{
+ "id": "agent_run_68102bd41e4444769e688c40238167a3",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "The four people’s current employers and titles are: Anand Iqbal Gulati at GomSpace, Michael Bettini at Aventria Health Group, Carnell Elliott at TriNetX, and David Vanuch at VIA.",
+  "grounding": [
+   {
+    "field": "structured.rows[0]",
+    "citations": [
+     {
+      "url": "https://linkedin.com/in/aigulati",
+      "title": "Anand Iqbal Gulati"
+     },
+     {
+      "url": "https://www.prnewswire.co.uk/news-releases/regulatory-news/gomspace-strengthens-global-commercial-organization-with-appointment-of-new-vice-presidents-of-sales-for-apac-and-emea-302929039.html",
+      "title": "GomSpace Strengthens Global Commercial Organization with Appointment of New Vice Presidents of Sales for APAC and EMEA"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1]",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/aventria-health-group-names-michael-bettini-as-chief-commercial-officer-302963623.html",
+      "title": "Aventria Health Group Names Michael Bettini as Chief Commercial Officer"
+     },
+     {
+      "url": "https://people.equilar.com/bio/person/michael-bettini-aventria-health-group/28534194",
+      "title": "Michael Bettini - Executive Bio, Work History, and Contacts - Equilar ExecAtlas"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2]",
+    "citations": [
+     {
+      "url": "https://linkedin.com/in/carnell-elliott-a5650613",
+      "title": "Carnell Elliott"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3]",
+    "citations": [
+     {
+      "url": "https://linkedin.com/in/david-m-vanuch-01b7824b",
+      "title": "David M. Vanuch"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "person": "Anand Iqbal Gulati",
+     "current_title": "Vice President of Sales, APAC",
+     "previously_at": "Rheinmetall",
+     "current_employer": "GomSpace"
+    },
+    {
+     "person": "Michael Bettini",
+     "current_title": "Chief Commercial Officer",
+     "previously_at": "RedSail Technologies",
+     "current_employer": "Aventria Health Group"
+    },
+    {
+     "person": "Carnell Elliott",
+     "current_title": "Chief Commercial Officer",
+     "previously_at": "Henry Schein One",
+     "current_employer": "TriNetX"
+    },
+    {
+     "person": "David Vanuch",
+     "current_title": "Vice President, Contracts",
+     "previously_at": "C3.ai",
+     "current_employer": "VIA"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "person": "Anand Iqbal Gulati",
+     "previously_at": "Rheinmetall"
+    },
+    {
+     "person": "Michael Bettini",
+     "previously_at": "RedSail Technologies"
+    },
+    {
+     "person": "Carnell Elliott",
+     "previously_at": "Henry Schein One"
+    },
+    {
+     "person": "David Vanuch",
+     "previously_at": "C3.ai"
+    }
+   ]
+  },
+  "query": "For each person, find where they work now and their current job title.",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "rows"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "person",
+       "previously_at",
+       "current_employer",
+       "current_title"
+      ],
+      "properties": {
+       "person": {
+        "type": "string"
+       },
+       "current_title": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "previously_at": {
+        "type": "string"
+       },
+       "current_employer": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:17:13.961Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:17:19.259Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

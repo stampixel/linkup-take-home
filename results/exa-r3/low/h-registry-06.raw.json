@@ -1,0 +1,119 @@
+{
+ "id": "agent_run_0f7a73d8c6bf4e609f7e7f9c0a1de1d3",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Deutsche Telekom AG’s commercial register entry is kept at the Amtsgericht Bonn, under register number HRB 6794, with its registered seat in Bonn.",
+  "grounding": [
+   {
+    "field": "structured.register_court",
+    "citations": [
+     {
+      "url": "https://www.telekom.com/de/allgemein/impressum",
+      "title": "Impressum | Deutsche Telekom"
+     },
+     {
+      "url": "https://bericht.telekom.com/geschaeftsbericht-2025/anhang/grundlagen-und-methoden/allgemeine-angaben.html",
+      "title": "Allgemeine Angaben - Deutsche Telekom Geschäftsbericht 2025"
+     },
+     {
+      "url": "https://handelsregister-online.de/firma/deutsche-telekom-ag-bonn-hrb-6794",
+      "title": "Deutsche Telekom AG – Handelsregisterauszug HRB 6794 Bonn"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.register_number",
+    "citations": [
+     {
+      "url": "https://www.telekom.com/de/allgemein/impressum",
+      "title": "Impressum | Deutsche Telekom"
+     },
+     {
+      "url": "https://bericht.telekom.com/geschaeftsbericht-2025/anhang/grundlagen-und-methoden/allgemeine-angaben.html",
+      "title": "Allgemeine Angaben - Deutsche Telekom Geschäftsbericht 2025"
+     },
+     {
+      "url": "https://handelsregister-online.de/firma/deutsche-telekom-ag-bonn-hrb-6794",
+      "title": "Deutsche Telekom AG – Handelsregisterauszug HRB 6794 Bonn"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.seat_city",
+    "citations": [
+     {
+      "url": "https://www.telekom.com/de/allgemein/impressum",
+      "title": "Impressum | Deutsche Telekom"
+     },
+     {
+      "url": "https://bericht.telekom.com/geschaeftsbericht-2025/anhang/grundlagen-und-methoden/allgemeine-angaben.html",
+      "title": "Allgemeine Angaben - Deutsche Telekom Geschäftsbericht 2025"
+     },
+     {
+      "url": "https://handelsregister-online.de/firma/deutsche-telekom-ag-bonn-hrb-6794",
+      "title": "Deutsche Telekom AG – Handelsregisterauszug HRB 6794 Bonn"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "seat_city": "Bonn",
+   "register_court": "Amtsgericht Bonn",
+   "register_number": "HRB 6794"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "For the German company Deutsche Telekom: which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "register_court",
+    "register_number",
+    "seat_city"
+   ],
+   "properties": {
+    "seat_city": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "register_court": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "register_number": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "for example HRB 12345"
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:17:26.698Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:17:29.082Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

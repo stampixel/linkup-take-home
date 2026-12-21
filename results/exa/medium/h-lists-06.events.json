@@ -1,0 +1,906 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_6ed364df33524d189a7383c0475323de",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:12:51.010Z"
+  },
+  "t": 0.459
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_6ed364df33524d189a7383c0475323de",
+   "status": "running"
+  },
+  "t": 0.459
+ },
+ {
+  "event": "agent_run.list_items.schema",
+  "data": {
+   "schema": {
+    "type": "object",
+    "required": [
+     "name"
+    ],
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "role": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "Chair, Vice Chair, Vice Chair for Supervision, or Governor"
+     }
+    },
+    "additionalProperties": false
+   },
+   "arrayPath": [
+    "members"
+   ],
+   "schemaVersion": 1
+  },
+  "t": 3.032
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_6ed364df33524d189a7383c0475323de_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "f413f239-244a-48ed-83f9-744b58ec23f6",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_6ed364df33524d189a7383c0475323de",
+   "output_index": 0
+  },
+  "t": 5.175
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_6ed364df33524d189a7383c0475323de_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_6ed364df33524d189a7383c0475323de",
+   "output_index": 0
+  },
+  "t": 5.175
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.federalreserve.gov/aboutthefed/bios/board/boardmembership.htm",
+    "title": "Federal Reserve Board - Board of Governors Members, 1914-Present",
+    "callId": "f413f239-244a-48ed-83f9-744b58ec23f6"
+   }
+  },
+  "t": 5.175
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.federalreserve.gov/aboutthefed/BDM-org-chart-accessible.htm",
+    "title": "The Fed - Division of Board Members",
+    "callId": "f413f239-244a-48ed-83f9-744b58ec23f6"
+   }
+  },
+  "t": 5.175
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.federalreserve.gov/aboutthefed/bios/board/warsh.htm",
+    "title": "Federal Reserve Board - Kevin Warsh, Chairman",
+    "callId": "f413f239-244a-48ed-83f9-744b58ec23f6"
+   }
+  },
+  "t": 5.176
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.federalreserve.gov/aboutthefed/bios/board/bowman.htm",
+    "title": "Federal Reserve Board - Michelle W. Bowman, Vice Chair for Supervision",
+    "callId": "f413f239-244a-48ed-83f9-744b58ec23f6"
+   }
+  },
+  "t": 5.176
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/20261208closed.htm",
+    "title": "Federal Reserve Board - December 8, 2026 -- Closed Board Meeting",
+    "callId": "f413f239-244a-48ed-83f9-744b58ec23f6"
+   }
+  },
+  "t": 5.176
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.federalreservehistory.org/people/current-fed-leaders",
+    "title": "Current Fed Leaders | Federal Reserve History",
+    "callId": "f413f239-244a-48ed-83f9-744b58ec23f6"
+   }
+  },
+  "t": 5.176
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.congress.gov/crs-product/R48233",
+    "title": "Federal Reserve Board: Current and Historical Membership | Congress.gov | Library of Congress",
+    "callId": "f413f239-244a-48ed-83f9-744b58ec23f6"
+   }
+  },
+  "t": 5.176
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.federalreserve.gov/aboutthefed/bios/board/",
+    "title": "Federal Reserve Board - Board Members",
+    "callId": "f413f239-244a-48ed-83f9-744b58ec23f6"
+   }
+  },
+  "t": 5.176
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.federalreserve.gov/aboutthefed/bios/board/jefferson.htm",
+    "title": "Federal Reserve Board - Philip N. Jefferson, Vice Chair",
+    "callId": "f413f239-244a-48ed-83f9-744b58ec23f6"
+   }
+  },
+  "t": 5.176
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for current Federal Reserve governors",
+   "tool": "search",
+   "callId": "f413f239-244a-48ed-83f9-744b58ec23f6"
+  },
+  "t": 5.176
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:kevin warsh",
+   "item": {
+    "name": "Kevin Warsh",
+    "role": "Chair"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.federalreserve.gov/aboutthefed/bios/board/boardmembership.htm",
+     "title": "Federal Reserve Board - Board of Governors Members, 1914-Present"
+    },
+    {
+     "url": "https://www.federalreserve.gov/aboutthefed/BDM-org-chart-accessible.htm",
+     "title": "The Fed - Division of Board Members"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 7.726
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 1
+  },
+  "t": 7.726
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:philip n jefferson",
+   "item": {
+    "name": "Philip N. Jefferson",
+    "role": "Vice Chair"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.federalreserve.gov/aboutthefed/bios/board/boardmembership.htm",
+     "title": "Federal Reserve Board - Board of Governors Members, 1914-Present"
+    },
+    {
+     "url": "https://www.federalreserve.gov/aboutthefed/BDM-org-chart-accessible.htm",
+     "title": "The Fed - Division of Board Members"
+    }
+   ],
+   "listItemId": 2,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 7.726
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 2
+  },
+  "t": 7.726
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:michelle w bowman",
+   "item": {
+    "name": "Michelle W. Bowman",
+    "role": "Vice Chair for Supervision"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.federalreserve.gov/aboutthefed/bios/board/boardmembership.htm",
+     "title": "Federal Reserve Board - Board of Governors Members, 1914-Present"
+    },
+    {
+     "url": "https://www.federalreserve.gov/aboutthefed/BDM-org-chart-accessible.htm",
+     "title": "The Fed - Division of Board Members"
+    }
+   ],
+   "listItemId": 3,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 3
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:michael s barr",
+   "item": {
+    "name": "Michael S. Barr",
+    "role": "Governor"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.federalreserve.gov/aboutthefed/BDM-org-chart-accessible.htm",
+     "title": "The Fed - Division of Board Members"
+    }
+   ],
+   "listItemId": 4,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 4
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:lisa d cook",
+   "item": {
+    "name": "Lisa D. Cook",
+    "role": "Governor"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.federalreserve.gov/aboutthefed/BDM-org-chart-accessible.htm",
+     "title": "The Fed - Division of Board Members"
+    }
+   ],
+   "listItemId": 5,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 5
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:jerome h powell",
+   "item": {
+    "name": "Jerome H. Powell",
+    "role": "Governor"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.federalreserve.gov/aboutthefed/BDM-org-chart-accessible.htm",
+     "title": "The Fed - Division of Board Members"
+    }
+   ],
+   "listItemId": 6,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 6
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:christopher j waller",
+   "item": {
+    "name": "Christopher J. Waller",
+    "role": "Governor"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.federalreserve.gov/aboutthefed/BDM-org-chart-accessible.htm",
+     "title": "The Fed - Division of Board Members"
+    }
+   ],
+   "listItemId": 7,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 7
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_6ed364df33524d189a7383c0475323de_1",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "871f5643-5b1c-43c2-bde1-76121f98a4dd",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_6ed364df33524d189a7383c0475323de",
+   "output_index": 1
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_6ed364df33524d189a7383c0475323de_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_6ed364df33524d189a7383c0475323de",
+   "output_index": 1
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_6ed364df33524d189a7383c0475323de_2",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "b16a65cd-0236-4748-abb7-59e1174b80a0",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_6ed364df33524d189a7383c0475323de",
+   "output_index": 2
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_6ed364df33524d189a7383c0475323de_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_6ed364df33524d189a7383c0475323de",
+   "output_index": 2
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.federalreserve.gov/aboutthefed/bios/board/boardmembership.htm",
+    "title": "Federal Reserve Board - Board of Governors Members, 1914-Present",
+    "callId": "871f5643-5b1c-43c2-bde1-76121f98a4dd"
+   }
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.federalreserve.gov/aboutthefed/BDM-org-chart-accessible.htm",
+    "title": "The Fed - Division of Board Members",
+    "callId": "871f5643-5b1c-43c2-bde1-76121f98a4dd"
+   }
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/20261208closed.htm",
+    "title": "Federal Reserve Board - December 8, 2026 -- Closed Board Meeting",
+    "callId": "871f5643-5b1c-43c2-bde1-76121f98a4dd"
+   }
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.federalreserve.gov/aboutthefed/bios/board/barr.htm",
+    "title": "Federal Reserve Board - Michael S. Barr",
+    "callId": "b16a65cd-0236-4748-abb7-59e1174b80a0"
+   }
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.federalreserve.gov/aboutthefed/bios/board/boardmembership.htm",
+    "title": "Federal Reserve Board - Board of Governors Members, 1914-Present",
+    "callId": "b16a65cd-0236-4748-abb7-59e1174b80a0"
+   }
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.federalreserve.gov/aboutthefed/bios/board/",
+    "title": "Federal Reserve Board - Board Members",
+    "callId": "b16a65cd-0236-4748-abb7-59e1174b80a0"
+   }
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.federalreserve.gov/aboutthefed/bios/board/boardmembership.htm?platform=hootsuite",
+    "title": "Federal Reserve Board - Board of Governors Members, 1914-Present",
+    "callId": "b16a65cd-0236-4748-abb7-59e1174b80a0"
+   }
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.federalreserve.gov/aboutthefed/bios/board/default.htm",
+    "title": "Federal Reserve Board - Board Members",
+    "callId": "b16a65cd-0236-4748-abb7-59e1174b80a0"
+   }
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.federalreserve.gov/aboutthefed/bios/board/cook.htm",
+    "title": "Federal Reserve Board - Lisa D. Cook",
+    "callId": "b16a65cd-0236-4748-abb7-59e1174b80a0"
+   }
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.federalreserve.gov/aboutthefed/bios/board/warsh.htm",
+    "title": "Federal Reserve Board - Kevin Warsh, Chairman",
+    "callId": "b16a65cd-0236-4748-abb7-59e1174b80a0"
+   }
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.federalreserve.gov/aboutthefed/bios/board/waller.htm",
+    "title": "Federal Reserve Board - Christopher J. Waller",
+    "callId": "b16a65cd-0236-4748-abb7-59e1174b80a0"
+   }
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.federalreserve.gov/aboutthefed/bios/board/waller.htm?os=a",
+    "title": "Federal Reserve Board - Christopher J. Waller",
+    "callId": "b16a65cd-0236-4748-abb7-59e1174b80a0"
+   }
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.federalreserve.gov/aboutthefed/bios/board/powell.htm",
+    "title": "Federal Reserve Board - Jerome H. Powell",
+    "callId": "b16a65cd-0236-4748-abb7-59e1174b80a0"
+   }
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "b16a65cd-0236-4748-abb7-59e1174b80a0"
+  },
+  "t": 7.728
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting contents on Federal Reserve Board leadership roles",
+   "tool": "contents",
+   "callId": "871f5643-5b1c-43c2-bde1-76121f98a4dd"
+  },
+  "t": 10.15
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:kevin warsh",
+   "item": {
+    "name": "Kevin Warsh",
+    "role": "Chair"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.federalreserve.gov/aboutthefed/bios/board/boardmembership.htm",
+     "title": "Federal Reserve Board - Board of Governors Members, 1914-Present"
+    },
+    {
+     "url": "https://www.federalreserve.gov/aboutthefed/BDM-org-chart-accessible.htm",
+     "title": "The Fed - Division of Board Members"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 15.039
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:philip n jefferson",
+   "item": {
+    "name": "Philip N. Jefferson",
+    "role": "Vice Chair"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.federalreserve.gov/aboutthefed/bios/board/boardmembership.htm",
+     "title": "Federal Reserve Board - Board of Governors Members, 1914-Present"
+    },
+    {
+     "url": "https://www.federalreserve.gov/aboutthefed/BDM-org-chart-accessible.htm",
+     "title": "The Fed - Division of Board Members"
+    }
+   ],
+   "listItemId": 2,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 15.039
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:michelle w bowman",
+   "item": {
+    "name": "Michelle W. Bowman",
+    "role": "Vice Chair for Supervision"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.federalreserve.gov/aboutthefed/bios/board/boardmembership.htm",
+     "title": "Federal Reserve Board - Board of Governors Members, 1914-Present"
+    },
+    {
+     "url": "https://www.federalreserve.gov/aboutthefed/BDM-org-chart-accessible.htm",
+     "title": "The Fed - Division of Board Members"
+    }
+   ],
+   "listItemId": 3,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 15.039
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:michael s barr",
+   "item": {
+    "name": "Michael S. Barr",
+    "role": "Governor"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.federalreserve.gov/aboutthefed/BDM-org-chart-accessible.htm",
+     "title": "The Fed - Division of Board Members"
+    }
+   ],
+   "listItemId": 4,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 15.039
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:lisa d cook",
+   "item": {
+    "name": "Lisa D. Cook",
+    "role": "Governor"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.federalreserve.gov/aboutthefed/BDM-org-chart-accessible.htm",
+     "title": "The Fed - Division of Board Members"
+    }
+   ],
+   "listItemId": 5,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 15.039
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:jerome h powell",
+   "item": {
+    "name": "Jerome H. Powell",
+    "role": "Governor"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.federalreserve.gov/aboutthefed/BDM-org-chart-accessible.htm",
+     "title": "The Fed - Division of Board Members"
+    }
+   ],
+   "listItemId": 6,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 15.04
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:christopher j waller",
+   "item": {
+    "name": "Christopher J. Waller",
+    "role": "Governor"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.federalreserve.gov/aboutthefed/BDM-org-chart-accessible.htm",
+     "title": "The Fed - Division of Board Members"
+    }
+   ],
+   "listItemId": 7,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 15.04
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_6ed364df33524d189a7383c0475323de",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "As of December 20, 2026, the Board had seven members. The Federal Reserve’s December 8–9, 2026 meeting notice identifies the three leadership roles and the four Governors; its December 11 membership update corroborates the membership list.",
+    "grounding": [
+     {
+      "field": "structured.members",
+      "citations": [
+       {
+        "url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/20261208closed.htm",
+        "title": "Federal Reserve Board - December 8, 2026 -- Closed Board Meeting"
+       },
+       {
+        "url": "https://www.federalreserve.gov/aboutthefed/bios/board/boardmembership.htm",
+        "title": "Federal Reserve Board - Board of Governors Members, 1914-Present"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "members": [
+      {
+       "name": "Kevin Warsh",
+       "role": "Chair"
+      },
+      {
+       "name": "Philip N. Jefferson",
+       "role": "Vice Chair"
+      },
+      {
+       "name": "Michelle W. Bowman",
+       "role": "Vice Chair for Supervision"
+      },
+      {
+       "name": "Michael S. Barr",
+       "role": "Governor"
+      },
+      {
+       "name": "Lisa D. Cook",
+       "role": "Governor"
+      },
+      {
+       "name": "Jerome H. Powell",
+       "role": "Governor"
+      },
+      {
+       "name": "Christopher J. Waller",
+       "role": "Governor"
+      }
+     ]
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "Who are the current members of the Board of Governors of the US Federal Reserve System as of 20 December 2026? Give each member and their role (Chair, Vice Chair, Vice Chair for Supervision, or Governor).",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "members"
+     ],
+     "properties": {
+      "members": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "name",
+         "role"
+        ],
+        "properties": {
+         "name": {
+          "type": "string"
+         },
+         "role": {
+          "type": [
+           "string",
+           "null"
+          ],
+          "description": "Chair, Vice Chair, Vice Chair for Supervision, or Governor"
+         }
+        }
+       },
+       "maxItems": 12
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:12:51.010Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:13:05.692Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 15.33
+ }
+]

@@ -1,0 +1,56 @@
+{
+ "system": "exa",
+ "effort": "low",
+ "task_id": "h-filings-03",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 4134000000,
+  "net_income_usd": 1793000000,
+  "fiscal_quarter_end": "2026-09-30"
+ },
+ "text": "Kimberly-Clark's most recent fiscal quarter reported on or before 30 November 2026 was Q3 2026, ended 2026-09-30. Reported total net sales/revenue were $4,134,000,000, and GAAP net income attributable to Kimberly-Clark Corporation was $1,793,000,000.",
+ "fields": {
+  "revenue_usd": {
+   "value": 4134000000,
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/55785/000162828026070754/kmb-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/55785/000162828026070514/kmbq32026ex-991.htm"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 1793000000,
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/55785/000162828026070754/kmb-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/55785/000162828026070514/kmbq32026ex-991.htm"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-09-30",
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/55785/000162828026070754/kmb-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/55785/000162828026070514/kmbq32026ex-991.htm"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.025,
+ "seconds": 8.147347667021677,
+ "raw_path": "results/exa/low/h-filings-03.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_bdf1d87fdff4407caf9e7fcae1eb08f7",
+  "usage": {
+   "emails": 0,
+   "searches": 3,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.1
+  },
+  "events_path": "results/exa/low/h-filings-03.events.json"
+ }
+}

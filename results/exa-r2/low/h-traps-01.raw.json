@@ -1,0 +1,84 @@
+{
+ "id": "agent_run_1ab0caceb0b14431977c3bd4903c5f7e",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Ying McGuire is Cascale's current Chief Executive Officer, having taken up the role on June 1, 2026.",
+  "grounding": [
+   {
+    "field": "structured.name",
+    "citations": [
+     {
+      "url": "https://cascale.org/resources/press-news/press-releases/cascale-announces-ceo-appointment/",
+      "title": "Cascale Announces CEO Appointment | Cascale"
+     },
+     {
+      "url": "https://linkedin.com/in/yingmcguire",
+      "title": "Ying McGuire"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.start_date",
+    "citations": [
+     {
+      "url": "https://cascale.org/resources/press-news/press-releases/cascale-announces-ceo-appointment/",
+      "title": "Cascale Announces CEO Appointment | Cascale"
+     },
+     {
+      "url": "https://linkedin.com/in/yingmcguire",
+      "title": "Ying McGuire"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "name": "Ying McGuire",
+   "start_date": "2026-06-01"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Who is the current Chief Executive Officer of Cascale, and on what date did they take up the role?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "name",
+    "start_date"
+   ],
+   "properties": {
+    "name": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "start_date": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:17:19.670Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:17:21.478Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

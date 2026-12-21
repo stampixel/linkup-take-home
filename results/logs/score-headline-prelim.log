@@ -1,0 +1,92 @@
+judge cost this run $0.0903
+# Results (48 tasks: headline 48)
+
+| System | Effort | Tasks | Task score | Correct | Wrong | Unanswered | Marked high | High but wrong | Citations supported | Cost / task | p50 s | p95 s | Failed | Missing |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| exa | low | 48 | 0.91 | 96% | 4% | 0% | 99% | 4% | – | $0.025 | 6.2 | 13.2 | 0 | 0 |
+| linkup | low | 48 | 0.81 | 80% | 5% | 15% | 58% | 4% | – | $0.014 | 15.1 | 25.5 | 0 | 0 |
+| exa | medium | 48 | 0.30 | 38% | 1% | 61% | 100% | 4% | – | $0.031 | 0.0 | 35.8 | 0 | 33 |
+
+**Paired differences, Linkup minus Exa (task score, 95% bootstrap interval):**
+
+- low: -0.11 [-0.20, -0.01] over 48 shared tasks
+
+**Accepted measures** (definitions and sources in `research/benchmarks.md`):
+
+| System | Effort | Correct when it answered | F-score | Net score | Wrong when it did not know | Cost per score point |
+| - | - | - | - | - | - | - |
+| exa | low | 96% | 0.96 | +92 | 100% | $0.027 |
+| exa | medium | 96% | 0.54 | +36 | 2% | $0.103 |
+| linkup | low | 94% | 0.87 | +76 | 24% | $0.017 |
+
+**By group** (mean task score; the prediction was written before any run):
+
+| Group | Predicted edge | Linkup low | Exa low | Linkup medium | Exa medium | Ahead at low | Ahead at medium |
+| - | - | - | - | - | - | - | - |
+| people | Linkup | 0.86 | 1.00 | – | 0.95 | Exa | – |
+| registry | Linkup | 0.83 | 0.88 | – | 0.88 | Exa | – |
+| filings | Exa | 0.88 | 0.88 | – | 0.00 | Even | – |
+| lists | Exa | 0.67 | 1.00 | – | 0.00 | Exa | – |
+| enrich | Even | 0.74 | 0.99 | – | 0.00 | Exa | – |
+| traps | Even | 0.88 | 0.75 | – | 0.00 | Linkup | – |
+
+**Why fields were lost** (fields where the two agents' marks differ; ours observed from the trace, Exa's inferred):
+
+| System | Retrieval | Reading | Reasoning | Harness |
+| - | - | - | - | - |
+| exa | 2 | 0 | 2 | 0 |
+| linkup | 14 | 15 | 13 | 0 |
+
+**Per task** (c correct, w wrong, u unanswered, l list score):
+
+| Task | exa low | linkup low | exa medium |
+| - | - | - | - |
+| h-people-01 | cccccccc | cccccccc | cccccccc |
+| h-people-02 | cccccccc | ccccuuuu | cwcccccc |
+| h-people-03 | cccccccc | cccccccc | cccccccc |
+| h-people-04 | cccccccc | cccccccc | ccccccww |
+| h-people-05 | cccccccc | cccwuucc | cccccccc |
+| h-people-06 | cccccccc | cccccccc | cccccccc |
+| h-people-07 | cccccccc | cccccccc | cccccccc |
+| h-people-08 | cccccccc | ccuucccc | cccccccc |
+| h-registry-01 | ccc | ccc | ccc |
+| h-registry-02 | ccc | ccc | ccc |
+| h-registry-03 | www | www | ccc |
+| h-registry-04 | ccc | ccw | ccc |
+| h-registry-05 | ccc | ccc | ccc |
+| h-registry-06 | ccc | ccc | ccc |
+| h-registry-07 | ccc | ccc | uuu |
+| h-registry-08 | ccc | ccc | ccc |
+| h-filings-01 | cc | cc | uu |
+| h-filings-02 | cc | cc | uu |
+| h-filings-03 | cc | cc | uu |
+| h-filings-04 | cc | cc | uu |
+| h-filings-05 | cc | cc | uu |
+| h-filings-06 | ww | cc | uu |
+| h-filings-07 | cc | uu | uu |
+| h-filings-08 | cc | cc | uu |
+| h-lists-01 | l | l | u |
+| h-lists-02 | l | l | u |
+| h-lists-03 | l | l | u |
+| h-lists-04 | l | l | u |
+| h-lists-05 | l | l | u |
+| h-lists-06 | l | l | u |
+| h-lists-07 | l | l | u |
+| h-lists-08 | l | l | u |
+| h-enrich-01 | cccccccccccc | ccuccucuuuuu | uuuuuuuuuuuu |
+| h-enrich-02 | cccccccccccc | cuccwucccccc | uuuuuuuuuuuu |
+| h-enrich-03 | cccccccccccc | ccccccccccuc | uuuuuuuuuuuu |
+| h-enrich-04 | cccccccccccc | cccccccccccc | uuuuuuuuuuuu |
+| h-enrich-05 | cccccccccccc | ccccuccccccc | uuuuuuuuuuuu |
+| h-enrich-06 | cccccccccccc | ccccuuccuccu | uuuuuuuuuuuu |
+| h-enrich-07 | cccccccccccc | cccucucucucu | uuuuuuuuuuuu |
+| h-enrich-08 | cccccccccwcc | ccccuwccwccw | uuuuuuuuuuuu |
+| h-traps-01 | cc | cc | uu |
+| h-traps-02 | cc | cc | uu |
+| h-traps-03 | c | c | u |
+| h-traps-04 | c | c | u |
+| h-traps-05 | c | c | u |
+| h-traps-06 | c | c | u |
+| h-traps-07 | w | c | u |
+| h-traps-08 | w | w | u |
+

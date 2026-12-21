@@ -1,0 +1,86 @@
+{
+ "id": "20261220-191250-21e5e4",
+ "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company ITEN?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "The French company ITEN has SIREN number 438 791 899, its registered office (siège social) has postal code 75009, and its creation date is 2001-08-01.",
+  "structured": {
+   "siren": "438 791 899",
+   "registered_office_postal_code": "75009",
+   "creation_date": "2001-08-01"
+  },
+  "grounding": [
+   {
+    "field": "siren",
+    "citations": [
+     {
+      "url": "https://www.infogreffe.fr/entreprise/c07767d9-e4eb-4f4f-9ec7-02f7d85e1c28",
+      "title": "ITEN (438791899) à paris - SARLh | Infogreffe",
+      "published": "2022-11-22",
+      "quote": "SIREN :438 791 899• Inscrite au R.C.S PARIS•Activité :Conseil pour les affaires et autres conseils de gestion"
+     },
+     {
+      "url": "https://www.societe.com/societe/iten-438791899.html",
+      "title": "Société ITEN à PARIS (75009). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 438791899",
+      "published": "2005-01-19",
+      "quote": "SIREN\n\n438 791 899"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: 538712894, 894440445"
+   },
+   {
+    "field": "registered_office_postal_code",
+    "citations": [
+     {
+      "url": "https://www.infogreffe.fr/entreprise/c07767d9-e4eb-4f4f-9ec7-02f7d85e1c28",
+      "title": "ITEN (438791899) à paris - SARLh | Infogreffe",
+      "published": "2022-11-22",
+      "quote": "15 rue Taitbout, 75009 paris"
+     },
+     {
+      "url": "https://www.societe.com/societe/iten-438791899.html",
+      "title": "Société ITEN à PARIS (75009). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 438791899",
+      "published": "2005-01-19",
+      "quote": "ADRESSE\n\n[15 RUE TAITBOUT, 75009 PARIS](/entreprises/15_RUE%20TAITBOUT/75009_PARIS.html)"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: 69570, 69500, Dardilly"
+   },
+   {
+    "field": "creation_date",
+    "citations": [
+     {
+      "url": "https://www.infogreffe.fr/entreprise/c07767d9-e4eb-4f4f-9ec7-02f7d85e1c28",
+      "title": "ITEN (438791899) à paris - SARLh | Infogreffe",
+      "published": "2022-11-22",
+      "quote": "Première immatriculation le 01/08/2001"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: 2021-02-22"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.041105,
+  "linkup": 0.016,
+  "model": 0.025105
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 7,
+  "rounds": 3,
+  "modelCalls": 12,
+  "inputTokens": 58705,
+  "outputTokens": 5260
+ },
+ "seconds": 23.97,
+ "trace": "results/linkup/medium/traces/20261220-191250-21e5e4",
+ "error": null
+}

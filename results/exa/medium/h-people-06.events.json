@@ -1,0 +1,986 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_9f8d2985ee56435b83ef967d2321d3d0",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:09:52.850Z"
+  },
+  "t": 0.227
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_9f8d2985ee56435b83ef967d2321d3d0",
+   "status": "running"
+  },
+  "t": 0.227
+ },
+ {
+  "event": "agent_run.list_items.schema",
+  "data": {
+   "schema": {
+    "type": "object",
+    "required": [
+     "person"
+    ],
+    "properties": {
+     "person": {
+      "type": "string"
+     },
+     "current_title": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "previously_at": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "current_employer": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    },
+    "additionalProperties": false
+   },
+   "arrayPath": [
+    "rows"
+   ],
+   "schemaVersion": 1
+  },
+  "t": 2.733
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_9f8d2985ee56435b83ef967d2321d3d0_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "ead914b2-73d4-4c4e-a956-bbe323078558",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_9f8d2985ee56435b83ef967d2321d3d0",
+   "output_index": 0
+  },
+  "t": 7.745
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_9f8d2985ee56435b83ef967d2321d3d0_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_9f8d2985ee56435b83ef967d2321d3d0",
+   "output_index": 0
+  },
+  "t": 7.745
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_9f8d2985ee56435b83ef967d2321d3d0_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "02f70ecf-7cef-4bd8-ad34-13679bd4a7b2",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_9f8d2985ee56435b83ef967d2321d3d0",
+   "output_index": 1
+  },
+  "t": 7.745
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_9f8d2985ee56435b83ef967d2321d3d0_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_9f8d2985ee56435b83ef967d2321d3d0",
+   "output_index": 1
+  },
+  "t": 7.745
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/danaworth1",
+    "title": "Dana Worth",
+    "callId": "ead914b2-73d4-4c4e-a956-bbe323078558"
+   }
+  },
+  "t": 7.745
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/marco-carrillo-0a82b4223",
+    "title": "Marco Carrillo",
+    "callId": "ead914b2-73d4-4c4e-a956-bbe323078558"
+   }
+  },
+  "t": 7.745
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/amanda-lee-9a29bb7a",
+    "title": "Amanda Lee",
+    "callId": "ead914b2-73d4-4c4e-a956-bbe323078558"
+   }
+  },
+  "t": 7.745
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/arahwang",
+    "title": "Ara Hwang",
+    "callId": "ead914b2-73d4-4c4e-a956-bbe323078558"
+   }
+  },
+  "t": 7.745
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/hannah-haeussler-b0615897",
+    "title": "Hannah Haeussler",
+    "callId": "ead914b2-73d4-4c4e-a956-bbe323078558"
+   }
+  },
+  "t": 7.745
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/worthrealtyteam",
+    "title": "Dana Worth, Worth Realty Team",
+    "callId": "ead914b2-73d4-4c4e-a956-bbe323078558"
+   }
+  },
+  "t": 7.745
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/dana-worth-30773a18",
+    "title": "Dana Worth",
+    "callId": "ead914b2-73d4-4c4e-a956-bbe323078558"
+   }
+  },
+  "t": 7.745
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/dana-worth-521a841a3",
+    "title": "Dana Worth",
+    "callId": "ead914b2-73d4-4c4e-a956-bbe323078558"
+   }
+  },
+  "t": 7.745
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/dana-worth-2615402b3",
+    "title": "Dana Worth",
+    "callId": "ead914b2-73d4-4c4e-a956-bbe323078558"
+   }
+  },
+  "t": 7.745
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/zachgates",
+    "title": "Zach Gates",
+    "callId": "ead914b2-73d4-4c4e-a956-bbe323078558"
+   }
+  },
+  "t": 7.745
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "ead914b2-73d4-4c4e-a956-bbe323078558"
+  },
+  "t": 7.745
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.businesswire.com/news/home/20210114005117/en/Plenty-Expands-Leadership-Team-With-New-SVP-Hire-From-Impossible-Foods",
+    "title": "Plenty Expands Leadership Team With New SVP Hire From Impossible Foods",
+    "callId": "02f70ecf-7cef-4bd8-ad34-13679bd4a7b2"
+   }
+  },
+  "t": 7.745
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://agfundernews.com/ex-impossible-foods-vp-dana-worth-on-his-new-role-at-plenty-the-future-of-indoor-farming",
+    "title": "Ex-Impossible Foods VP Dana Worth on his new role at Plenty",
+    "callId": "02f70ecf-7cef-4bd8-ad34-13679bd4a7b2"
+   }
+  },
+  "t": 7.745
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/danaworth1",
+    "title": "Dana Worth",
+    "callId": "02f70ecf-7cef-4bd8-ad34-13679bd4a7b2"
+   }
+  },
+  "t": 7.745
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/pulse/plenty-all-dana-worth",
+    "title": "Plenty for all",
+    "callId": "02f70ecf-7cef-4bd8-ad34-13679bd4a7b2"
+   }
+  },
+  "t": 7.746
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.meatpoultry.com/articles/34455-upside-foods-taps-dana-worth-to-lead-commercial-expansion",
+    "title": "UPSIDE Foods taps Dana Worth to lead commercial expansion | MEAT+POULTRY",
+    "callId": "02f70ecf-7cef-4bd8-ad34-13679bd4a7b2"
+   }
+  },
+  "t": 7.746
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bevel.work/",
+    "title": "Bevel Work",
+    "callId": "02f70ecf-7cef-4bd8-ad34-13679bd4a7b2"
+   }
+  },
+  "t": 7.746
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/zachgates",
+    "title": "Zach Gates",
+    "callId": "02f70ecf-7cef-4bd8-ad34-13679bd4a7b2"
+   }
+  },
+  "t": 7.746
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.prnewswire.com/news-releases/otava-appoints-zach-gates-as-vice-president-of-engineering-302960631.html",
+    "title": "OTAVA Appoints Zach Gates as Vice President of Engineering",
+    "callId": "02f70ecf-7cef-4bd8-ad34-13679bd4a7b2"
+   }
+  },
+  "t": 7.746
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.freelancermap.com/profile/senior-cloud-architect-and-lead-engineer",
+    "title": "Zach Gates, Developer, Devops, and problem solver on www.freelancermap.com",
+    "callId": "02f70ecf-7cef-4bd8-ad34-13679bd4a7b2"
+   }
+  },
+  "t": 7.746
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://bevel.work/work/",
+    "title": "Work We've Done",
+    "callId": "02f70ecf-7cef-4bd8-ad34-13679bd4a7b2"
+   }
+  },
+  "t": 7.746
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "02f70ecf-7cef-4bd8-ad34-13679bd4a7b2"
+  },
+  "t": 7.746
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for current roles of four people",
+   "tool": "search",
+   "callId": "ead914b2-73d4-4c4e-a956-bbe323078558"
+  },
+  "t": 7.746
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:dana worth",
+   "item": {
+    "person": "Dana Worth",
+    "current_title": "President",
+    "previously_at": "Impossible Foods",
+    "current_employer": "UPSIDE Foods"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "person",
+    "properties": {
+     "name": "Dana Worth",
+     "location": "San Francisco, California, United States"
+    }
+   },
+   "sources": [
+    {
+     "url": "https://linkedin.com/in/danaworth1",
+     "title": "Dana Worth"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 7.746
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 1
+  },
+  "t": 7.746
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:dana worth#2",
+   "item": {
+    "person": "Dana Worth",
+    "current_title": "Melissa TX realtor - Worth Realty Team",
+    "previously_at": null,
+    "current_employer": "Russell Realty"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "person",
+    "properties": {
+     "name": "Dana Worth, Worth Realty Team",
+     "location": "Melissa, Texas, United States",
+     "education": [
+      {
+       "to": "1975",
+       "from": "1970",
+       "degree": "BBA, Management",
+       "institution": "Georgia State University - J. Mack Robinson College of Business"
+      },
+      {
+       "to": "1974",
+       "from": "1973",
+       "degree": "BBA, Business Administration and Management, General",
+       "institution": "Methodist University"
+      },
+      {
+       "to": "1970",
+       "from": "1967",
+       "institution": "Campbell High School"
+      }
+     ],
+     "workHistory": [
+      {
+       "from": "2025-03-01",
+       "title": "Melissa TX realtor - Worth Realty Team - Russell Realty",
+       "company": "Russell Realty"
+      },
+      {
+       "from": "2025-03-01",
+       "title": "Melissa TX Realtor - Worth Realty Team - Russell Realty",
+       "company": "Russell Realty"
+      },
+      {
+       "from": "2013-04-01",
+       "title": "Melissa TX Realtor - Worth Realty Team",
+       "company": "Worth Realty Team-Keller Williams - McKinney"
+      },
+      {
+       "from": "2013-04-01",
+       "title": "Melissa Tx Realtor",
+       "company": "Worth Realty Team"
+      },
+      {
+       "to": "2013-03-01",
+       "from": "2012-03-01",
+       "title": "Entrepreneur |CEO | Real Estate Tax Consultant",
+       "company": "Worthwhile Solutions"
+      }
+     ]
+    }
+   },
+   "sources": [
+    {
+     "url": "https://linkedin.com/in/worthrealtyteam",
+     "title": "Dana Worth, Worth Realty Team"
+    }
+   ],
+   "listItemId": 2,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 7.746
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 2
+  },
+  "t": 7.746
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:dana worth#3",
+   "item": {
+    "person": "Dana Worth",
+    "current_title": "Outside Sales",
+    "previously_at": "Hillcrest HealthCare System",
+    "current_employer": "LifeStyles Stores, Inc."
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "person",
+    "properties": {
+     "name": "Dana Worth",
+     "location": "Tulsa, Oklahoma, United States",
+     "education": [
+      {
+       "degree": "Interior Design",
+       "institution": "Tulsa Community College"
+      }
+     ],
+     "workHistory": [
+      {
+       "from": "2006-02-01",
+       "title": "Outside Sales",
+       "company": "LifeStyles Stores, Inc."
+      },
+      {
+       "to": "1999-01-01",
+       "from": "1995-01-01",
+       "title": "Marketing Representative",
+       "company": "Hillcrest HealthCare System"
+      }
+     ]
+    }
+   },
+   "sources": [
+    {
+     "url": "https://linkedin.com/in/dana-worth-30773a18",
+     "title": "Dana Worth"
+    }
+   ],
+   "listItemId": 3,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 7.746
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 3
+  },
+  "t": 7.746
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_9f8d2985ee56435b83ef967d2321d3d0_2",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "7476529c-899e-4c85-901f-6295ee59d899",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_9f8d2985ee56435b83ef967d2321d3d0",
+   "output_index": 2
+  },
+  "t": 11.2
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_9f8d2985ee56435b83ef967d2321d3d0_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_9f8d2985ee56435b83ef967d2321d3d0",
+   "output_index": 2
+  },
+  "t": 11.2
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_9f8d2985ee56435b83ef967d2321d3d0_3",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "a1883ac0-69fa-419d-b2eb-322ee63f7424",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_9f8d2985ee56435b83ef967d2321d3d0",
+   "output_index": 3
+  },
+  "t": 11.2
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_9f8d2985ee56435b83ef967d2321d3d0_3",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_9f8d2985ee56435b83ef967d2321d3d0",
+   "output_index": 3
+  },
+  "t": 11.2
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting current titles for Dana Worth and Zach Gates",
+   "tool": "contents",
+   "callId": "7476529c-899e-4c85-901f-6295ee59d899"
+  },
+  "t": 11.2
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.citybiz.co/article/947109/upside-foods-appoints-former-impossible-foods-executive-dana-worth-as-president/",
+    "title": "UPSIDE Foods Appoints Former Impossible Foods Executive Dana Worth as President | citybiz",
+    "callId": "7476529c-899e-4c85-901f-6295ee59d899"
+   }
+  },
+  "t": 11.2
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.prnewswire.com/news-releases/otava-appoints-zach-gates-as-vice-president-of-engineering-302960631.html",
+    "title": "OTAVA Appoints Zach Gates as Vice President of Engineering",
+    "callId": "7476529c-899e-4c85-901f-6295ee59d899"
+   }
+  },
+  "t": 11.2
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:dana worth",
+   "item": {
+    "person": "Dana Worth",
+    "current_title": "President",
+    "previously_at": "Plenty; Impossible Foods",
+    "current_employer": "UPSIDE Foods"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.citybiz.co/article/947109/upside-foods-appoints-former-impossible-foods-executive-dana-worth-as-president/",
+     "title": "UPSIDE Foods Appoints Former Impossible Foods Executive Dana Worth as President | citybiz"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": true,
+   "entityVersion": 2
+  },
+  "t": 19.221
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://finance.yahoo.com/small-business/articles/inventus-power-expands-executive-team-173500768.html",
+    "title": "Inventus Power Expands Executive Team with Suroor Raheemullah as Chief Human Resources Officer and Miller Joyce as Chief of Staff, Building on H.I.G. Capital Investment",
+    "callId": "a1883ac0-69fa-419d-b2eb-322ee63f7424"
+   }
+  },
+  "t": 21.39
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.cornerstonecapital.com/news/cornerstone-capital-bank-names-ken-torre-evp-capital-markets/",
+    "title": "Cornerstone Capital Bank Names Ken Torre EVP, Capital Markets | Cornerstone Capital Bank",
+    "callId": "a1883ac0-69fa-419d-b2eb-322ee63f7424"
+   }
+  },
+  "t": 21.39
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:dana worth",
+   "item": {
+    "person": "Dana Worth",
+    "current_title": "President",
+    "previously_at": "Plenty",
+    "current_employer": "UPSIDE Foods"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.citybiz.co/article/947109/upside-foods-appoints-former-impossible-foods-executive-dana-worth-as-president/",
+     "title": "UPSIDE Foods Appoints Former Impossible Foods Executive Dana Worth as President"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": false,
+   "entityVersion": 3
+  },
+  "t": 27.944
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:zach gates",
+   "item": {
+    "person": "Zach Gates",
+    "current_title": "Vice President of Engineering",
+    "previously_at": "Bevel Work",
+    "current_employer": "OTAVA"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/otava-appoints-zach-gates-as-vice-president-of-engineering-302960631.html",
+     "title": "OTAVA Appoints Zach Gates as Vice President of Engineering"
+    }
+   ],
+   "listItemId": 4,
+   "provisional": false,
+   "entityVersion": 1
+  },
+  "t": 27.944
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 4
+  },
+  "t": 27.944
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:suroor raheemullah",
+   "item": {
+    "person": "Suroor Raheemullah",
+    "current_title": "Chief Human Resources Officer",
+    "previously_at": "Univar Solutions",
+    "current_employer": "Inventus Power"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/small-business/articles/inventus-power-expands-executive-team-173500768.html",
+     "title": "Inventus Power Expands Executive Team with Suroor Raheemullah as Chief Human Resources Officer"
+    }
+   ],
+   "listItemId": 5,
+   "provisional": false,
+   "entityVersion": 1
+  },
+  "t": 27.944
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 5
+  },
+  "t": 27.944
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:ken torre",
+   "item": {
+    "person": "Ken Torre",
+    "current_title": "Executive Vice President of Capital Markets",
+    "previously_at": "Planet Home Lending",
+    "current_employer": "Cornerstone Capital Bank"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.cornerstonecapital.com/news/cornerstone-capital-bank-names-ken-torre-evp-capital-markets/",
+     "title": "Cornerstone Capital Bank Names Ken Torre EVP, Capital Markets"
+    }
+   ],
+   "listItemId": 6,
+   "provisional": false,
+   "entityVersion": 1
+  },
+  "t": 27.944
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 6
+  },
+  "t": 27.945
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 2,
+   "entityVersion": 2
+  },
+  "t": 27.945
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 5
+  },
+  "t": 27.945
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 3,
+   "entityVersion": 2
+  },
+  "t": 27.945
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 4
+  },
+  "t": 27.945
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_9f8d2985ee56435b83ef967d2321d3d0",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Current employer and title for each person, based on announcements and company reporting dated December 2026.",
+    "grounding": [
+     {
+      "field": "structured.rows[0]",
+      "citations": [
+       {
+        "url": "https://www.citybiz.co/article/947109/upside-foods-appoints-former-impossible-foods-executive-dana-worth-as-president/",
+        "title": "UPSIDE Foods Appoints Former Impossible Foods Executive Dana Worth as President"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[1]",
+      "citations": [
+       {
+        "url": "https://www.prnewswire.com/news-releases/otava-appoints-zach-gates-as-vice-president-of-engineering-302960631.html",
+        "title": "OTAVA Appoints Zach Gates as Vice President of Engineering"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[2]",
+      "citations": [
+       {
+        "url": "https://finance.yahoo.com/small-business/articles/inventus-power-expands-executive-team-173500768.html",
+        "title": "Inventus Power Expands Executive Team with Suroor Raheemullah as Chief Human Resources Officer"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[3]",
+      "citations": [
+       {
+        "url": "https://www.cornerstonecapital.com/news/cornerstone-capital-bank-names-ken-torre-evp-capital-markets/",
+        "title": "Cornerstone Capital Bank Names Ken Torre EVP, Capital Markets"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "rows": [
+      {
+       "person": "Dana Worth",
+       "current_title": "President",
+       "previously_at": "Plenty",
+       "current_employer": "UPSIDE Foods"
+      },
+      {
+       "person": "Zach Gates",
+       "current_title": "Vice President of Engineering",
+       "previously_at": "Bevel Work",
+       "current_employer": "OTAVA"
+      },
+      {
+       "person": "Suroor Raheemullah",
+       "current_title": "Chief Human Resources Officer",
+       "previously_at": "Univar Solutions",
+       "current_employer": "Inventus Power"
+      },
+      {
+       "person": "Ken Torre",
+       "current_title": "Executive Vice President of Capital Markets",
+       "previously_at": "Planet Home Lending",
+       "current_employer": "Cornerstone Capital Bank"
+      }
+     ]
+    }
+   },
+   "status": "completed",
+   "request": {
+    "input": {
+     "data": [
+      {
+       "person": "Dana Worth",
+       "previously_at": "Plenty"
+      },
+      {
+       "person": "Zach Gates",
+       "previously_at": "Bevel Work"
+      },
+      {
+       "person": "Suroor Raheemullah",
+       "previously_at": "Univar Solutions"
+      },
+      {
+       "person": "Ken Torre",
+       "previously_at": "Planet Home Lending"
+      }
+     ]
+    },
+    "query": "For each person, find where they work now and their current job title.",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "rows"
+     ],
+     "properties": {
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "person",
+         "previously_at",
+         "current_employer",
+         "current_title"
+        ],
+        "properties": {
+         "person": {
+          "type": "string"
+         },
+         "current_title": {
+          "type": [
+           "string",
+           "null"
+          ]
+         },
+         "previously_at": {
+          "type": "string"
+         },
+         "current_employer": {
+          "type": [
+           "string",
+           "null"
+          ]
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:09:52.850Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:10:20.488Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 28.472
+ }
+]

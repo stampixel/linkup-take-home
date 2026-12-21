@@ -1,0 +1,104 @@
+{
+ "id": "20261220-191332-346830",
+ "query": "What were Kimberly-Clark's total revenue and GAAP net income for its most recent fiscal quarter reported on or before 30 November 2026? Answer in US dollars.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "For the fiscal quarter ending 30 September 2026, Kimberly-Clark reported total net sales of $4.1 billion and GAAP net income attributable to Kimberly-Clark of $1,793 million. The quarter's period end date was confirmed as 2026-09-30.",
+  "structured": {
+   "revenue_usd": 4099999999.9999995,
+   "net_income_usd": 1793000000.0,
+   "fiscal_quarter_end": "2026-09-30"
+  },
+  "grounding": [
+   {
+    "field": "revenue_usd",
+    "citations": [
+     {
+      "url": "https://www.investor.kimberly-clark.com/static-files/c7272475-6f01-4f24-aa7f-12ee9d66277d",
+      "title": "Kimberly-clark",
+      "published": "2026-11-05",
+      "quote": "Net sales of $4.1 billion were relatively flat compared to the prior year, as favorable impacts from sales recognized"
+     },
+     {
+      "url": "https://ca.marketscreener.com/news/kimberly-clark-kmb-3q-2026-earnings-press-release-66277d-ce785fdcdf88fe24",
+      "title": "Kimberly Clark : KMB 3Q 2026 Earnings Press Release (66277d) | MarketScreener Canada",
+      "published": "2026-11-05",
+      "quote": "Delivered net sales of $4.1 billion, down 0.4 percent, while organic sales declined 1.3 percent."
+     },
+     {
+      "url": "https://www.analystlens.com/stocks/kmb/10q/fy2026-q3",
+      "title": "KMB 10-Q Quarterly Report Q3 FY2026 — Revenue, Net Income, EPS",
+      "published": "2026-11-05",
+      "quote": "Net sales for the third quarter were relatively flat at $4.1 billion, with organic sales declining **1.3%** due to lower pricing and volume headwinds, notably from a China social media disruption impacting diaper sales."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: $4,134 million"
+   },
+   {
+    "field": "net_income_usd",
+    "citations": [
+     {
+      "url": "https://walnutinvest.com/stocks/kmb/earnings",
+      "title": "Kimberly-Clark (KMB) Earnings: Q3 2026 Results and Next Report Date - Walnut AI Investing App",
+      "published": "2026-11-08",
+      "quote": "Net income | $1,793 million | $446 million | up 302%"
+     },
+     {
+      "url": "https://www.analystlens.com/stocks/kmb/10q/fy2026-q3",
+      "title": "KMB 10-Q Quarterly Report Q3 FY2026 — Revenue, Net Income, EPS",
+      "published": "2026-11-05",
+      "quote": "Reported net income attributable to Kimberly-Clark of $1.8 billion for the third quarter and **$2.8 billion** for the nine months ended September 30, 2026, substantially elevated by the IFP divestiture gain."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "fiscal_quarter_end",
+    "citations": [
+     {
+      "url": "https://www.investor.kimberly-clark.com/news-releases/news-release-details/kimberly-clark-announces-preliminary-third-quarter-2026-results",
+      "title": "Kimberly-Clark Announces Preliminary Third Quarter 2026 Results and Provides Full Year 2026 Outlook Consistent with Previous Expectations | Kimberly-Clark Corporation",
+      "published": "2026-10-15",
+      "quote": "Kimberly-Clark Corporation (NASDAQ: KMB) (\"Kimberly-Clark\"), a core S&P 500 component, today provided estimated preliminary financial data for the three months ended September 30, 2026, on a Current Report on Form 8-K filed with the U.S. Securities and Exchange Commission."
+     },
+     {
+      "url": "https://walnutinvest.com/stocks/kmb/earnings",
+      "title": "Kimberly-Clark (KMB) Earnings: Q3 2026 Results and Next Report Date - Walnut AI Investing App",
+      "published": "2026-11-08",
+      "quote": "The quarter ended September 30, 2026 and Kimberly-Clark published the results on November 5, 2026."
+     },
+     {
+      "url": "https://www.analystlens.com/stocks/kmb/10q/fy2026-q3",
+      "title": "KMB 10-Q Quarterly Report Q3 FY2026 — Revenue, Net Income, EPS",
+      "published": "2026-11-05",
+      "quote": "Kimberly-Clark Corporation (KMB) reported its third-quarter and year-to-date results for the period ending September 30, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.035294,
+  "linkup": 0.013,
+  "model": 0.022294
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 4,
+  "rounds": 2,
+  "modelCalls": 8,
+  "inputTokens": 43298,
+  "outputTokens": 4260
+ },
+ "seconds": 19.91,
+ "trace": "results/linkup/medium/traces/20261220-191332-346830",
+ "error": null
+}

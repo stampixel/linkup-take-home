@@ -1,0 +1,441 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_89fb83483bb24975ac45e0107f60c238",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:15:38.770Z"
+  },
+  "t": 0.226
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_89fb83483bb24975ac45e0107f60c238",
+   "status": "running"
+  },
+  "t": 0.226
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_89fb83483bb24975ac45e0107f60c238_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "f945d072-ba9d-403b-8a6c-ed46a3840d25",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_89fb83483bb24975ac45e0107f60c238",
+   "output_index": 0
+  },
+  "t": 4.838
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_89fb83483bb24975ac45e0107f60c238_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_89fb83483bb24975ac45e0107f60c238",
+   "output_index": 0
+  },
+  "t": 4.838
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://meridianews.org/articles/cmwbf8h6j00krq3izdfxjkmhw",
+    "title": "Ondřej Vlček's Two-Year-Old Startup Sold for 7.6 Billion. And It Made Dozens of People Millionaires Through Shares – Czech Republic news in English | Meridia News",
+    "callId": "f945d072-ba9d-403b-8a6c-ed46a3840d25"
+   }
+  },
+  "t": 4.838
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://magica.com/news/cohere-acquires-aisle-stanislav-fort-ai-security",
+    "title": "Cohere acquires AISLE; Stanislav Fort becomes AI security VP | Magica",
+    "callId": "f945d072-ba9d-403b-8a6c-ed46a3840d25"
+   }
+  },
+  "t": 4.838
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.jouinvest.com/aisle-ai-cybersecurity-prague/",
+    "title": "Aisle: AI Cybersecurity from Prague | JOuInvest.com",
+    "callId": "f945d072-ba9d-403b-8a6c-ed46a3840d25"
+   }
+  },
+  "t": 4.839
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://itoday.cz/kanadska-cohere-dokoncila-prevzeti-ceskeho-ai-startupu-ondreje-vlcka-hodnota-obchodu-kolem-76-mld-kc/",
+    "title": "Kanadská Cohere dokončila převzetí českého AI startupu Ondřeje Vlčka za zhruba 7,6 mld. Kč - IToday.cz",
+    "callId": "f945d072-ba9d-403b-8a6c-ed46a3840d25"
+   }
+  },
+  "t": 4.839
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ejaj.cz/novinky/kanadske-cohere-dokoncilo-koupi-prazskeho-startupu-aisle/",
+    "title": "Kanadské Cohere dokončilo koupi pražského startupu Aisle",
+    "callId": "f945d072-ba9d-403b-8a6c-ed46a3840d25"
+   }
+  },
+  "t": 4.839
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://aisle.com/blog/goodbye-aisle-hello-cohere-cyber",
+    "title": "Goodbye AISLE, Hello Cohere Cyber",
+    "callId": "f945d072-ba9d-403b-8a6c-ed46a3840d25"
+   }
+  },
+  "t": 4.839
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://ultrathink.ai/news/cohere-acquires-aisle-now-cohere-cyber",
+    "title": "Cohere Acquires AISLE, and the Team Now Operates as Cohere Cyber | Ultrathink",
+    "callId": "f945d072-ba9d-403b-8a6c-ed46a3840d25"
+   }
+  },
+  "t": 4.839
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Cohere’s AISLE acquisition price",
+   "tool": "search",
+   "callId": "f945d072-ba9d-403b-8a6c-ed46a3840d25"
+  },
+  "t": 4.839
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_89fb83483bb24975ac45e0107f60c238_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "a79fe055-cd3b-43aa-8937-eedb1c8782fb",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_89fb83483bb24975ac45e0107f60c238",
+   "output_index": 1
+  },
+  "t": 7.705
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_89fb83483bb24975ac45e0107f60c238_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_89fb83483bb24975ac45e0107f60c238",
+   "output_index": 1
+  },
+  "t": 7.705
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://cc.cz/prodal-startup-za-miliardy-a-pul-miliardy-da-nemocnym-ondrej-vlcek-z-penez-za-aisle-postavi-dalsi-hospic/",
+    "title": "Ondřej Vlček z peněz za prodej startupu Aisle postaví další hospic - CzechCrunch",
+    "callId": "a79fe055-cd3b-43aa-8937-eedb1c8782fb"
+   }
+  },
+  "t": 7.705
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://cc.cz/tag/aisle/",
+    "title": "Aisle - CzechCrunch",
+    "callId": "a79fe055-cd3b-43aa-8937-eedb1c8782fb"
+   }
+  },
+  "t": 7.705
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://cc.cz/cesko-potrebuje-vic-lidi-jako-ondrej-vlcek-a-prodej-jeho-startupu-je-cesta-jak-toho-dosahnout/",
+    "title": "Potřebujeme víc lidí jako Ondřej Vlček. A je dobře, že prodal startup - CzechCrunch",
+    "callId": "a79fe055-cd3b-43aa-8937-eedb1c8782fb"
+   }
+  },
+  "t": 7.705
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://cc.cz/dalsi-miliardovy-exit-z-prahy-ondrej-vlcek-prodava-svuj-startup-pomuze-budovat-evropskou-suverenni-ai/",
+    "title": "Další miliardový exit z Prahy? Ondřej Vlček prodává svůj startup - CzechCrunch",
+    "callId": "a79fe055-cd3b-43aa-8937-eedb1c8782fb"
+   }
+  },
+  "t": 7.705
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://cc.cz/insider/",
+    "title": "Insider - CzechCrunch",
+    "callId": "a79fe055-cd3b-43aa-8937-eedb1c8782fb"
+   }
+  },
+  "t": 7.705
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://cc.cz/ztracena-evropa-naopak-proziva-technologicky-boom-investice-rapidne-rostou-a-prekonavaji-rekordy/",
+    "title": "Ztracená Evropa? Naopak, prožívá technologický boom - CzechCrunch",
+    "callId": "a79fe055-cd3b-43aa-8937-eedb1c8782fb"
+   }
+  },
+  "t": 7.705
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://cc.cz/tag/ondrej-vlcek/",
+    "title": "Ondřej Vlček - CzechCrunch",
+    "callId": "a79fe055-cd3b-43aa-8937-eedb1c8782fb"
+   }
+  },
+  "t": 7.705
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://cz.linkedin.com/posts/czechcrunch_dvoulet%C3%BD-startup-ond%C5%99eje-vl%C4%8Dka-se-prodal-activity-7525892707177906176-_Yh7",
+    "title": "Ondřej Vlček a spol. definitivně prodali dvouletý startup Aisle kanadsko-německé firmě Cohere. A CzechCrunch zjistil, za kolik: hodnota transakce dosahuje 350 milionů dolarů, tedy 7,6 miliardy korun. Díky zaměstnaneckým akciím na tom … | CzechCrunch",
+    "callId": "a79fe055-cd3b-43aa-8937-eedb1c8782fb"
+   }
+  },
+  "t": 7.706
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://itoday.cz/kanadska-cohere-dokoncila-prevzeti-ceskeho-ai-startupu-ondreje-vlcka-hodnota-obchodu-kolem-76-mld-kc/",
+    "title": "Kanadská Cohere dokončila převzetí českého AI startupu Ondřeje Vlčka za zhruba 7,6 mld. Kč - IToday.cz",
+    "callId": "a79fe055-cd3b-43aa-8937-eedb1c8782fb"
+   }
+  },
+  "t": 7.706
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://meridianews.org/articles/cmwbf8h6j00krq3izdfxjkmhw",
+    "title": "Ondřej Vlček's Two-Year-Old Startup Sold for 7.6 Billion. And It Made Dozens of People Millionaires Through Shares – Czech Republic news in English | Meridia News",
+    "callId": "a79fe055-cd3b-43aa-8937-eedb1c8782fb"
+   }
+  },
+  "t": 7.706
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "a79fe055-cd3b-43aa-8937-eedb1c8782fb"
+  },
+  "t": 7.706
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Cohere's reported Aisle acquisition price",
+   "tool": "search",
+   "callId": "a79fe055-cd3b-43aa-8937-eedb1c8782fb"
+  },
+  "t": 7.706
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_89fb83483bb24975ac45e0107f60c238_2",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "8538236b-ad0e-410d-a653-043b19f8c9e3",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_89fb83483bb24975ac45e0107f60c238",
+   "output_index": 2
+  },
+  "t": 12.72
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_89fb83483bb24975ac45e0107f60c238_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_89fb83483bb24975ac45e0107f60c238",
+   "output_index": 2
+  },
+  "t": 12.72
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://meridianews.org/articles/cmwbf8h6j00krq3izdfxjkmhw",
+    "title": "Ondřej Vlček's Two-Year-Old Startup Sold for 7.6 Billion. And It Made Dozens of People Millionaires Through Shares – Czech Republic news in English | Meridia News",
+    "callId": "8538236b-ad0e-410d-a653-043b19f8c9e3"
+   }
+  },
+  "t": 12.72
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://cz.linkedin.com/posts/czechcrunch_dvoulet%C3%BD-startup-ond%C5%99eje-vl%C4%8Dka-se-prodal-activity-7525892707177906176-_Yh7",
+    "title": "Ondřej Vlček a spol. definitivně prodali dvouletý startup Aisle kanadsko-německé firmě Cohere. A CzechCrunch zjistil, za kolik: hodnota transakce dosahuje 350 milionů dolarů, tedy 7,6 miliardy korun. Díky zaměstnaneckým akciím na tom … | CzechCrunch",
+    "callId": "8538236b-ad0e-410d-a653-043b19f8c9e3"
+   }
+  },
+  "t": 12.721
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://cc.cz/prodal-startup-za-miliardy-a-pul-miliardy-da-nemocnym-ondrej-vlcek-z-penez-za-aisle-postavi-dalsi-hospic/",
+    "title": "Ondřej Vlček z peněz za prodej startupu Aisle postaví další hospic - CzechCrunch",
+    "callId": "8538236b-ad0e-410d-a653-043b19f8c9e3"
+   }
+  },
+  "t": 12.721
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://cc.cz/tag/aisle/",
+    "title": "Aisle - CzechCrunch",
+    "callId": "8538236b-ad0e-410d-a653-043b19f8c9e3"
+   }
+  },
+  "t": 12.721
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://aktualnizpravy.cz/detail/268336992-dvoulety-startup-ondreje-vlcka-se-prodal-za-7-6-miliardy-a",
+    "title": "Aktuální Zprávy - denní přehled zpráv",
+    "callId": "8538236b-ad0e-410d-a653-043b19f8c9e3"
+   }
+  },
+  "t": 12.721
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Ondřej Vlček’s Aisle sale details",
+   "tool": "search",
+   "callId": "8538236b-ad0e-410d-a653-043b19f8c9e3"
+  },
+  "t": 12.721
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_89fb83483bb24975ac45e0107f60c238",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "CzechCrunch estimated the transaction at about $350 million (CZK 7.6 billion), primarily paid in Cohere shares; the companies did not disclose the exact financial terms.",
+    "grounding": [
+     {
+      "field": "structured.purchase_price",
+      "citations": [
+       {
+        "url": "https://meridianews.org/articles/cmwbf8h6j00krq3izdfxjkmhw",
+        "title": "Ondřej Vlček's Two-Year-Old Startup Sold for 7.6 Billion"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "purchase_price": "Approximately $350 million (estimated; exact terms were not disclosed)."
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "How much did Cohere pay to acquire AISLE?",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "purchase_price"
+     ],
+     "properties": {
+      "purchase_price": {
+       "type": [
+        "string",
+        "null"
+       ]
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:15:38.770Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:15:52.688Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 14.322
+ }
+]

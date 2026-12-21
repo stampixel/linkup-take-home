@@ -1,0 +1,44 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "h-traps-08",
+ "status": "completed",
+ "structured": {
+  "purchase_price": "undisclosed"
+ },
+ "text": "The purchase price Avanade paid to acquire Robiquity was not publicly disclosed, so the amount is unknown. The research confirmed that the price is undisclosed, and no figure can be given.",
+ "fields": {
+  "purchase_price": {
+   "value": "undisclosed",
+   "confidence": "high",
+   "citations": [
+    "https://infercline.com/story/avanade-buys-robiquity-the-manchester-automation-firm-that-has-worked-788f",
+    "https://futurescot.com/avanade-to-acquire-robiquity-the-ai-firm-working-with-nhs-scotland-on-cancer-care/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006107,
+ "seconds": 6.4,
+ "raw_path": "results/linkup/low/h-traps-08.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-191115-4f6ed8",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 6284,
+   "outputTokens": 958
+  },
+  "cost_split": {
+   "total": 0.006107,
+   "linkup": 0.005,
+   "model": 0.001107
+  },
+  "agent_status": "completed"
+ }
+}

@@ -1,0 +1,502 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_285aee9cc639495eb44d670d6808e620",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:11:31.314Z"
+  },
+  "t": 0.237
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_285aee9cc639495eb44d670d6808e620",
+   "status": "running"
+  },
+  "t": 0.237
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_285aee9cc639495eb44d670d6808e620_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "413a9b8e-2396-4b39-adec-5902d83532cd",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_285aee9cc639495eb44d670d6808e620",
+   "output_index": 0
+  },
+  "t": 4.465
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_285aee9cc639495eb44d670d6808e620_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_285aee9cc639495eb44d670d6808e620",
+   "output_index": 0
+  },
+  "t": 4.465
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_285aee9cc639495eb44d670d6808e620_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "dd5b1dca-af6d-4218-b91f-5860313dfce5",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_285aee9cc639495eb44d670d6808e620",
+   "output_index": 1
+  },
+  "t": 4.465
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_285aee9cc639495eb44d670d6808e620_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_285aee9cc639495eb44d670d6808e620",
+   "output_index": 1
+  },
+  "t": 4.465
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://atoss.com/",
+    "title": "ATOSS Software SE",
+    "callId": "413a9b8e-2396-4b39-adec-5902d83532cd"
+   }
+  },
+  "t": 4.465
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://atoss-csd.de/",
+    "title": "ATOSS CSD Software GmbH",
+    "callId": "413a9b8e-2396-4b39-adec-5902d83532cd"
+   }
+  },
+  "t": 4.465
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://crewmeister.com/",
+    "title": "Crewmeister",
+    "callId": "413a9b8e-2396-4b39-adec-5902d83532cd"
+   }
+  },
+  "t": 4.465
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://topix.de/",
+    "title": "TOPIX AG",
+    "callId": "413a9b8e-2396-4b39-adec-5902d83532cd"
+   }
+  },
+  "t": 4.465
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://registercheck.de/",
+    "title": "Registercheck.de",
+    "callId": "413a9b8e-2396-4b39-adec-5902d83532cd"
+   }
+  },
+  "t": 4.465
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/5lqhdfd04l0",
+    "title": "ATOSS",
+    "callId": "413a9b8e-2396-4b39-adec-5902d83532cd"
+   }
+  },
+  "t": 4.465
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://mum.de/",
+    "title": "Mensch und Maschine Deutschland GmbH",
+    "callId": "413a9b8e-2396-4b39-adec-5902d83532cd"
+   }
+  },
+  "t": 4.465
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.atoss.com/de/impressum",
+    "title": "Impressum und Kontakt der ATOSS Software SE",
+    "callId": "dd5b1dca-af6d-4218-b91f-5860313dfce5"
+   }
+  },
+  "t": 4.465
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.atoss.com/en/imprint",
+    "title": "Imprint and contact of ATOSS Software SE",
+    "callId": "dd5b1dca-af6d-4218-b91f-5860313dfce5"
+   }
+  },
+  "t": 4.465
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://handelsregister-online.de/en/firma/atoss-software-se-muenchen-hrb-293304",
+    "title": "ATOSS Software SE – Extract from the Commercial Register HRB 293304 München",
+    "callId": "dd5b1dca-af6d-4218-b91f-5860313dfce5"
+   }
+  },
+  "t": 4.465
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://api.gleif.org/api/v1/lei-records/529900Q9G9280ADNOA39",
+    "callId": "dd5b1dca-af6d-4218-b91f-5860313dfce5"
+   }
+  },
+  "t": 4.465
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://firmendata.com/de/unternehmen/muenchen/HRB293304/atoss-software-se",
+    "title": "ATOSS Software SE, München: Handelsregister & Bilanz | FirmenData",
+    "callId": "dd5b1dca-af6d-4218-b91f-5860313dfce5"
+   }
+  },
+  "t": 4.465
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for ATOSS Software SE registration details",
+   "tool": "search",
+   "callId": "413a9b8e-2396-4b39-adec-5902d83532cd"
+  },
+  "t": 4.465
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_285aee9cc639495eb44d670d6808e620_2",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "707d8ae0-534a-47f8-98c0-ce19697b0fe0",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_285aee9cc639495eb44d670d6808e620",
+   "output_index": 2
+  },
+  "t": 6.788
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_285aee9cc639495eb44d670d6808e620_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_285aee9cc639495eb44d670d6808e620",
+   "output_index": 2
+  },
+  "t": 6.789
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_285aee9cc639495eb44d670d6808e620_3",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "6282abd6-7a52-456c-8351-33ac1402650e",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_285aee9cc639495eb44d670d6808e620",
+   "output_index": 3
+  },
+  "t": 6.789
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_285aee9cc639495eb44d670d6808e620_3",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_285aee9cc639495eb44d670d6808e620",
+   "output_index": 3
+  },
+  "t": 6.789
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.unternehmensregister.de/de/so-gehts/suche?dest=ureg&language=de",
+    "title": "Suchen - Unternehmensregister",
+    "callId": "6282abd6-7a52-456c-8351-33ac1402650e"
+   }
+  },
+  "t": 6.789
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.unternehmensregister.de/de/so-gehts/registerinformationen",
+    "title": "Registerinformationen  - Unternehmensregister",
+    "callId": "6282abd6-7a52-456c-8351-33ac1402650e"
+   }
+  },
+  "t": 6.789
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.unternehmensregister.de/de/suche/registerinformationen",
+    "title": "Unternehmensregister - Die zentrale Plattform zu Unternehmensdaten",
+    "callId": "6282abd6-7a52-456c-8351-33ac1402650e"
+   }
+  },
+  "t": 6.789
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.unternehmensregister.de/en",
+    "title": "Company Register - The central platform for company data",
+    "callId": "6282abd6-7a52-456c-8351-33ac1402650e"
+   }
+  },
+  "t": 6.789
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.unternehmensregister.de/de/so-gehts/inhalt?language=de",
+    "title": "Inhalte - Unternehmensregister",
+    "callId": "6282abd6-7a52-456c-8351-33ac1402650e"
+   }
+  },
+  "t": 6.789
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://handelsregister-online.de/firma/atoss-software-se-muenchen-hrb-293304",
+    "title": "ATOSS Software SE – Handelsregisterauszug HRB 293304 München",
+    "callId": "6282abd6-7a52-456c-8351-33ac1402650e"
+   }
+  },
+  "t": 6.789
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.handelsregister.de/rp_web/bekanntmachungen/welcome.xhtml",
+    "title": "Registerportal | Register announcements",
+    "callId": "6282abd6-7a52-456c-8351-33ac1402650e"
+   }
+  },
+  "t": 6.789
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.registercheck.de/companies/atoss-software-se",
+    "title": "ATOSS Software SE, München | Registercheck",
+    "callId": "6282abd6-7a52-456c-8351-33ac1402650e"
+   }
+  },
+  "t": 6.789
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.northdata.de/ATOSS%20Software%20SE,%20M%C3%BCnchen/HRB%20293304",
+    "title": "ATOSS Software SE, München, Amtsgericht München HRB 293304: Netzwerk, Wirtschaftsinfos",
+    "callId": "6282abd6-7a52-456c-8351-33ac1402650e"
+   }
+  },
+  "t": 6.789
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://openregister.de/company/DE-HRB-D2601-124084",
+    "title": "ATOSS Software SE, München | OpenRegister",
+    "callId": "6282abd6-7a52-456c-8351-33ac1402650e"
+   }
+  },
+  "t": 6.789
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.atoss.com/de/impressum",
+    "title": "Impressum und Kontakt der ATOSS Software SE",
+    "callId": "707d8ae0-534a-47f8-98c0-ce19697b0fe0"
+   }
+  },
+  "t": 6.789
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.atoss.com/en/imprint",
+    "title": "Imprint and contact of ATOSS Software SE",
+    "callId": "707d8ae0-534a-47f8-98c0-ce19697b0fe0"
+   }
+  },
+  "t": 6.789
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_285aee9cc639495eb44d670d6808e620",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "ATOSS Software SE is registered with the Amtsgericht München under HRB 293304, and its registered seat is München.",
+    "grounding": [
+     {
+      "field": "structured.register_court",
+      "citations": [
+       {
+        "url": "https://www.atoss.com/de/impressum",
+        "title": "Impressum und Kontakt der ATOSS Software SE"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.register_number",
+      "citations": [
+       {
+        "url": "https://www.atoss.com/de/impressum",
+        "title": "Impressum und Kontakt der ATOSS Software SE"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.seat_city",
+      "citations": [
+       {
+        "url": "https://www.atoss.com/de/impressum",
+        "title": "Impressum und Kontakt der ATOSS Software SE"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "seat_city": "München",
+     "register_court": "Amtsgericht München",
+     "register_number": "HRB 293304"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "For the German company Atoss Software: which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "register_court",
+      "register_number",
+      "seat_city"
+     ],
+     "properties": {
+      "seat_city": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "register_court": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "register_number": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "for example HRB 12345"
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:11:31.314Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:11:39.419Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 8.536
+ }
+]

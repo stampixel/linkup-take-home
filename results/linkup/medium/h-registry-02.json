@@ -1,0 +1,63 @@
+{
+ "system": "linkup",
+ "effort": "medium",
+ "task_id": "h-registry-02",
+ "status": "completed",
+ "structured": {
+  "siren": "851 035 329",
+  "registered_office_postal_code": "92150",
+  "creation_date": "2019-05-16"
+ },
+ "text": "The SIREN number of Chapsvision is 851 035 329, the postal code of its registered office is 92150, and its creation date is 2019-05-16. All three facts were confirmed against their sources.",
+ "fields": {
+  "siren": {
+   "value": "851 035 329",
+   "confidence": "high",
+   "citations": [
+    "https://annuaire-entreprises.data.gouv.fr/etablissement/85103532900024",
+    "https://www.societe.com/societe/chapsvision-851035329.html",
+    "https://www.verif.com/societe/CHAPSVISION-851035329/"
+   ],
+   "granularity": "field"
+  },
+  "registered_office_postal_code": {
+   "value": "92150",
+   "confidence": "high",
+   "citations": [
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/chapsvision-851035329"
+   ],
+   "granularity": "field"
+  },
+  "creation_date": {
+   "value": "2019-05-16",
+   "confidence": "high",
+   "citations": [
+    "https://annuaire-entreprises.data.gouv.fr/etablissement/85103532900024"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.033404,
+ "seconds": 23.34,
+ "raw_path": "results/linkup/medium/h-registry-02.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/medium/traces/20261220-191248-fca602",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 4,
+   "rounds": 3,
+   "modelCalls": 9,
+   "inputTokens": 41659,
+   "outputTokens": 3897
+  },
+  "cost_split": {
+   "total": 0.033404,
+   "linkup": 0.013,
+   "model": 0.020404
+  },
+  "agent_status": "completed"
+ }
+}

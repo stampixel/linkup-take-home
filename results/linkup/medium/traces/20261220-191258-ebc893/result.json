@@ -1,0 +1,104 @@
+{
+ "id": "20261220-191258-ebc893",
+ "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company Qonto?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Qonto (Olinda SAS) has SIREN number 819 489 626, its registered office postal code is 75009, and its creation date (date of registration) is 2016-04-20. All three facts were confirmed against their sources.",
+  "structured": {
+   "siren": "819 489 626",
+   "registered_office_postal_code": "75009",
+   "creation_date": "2016-04-20"
+  },
+  "grounding": [
+   {
+    "field": "siren",
+    "citations": [
+     {
+      "url": "https://www.societe.com/societe/qonto-819489626.html",
+      "title": "Société QONTO à PARIS (75010). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 819489626",
+      "published": "2024-11-15",
+      "quote": "QONTO à PARIS (819489626). RCS, K-BIS, RNE, SIREN, SIRET, bilans, statuts, chiffre d'affaires, valeur, valorisation, dirigeants, alertes, annonces légales, IA, APE, NAF, TVA intracommunautaire"
+     },
+     {
+      "url": "https://entreprises.lefigaro.fr/olinda-75/entreprise-819489626",
+      "title": "Olinda (75009) : siret, siren, TVA, bilan gratuit...",
+      "published": null,
+      "quote": "Code Siren : 819489626 Capital : 301 024.00 €"
+     },
+     {
+      "url": "https://www.pappers.fr/banque/qonto",
+      "title": "Qonto : présentation de ce compte pro en ligne - Pappers",
+      "published": null,
+      "quote": "Qonto ([Olinda SAS](https://www.pappers.fr/entreprise/olinda-819489626)) est un établissement de paiement créé en Alexandre Prot et Steve Anavi en 2016."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "registered_office_postal_code",
+    "citations": [
+     {
+      "url": "https://www.pappers.fr/entreprise/pokameha-pm-montrouge-952181204/documents/POKAMEHA%20PM%20MONTROUGE%20-%20Statuts%20constitutifs%2008-06-2023.pdf",
+      "title": "Pappers",
+      "published": null,
+      "quote": "Qonto, une marque de Olinda, société par actions simplifiée au capital de 296 522,49€ SIREN 819 489 626 – 18 rue de Navarin, 75009 Paris Liste des souscripteurs d’ac/ons S.A.S."
+     },
+     {
+      "url": "https://www.societe.com/etablissement/qonto-81948962600013.html",
+      "title": "Société OLINDA à PARIS (75009). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires - 819489626",
+      "published": null,
+      "quote": "Adresse du siège : 18 rue de Navarin 75009 Paris Capital : 298160.71 EUR Numéro unique d'identification : 819489626 Lieu d'immatriculation : Paris."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "creation_date",
+    "citations": [
+     {
+      "url": "https://www.infogreffe.fr/entreprise/2a12318e-1174-406e-8b7b-7c7687e01356",
+      "title": "Qonto (819489626) à Paris - SACAh | Infogreffe",
+      "published": "2022-11-22",
+      "quote": "Première immatriculation le 20/04/2016"
+     },
+     {
+      "url": "https://entreprises.lefigaro.fr/qonto-75/entreprise-819489626",
+      "title": "QONTO (75010) : siret, siren, TVA, adresse...",
+      "published": "2026-11-13",
+      "quote": "Achat ou vente: Date d'immatriculation : 20/04/2016 · Date de démarrage d'activité : 04/04/2016"
+     },
+     {
+      "url": "https://www.societe.com/etablissement/qonto-81948962600013.html",
+      "title": "Société OLINDA à PARIS (75009). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires - 819489626",
+      "published": null,
+      "quote": "Statut RCS: Inscrite le 20 avril 2016 20/04/2016"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: 2016-04-04, 2026-07-01, 2016-05-02"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.048335,
+  "linkup": 0.02,
+  "model": 0.028335
+ },
+ "usage": {
+  "searches": 3,
+  "fetches": 6,
+  "rounds": 3,
+  "modelCalls": 12,
+  "inputTokens": 65402,
+  "outputTokens": 3906
+ },
+ "seconds": 22.63,
+ "trace": "results/linkup/medium/traces/20261220-191258-ebc893",
+ "error": null
+}

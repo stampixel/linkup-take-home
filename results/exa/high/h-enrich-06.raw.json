@@ -1,0 +1,231 @@
+{
+ "id": "agent_run_d82ef5440eac436099730a9b962dd5ef",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 60,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 2
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "",
+  "grounding": [
+   {
+    "field": "structured.rows[0].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.mtu.de/about-us/corporate-governance/executive-board/"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[0].head_office_city",
+    "citations": [
+     {
+      "url": "http://www.mtu.de/?fc=1"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.symrise.com/our-company/management-and-supervisory-board/"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].head_office_city",
+    "citations": [
+     {
+      "url": "http://symrise.com"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.rwe.com/en/investor-relations/corporate-governance/management-board-and-supervisory-board/dr-markus-krebber/"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.rwe.com/en/rwe-careers-portal/why-work-here/global-presence/rwe-campus-essen/"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.fresenius.com/management-board"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].head_office_city",
+    "citations": [
+     {
+      "url": "http://fresenius.com"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[4].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.siemens.com/en-us/company/leadership/management/"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[4].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.siemens.com/en-us/company/global-locations/germany/munich-corporate-headquarters/"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[5].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.airbus.com/en/about-us/our-governance/guillaume-faury"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[5].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.airbus.com/en/airbus-contact-us"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "company": "MTU Aero Engines",
+     "chief_executive": "Johannes Bussmann",
+     "head_office_city": "Munich"
+    },
+    {
+     "company": "Symrise",
+     "chief_executive": "Jean-Yves Parisot",
+     "head_office_city": "Holzminden"
+    },
+    {
+     "company": "RWE",
+     "chief_executive": "Markus Krebber",
+     "head_office_city": "Essen"
+    },
+    {
+     "company": "Fresenius",
+     "chief_executive": "Michael Sen",
+     "head_office_city": "Bad Homburg vor der Höhe"
+    },
+    {
+     "company": "Siemens",
+     "chief_executive": "Roland Busch",
+     "head_office_city": "Munich"
+    },
+    {
+     "company": "Airbus",
+     "chief_executive": "Guillaume Faury",
+     "head_office_city": "Blagnac"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "company": "MTU Aero Engines"
+    },
+    {
+     "company": "Symrise"
+    },
+    {
+     "company": "RWE"
+    },
+    {
+     "company": "Fresenius"
+    },
+    {
+     "company": "Siemens"
+    },
+    {
+     "company": "Airbus"
+    }
+   ]
+  },
+  "query": "For each company, find the name of its chief executive and the city of its head office.",
+  "effort": "high",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "rows"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "company",
+       "chief_executive",
+       "head_office_city"
+      ],
+      "properties": {
+       "company": {
+        "type": "string"
+       },
+       "chief_executive": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "head_office_city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:16:44.072Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:17:13.164Z",
+ "costDollars": {
+  "total": 0.5,
+  "emails": 0,
+  "search": 0.3,
+  "agentCompute": 0.2,
+  "phoneNumbers": 0
+ }
+}

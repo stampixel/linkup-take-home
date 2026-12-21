@@ -1,0 +1,95 @@
+{
+ "id": "agent_run_f93ec818a02442b095bc3e99f1546cb1",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "IONOS Group SE is registered with the Amtsgericht Montabaur under HRB 25386, and its registered seat is in Montabaur.",
+  "grounding": [
+   {
+    "field": "structured.register_court",
+    "citations": [
+     {
+      "url": "https://www.ionos-group.com/imprint.html",
+      "title": "Imprint | IONOS Group SE"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.register_number",
+    "citations": [
+     {
+      "url": "https://www.ionos-group.com/imprint.html",
+      "title": "Imprint | IONOS Group SE"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.seat_city",
+    "citations": [
+     {
+      "url": "https://www.ionos-group.com/fileadmin/Publications/Berichte/FY_2025/IONOS_Annual_Report_2025.pdf",
+      "title": "Annual Report 2025"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "seat_city": "Montabaur",
+   "register_court": "Amtsgericht Montabaur",
+   "register_number": "HRB 25386"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "For the German company IONOS Group SE (the listed Ionos holding company): which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "register_court",
+    "register_number",
+    "seat_city"
+   ],
+   "properties": {
+    "seat_city": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "register_court": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "register_number": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "for example HRB 12345"
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:11:29.918Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:11:45.974Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

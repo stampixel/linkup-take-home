@@ -1,0 +1,285 @@
+{
+ "id": "20261220-191041-080888",
+ "query": "For each company, find the name of its chief executive and the city of its head office.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "TotalEnergies: CEO Patrick Pouyanné, head office in Paris La Défense. Air Liquide: CEO François Jackow, head office in Paris. Airbus: head office in Toulouse (confirmed); CEO Lars Wagner is unconfirmed, as support is undated or older than 12 months. Bureau Veritas: head office in Neuilly-sur-Seine (confirmed); CEO Hinda Gharbi is unconfirmed, as support is undated or older than 12 months. Safran: CEO Olivier Andries and head office in Paris are unconfirmed, resting on one unofficial source each (medium confidence). Société Générale: no page supported a CEO, so that question has no answer; its head office city Nanterre is unconfirmed, as sources disagree and neither date nor officialness settles it (low confidence).",
+  "structured": {
+   "rows": [
+    {
+     "company": "TotalEnergies",
+     "chief_executive": "Patrick Pouyanné",
+     "head_office_city": "Paris La Défense"
+    },
+    {
+     "company": "Safran",
+     "chief_executive": "Olivier Andries",
+     "head_office_city": "Paris"
+    },
+    {
+     "company": "Société Générale",
+     "chief_executive": null,
+     "head_office_city": "Nanterre"
+    },
+    {
+     "company": "Air Liquide",
+     "chief_executive": "François Jackow",
+     "head_office_city": "Paris"
+    },
+    {
+     "company": "Airbus",
+     "chief_executive": "Lars Wagner",
+     "head_office_city": "Toulouse"
+    },
+    {
+     "company": "Bureau Veritas",
+     "chief_executive": "Hinda Gharbi",
+     "head_office_city": "Neuilly-sur-Seine"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[4].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[5].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].chief_executive",
+    "citations": [
+     {
+      "url": "https://totalenergies.com/newsroom/brazil-totalenergies-increases-its-stake-from-34-to-49-in-casa-dos-ventos-brazils-no1-wind-power-company/?lang=eng",
+      "title": "Brazil: TotalEnergies Increases its Stake From 34% to 49% in",
+      "published": "2026-12-14",
+      "quote": "\"After four years of successful collaboration, we are pleased to strengthen our partnership with Casa dos Ventos by increasing our stake in the company. This transaction further strengthens our presence in Brazil, one of the world's leading deregulated power markets, with highly competitive wind resources. It also supports our global ambition to achieve more than 100 TWh of annual net power generation by 2030. With Casa dos Ventos, we are well positioned to capture the growth in electricity demand from data centers in Brazil”, **said Patrick Pouyanné, Chairman and CEO of TotalEnergies.**"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[0].head_office_city",
+    "citations": [
+     {
+      "url": "https://fondation.totalenergies.com/en/legal",
+      "title": "Legal | TotalEnergies Foundation",
+      "published": null,
+      "quote": "TotalEnergies S.E. Head office: Tour Coupole - 2, place Jean Millier - 92078 Paris La Défense Cedex - France."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Courbevoie"
+   },
+   {
+    "field": "rows[1].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.webdisclosure.com/press-release/safran-epa-saf-safran-governance-board-of-directors-decisions-concerning-the-chairman-and-chief-executive-officer-tjzalenjOqe",
+      "title": "SAFRAN (EPA:SAF) |",
+      "published": "2026-12-02",
+      "quote": "The Board also proposes the re-appointment of Olivier ANDRIES as a director for a three-year term of office and will confirm his position as Chief Executive Officer for the same period, until the 2030 Annual General Meeting."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[1].head_office_city",
+    "citations": [
+     {
+      "url": "https://graphiq.ai/dossier/safran",
+      "title": "Safran Headquarters &amp; Office Locations | GraphIQ.ai",
+      "published": "2026-11-23",
+      "quote": "Safran's main headquarters office is in Paris, Île-de-France, France."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[2].chief_executive",
+    "citations": [],
+    "confidence": null,
+    "note": "no page supported a value",
+    "checked": [
+     "https://totalenergies.com/sites/g/files/nytnzq121/files/documents/2023-03/Strategy_Sustainability_and_Climate_investor_meeting_2023_transcript.pdf",
+     "https://totalenergies.com/newsroom/brazil-totalenergies-increases-its-stake-from-34-to-49-in-casa-dos-ventos-brazils-no1-wind-power-company/?lang=eng",
+     "https://corporate.totalenergies.us/news?page=1",
+     "https://corporate.totalenergies.us/news",
+     "https://fondation.totalenergies.com/en/legal",
+     "https://corporate.totalenergies.us/news/houston-sabercats-announce-partnership-totalenergies",
+     "https://www.datanyze.com/companies/totalenergies/551257307",
+     "https://en.wikipedia.org/wiki/TotalEnergies",
+     "https://www.webdisclosure.com/press-release/safran-epa-saf-safran-governance-board-of-directors-decisions-concerning-the-chairman-and-chief-executive-officer-tjzalenjOqe",
+     "https://www.finanzwire.com/press-release/safran-epa-saf-safran-governance-board-of-directors-decisions-concerning-the-chairman-and-chief-executive-officer-tjzalenjOqe",
+     "https://news.europawire.eu/safran-maps-2028-chairmanship-change-while-keeping-ceo-olivier-andries-through-2030/2026/12/03/10/18/05/191208/",
+     "https://craft.co/safran-aircraft-engines/locations",
+     "https://www.globaldata.com/company-profile/safran-sa/",
+     "https://graphiq.ai/dossier/safran",
+     "https://www.societegenerale.com/en/group/governance/general-management",
+     "https://www.societegenerale.com/en/sg_gouvernance_member/slawomir-krupa",
+     "https://en.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_G%C3%A9n%C3%A9rale",
+     "https://www.zoominfo.com/hq/societe-generale-office-address/170787105",
+     "https://www.tradewindsdr.com/blog/socit-gnrale-headquarters-and-global-office-locations-insights-from-tradewind-ai",
+     "https://newikis.com/en/Soci%C3%A9t%C3%A9_G%C3%A9n%C3%A9rale"
+    ]
+   },
+   {
+    "field": "rows[2].head_office_city",
+    "citations": [
+     {
+      "url": "https://newikis.com/en/Soci%C3%A9t%C3%A9_G%C3%A9n%C3%A9rale",
+      "title": "Société Générale - Newikis",
+      "published": null,
+      "quote": "Société Générale's head office is in the [Tours Société Générale](https://newikis.com/en/Tours_Soci%C3%A9t%C3%A9_G%C3%A9n%C3%A9rale) in the business district of [La Défense](https://newikis.com/en/La_D%C3%A9fense) in the city of [Nanterre](https://newikis.com/en/Nanterre), west of Paris."
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: Paris"
+   },
+   {
+    "field": "rows[3].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.airliquide.com/group/press-releases-news/2026-07-28/h1-2026-results-acceleration-second-quarter-air-liquide-combines-growth-continuous-performance",
+      "title": "H1 2026 Results: with an acceleration in the second quarter, Air Liquide combines growth with continuous performance improvement | Air Liquide",
+      "published": "2026-07-28",
+      "quote": "**François Jackow, Chief Executive Oﬃcer of the Air Liquide Group,** stated:"
+     },
+     {
+      "url": "https://factrail.ai/organizations/air-liquide",
+      "title": "Air Liquide — overview | Factrail",
+      "published": "2026-11-06",
+      "quote": "François Jackow, appointed CEO on the same date, also holds a directorship with a term through 2026; he oversees the Executive Committee responsible for operational execution."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.airliquide.com/about-air-liquide",
+      "title": "About Air Liquide: Key Facts, Activities, and Global Presence",
+      "published": null,
+      "quote": "Head Office: 75, quai d’Orsay, 75007 Paris, France · Number of employees: About 65,000 employees · Number of countries: 59 countries"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[4].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.airdatanews.com/airbus-announces-new-ceo-of-commercial-aircraft/",
+      "title": "Airbus Announces New CEO of Commercial Aircraft - Air Data News",
+      "published": "2025-07-11",
+      "quote": "The current incumbent, **Christian Scherer**, will step down on December 31 and will be replaced by **Lars Wagner**, who currently serves as CEO of MTU Aero Engines AG, based in Munich."
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months; other values seen: Guillaume Faury"
+   },
+   {
+    "field": "rows[4].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.airbus.com/en/about-us/our-worldwide-presence/airbus-in-europe/airbus-in-france",
+      "title": "Airbus in France | Airbus",
+      "published": null,
+      "quote": "France is one of Airbus’ four founding countries, as well as home to the company’s headquarters facility – which is located in Toulouse."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[5].chief_executive",
+    "citations": [
+     {
+      "url": "https://group.bureauveritas.com/newsroom/changes-bureau-veritas-corporate-governance",
+      "title": "Changes to Bureau Veritas’ corporate governance | Bureau Veritas",
+      "published": null,
+      "quote": "…Cardoso, has decided to appoint Hinda Gharbi as Chief Executive Officer of Bureau Veritas with effect from today, succeeding Didier Michaud-Daniel."
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months"
+   },
+   {
+    "field": "rows[5].head_office_city",
+    "citations": [
+     {
+      "url": "https://lydiaa.bnb.dweb3.wtf/wiki/Bureau_Veritas.html",
+      "title": "Bureau Veritas",
+      "published": null,
+      "quote": "The head office of the group is located in France in Neuilly-sur-Seine near Paris."
+     },
+     {
+      "url": "https://www.cbinsights.com/company/bureau-veritas",
+      "title": "Bureau Veritas - Products, Competitors, Financials, Employees, Headquarters Locations",
+      "published": null,
+      "quote": "It was founded in 1828 and is based in Neuilly-sur-Seine, France."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": [
+   "rows[2].chief_executive"
+  ]
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.020248,
+  "linkup": 0.015,
+  "model": 0.005248
+ },
+ "usage": {
+  "searches": 3,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 27030,
+  "outputTokens": 5090
+ },
+ "seconds": 21.01,
+ "trace": "results/linkup/low/traces/20261220-191041-080888",
+ "error": null
+}

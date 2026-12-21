@@ -1,0 +1,43 @@
+{
+ "system": "linkup",
+ "effort": "high",
+ "task_id": "h-traps-07",
+ "status": "completed",
+ "structured": {
+  "purchase_price": "undisclosed"
+ },
+ "text": "The only finding is unconfirmed: one unofficial source reports that the price Cohere paid to acquire AISLE was undisclosed, and this is held at medium confidence. No official announcement or second source was found to verify this, so the acquisition price remains unanswered; the question cannot be settled from the available evidence.",
+ "fields": {
+  "purchase_price": {
+   "value": "undisclosed",
+   "confidence": "medium",
+   "citations": [
+    "https://brimco.io/news/cohere-acquires-aisle-ai-cybersecurity-startup/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.129846,
+ "seconds": 44.2,
+ "raw_path": "results/linkup/high/h-traps-07.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup/high/traces/20261220-192106-1f468d",
+  "schema_valid": true,
+  "usage": {
+   "searches": 9,
+   "fetches": 20,
+   "rounds": 8,
+   "modelCalls": 38,
+   "inputTokens": 182891,
+   "outputTokens": 7446
+  },
+  "cost_split": {
+   "total": 0.129846,
+   "linkup": 0.065,
+   "model": 0.064846
+  },
+  "agent_status": "completed"
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "id": "agent_run_d6df1a5bdd3040e2adfabaceb0f90765",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Apple's most recent fiscal quarter reported on or before November 30, 2026 was fiscal Q4 2026, ended September 26, 2026, reported November 2, 2026. Total revenue was $114,477,000,000 and GAAP net income was $30,711,000,000.",
+  "grounding": [
+   {
+    "field": "structured.revenue_usd",
+    "citations": [
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm",
+      "title": "Apple Inc. Form 8-K filed November 2, 2026: Exhibit 99.1"
+     },
+     {
+      "url": "https://www.apple.com/newsroom/pdfs/fy2026q4/FY26_Q4_Consolidated_Financial_Statements.pdf",
+      "title": "Apple Inc."
+     },
+     {
+      "url": "https://www.barchart.com/press-releases/8600378/apple-reports-fourth-quarter-results",
+      "title": "Apple reports fourth quarter results"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.net_income_usd",
+    "citations": [
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm",
+      "title": "Apple Inc. Form 8-K filed November 2, 2026: Exhibit 99.1"
+     },
+     {
+      "url": "https://www.apple.com/newsroom/pdfs/fy2026q4/FY26_Q4_Consolidated_Financial_Statements.pdf",
+      "title": "Apple Inc."
+     },
+     {
+      "url": "https://www.barchart.com/press-releases/8600378/apple-reports-fourth-quarter-results",
+      "title": "Apple reports fourth quarter results"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.fiscal_quarter_end",
+    "citations": [
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm",
+      "title": "Apple Inc. Form 8-K filed November 2, 2026: Exhibit 99.1"
+     },
+     {
+      "url": "https://www.apple.com/newsroom/pdfs/fy2026q4/FY26_Q4_Consolidated_Financial_Statements.pdf",
+      "title": "Apple Inc."
+     },
+     {
+      "url": "https://www.barchart.com/press-releases/8600378/apple-reports-fourth-quarter-results",
+      "title": "Apple reports fourth quarter results"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "revenue_usd": 114477000000,
+   "net_income_usd": 30711000000,
+   "fiscal_quarter_end": "2026-09-26"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What were Apple's total revenue and GAAP net income for its most recent fiscal quarter reported on or before 30 November 2026? Answer in US dollars.",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "revenue_usd",
+    "net_income_usd",
+    "fiscal_quarter_end"
+   ],
+   "properties": {
+    "revenue_usd": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "total revenue for the quarter, in US dollars"
+    },
+    "net_income_usd": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "GAAP net income for the quarter, in US dollars; negative for a loss"
+    },
+    "fiscal_quarter_end": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "YYYY-MM-DD"
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:08:18.383Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:08:22.135Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

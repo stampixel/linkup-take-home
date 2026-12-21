@@ -1,0 +1,215 @@
+{
+ "id": "agent_run_d08dd28bad874ceeb950d837eaa07b36",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "For the six companies, the current chief executives and head-office cities are: L'Oréal — Nicolas Hieronimus, Paris; Carrefour — Alexandre Bompard, Massy; Pernod Ricard — Alexandre Ricard, Paris; Axa — Thomas Buberl, Paris; Stellantis — Antonio Filosa, Amsterdam; Michelin — Florent Menegaux, Clermont-Ferrand.",
+  "grounding": [
+   {
+    "field": "structured.rows[0]",
+    "citations": [
+     {
+      "url": "https://loreal.com/",
+      "title": "L'Oréal"
+     },
+     {
+      "url": "https://www.loreal-finance.com/eng/gouvernance",
+      "title": "Gouvernance | L'Oréal Finance"
+     },
+     {
+      "url": "https://www.loreal-finance.com/en/annual-report-2025/governance/",
+      "title": "Corporate Governance | L'Oréal Finance"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1]",
+    "citations": [
+     {
+      "url": "https://carrefour.fr/",
+      "title": "Carrefour"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2]",
+    "citations": [
+     {
+      "url": "https://pernod-ricard.com/",
+      "title": "Pernod Ricard"
+     },
+     {
+      "url": "https://www.pernod-ricard.com/en/our-group/our-governance",
+      "title": "Our Governance | Pernod Ricard"
+     },
+     {
+      "url": "https://www.pernod-ricard.com/system/files/2026-11/Pernod_Ricard_IAR26_English.pdf",
+      "title": "Pernod Ricard Integrated Annual Report FY26"
+     },
+     {
+      "url": "https://www.pernod-ricard.com/system/files/2026-10/4%20-%20Information%20on%20the%20CEO%20and%20the%20Directors.pdf",
+      "title": "2.1.2.5 Additional information on members of the Board of Directors"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3]",
+    "citations": [
+     {
+      "url": "https://axa.com/",
+      "title": "AXA"
+     },
+     {
+      "url": "https://www.axa.com/en/about-us/profile/thomas-buberl",
+      "title": "Thomas Buberl"
+     },
+     {
+      "url": "https://www.axa.com/en/about-us/executive-management",
+      "title": "Executive Management | AXA"
+     },
+     {
+      "url": "https://www.axa.com/en/press/press-releases/axa-announces-the-results-of-its-2026-shareholders-meeting",
+      "title": "AXA announces the results of its Shareholders' Meeting | AXA"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[4]",
+    "citations": [
+     {
+      "url": "https://stellantis.com/",
+      "title": "Stellantis"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[5]",
+    "citations": [
+     {
+      "url": "https://michelin.com/",
+      "title": "Michelin"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "company": "L'Oréal",
+     "chief_executive": "Nicolas Hieronimus",
+     "head_office_city": "Paris"
+    },
+    {
+     "company": "Carrefour",
+     "chief_executive": "Alexandre Bompard",
+     "head_office_city": "Massy"
+    },
+    {
+     "company": "Pernod Ricard",
+     "chief_executive": "Alexandre Ricard",
+     "head_office_city": "Paris"
+    },
+    {
+     "company": "Axa",
+     "chief_executive": "Thomas Buberl",
+     "head_office_city": "Paris"
+    },
+    {
+     "company": "Stellantis",
+     "chief_executive": "Antonio Filosa",
+     "head_office_city": "Amsterdam"
+    },
+    {
+     "company": "Michelin",
+     "chief_executive": "Florent Menegaux",
+     "head_office_city": "Clermont-Ferrand"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "company": "L'Oréal"
+    },
+    {
+     "company": "Carrefour"
+    },
+    {
+     "company": "Pernod Ricard"
+    },
+    {
+     "company": "Axa"
+    },
+    {
+     "company": "Stellantis"
+    },
+    {
+     "company": "Michelin"
+    }
+   ]
+  },
+  "query": "For each company, find the name of its chief executive and the city of its head office.",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "rows"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "company",
+       "chief_executive",
+       "head_office_city"
+      ],
+      "properties": {
+       "company": {
+        "type": "string"
+       },
+       "chief_executive": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "head_office_city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:08:45.238Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:09:00.298Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

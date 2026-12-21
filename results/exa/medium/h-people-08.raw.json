@@ -1,0 +1,199 @@
+{
+ "id": "agent_run_2cd839f35ce3416c825ca389806b93da",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Current employer and title for each person as of 2026-12-21, based on leadership appointment announcements that also identify their prior employers.",
+  "grounding": [
+   {
+    "field": "structured.rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://www.newswire.ca/news-releases/zafin-appoints-former-ibm-global-consulting-executive-dave-mccann-as-chief-revenue-officer-849901241.html",
+      "title": "Zafin appoints Dave McCann as Chief Revenue Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://www.newswire.ca/news-releases/zafin-appoints-former-ibm-global-consulting-executive-dave-mccann-as-chief-revenue-officer-849901241.html",
+      "title": "Zafin appoints Dave McCann as Chief Revenue Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://stavtar.com/resource/stavtar-appoints-former-fis-capital-markets-cto-randy-guy-as-chief-technology-officer/",
+      "title": "Stavtar appoints Randy Guy as Chief Technology Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://stavtar.com/resource/stavtar-appoints-former-fis-capital-markets-cto-randy-guy-as-chief-technology-officer/",
+      "title": "Stavtar appoints Randy Guy as Chief Technology Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/parkview-dental-partners-appoints-jon-gregoire-as-chief-executive-officer-302927258.html",
+      "title": "Parkview Dental Partners appoints Jon Gregoire as Chief Executive Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/parkview-dental-partners-appoints-jon-gregoire-as-chief-executive-officer-302927258.html",
+      "title": "Parkview Dental Partners appoints Jon Gregoire as Chief Executive Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://www.paessler.com/press/pressreleases/paessler-appoints-tim-west-as-cro-and-darren-yetzer-as-channel-chief",
+      "title": "Paessler appoints Tim West as Chief Revenue Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://www.paessler.com/press/pressreleases/paessler-appoints-tim-west-as-cro-and-darren-yetzer-as-channel-chief",
+      "title": "Paessler appoints Tim West as Chief Revenue Officer"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "person": "Dave McCann",
+     "current_title": "Chief Revenue Officer",
+     "previously_at": "IBM Consulting",
+     "current_employer": "Zafin"
+    },
+    {
+     "person": "Randy Guy",
+     "current_title": "Chief Technology Officer",
+     "previously_at": "FIS",
+     "current_employer": "Stavtar"
+    },
+    {
+     "person": "Jon Gregoire",
+     "current_title": "Chief Executive Officer",
+     "previously_at": "P1 Dental Partners",
+     "current_employer": "Parkview Dental Partners"
+    },
+    {
+     "person": "Tim West",
+     "current_title": "Chief Revenue Officer",
+     "previously_at": "ConnectWise",
+     "current_employer": "Paessler"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "person": "Dave McCann",
+     "previously_at": "IBM Consulting"
+    },
+    {
+     "person": "Randy Guy",
+     "previously_at": "FIS"
+    },
+    {
+     "person": "Jon Gregoire",
+     "previously_at": "P1 Dental Partners"
+    },
+    {
+     "person": "Tim West",
+     "previously_at": "ConnectWise"
+    }
+   ]
+  },
+  "query": "For each person, find where they work now and their current job title.",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "rows"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "person",
+       "previously_at",
+       "current_employer",
+       "current_title"
+      ],
+      "properties": {
+       "person": {
+        "type": "string"
+       },
+       "current_title": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "previously_at": {
+        "type": "string"
+       },
+       "current_employer": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:10:21.360Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:10:42.972Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "id": "20261220-191715-f87e96",
+ "query": "Who is the current Chief Executive Officer of Dollar General?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "The only fact available is unconfirmed: a source names Jeff Owen as Dollar General's CEO, but with medium confidence because the support is undated or more than 12 months old. Given today's date of 2026-12-20, I cannot verify that he is still in the role or whether he has left or been replaced recently, so the current CEO is not confirmed by these facts.",
+  "structured": {
+   "name": "Jeff Owen"
+  },
+  "grounding": [
+   {
+    "field": "name",
+    "citations": [
+     {
+      "url": "https://investor.dollargeneral.com/websites/dollargeneral/English/2120/us-press-release.html?airportNewsID=2086996a-24ad-4c58-87bb-f791df4d4658",
+      "title": "Dollar General Corporation Announces CEO Transition Plan",
+      "published": null,
+      "quote": "The Board is looking forward to continuing this strong trajectory under the leadership of · Jeff Owen, who is a strategic thinker, strong collaborator and proven leader known for his motivational leadership and deep knowledge of DG."
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months; other values seen: Jerry W. \"JJ\" Fleeman, Jr., Todd Vasos"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.071578,
+  "linkup": 0.037,
+  "model": 0.034578
+ },
+ "usage": {
+  "searches": 6,
+  "fetches": 8,
+  "rounds": 4,
+  "modelCalls": 18,
+  "inputTokens": 82907,
+  "outputTokens": 6500
+ },
+ "seconds": 24.68,
+ "trace": "results/linkup/medium/traces/20261220-191715-f87e96",
+ "error": null
+}

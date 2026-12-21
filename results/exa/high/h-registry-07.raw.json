@@ -1,0 +1,92 @@
+{
+ "id": "agent_run_4c540366ac274a76aa05fbccfc5030df",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 60,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 2
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "",
+  "grounding": [
+   {
+    "field": "structured.register_court",
+    "citations": [
+     {
+      "url": "https://www.ionos-group.com/fileadmin/Publications/Berichte/IONOS_Prospekt_20230127.PDF"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.register_number",
+    "citations": [
+     {
+      "url": "https://www.ionos-group.com/imprint.html"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.seat_city",
+    "citations": [
+     {
+      "url": "https://www.ionos-group.com/fileadmin/Corporate_Governance/Satzung/Articles_IONOS_Group_SE_September_2026.pdf"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "seat_city": "Montabaur",
+   "register_court": "Amtsgericht Montabaur",
+   "register_number": "HRB 25386"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "For the German company IONOS Group SE (the listed Ionos holding company): which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+  "effort": "high",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "register_court",
+    "register_number",
+    "seat_city"
+   ],
+   "properties": {
+    "seat_city": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "register_court": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "register_number": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "for example HRB 12345"
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:16:18.699Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:16:27.088Z",
+ "costDollars": {
+  "total": 0.5,
+  "emails": 0,
+  "search": 0.3,
+  "agentCompute": 0.2,
+  "phoneNumbers": 0
+ }
+}

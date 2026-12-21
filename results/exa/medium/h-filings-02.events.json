@@ -1,0 +1,344 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_02517d2c369f4c13a261287d17b545fb",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:11:39.865Z"
+  },
+  "t": 0.246
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_02517d2c369f4c13a261287d17b545fb",
+   "status": "running"
+  },
+  "t": 0.246
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_02517d2c369f4c13a261287d17b545fb_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "70a09642-8f2e-45dc-97fd-4c6b60557d9b",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_02517d2c369f4c13a261287d17b545fb",
+   "output_index": 0
+  },
+  "t": 4.968
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_02517d2c369f4c13a261287d17b545fb_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_02517d2c369f4c13a261287d17b545fb",
+   "output_index": 0
+  },
+  "t": 4.968
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bookingholdings.com/wp-content/uploads/2026/11/Q3-26-BKNG-Earnings-Release-Final.pdf",
+    "title": "Q3-26 BKNG Earnings Release",
+    "callId": "70a09642-8f2e-45dc-97fd-4c6b60557d9b"
+   }
+  },
+  "t": 4.968
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm",
+    "title": "Booking Holdings Inc. Form 10-Q for the period ended September 30, 2026",
+    "callId": "70a09642-8f2e-45dc-97fd-4c6b60557d9b"
+   }
+  },
+  "t": 4.968
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.morningstar.com/stocks/xswx/bkng/earnings",
+    "title": "BKNG - Booking Holdings Inc Earnings Reports, Summaries & Call Transcripts | Morningstar",
+    "callId": "70a09642-8f2e-45dc-97fd-4c6b60557d9b"
+   }
+  },
+  "t": 4.968
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1075531/0001075531-26-000044.txt",
+    "callId": "70a09642-8f2e-45dc-97fd-4c6b60557d9b"
+   }
+  },
+  "t": 4.968
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://fortune.com/company-assets/777/quartr/slides-f891d51f6070a463004bf9a65db29727-2026-11-03-22-35-12.pdf",
+    "title": "BKNG Quarterly Earnings Presentation (Q3 2026)",
+    "callId": "70a09642-8f2e-45dc-97fd-4c6b60557d9b"
+   }
+  },
+  "t": 4.968
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://ir.bookingholdings.com/financials/sec-filings/sec-filings-details/default.aspx?FilingId=19900188",
+    "title": "Booking Holdings Inc. - Financials - SEC Filings - SEC Filings Details",
+    "callId": "70a09642-8f2e-45dc-97fd-4c6b60557d9b"
+   }
+  },
+  "t": 4.968
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://ir.bookingholdings.com/events-and-presentations/event-details/2026/Q3-2026-Booking-Holdings-Earnings-Conference-Call/default.aspx",
+    "title": "Booking Holdings Inc. - Q3 2026 Booking Holdings Earnings Conference Call",
+    "callId": "70a09642-8f2e-45dc-97fd-4c6b60557d9b"
+   }
+  },
+  "t": 4.968
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://ir.bookingholdings.com/overview/default.aspx",
+    "title": "Booking Holdings Inc. - Investor Relations",
+    "callId": "70a09642-8f2e-45dc-97fd-4c6b60557d9b"
+   }
+  },
+  "t": 4.968
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://ir.bookingholdings.com/news/news-details/2026/Booking-Holdings-to-Make-Third-Quarter-2026-Earnings-Press-Release-Available-on-Companys-Investor-Relations-Website-on-November-3/default.aspx",
+    "title": "Booking Holdings Inc. - Booking Holdings to Make Third Quarter 2026 Earnings Press Release Available on Company's Investor Relations Website on November 3",
+    "callId": "70a09642-8f2e-45dc-97fd-4c6b60557d9b"
+   }
+  },
+  "t": 4.968
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://ir.bookingholdings.com/overview/",
+    "title": "Booking Holdings Inc. - Investor Relations",
+    "callId": "70a09642-8f2e-45dc-97fd-4c6b60557d9b"
+   }
+  },
+  "t": 4.968
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "70a09642-8f2e-45dc-97fd-4c6b60557d9b"
+  },
+  "t": 4.968
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Booking Holdings' Q3 2026 results",
+   "tool": "search",
+   "callId": "70a09642-8f2e-45dc-97fd-4c6b60557d9b"
+  },
+  "t": 4.968
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_02517d2c369f4c13a261287d17b545fb_1",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "493c8207-7e27-4ec3-a7db-f87f8a16a851",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_02517d2c369f4c13a261287d17b545fb",
+   "output_index": 1
+  },
+  "t": 8.53
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_02517d2c369f4c13a261287d17b545fb_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_02517d2c369f4c13a261287d17b545fb",
+   "output_index": 1
+  },
+  "t": 8.53
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bookingholdings.com/wp-content/uploads/2026/11/Q3-26-BKNG-Earnings-Release-Final.pdf",
+    "title": "Q3-26 BKNG Earnings Release",
+    "callId": "493c8207-7e27-4ec3-a7db-f87f8a16a851"
+   }
+  },
+  "t": 8.53
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm",
+    "title": "Booking Holdings Inc. Form 10-Q for the period ended September 30, 2026",
+    "callId": "493c8207-7e27-4ec3-a7db-f87f8a16a851"
+   }
+  },
+  "t": 8.53
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting Booking Holdings' Q3 2026 revenue and net income",
+   "tool": "contents",
+   "callId": "493c8207-7e27-4ec3-a7db-f87f8a16a851"
+  },
+  "t": 8.53
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_02517d2c369f4c13a261287d17b545fb",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Booking Holdings’ most recent fiscal quarter reported by November 30, 2026 was the quarter ended September 30, 2026. Total revenue was $8,893,000,000 and GAAP net income was $2,717,000,000.",
+    "grounding": [
+     {
+      "field": "structured.revenue_usd",
+      "citations": [
+       {
+        "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm",
+        "title": "Booking Holdings Inc. Form 10-Q for the period ended September 30, 2026"
+       },
+       {
+        "url": "https://www.bookingholdings.com/wp-content/uploads/2026/11/Q3-26-BKNG-Earnings-Release-Final.pdf",
+        "title": "Booking Holdings Reports Third Quarter 2026 Financial Results"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.net_income_usd",
+      "citations": [
+       {
+        "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm",
+        "title": "Booking Holdings Inc. Form 10-Q for the period ended September 30, 2026"
+       },
+       {
+        "url": "https://www.bookingholdings.com/wp-content/uploads/2026/11/Q3-26-BKNG-Earnings-Release-Final.pdf",
+        "title": "Booking Holdings Reports Third Quarter 2026 Financial Results"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.fiscal_quarter_end",
+      "citations": [
+       {
+        "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm",
+        "title": "Booking Holdings Inc. Form 10-Q for the period ended September 30, 2026"
+       },
+       {
+        "url": "https://www.bookingholdings.com/wp-content/uploads/2026/11/Q3-26-BKNG-Earnings-Release-Final.pdf",
+        "title": "Booking Holdings Reports Third Quarter 2026 Financial Results"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "revenue_usd": 8893000000,
+     "net_income_usd": 2717000000,
+     "fiscal_quarter_end": "2026-09-30"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "What were Booking Holdings's total revenue and GAAP net income for its most recent fiscal quarter reported on or before 30 November 2026? Answer in US dollars.",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "revenue_usd",
+      "net_income_usd",
+      "fiscal_quarter_end"
+     ],
+     "properties": {
+      "revenue_usd": {
+       "type": [
+        "number",
+        "null"
+       ],
+       "description": "total revenue for the quarter, in US dollars"
+      },
+      "net_income_usd": {
+       "type": [
+        "number",
+        "null"
+       ],
+       "description": "GAAP net income for the quarter, in US dollars; negative for a loss"
+      },
+      "fiscal_quarter_end": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "YYYY-MM-DD"
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:11:39.865Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:11:51.052Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 11.507
+ }
+]

@@ -1,0 +1,86 @@
+{
+ "id": "20261220-190808-b62802",
+ "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company Chapsvision?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The SIREN number of Chapsvision is 851035329, and the postal code of its registered office is 92150. The creation date is unconfirmed: a single unofficial source gives 2019-05-16, but this is only medium confidence and could not be verified against an official register.",
+  "structured": {
+   "siren": "851035329",
+   "registered_office_postal_code": "92150",
+   "creation_date": "2019-05-16"
+  },
+  "grounding": [
+   {
+    "field": "siren",
+    "citations": [
+     {
+      "url": "https://www.chapsvision.com/fr/mentions-legales/",
+      "title": "Mentions légales - ChapsVision",
+      "published": null,
+      "quote": "La société ChapsVision, société par actions simplifiée au capital de 34 639 726,15 €, ayant son siège social au 4 rue du Port aux Vins à Suresnes (92150) – France, enregistrée au RCS de Nanterre sous le n° 851 035 329 et ayant pour…"
+     },
+     {
+      "url": "https://fr.wikipedia.org/wiki/ChapsVision",
+      "title": "ChapsVision — Wikipédia",
+      "published": null,
+      "quote": "SIREN: 851035329 · Site web: www.chapsvision.fr · Chiffre d'affaires: 200 M€ (2024) · ChapsVision est une entreprise française, éditrice de logiciels d'analyse des données et…"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "registered_office_postal_code",
+    "citations": [
+     {
+      "url": "https://www.chapsvision.com/fr/mentions-legales/",
+      "title": "Mentions légales - ChapsVision",
+      "published": null,
+      "quote": "La société ChapsVision, société par actions simplifiée au capital de 34 639 726,15 €, ayant son siège social au 4 rue du Port aux Vins à Suresnes (92150) – France"
+     },
+     {
+      "url": "https://www.contract-factory.com/infosocietes/chapsvision-851035329",
+      "title": "CHAPSVISION - Recherche d'entreprise gratuite | Contract-Factory",
+      "published": null,
+      "quote": "Son siège social est situé au 4 RUE DU PORT AUX VINS, 92150 SURESNES."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "creation_date",
+    "citations": [
+     {
+      "url": "https://france.welipro.com/entreprise/chapsvision-851035329",
+      "title": "CHAPSVISION : chiffre d&#039;affaires, bilans, SIREN 851 035 329",
+      "published": null,
+      "quote": "Numéro actif, attribué le 16/05/2019."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006658,
+  "linkup": 0.005,
+  "model": 0.001658
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 10655,
+  "outputTokens": 1184
+ },
+ "seconds": 7.76,
+ "trace": "results/linkup/low/traces/20261220-190808-b62802",
+ "error": null
+}

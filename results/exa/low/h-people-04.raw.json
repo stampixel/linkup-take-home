@@ -1,0 +1,159 @@
+{
+ "id": "agent_run_25d6a9a1f4684f9faba96eac9af474b8",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Current employers and titles as of December 21, 2026. Alexander Barnett’s NAHQ appointment was effective December 14, 2026; David Cooperman’s Bazooka Brands appointment was effective November 10, 2026.",
+  "grounding": [
+   {
+    "field": "structured.rows[0]",
+    "citations": [
+     {
+      "url": "https://svrn.net/news/patrick-okain-svrn-chief-operating-officer",
+      "title": "SVRN welcomes Patrick O’Kain as Chief Operating Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1]",
+    "citations": [
+     {
+      "url": "https://www.iboss.com/news/allan-camhi-vp-americas-sales",
+      "title": "iboss Appoints Allan Camhi as Vice President, Americas Sales"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2]",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/bazooka-brands-appoints-david-cooperman-as-chief-financial-officer-302959798.html",
+      "title": "Bazooka Brands Appoints David Cooperman as Chief Financial Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3]",
+    "citations": [
+     {
+      "url": "https://www.bentoncourier.com/online_features/press_releases/nahq-welcomes-alexander-barnett-as-chief-financial-officer/article_a42f00a1-a19c-5e3f-a6fb-709bce8b0985.html",
+      "title": "NAHQ Welcomes Alexander Barnett as Chief Financial Officer"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "person": "Patrick O'Kain",
+     "current_title": "Chief Operating Officer",
+     "previously_at": "Borderless Capital",
+     "current_employer": "SVRN"
+    },
+    {
+     "person": "Allan Camhi",
+     "current_title": "Vice President, Americas Sales",
+     "previously_at": "Tanium",
+     "current_employer": "iboss"
+    },
+    {
+     "person": "David Cooperman",
+     "current_title": "Chief Financial Officer",
+     "previously_at": "Hunter Douglas",
+     "current_employer": "Bazooka Brands"
+    },
+    {
+     "person": "Alexander Barnett",
+     "current_title": "Chief Financial Officer",
+     "previously_at": "Core Education Services",
+     "current_employer": "National Association for Healthcare Quality (NAHQ)"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "person": "Patrick O'Kain",
+     "previously_at": "Borderless Capital"
+    },
+    {
+     "person": "Allan Camhi",
+     "previously_at": "Tanium"
+    },
+    {
+     "person": "David Cooperman",
+     "previously_at": "Hunter Douglas"
+    },
+    {
+     "person": "Alexander Barnett",
+     "previously_at": "Core Education Services"
+    }
+   ]
+  },
+  "query": "For each person, find where they work now and their current job title.",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "rows"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "person",
+       "previously_at",
+       "current_employer",
+       "current_title"
+      ],
+      "properties": {
+       "person": {
+        "type": "string"
+       },
+       "current_title": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "previously_at": {
+        "type": "string"
+       },
+       "current_employer": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:07:32.334Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:07:43.811Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

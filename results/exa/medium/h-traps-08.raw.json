@@ -1,0 +1,62 @@
+{
+ "id": "agent_run_7aec837a79da40f3ae4b782424eb1ea9",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Avanade and independent reporting stated that the financial terms of the Robiquity acquisition were not disclosed, so no purchase price is publicly available.",
+  "grounding": [
+   {
+    "field": "structured.purchase_price",
+    "citations": [
+     {
+      "url": "https://www.avanade.com/en/newsroom/avanade-to-acquire-robiquity",
+      "title": "Avanade acquires Robiquity | Avanade"
+     },
+     {
+      "url": "https://www.thecaptable.co.uk/article/avanade-agrees-to-buy-manchester-s-robiquity-four-years-after-growth-capital-partners-backed-the-automation-firm",
+      "title": "Avanade agrees to buy Manchester's Robiquity four years after Growth Capital Partners backed the automation firm"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "purchase_price": "Undisclosed"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "How much did Avanade pay to acquire Robiquity?",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "purchase_price"
+   ],
+   "properties": {
+    "purchase_price": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:15:43.733Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:15:53.012Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

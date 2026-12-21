@@ -1,0 +1,78 @@
+{
+ "id": "20261220-191706-33a0d8",
+ "query": "Who is the current Chief Executive Officer of Apple, and on what date did they take up the role?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "According to the confirmed facts, the current CEO of Apple Inc. is John Ternus, who took up the role on September 1, 2026.",
+  "structured": {
+   "name": "John Ternus",
+   "start_date": "2026-09-01"
+  },
+  "grounding": [
+   {
+    "field": "name",
+    "citations": [
+     {
+      "url": "https://www.apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/",
+      "title": "Tim Cook to become Apple Executive Chairman John Ternus to become Apple CEO - Apple",
+      "published": "2026-09-01",
+      "quote": "Apple announced that Tim Cook will become executive chairman of Apple's board of directors and John Ternus, senior vice president of Hardware Engineering, will become Apple's next chief executive officer effective on September 1, 2026."
+     },
+     {
+      "url": "https://unanswered.io/guide/tim-cook-stepping-down-apple-ceo",
+      "title": "Why is Tim Cook stepping down as Apple's CEO? · Unanswered",
+      "published": "2026-12-14",
+      "quote": "The planned leadership transition took effect on September 1, 2026, making John Ternus Apple's CEO and Cook its executive chairman.[1][3]"
+     },
+     {
+      "url": "https://mac-history.net/john-ternus-apple-ceo/",
+      "title": "John Ternus Takes Over from Tim Cook: Who Is the New Man at the Top of Apple? – Mac-History.net",
+      "published": "2026-12-14",
+      "quote": "On September 1, 2026, John Ternus succeeded Tim Cook as chief executive officer of Apple."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "start_date",
+    "citations": [
+     {
+      "url": "https://www.apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/",
+      "title": "Tim Cook to become Apple Executive Chairman John Ternus to become Apple CEO - Apple",
+      "published": "2026-04-20",
+      "quote": "John Ternus, senior vice president of Hardware Engineering, will become Apple's next chief executive officer effective on September 1, 2026."
+     },
+     {
+      "url": "https://mac-history.net/john-ternus-apple-ceo/",
+      "title": "John Ternus Takes Over from Tim Cook: Who Is the New Man at the Top of Apple? – Mac-History.net",
+      "published": "2026-12-14",
+      "quote": "On September 1, 2026, John Ternus succeeded Tim Cook as CEO of Apple."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.039202,
+  "linkup": 0.016,
+  "model": 0.023201
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 6,
+  "rounds": 3,
+  "modelCalls": 12,
+  "inputTokens": 54663,
+  "outputTokens": 4261
+ },
+ "seconds": 20.44,
+ "trace": "results/linkup/medium/traces/20261220-191706-33a0d8",
+ "error": null
+}

@@ -1,0 +1,62 @@
+{
+ "id": "agent_run_0cc6b2b0e5314d6e9c88b0f13f77d333",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "As of December 21, 2026, Dollar General’s CEO is Todd J. Vasos. The company announced that Jerry W. “JJ” Fleeman Jr. will succeed him effective January 1, 2027.",
+  "grounding": [
+   {
+    "field": "structured.name",
+    "citations": [
+     {
+      "url": "https://investor.dollargeneral.com/corporate-governance/management-team",
+      "title": "Dollar General Management Team"
+     },
+     {
+      "url": "https://investor.dollargeneral.com/news-detail/dollar-general-corporation-appoints-jerry-w-jj-fleeman-jr-as-chief-executive-officer/585e9fa2-81f8-40ba-95ce-99e12d5aaadf",
+      "title": "Dollar General Corporation Appoints Jerry W. “JJ” Fleeman Jr., as Chief Executive Officer"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "name": "Todd J. Vasos"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Who is the current Chief Executive Officer of Dollar General?",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "name"
+   ],
+   "properties": {
+    "name": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:15:26.141Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:15:38.261Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

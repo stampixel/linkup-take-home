@@ -1,0 +1,63 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "h-filings-04",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 11031000000.0,
+  "net_income_usd": 8101000000.000001,
+  "fiscal_quarter_end": "2026-10-02"
+ },
+ "text": "SanDisk's most recent fiscal quarter reported on or before 30 November 2026 ended 2026-10-02. Its total revenue for that quarter was $11,031 million, and its GAAP net income was $8.101 billion.",
+ "fields": {
+  "revenue_usd": {
+   "value": 11031000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://www.advfn.com/stock-market/NASDAQ/SNDK/stock-news/99590741/sandisk-reports-fiscal-first-quarter-2027-financia",
+    "https://www.stocktitan.net/sec-filings/SNDK/8-k-sandisk-corp-reports-material-event-bae926a30b62.html"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 8101000000.000001,
+   "confidence": "high",
+   "citations": [
+    "https://www.stocktitan.net/sec-filings/SNDK/8-k-sandisk-corp-reports-material-event-bae926a30b62.html",
+    "https://www.advfn.com/stock-market/NASDAQ/SNDK/stock-news/99590741/sandisk-reports-fiscal-first-quarter-2027-financia"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-10-02",
+   "confidence": "high",
+   "citations": [
+    "https://investor.sandisk.com/news-releases/news-release-details/sandisk-reports-fiscal-first-quarter-2027-financial-results"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.01444,
+ "seconds": 11.6,
+ "raw_path": "results/linkup/low/h-filings-04.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-190842-39393e",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 24433,
+   "outputTokens": 1993
+  },
+  "cost_split": {
+   "total": 0.01444,
+   "linkup": 0.011,
+   "model": 0.00344
+  },
+  "agent_status": "completed"
+ }
+}

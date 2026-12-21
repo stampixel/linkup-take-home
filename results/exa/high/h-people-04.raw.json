@@ -1,0 +1,191 @@
+{
+ "id": "agent_run_b1da9eb655d841d1a2e8893d3446a631",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 60,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 2
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "",
+  "grounding": [
+   {
+    "field": "structured.rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://www.linkedin.com/in/patrick-okain"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://www.linkedin.com/in/patrick-okain"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://www.linkedin.com/in/allancamhi"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://www.linkedin.com/in/allancamhi"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://www.linkedin.com/in/davidcooperman1"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://www.linkedin.com/in/davidcooperman1"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://www.nahq.org/news-media/news/nahq-welcomes-alexander-barnett-as-chief-financial-officer/"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://www.nahq.org/news-media/news/nahq-welcomes-alexander-barnett-as-chief-financial-officer/"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "person": "Patrick O'Kain",
+     "current_title": "Chief Operating Officer",
+     "previously_at": "Borderless Capital",
+     "current_employer": "SVRN"
+    },
+    {
+     "person": "Allan Camhi",
+     "current_title": "Vice President of Sales",
+     "previously_at": "Tanium",
+     "current_employer": "iboss"
+    },
+    {
+     "person": "David Cooperman",
+     "current_title": "Chief Financial Officer",
+     "previously_at": "Hunter Douglas",
+     "current_employer": "Bazooka Candy Brands"
+    },
+    {
+     "person": "Alexander Barnett",
+     "current_title": "Chief Financial Officer",
+     "previously_at": "Core Education Services",
+     "current_employer": "National Association for Healthcare Quality (NAHQ)"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "person": "Patrick O'Kain",
+     "previously_at": "Borderless Capital"
+    },
+    {
+     "person": "Allan Camhi",
+     "previously_at": "Tanium"
+    },
+    {
+     "person": "David Cooperman",
+     "previously_at": "Hunter Douglas"
+    },
+    {
+     "person": "Alexander Barnett",
+     "previously_at": "Core Education Services"
+    }
+   ]
+  },
+  "query": "For each person, find where they work now and their current job title.",
+  "effort": "high",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "rows"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "person",
+       "previously_at",
+       "current_employer",
+       "current_title"
+      ],
+      "properties": {
+       "person": {
+        "type": "string"
+       },
+       "current_title": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "previously_at": {
+        "type": "string"
+       },
+       "current_employer": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:16:10.702Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:16:30.465Z",
+ "costDollars": {
+  "total": 0.5,
+  "emails": 0,
+  "search": 0.3,
+  "agentCompute": 0.2,
+  "phoneNumbers": 0
+ }
+}

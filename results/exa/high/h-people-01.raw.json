@@ -1,0 +1,191 @@
+{
+ "id": "agent_run_f8918e0780da4f56bf893325f584c8b9",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 60,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 2
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "",
+  "grounding": [
+   {
+    "field": "structured.rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://www.onec1.com/who-we-are/leadership/vikesh-gumpalli"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://www.onec1.com/who-we-are/leadership/vikesh-gumpalli"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/cerifi-appoints-chris-ball-as-chief-executive-officer-302955910.html"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/cerifi-appoints-chris-ball-as-chief-executive-officer-302955910.html"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://www.maptician.com/news/trey-hicks-joins-maptician-as-vice-president-of-strategic-partnerships-and-growth/"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://www.maptician.com/news/trey-hicks-joins-maptician-as-vice-president-of-strategic-partnerships-and-growth/"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://www.linkedin.com/in/grantroach"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://www.linkedin.com/in/grantroach"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "person": "Vikesh Gumpalli",
+     "current_title": "Chief Executive Officer",
+     "previously_at": "NTT DATA",
+     "current_employer": "C1"
+    },
+    {
+     "person": "Chris Ball",
+     "current_title": "Chief Executive Officer",
+     "previously_at": "6sense",
+     "current_employer": "CeriFi"
+    },
+    {
+     "person": "Trey Hicks",
+     "current_title": "Vice President of Strategic Partnerships and Growth",
+     "previously_at": "Visix Inc.",
+     "current_employer": "Maptician"
+    },
+    {
+     "person": "Grant Roach",
+     "current_title": "Vice President",
+     "previously_at": "Ares Management",
+     "current_employer": "Weatherford Capital"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "person": "Vikesh Gumpalli",
+     "previously_at": "NTT DATA"
+    },
+    {
+     "person": "Chris Ball",
+     "previously_at": "6sense"
+    },
+    {
+     "person": "Trey Hicks",
+     "previously_at": "Visix Inc."
+    },
+    {
+     "person": "Grant Roach",
+     "previously_at": "Ares Management"
+    }
+   ]
+  },
+  "query": "For each person, find where they work now and their current job title.",
+  "effort": "high",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "rows"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "person",
+       "previously_at",
+       "current_employer",
+       "current_title"
+      ],
+      "properties": {
+       "person": {
+        "type": "string"
+       },
+       "current_title": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "previously_at": {
+        "type": "string"
+       },
+       "current_employer": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:16:10.718Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:16:27.813Z",
+ "costDollars": {
+  "total": 0.5,
+  "emails": 0,
+  "search": 0.3,
+  "agentCompute": 0.2,
+  "phoneNumbers": 0
+ }
+}

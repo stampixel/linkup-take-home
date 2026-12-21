@@ -1,0 +1,58 @@
+{
+ "id": "agent_run_89fb83483bb24975ac45e0107f60c238",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "CzechCrunch estimated the transaction at about $350 million (CZK 7.6 billion), primarily paid in Cohere shares; the companies did not disclose the exact financial terms.",
+  "grounding": [
+   {
+    "field": "structured.purchase_price",
+    "citations": [
+     {
+      "url": "https://meridianews.org/articles/cmwbf8h6j00krq3izdfxjkmhw",
+      "title": "Ondřej Vlček's Two-Year-Old Startup Sold for 7.6 Billion"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "purchase_price": "Approximately $350 million (estimated; exact terms were not disclosed)."
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "How much did Cohere pay to acquire AISLE?",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "purchase_price"
+   ],
+   "properties": {
+    "purchase_price": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:15:38.770Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:15:52.688Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

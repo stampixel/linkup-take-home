@@ -1,0 +1,231 @@
+{
+ "id": "agent_run_2ffe667eeb684afd99d31ebaaa0a744f",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Identified the current chief executive and head-office city for each requested company.",
+  "grounding": [
+   {
+    "field": "structured.rows[0]",
+    "citations": [
+     {
+      "url": "https://emcorgroup.com/about-us/executive-team/anthony-j-guzzi",
+      "title": "EMCOR Group, Inc. | Anthony J. Guzzi, President and COO of EMCOR Group"
+     },
+     {
+      "url": "https://www.forbes.com/companies/emcor-group/",
+      "title": "EMCOR Group | EME Stock Price, Company Overview & News"
+     },
+     {
+      "url": "https://www.reuters.com/markets/companies/EME.C/",
+      "title": "EMCOR Group Inc"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1]",
+    "citations": [
+     {
+      "url": "https://www.waters.com/nextgen/en/about-waters/leadership.html",
+      "title": "Waters Corporation Leadership | Executive Management & Board of Directors  | Waters"
+     },
+     {
+      "url": "https://ir.waters.com/About/Why-Waters/default.aspx",
+      "title": "Why Waters? - Waters"
+     },
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/1000697/000119312526062604/d778470d10k.htm",
+      "title": "10-K"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2]",
+    "citations": [
+     {
+      "url": "https://www.chrobinson.com/en-us/contact/find-an-office/",
+      "title": "Office Locations | C.H. Robinson"
+     },
+     {
+      "url": "https://www.chrobinson.com/en-us/about-us/newsroom/press-releases/2023/06-06-23-dave-bozeman-chief-executive-officer/",
+      "title": "Dave Bozeman Chief Executive Officer | C.H. Robinson"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/C._H._Robinson",
+      "title": "C. H. Robinson"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3]",
+    "citations": [
+     {
+      "url": "https://www.nisource.com/company/leadership/lloyd-yates",
+      "title": "Lloyd Yates - NiSource"
+     },
+     {
+      "url": "https://www.forbes.com/companies/nisource/",
+      "title": "NiSource | NI Stock Price, Company Overview & News"
+     },
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/1111711/000111171126000027/nix-20251231.htm",
+      "title": "nix-20251231"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[4]",
+    "citations": [
+     {
+      "url": "https://www.amcor.com/contact-us",
+      "title": "Contact Us | Amcor"
+     },
+     {
+      "url": "https://www.marketindex.com.au/data-api/api/v1/announcements/XASX:AMC:3A698894/pdf/inline/form-10k",
+      "title": "For announcement to the ASX"
+     },
+     {
+      "url": "https://www.amcor.com/about/executive-officers",
+      "title": "Amcor Executive Officers | Amcor"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[5]",
+    "citations": [
+     {
+      "url": "https://www.apollo.com/aboutus/our-locations",
+      "title": "Our Locations"
+     },
+     {
+      "url": "https://www.reuters.com/markets/companies/APO/profile",
+      "title": "(APO) | Stock Price & Latest News | Reuters"
+     },
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/1858681/000119312526177352/d113856dars.pdf",
+      "title": "APOLLO"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "company": "Emcor",
+     "chief_executive": "Anthony J. Guzzi",
+     "head_office_city": "Norwalk"
+    },
+    {
+     "company": "Waters Corporation",
+     "chief_executive": "Udit Batra",
+     "head_office_city": "Milford"
+    },
+    {
+     "company": "C.H. Robinson",
+     "chief_executive": "Dave Bozeman",
+     "head_office_city": "Eden Prairie"
+    },
+    {
+     "company": "NiSource",
+     "chief_executive": "Lloyd Yates",
+     "head_office_city": "Merrillville"
+    },
+    {
+     "company": "Amcor",
+     "chief_executive": "Peter Konieczny",
+     "head_office_city": "Zurich"
+    },
+    {
+     "company": "Apollo Global Management",
+     "chief_executive": "Marc Rowan",
+     "head_office_city": "New York"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "company": "Emcor"
+    },
+    {
+     "company": "Waters Corporation"
+    },
+    {
+     "company": "C.H. Robinson"
+    },
+    {
+     "company": "NiSource"
+    },
+    {
+     "company": "Amcor"
+    },
+    {
+     "company": "Apollo Global Management"
+    }
+   ]
+  },
+  "query": "For each company, find the name of its chief executive and the city of its head office.",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "rows"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "company",
+       "chief_executive",
+       "head_office_city"
+      ],
+      "properties": {
+       "company": {
+        "type": "string"
+       },
+       "chief_executive": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "head_office_city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:08:30.499Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:08:35.813Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

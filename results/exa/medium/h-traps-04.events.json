@@ -1,0 +1,404 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_0cc6b2b0e5314d6e9c88b0f13f77d333",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:15:26.141Z"
+  },
+  "t": 0.236
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_0cc6b2b0e5314d6e9c88b0f13f77d333",
+   "status": "running"
+  },
+  "t": 0.236
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_0cc6b2b0e5314d6e9c88b0f13f77d333_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "3946b450-8b1a-4c3a-bee4-77bc84d0cf89",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_0cc6b2b0e5314d6e9c88b0f13f77d333",
+   "output_index": 0
+  },
+  "t": 8.302
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_0cc6b2b0e5314d6e9c88b0f13f77d333_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_0cc6b2b0e5314d6e9c88b0f13f77d333",
+   "output_index": 0
+  },
+  "t": 8.302
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://dollargeneral.com/",
+    "title": "Dollar General",
+    "callId": "3946b450-8b1a-4c3a-bee4-77bc84d0cf89"
+   }
+  },
+  "t": 8.302
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://flowersfoods.com/",
+    "title": "Flowers Foods & Subsidiaries",
+    "callId": "3946b450-8b1a-4c3a-bee4-77bc84d0cf89"
+   }
+  },
+  "t": 8.302
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://familydollar.com/",
+    "title": "Family Dollar",
+    "callId": "3946b450-8b1a-4c3a-bee4-77bc84d0cf89"
+   }
+  },
+  "t": 8.302
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://dollartree.com/",
+    "title": "Dollar Tree Stores",
+    "callId": "3946b450-8b1a-4c3a-bee4-77bc84d0cf89"
+   }
+  },
+  "t": 8.302
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://ollies.com/",
+    "title": "Ollie's Bargain Outlet, Inc.",
+    "callId": "3946b450-8b1a-4c3a-bee4-77bc84d0cf89"
+   }
+  },
+  "t": 8.303
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Dollar General’s current CEO",
+   "tool": "search",
+   "callId": "3946b450-8b1a-4c3a-bee4-77bc84d0cf89"
+  },
+  "t": 8.303
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_0cc6b2b0e5314d6e9c88b0f13f77d333_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "3e703c47-6a6e-465b-a2b0-e7d6895ad677",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_0cc6b2b0e5314d6e9c88b0f13f77d333",
+   "output_index": 1
+  },
+  "t": 10.885
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_0cc6b2b0e5314d6e9c88b0f13f77d333_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_0cc6b2b0e5314d6e9c88b0f13f77d333",
+   "output_index": 1
+  },
+  "t": 10.885
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_0cc6b2b0e5314d6e9c88b0f13f77d333_2",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "1e1a17ab-a475-45ef-96f5-5d83119f9630",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_0cc6b2b0e5314d6e9c88b0f13f77d333",
+   "output_index": 2
+  },
+  "t": 10.885
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_0cc6b2b0e5314d6e9c88b0f13f77d333_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_0cc6b2b0e5314d6e9c88b0f13f77d333",
+   "output_index": 2
+  },
+  "t": 10.885
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://dollargeneral.com/",
+    "title": "Dollar General",
+    "callId": "1e1a17ab-a475-45ef-96f5-5d83119f9630"
+   }
+  },
+  "t": 10.885
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://familydollar.com/",
+    "title": "Family Dollar",
+    "callId": "1e1a17ab-a475-45ef-96f5-5d83119f9630"
+   }
+  },
+  "t": 10.885
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://flowersfoods.com/",
+    "title": "Flowers Foods & Subsidiaries",
+    "callId": "1e1a17ab-a475-45ef-96f5-5d83119f9630"
+   }
+  },
+  "t": 10.885
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://dollartree.com/",
+    "title": "Dollar Tree Stores",
+    "callId": "1e1a17ab-a475-45ef-96f5-5d83119f9630"
+   }
+  },
+  "t": 10.885
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://caseys.com/",
+    "title": "Casey's",
+    "callId": "1e1a17ab-a475-45ef-96f5-5d83119f9630"
+   }
+  },
+  "t": 10.885
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://investor.dollargeneral.com/news-detail/dollar-general-corporation-appoints-jerry-w-jj-fleeman-jr-as-chief-executive-officer/585e9fa2-81f8-40ba-95ce-99e12d5aaadf",
+    "title": "Dollar General Corporation Appoints Jerry W. “JJ” Fleeman Jr., as Chief Executive Officer",
+    "callId": "3e703c47-6a6e-465b-a2b0-e7d6895ad677"
+   }
+  },
+  "t": 10.885
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://investor.dollargeneral.com/corporate-governance/management-team",
+    "title": "Dollargeneral - Management Team",
+    "callId": "3e703c47-6a6e-465b-a2b0-e7d6895ad677"
+   }
+  },
+  "t": 10.885
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://investor.dollargeneral.com/media/document/fa885071-24e2-4312-a22e-ee1ab5eea3e5/assets/475ef76f-69c6-4c58-9d9f-e3bdb427f68c.pdf?disposition=inline",
+    "title": "Form DEF 14A filed on 2026-04-07 for the period ending 2026-05-28",
+    "callId": "3e703c47-6a6e-465b-a2b0-e7d6895ad677"
+   }
+  },
+  "t": 10.885
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://investor.dollargeneral.com/media/document/67eae014-0888-4b74-96ba-b911dbe455b9/assets/DG_2025_Annual_Report.pdf",
+    "title": "455751_DG-AR2025-Cover+IFC+IBC-PRINT_R3.pdf [455751], page 1-2 @ Apogee Preflight",
+    "callId": "3e703c47-6a6e-465b-a2b0-e7d6895ad677"
+   }
+  },
+  "t": 10.885
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://investor.dollargeneral.com/media/document/a23403bb-1df2-4839-90c9-704aeeb396dc/assets/513e81a8-6758-4e8c-81ca-a628ff7568ad.pdf",
+    "title": "Form 10-K filed on 2026-03-20 for the period ending 2026-01-30",
+    "callId": "3e703c47-6a6e-465b-a2b0-e7d6895ad677"
+   }
+  },
+  "t": 10.885
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://investor.dollargeneral.com/news-detail/dollar-general-corporation-reports-strong-fourth-quarter-and-fiscal-year-2025-results/629cb739-9b2d-457e-b99b-c6d0c2bcb90a",
+    "title": "Dollar General Corporation Reports Strong Fourth Quarter and Fiscal Year 2025 Results",
+    "callId": "3e703c47-6a6e-465b-a2b0-e7d6895ad677"
+   }
+  },
+  "t": 10.885
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://investor.dollargeneral.com/media/document/67eae014-0888-4b74-96ba-b911dbe455b9/assets/DG_2025_Annual_Report.pdf?disposition=inline",
+    "title": "455751_DG-AR2025-Cover+IFC+IBC-PRINT_R3.pdf [455751], page 1-2 @ Apogee Preflight",
+    "callId": "3e703c47-6a6e-465b-a2b0-e7d6895ad677"
+   }
+  },
+  "t": 10.885
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://investor.dollargeneral.com/media/document/a23403bb-1df2-4839-90c9-704aeeb396dc/assets/513e81a8-6758-4e8c-81ca-a628ff7568ad.pdf?disposition=inline",
+    "title": "Form 10-K filed on 2026-03-20 for the period ending 2026-01-30",
+    "callId": "3e703c47-6a6e-465b-a2b0-e7d6895ad677"
+   }
+  },
+  "t": 10.885
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/29534/0001104659-26-032325.txt",
+    "callId": "3e703c47-6a6e-465b-a2b0-e7d6895ad677"
+   }
+  },
+  "t": 10.885
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/583djs7tnxm/financials?filing=0001104659-26-032325",
+    "title": "Dollar General (DG) — 10-K, period ended 2026-01-30",
+    "callId": "3e703c47-6a6e-465b-a2b0-e7d6895ad677"
+   }
+  },
+  "t": 10.885
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "3e703c47-6a6e-465b-a2b0-e7d6895ad677"
+  },
+  "t": 10.885
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_0cc6b2b0e5314d6e9c88b0f13f77d333",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "As of December 21, 2026, Dollar General’s CEO is Todd J. Vasos. The company announced that Jerry W. “JJ” Fleeman Jr. will succeed him effective January 1, 2027.",
+    "grounding": [
+     {
+      "field": "structured.name",
+      "citations": [
+       {
+        "url": "https://investor.dollargeneral.com/corporate-governance/management-team",
+        "title": "Dollar General Management Team"
+       },
+       {
+        "url": "https://investor.dollargeneral.com/news-detail/dollar-general-corporation-appoints-jerry-w-jj-fleeman-jr-as-chief-executive-officer/585e9fa2-81f8-40ba-95ce-99e12d5aaadf",
+        "title": "Dollar General Corporation Appoints Jerry W. “JJ” Fleeman Jr., as Chief Executive Officer"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "name": "Todd J. Vasos"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "Who is the current Chief Executive Officer of Dollar General?",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "name"
+     ],
+     "properties": {
+      "name": {
+       "type": [
+        "string",
+        "null"
+       ]
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:15:26.141Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:15:38.261Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 12.622
+ }
+]

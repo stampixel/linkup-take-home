@@ -1,0 +1,327 @@
+{
+ "id": "20261220-191652-d754c8",
+ "query": "For each company, find the name of its chief executive and the city of its head office.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "TotalEnergies: no answer for the CEO, since no page supported a value; its head office is confirmed in Paris La Défense. Safran: CEO Olivier Andries and head office Paris, both confirmed. Société Générale: CEO Slawomir Krupa and head office Paris, both confirmed. Air Liquide: head office Paris is confirmed, but the CEO François Jackow is only medium confidence because the support is undated or older than 12 months. Airbus: CEO Guillaume Faury is confirmed, but the head office city Toulouse is low confidence because sources disagree and neither date nor officialness settles it. Bureau Veritas: CEO Hinda Gharbi is medium confidence because the support is undated or older than 12 months, and head office Neuilly-sur-Seine is low confidence because sources disagree and neither date nor officialness settles it.",
+  "structured": {
+   "rows": [
+    {
+     "company": "TotalEnergies",
+     "chief_executive": null,
+     "head_office_city": "Paris La Défense"
+    },
+    {
+     "company": "Safran",
+     "chief_executive": "Olivier ANDRIES",
+     "head_office_city": "Paris"
+    },
+    {
+     "company": "Société Générale",
+     "chief_executive": "Slawomir Krupa",
+     "head_office_city": "Paris"
+    },
+    {
+     "company": "Air Liquide",
+     "chief_executive": "François Jackow",
+     "head_office_city": "Paris"
+    },
+    {
+     "company": "Airbus",
+     "chief_executive": "Guillaume Faury",
+     "head_office_city": "Toulouse"
+    },
+    {
+     "company": "Bureau Veritas",
+     "chief_executive": "Hinda Gharbi",
+     "head_office_city": "Neuilly-sur-Seine"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[4].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[5].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].chief_executive",
+    "citations": [],
+    "confidence": null,
+    "note": "no page supported a value; other values seen: Patrick Pouyanné",
+    "checked": [
+     "https://totalenergies.com/sites/g/files/nytnzq121/files/documents/2023-03/Strategy_Sustainability_and_Climate_investor_meeting_2023_transcript.pdf",
+     "https://totalenergies.com/company/identity/governance/patrick-pouyanne",
+     "https://www.bloomberg.com/profile/person/7506265",
+     "https://stockhouse.com/news/press-releases/2026/09/25/the-board-of-directors-of-totalenergies-reaffirms-the-relevance-of-the-company-s",
+     "https://www.cyclingnews.com/pro-cycling/teams-riders/former-lotto-boss-confirmed-as-new-totalenergies-manager-for-2026-in-back-room-shake-up/",
+     "https://fondation.totalenergies.com/en/legal",
+     "https://corporate.totalenergies.us/news/houston-sabercats-announce-partnership-totalenergies",
+     "https://www.datanyze.com/companies/totalenergies/551257307",
+     "https://en.wikipedia.org/wiki/TotalEnergies",
+     "https://graphiq.ai/dossier/totalenergies",
+     "https://cdn.financialreports.eu/financialreports/media/filings/1639/2026/RNS/1639_rns_2026-12-02_62c61242-456c-4807-9fc6-3dc2daa975e9.pdf?response-content-disposition=attachment%3B%20filename%3D%22safran_boardmanagement-information_2026-12-02_77184169.pdf%22",
+     "https://www.safran-group.com/pressroom/safran-governance-board-directors-decisions-concerning-chairman-and-chief-executive-officer-2026-12-02",
+     "https://variety.com/2026/film/news/james-gunn-peter-safran-fired-dc-jeremy-latcham-1236943091/",
+     "https://www.webdisclosure.com/press-release/safran-epa-saf-safran-governance-board-of-directors-decisions-concerning-the-chairman-and-chief-executive-officer-tjzalenjOqe",
+     "https://www.finanzwire.com/press-release/safran-epa-saf-safran-governance-board-of-directors-decisions-concerning-the-chairman-and-chief-executive-officer-tjzalenjOqe",
+     "https://craft.co/safran-aircraft-engines/locations",
+     "https://www.globaldata.com/company-profile/safran-sa/",
+     "https://graphiq.ai/dossier/safran",
+     "https://energydigital.com/company/safran",
+     "https://www.cience.com/company/safran/7031634052026908042"
+    ]
+   },
+   {
+    "field": "rows[0].head_office_city",
+    "citations": [
+     {
+      "url": "https://fondation.totalenergies.com/en/legal",
+      "title": "Legal | TotalEnergies Foundation",
+      "published": null,
+      "quote": "TotalEnergies S.E. Head office: Tour Coupole - 2, place Jean Millier - 92078 Paris La Défense Cedex - France."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Courbevoie"
+   },
+   {
+    "field": "rows[1].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.safran-group.com/pressroom/safran-governance-board-directors-decisions-concerning-chairman-and-chief-executive-officer-2026-12-02",
+      "title": "Safran governance – Board of Directors’ decisions concerning the Chairman and Chief Executive Officer | Safran",
+      "published": "2026-12-02",
+      "quote": "The Board also proposes the re-appointment of Olivier ANDRIES as a director for a three-year term of office and will confirm his position as Chief Executive Officer for the same period, until the 2030 Annual General Meeting."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].head_office_city",
+    "citations": [
+     {
+      "url": "https://graphiq.ai/dossier/safran",
+      "title": "Safran Headquarters &amp; Office Locations | GraphIQ.ai",
+      "published": "2026-11-23",
+      "quote": "Safran's main headquarters office is in Paris, Île-de-France, France."
+     },
+     {
+      "url": "https://energydigital.com/company/safran",
+      "title": "Safran | Energy Digital",
+      "published": null,
+      "quote": "With its headquarters in Paris, France, Safran is committed to providing cutting-edge solutions for its clients around the globe."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].chief_executive",
+    "citations": [
+     {
+      "url": "https://investors.societegenerale.com/fr/sg_gouvernance_member/slawomir-krupa",
+      "title": "Slawomir Krupa - Société Générale",
+      "published": "2026-10-02",
+      "quote": "Slawomir Krupa est Directeur général et membre du Conseil d’administration de Société Générale, groupe bancaire et financier européen de premier plan, depuis le 23 mai 2023."
+     },
+     {
+      "url": "https://www.societegenerale.com/en/group/governance/general-management",
+      "title": "General Management - Société Générale",
+      "published": null,
+      "quote": "The General Management team currently consists of Chief Executive Officer Slawomir Krupa assisted by a Deputy Chief Executive Officer…"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.societegenerale.com/en/legal-information",
+      "title": "Legal information - Société Générale",
+      "published": null,
+      "quote": "Registered office: 29 Boulevard Haussmann 75009 Paris"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Nanterre"
+   },
+   {
+    "field": "rows[3].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.airliquide.com/group/executive-committee",
+      "title": "Executive Committee | Air Liquide",
+      "published": "2022-06-01",
+      "quote": "François Jackow joined Air Liquide in 1993. He was appointed Chief Executive Officer of the Group on June 1, 2022."
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months"
+   },
+   {
+    "field": "rows[3].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.airliquide.com/about-air-liquide",
+      "title": "About Air Liquide: Key Facts, Activities, and Global Presence",
+      "published": null,
+      "quote": "Head Office: 75, quai d’Orsay, 75007 Paris, France · Number of employees: About 65,000 employees · Number of countries: 59 countries"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[4].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.airbus.com/en/newsroom/press-releases/2026-10-airbus-announces-nominations-to-its-board-of-directors",
+      "title": "Airbus announces nominations to its Board. | Airbus",
+      "published": "2026-10-01",
+      "quote": "\"I would like to warmly thank René for his commitment, trusted partnership and rigorous focus on long-term value creation throughout his tenure as Chair,” said Guillaume Faury, Airbus CEO."
+     },
+     {
+      "url": "https://migflug.com/afterburner/airbus-delivery-targets-faury-engines-no-longer-limiting-pratt-whitney-2026/",
+      "title": "Airbus Delivery Targets: Engines No Longer Limit | MiGFlug",
+      "published": "2026-12-13",
+      "quote": "In an interview with the French business paper La Tribune and the aerospace magazine Air & Cosmos, published on Saturday 12 December 2026, Airbus chief executive Guillaume Faury said engine supply is no longer a limiting factor for Airbus delivery targets."
+     },
+     {
+      "url": "https://tvinvestment.ch/koepfe/guillaume-faury.html",
+      "title": "Guillaume Faury: CEO von Airbus (seit April 2019) | TVinvestment",
+      "published": "2026-12-05",
+      "quote": "Im April 2025 bestätigten ihn die Aktionäre für weitere drei Jahre, sein Mandat läuft bis zur Generalversammlung 2028."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[4].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.airbus.com/en/about-us/our-worldwide-presence/airbus-in-europe/airbus-in-france",
+      "title": "Airbus in France | Airbus",
+      "published": null,
+      "quote": "France is one of Airbus’ four founding countries, as well as home to the company’s headquarters facility – which is located in Toulouse."
+     },
+     {
+      "url": "https://www.militaryperiscope.com/defense-companies/airbus/",
+      "title": "Airbus — Defense Companies — Military Periscope",
+      "published": null,
+      "quote": "31703 Blagnac Cedex, Toulouse, France"
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: Leiden"
+   },
+   {
+    "field": "rows[5].chief_executive",
+    "citations": [
+     {
+      "url": "https://group.bureauveritas.com/newsroom/changes-bureau-veritas-corporate-governance",
+      "title": "Changes to Bureau Veritas’ corporate governance | Bureau Veritas",
+      "published": null,
+      "quote": "has decided to appoint Hinda Gharbi as Chief Executive Officer of Bureau Veritas with effect from today, succeeding Didier…"
+     },
+     {
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-16-bureau-veritas-acquires-a-leading-technical-due-diligence-and-advisory-platform-strengthening-the-renewables-stronghold",
+      "title": "Bureau Veritas Acquires a Leading Technical Due Diligence and Advisory Platform Strengthening the Renewables Stronghold | FinancialContent",
+      "published": "2026-12-16",
+      "quote": "“This acquisition is a clear example of our LEAP | 28 strategy in action, accelerating growth in strategic markets through bolt-on acquisitions”, said Hinda Gharbi, Chief Executive Officer of Bureau Veritas."
+     },
+     {
+      "url": "https://www.lesechos.fr/finance-marches/le-radar-des-marches/bureau-veritas-le-test-de-la-rumeur-2264665",
+      "title": "Bureau Veritas, le test de la rumeur - Les Echos",
+      "published": "2026-11-25",
+      "quote": "Hinda Gharbi est directrice générale de Bureau Veritas depuis 2023."
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months"
+   },
+   {
+    "field": "rows[5].head_office_city",
+    "citations": [
+     {
+      "url": "https://au.investing.com/equities/bureau-verita-company-profile",
+      "title": "About Bureau Veritas SA (BVI) - Investing.com AU",
+      "published": "2026-12-04",
+      "quote": "Bureau Veritas SA was founded in 1828 and is headquartered in Neuilly-sur-Seine, France."
+     },
+     {
+      "url": "https://climatesort.com/vendors/bureau-veritas/",
+      "title": "Bureau Veritas: Consulting Company Profile | ClimateSort",
+      "published": "2026-10-24",
+      "quote": "| Headquarters | **Neuilly-sur-Seine, Paris, France** |"
+     },
+     {
+      "url": "https://handwiki.org/wiki/Organization:Bureau_Veritas",
+      "title": "Organization:Bureau Veritas - HandWiki",
+      "published": "2026-08-13",
+      "quote": "Headquarters: Neuilly-sur-Seine, Paris, France · Area served: Worldwide (140 countries) · Key people: Hinda Gharbi (CEO)"
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: Hamburg"
+   }
+  ],
+  "unfilled": [
+   "rows[0].chief_executive"
+  ]
+ },
+ "stopReason": "budget",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.08631,
+  "linkup": 0.05,
+  "model": 0.03631
+ },
+ "usage": {
+  "searches": 10,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 13,
+  "inputTokens": 71963,
+  "outputTokens": 7977
+ },
+ "seconds": 21.86,
+ "trace": "results/linkup/medium/traces/20261220-191652-d754c8",
+ "error": null
+}

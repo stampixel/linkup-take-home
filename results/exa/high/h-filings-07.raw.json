@@ -1,0 +1,94 @@
+{
+ "id": "agent_run_bf274409db7242b2a5c63d2cd070fc7a",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 60,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 2
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "",
+  "grounding": [
+   {
+    "field": "structured.revenue_usd",
+    "citations": [
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.net_income_usd",
+    "citations": [
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.fiscal_quarter_end",
+    "citations": [
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "revenue_usd": 12874176000,
+   "net_income_usd": 3663927000,
+   "fiscal_quarter_end": "2026-09-30"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What were Netflix's total revenue and GAAP net income for its most recent fiscal quarter reported on or before 30 November 2026? Answer in US dollars.",
+  "effort": "high",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "revenue_usd",
+    "net_income_usd",
+    "fiscal_quarter_end"
+   ],
+   "properties": {
+    "revenue_usd": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "total revenue for the quarter, in US dollars"
+    },
+    "net_income_usd": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "GAAP net income for the quarter, in US dollars; negative for a loss"
+    },
+    "fiscal_quarter_end": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "YYYY-MM-DD"
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:16:28.244Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:16:34.545Z",
+ "costDollars": {
+  "total": 0.5,
+  "emails": 0,
+  "search": 0.3,
+  "agentCompute": 0.2,
+  "phoneNumbers": 0
+ }
+}

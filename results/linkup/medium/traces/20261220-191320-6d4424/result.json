@@ -1,0 +1,86 @@
+{
+ "id": "20261220-191320-6d4424",
+ "query": "For the German company Atoss Software: which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Atoss Software SE's commercial register entry is kept by the Amtsgericht München (Munich local court). Its register number is HRB 293304, and its registered seat is in München (Munich).",
+  "structured": {
+   "register_court": "Amtsgericht München",
+   "register_number": "HRB 293304",
+   "seat_city": "München"
+  },
+  "grounding": [
+   {
+    "field": "register_court",
+    "citations": [
+     {
+      "url": "https://www.atoss.com/en/company/investor-relations/news/se-conversion-stock-split",
+      "title": "ATOSS Software SE: SE-Umwandlung erfolgreich abgeschlossen",
+      "published": "2024-05-22",
+      "quote": "mit der Eintragung in das Handelsregister des Amtsgerichts München erfolgreich abgeschlossen und firmiert seit dem 22.05.2024 als ATOSS Software SE."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "register_number",
+    "citations": [
+     {
+      "url": "https://europeanpurpose.com/tool/atoss",
+      "title": "ATOSS Review 2026: German Time and Attendance Suite",
+      "published": "2026-12-07",
+      "quote": "ATOSS Software SE is a listed European company with its seat at Rosenheimer Straße 141 h in Munich, registered at the Munich commercial register under HRB 293304."
+     },
+     {
+      "url": "https://www.webvalid.de/company/ATOSS+Software+SE,+M%C3%BCnchen/HRB+293304",
+      "title": "ATOSS Software SE München HRB 293304",
+      "published": null,
+      "quote": "Die ATOSS Software SE aus München ist im Handelsregister München unter der Nummer HRB 293304 verzeichnet."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "seat_city",
+    "citations": [
+     {
+      "url": "https://www.atoss.com/de/impressum",
+      "title": "Impressum und Kontakt der ATOSS Software SE",
+      "published": null,
+      "quote": "81671 München"
+     },
+     {
+      "url": "https://www.webvalid.de/company/ATOSS+Software+SE,+M%C3%BCnchen/HRB+293304",
+      "title": "ATOSS Software SE München HRB 293304",
+      "published": null,
+      "quote": "…hat die&lt;br&gt;formwechselnde Umwandlung der Gesellschaft in die ATOSS&lt;br&gt;Software SE mit dem Sitz in München (Amtsgericht München&lt;br&gt;HRB 293304) beschlossen."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.012351,
+  "linkup": 0.005,
+  "model": 0.007351
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 10328,
+  "outputTokens": 1304
+ },
+ "seconds": 10.13,
+ "trace": "results/linkup/medium/traces/20261220-191320-6d4424",
+ "error": null
+}

@@ -1,0 +1,47 @@
+{
+ "id": "agent_run_5bd8b34b2f9b43568f4138a296b7bb83",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "The business combination was not completed. The parties terminated the Business Combination Agreement effective April 8, 2026, and Dynamix later reported that it was unable to complete an initial business combination.",
+  "grounding": [],
+  "structured": {
+   "completion_date": null
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "On what date was The Ether Machine's business combination with Dynamix Corporation completed?",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "completion_date"
+   ],
+   "properties": {
+    "completion_date": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:15:32.183Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:15:53.086Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

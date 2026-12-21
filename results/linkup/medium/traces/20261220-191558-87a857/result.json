@@ -1,0 +1,352 @@
+{
+ "id": "20261220-191558-87a857",
+ "query": "For each company, find the name of its chief executive and the city of its head office.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "For Emcor Group, the head office is confirmed in Norwalk, but no page supported a value for its current CEO. For Waters Corporation, the head office is confirmed in Milford; its CEO is given as Christopher O'Connell, but this is unconfirmed because an undated page says he no longer holds the role and the supporting pages are also undated. For C.H. Robinson, the CEO is David Bozeman and the head office is Eden Prairie, Minnesota, both confirmed. For NiSource, the head office is confirmed in Merrillville, Indiana; the CEO is given as Lloyd Yates, unconfirmed because the support is undated or older than 12 months. For Amcor plc, the CEO is confirmed as Peter Konieczny, but the head office city of Zurich is unconfirmed because sources disagree and neither date nor officialness settles it. For Apollo Global Management, the head office is confirmed in New York, but no page supported a value for its current CEO.",
+  "structured": {
+   "rows": [
+    {
+     "company": "Emcor",
+     "chief_executive": null,
+     "head_office_city": "Norwalk"
+    },
+    {
+     "company": "Waters Corporation",
+     "chief_executive": "Christopher O'Connell",
+     "head_office_city": "Milford"
+    },
+    {
+     "company": "C.H. Robinson",
+     "chief_executive": "David Bozeman",
+     "head_office_city": "Eden Prairie, Minnesota"
+    },
+    {
+     "company": "NiSource",
+     "chief_executive": "Lloyd Yates",
+     "head_office_city": "Merrillville, Indiana"
+    },
+    {
+     "company": "Amcor",
+     "chief_executive": "Peter Konieczny",
+     "head_office_city": "Zurich"
+    },
+    {
+     "company": "Apollo Global Management",
+     "chief_executive": null,
+     "head_office_city": "New York"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[4].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[5].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].chief_executive",
+    "citations": [],
+    "confidence": null,
+    "note": "no page supported a value; other values seen: Tony Guzzi",
+    "checked": [
+     "https://emcorgroup.com/investor-relations/directors-officers",
+     "https://emcorgroup.com/about-us/executive-team",
+     "https://lifestyle.fictiontalk.com/story/1008719/emcor-group-inc-announces-participation-in-upcoming-investor-event-2/",
+     "https://lifestyle.floredechampagne.com/story/952200/emcor-group-inc-announces-participation-in-upcoming-investor-event-2/",
+     "https://lifestyle.clientim.com/story/968348/emcor-group-inc-announces-participation-in-upcoming-investor-event-2/",
+     "https://www.cience.com/company/emcor-group/787909077705671523",
+     "https://www.zoominfo.com/hq/emcor-office-address/12812382",
+     "https://www.globaldata.com/company-profile/emcor-group-inc/",
+     "https://oysterlink.com/company-profile/emcor/",
+     "https://www.zoominfo.com/hq/emcor-group-inc-office-address/12812382",
+     "https://www.waters.com/nextgen/us/en/about-waters/leadership.html",
+     "https://www.streetinsider.com/Corporate+News/Waters+Corp.+(WAT)+Announces+CEO+Succession+Plan/17019073.html",
+     "https://finance.yahoo.com/quote/WAT/profile/",
+     "https://www.comparably.com/companies/waters-corporation/executive-team",
+     "https://www.marketscreener.com/news/waters-corporation-to-present-at-the-9th-annual-evercore-healthcare-conference-ce785edcdb8df42c",
+     "https://www.cience.com/company/waters-corporation/5729092461217199157",
+     "https://tickertable.com/waters-corporation/",
+     "https://en.wikipedia.org/wiki/Waters_Corporation",
+     "https://www.zoominfo.com/hq/waters-corp-office-address/244793485",
+     "https://en.arincen.com/instruments/WAT/profile"
+    ]
+   },
+   {
+    "field": "rows[0].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.cience.com/company/emcor-group/787909077705671523",
+      "title": "Emcor Group - Company Info, Employees &amp; Competitors",
+      "published": null,
+      "quote": "Headquarters: 301 Merritt 7, Norwalk, Connecticut, 06851, United States"
+     },
+     {
+      "url": "https://www.globaldata.com/company-profile/emcor-group-inc/",
+      "title": "EMCOR Group Inc Company Profile - EMCOR Group Inc Overview - GlobalData",
+      "published": null,
+      "quote": "EMCOR is headquartered in Norwalk, Connecticut, the US."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.streetinsider.com/Corporate+News/Waters+Corp.+(WAT)+Announces+CEO+Succession+Plan/17019073.html",
+      "title": "Waters Corp. (WAT) Announces CEO Succession Plan",
+      "published": null,
+      "quote": "Waters Corporation (NYSE: WAT) today announced that the Company's Board of Directors and Christopher O'Connell have mutually agreed that Mr. O'Connell will step down as President, Chief Executive Officer and as a member of the Board when a successor is appointed."
+     },
+     {
+      "url": "https://www.chemeurope.com/en/news/149877/merck-to-acquire-sigma-aldrich-to-enhance-position-in-attractive-life-science-industry.html",
+      "title": "Waters Corporation Names Udit Batra President and Chief Executive Officer - Dr. Batra succeeds Christopher O’Connell",
+      "published": null,
+      "quote": "## Dr. Batra succeeds Christopher O’Connell"
+     }
+    ],
+    "confidence": "low",
+    "note": "an undated page says Christopher O'Connell no longer holds this, and the supporting pages are undated too; other values seen: Udit Batra"
+   },
+   {
+    "field": "rows[1].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.cience.com/company/waters-corporation/5729092461217199157",
+      "title": "Waters Corporation - Company Info, Employees &amp; Competitors",
+      "published": null,
+      "quote": "Headquarters: 34 Maple Street, Milford, Massachusetts, 1757, United States"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Waters_Corporation",
+      "title": "Waters Corporation",
+      "published": null,
+      "quote": "Waters Corporation is an American company headquartered in Milford, Massachusetts that provides analytical instruments and software used for chromatography, mass spectrometry, laboratory informatics, and rheometry by the life sciences, materials, and food industries."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.tipranks.com/news/company-announcements/ch-robinson-approves-special-executive-awards-tied-to-rxo-acquisition",
+      "title": "CH Robinson Approves Special Executive Awards Tied to RXO Acquisition - TipRanks.com",
+      "published": "2026-12-19",
+      "quote": "On Dec. 17, 2026, the Talent & Compensation Committee of C.H. Robinson Worldwide, Inc. approved special equity awards for CEO David Bozeman, CFO Damon Lee and North American Surface Transportation President Michael Castagnetto in connection with the pending RXO Acquisition."
+     },
+     {
+      "url": "https://www.redcross.org/about-us/who-we-are/leadership/board-of-governors/david-bozeman.html",
+      "title": "David P. Bozeman | Board of Governors | American Red Cross",
+      "published": null,
+      "quote": "David Bozeman is President and Chief Executive Officer and a member of the Board of Directors of C.H. Robinson, one of the world’s largest logistics platforms with $23 billion in freight under management and 37 million shipments annually."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Dave Bozeman"
+   },
+   {
+    "field": "rows[2].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.chrobinson.com/en-us/contact/find-an-office/",
+      "title": "Office Locations | C.H. Robinson",
+      "published": null,
+      "quote": "Map Marker 14701 Charlson Road, Eden Prairie, Minnesota, 55347-5076, United States"
+     },
+     {
+      "url": "https://corpdigest.com/company/ch-robinson/ceo-history",
+      "title": "C.H. Robinson CEO History: Dave Bozeman Since 2023",
+      "published": null,
+      "quote": "Headquartered in Eden Prairie, Minnesota, it had 11,855 employees in 37 countries at the end of 2025."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.nisource.com/company/leadership",
+      "title": "Our Leadership - NiSource",
+      "published": null,
+      "quote": "Executive Leadership Team: Lloyd Yates · President and Chief Executive Officer, NiSource Inc."
+     },
+     {
+      "url": "https://ceotracker.co.uk/company/NI",
+      "title": "NiSource (NI) CEO History | CEO Tracker",
+      "published": "2026-11-28",
+      "quote": "Lloyd Yates was appointed President and Chief Executive Officer of NiSource Inc., effective February 14, 2022, succeeding Joe Hamrock."
+     },
+     {
+      "url": "https://koalagains.com/stocks/NYSE/NI/management-team",
+      "title": "NiSource Inc. (NI) Management Team Experience &amp; Alignment (2026)",
+      "published": "2026-07-27",
+      "quote": "NiSource Inc. (NYSE: NI) is led by President and CEO **Lloyd Yates**, who assumed the top role in May 2023 after serving briefly as Executive Chairman following the departure of Lloyd M. Yates' predecessor, Joseph Hamrock."
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months"
+   },
+   {
+    "field": "rows[3].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.nisource.com/company",
+      "title": "Company - NiSource",
+      "published": null,
+      "quote": "Headquartered in Merrillville, Indiana – about 35 miles from Chicago – we also have a significant corporate presence in Columbus, Ohio."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[4].chief_executive",
+    "citations": [
+     {
+      "url": "https://ph.investing.com/equities/amcor-plc-company-profile",
+      "title": "About Amcor PLC DRC (AMC) - Investing.com PH",
+      "published": "2026-11-20",
+      "quote": "| Peter Konieczny | CEO & Director | 2024 | 60 |"
+     },
+     {
+      "url": "https://simplywall.st/stocks/us/materials/nyse-amcr/amcor/management",
+      "title": "Amcor plc (AMCR) Leadership & Management Team Analysis - Simply Wall St",
+      "published": "2026-11-11",
+      "quote": "Amcor's CEO is Peter Konieczny, appointed in Sep 2024, has a tenure of 2.17 years."
+     },
+     {
+      "url": "https://www.rankia.us/acciones/amcor-plc-amcr",
+      "title": "Acciones Amcor plc hoy en bolsa | Cotización AMCR",
+      "published": "2022-04-06",
+      "quote": "Su consejero delegado es Peter Konieczny."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[4].head_office_city",
+    "citations": [
+     {
+      "url": "https://ph.investing.com/equities/amcor-plc-company-profile",
+      "title": "About Amcor PLC DRC (AMC) - Investing.com PH",
+      "published": "2026-11-20",
+      "quote": "Amcor plc was incorporated in 1926 and is headquartered in Zurich, Switzerland."
+     },
+     {
+      "url": "https://announcements.asx.com.au/asxpdf/20230927/pdf/05vb9yfrrxxkm6.pdf",
+      "title": "Amcor plc Head Office / UK Establishment Address: 83 Tower Road North, Warmley,",
+      "published": "2023-06-30",
+      "quote": "Corporate and General · Our primary executive offices are located in Zurich, Switzerland."
+     },
+     {
+      "url": "https://find-lead.com/amcor-details",
+      "title": "Amcor — 17 Decision Makers &amp; 58 Verified Contacts | FindLead",
+      "published": null,
+      "quote": "Amcor is headquartered in Zürich, Zurich, Switzerland."
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: Bristol"
+   },
+   {
+    "field": "rows[5].chief_executive",
+    "citations": [],
+    "confidence": null,
+    "note": "no page supported a value; other values seen: Marc Rowan",
+    "checked": [
+     "https://www.rankia.us/acciones/amcor-plc-amcr",
+     "https://www.ibisworld.com/australia/company/amcor-plc/38/",
+     "https://ayondo.com/de/c/profile/p/JE00BV7DQ550/coverage",
+     "https://simplywall.st/stocks/us/materials/nyse-amcr/amcor/management",
+     "https://www.packaging-gateway.com/news/amcor-chairman-tom-long/",
+     "https://www.stocktitan.net/news/AMCR/amcor-announces-key-leadership-appointments-to-accelerate-cz8y4jiv9fca.html",
+     "https://ph.investing.com/equities/amcor-plc-company-profile",
+     "https://find-lead.com/amcor-details",
+     "https://www.bccresearch.com/company-index/profile/amcor-plc",
+     "https://nz.finance.yahoo.com/quote/AMC.AX/profile/",
+     "https://ir.apollo.com/sec-filings/content/0001858681-26-000074/exhibit991pressreleasedate.htm",
+     "https://ir.apollo.com/news-events/press-releases/detail/664/apollo-announces-leadership-appointments-reinforcing",
+     "https://thedigestlab.com/press-releases/apollo-announces-leadership-appointments-reinforcing-continuity-under-ceo-marc-rowan-and",
+     "https://finviz.com/news/431634/apollo-announces-leadership-appointments-reinforcing-continuity-under-ceo-marc-rowan-and-president-james-zelter-as-firm-enters-next-phase-of-growth",
+     "https://www.apollo.com/aboutus/our-locations.html",
+     "https://www.apollo.com/aboutus/contact-us.html",
+     "https://www.clay.com/dossier/apollo-global-management-headquarters-office-locations"
+    ]
+   },
+   {
+    "field": "rows[5].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.apollo.com/aboutus/our-locations.html",
+      "title": "Our Locations | Apollo Global Management",
+      "published": null,
+      "quote": "Global Headquarters Apollo Global Management, Inc. 9 West 57th Street, 41st Floor New York, NY 10019"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": [
+   "rows[0].chief_executive",
+   "rows[5].chief_executive"
+  ]
+ },
+ "stopReason": "budget",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.087027,
+  "linkup": 0.05,
+  "model": 0.037027
+ },
+ "usage": {
+  "searches": 10,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 13,
+  "inputTokens": 61817,
+  "outputTokens": 9638
+ },
+ "seconds": 29.8,
+ "trace": "results/linkup/medium/traces/20261220-191558-87a857",
+ "error": null
+}

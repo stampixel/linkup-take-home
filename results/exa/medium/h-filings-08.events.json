@@ -1,0 +1,380 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_e0509465ec094370a9c5330e845db31b",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:12:07.773Z"
+  },
+  "t": 0.242
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_e0509465ec094370a9c5330e845db31b",
+   "status": "running"
+  },
+  "t": 0.242
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_e0509465ec094370a9c5330e845db31b_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "f2aee863-fd00-4d3e-b1ae-75a806ca781f",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_e0509465ec094370a9c5330e845db31b",
+   "output_index": 0
+  },
+  "t": 5.495
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_e0509465ec094370a9c5330e845db31b_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_e0509465ec094370a9c5330e845db31b",
+   "output_index": 0
+  },
+  "t": 5.495
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/R3.htm",
+    "callId": "f2aee863-fd00-4d3e-b1ae-75a806ca781f"
+   }
+  },
+  "t": 5.495
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm?+utm_source=chatgpt.com",
+    "title": "aapl-20260926",
+    "callId": "f2aee863-fd00-4d3e-b1ae-75a806ca781f"
+   }
+  },
+  "t": 5.495
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm",
+    "title": "Apple Inc. Form 8-K filed November 2, 2026: Exhibit 99.1",
+    "callId": "f2aee863-fd00-4d3e-b1ae-75a806ca781f"
+   }
+  },
+  "t": 5.495
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/R40.htm",
+    "title": "Apple Inc. Form 10-K for the period ended September 26, 2026: Revenue - Disaggregated Net Sales and Portion of Net Sales That Was Previously Deferred",
+    "callId": "f2aee863-fd00-4d3e-b1ae-75a806ca781f"
+   }
+  },
+  "t": 5.495
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.apple.com/newsroom/pdfs/fy2026q4/FY26_Q4_Consolidated_Financial_Statements.pdf",
+    "title": "Apple Inc.",
+    "callId": "f2aee863-fd00-4d3e-b1ae-75a806ca781f"
+   }
+  },
+  "t": 5.495
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/",
+    "title": "Apple reports fourth quarter results - Apple",
+    "callId": "f2aee863-fd00-4d3e-b1ae-75a806ca781f"
+   }
+  },
+  "t": 5.495
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://apnews.com/article/apple-earnings-profit-iphone-9698be9e0226091a537611382144eb44",
+    "title": "Apple beats Q4 revenue estimates, giving new CEO a strong start | AP News",
+    "callId": "f2aee863-fd00-4d3e-b1ae-75a806ca781f"
+   }
+  },
+  "t": 5.495
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://finance.yahoo.com/markets/stocks/articles/apple-fiscal-q4-earnings-snapshot-230205666.html",
+    "title": "Apple: Fiscal Q4 Earnings Snapshot",
+    "callId": "f2aee863-fd00-4d3e-b1ae-75a806ca781f"
+   }
+  },
+  "t": 5.495
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.apple.com/newsroom/topics/company-news/",
+    "title": "Company News - Newsroom - Apple",
+    "callId": "f2aee863-fd00-4d3e-b1ae-75a806ca781f"
+   }
+  },
+  "t": 5.495
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.apple.com/newsroom/archive/?page=3",
+    "title": "All Topics Archive - Apple",
+    "callId": "f2aee863-fd00-4d3e-b1ae-75a806ca781f"
+   }
+  },
+  "t": 5.495
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "f2aee863-fd00-4d3e-b1ae-75a806ca781f"
+  },
+  "t": 5.495
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Apple's 2026 annual and quarterly results",
+   "tool": "search",
+   "callId": "f2aee863-fd00-4d3e-b1ae-75a806ca781f"
+  },
+  "t": 5.495
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_e0509465ec094370a9c5330e845db31b_1",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "bc7811bd-062e-4c89-905f-2206d94f170d",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_e0509465ec094370a9c5330e845db31b",
+   "output_index": 1
+  },
+  "t": 9.196
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_e0509465ec094370a9c5330e845db31b_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_e0509465ec094370a9c5330e845db31b",
+   "output_index": 1
+  },
+  "t": 9.196
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/",
+    "title": "Apple reports fourth quarter results - Apple",
+    "callId": "bc7811bd-062e-4c89-905f-2206d94f170d"
+   }
+  },
+  "t": 9.196
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.apple.com/newsroom/pdfs/fy2026q4/FY26_Q4_Consolidated_Financial_Statements.pdf",
+    "title": "Apple Inc.",
+    "callId": "bc7811bd-062e-4c89-905f-2206d94f170d"
+   }
+  },
+  "t": 9.196
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting Apple’s fiscal 2026 fourth-quarter results",
+   "tool": "contents",
+   "callId": "bc7811bd-062e-4c89-905f-2206d94f170d"
+  },
+  "t": 9.197
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_e0509465ec094370a9c5330e845db31b_2",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "fc2dff72-d9fb-4b02-8cf3-5d6f7f7e322d",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_e0509465ec094370a9c5330e845db31b",
+   "output_index": 2
+  },
+  "t": 15.833
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_e0509465ec094370a9c5330e845db31b_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_e0509465ec094370a9c5330e845db31b",
+   "output_index": 2
+  },
+  "t": 15.833
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm",
+    "title": "Apple Inc. Form 8-K filed November 2, 2026: Exhibit 99.1",
+    "callId": "fc2dff72-d9fb-4b02-8cf3-5d6f7f7e322d"
+   }
+  },
+  "t": 15.833
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting Apple’s SEC-filed 2026 fourth-quarter results",
+   "tool": "contents",
+   "callId": "fc2dff72-d9fb-4b02-8cf3-5d6f7f7e322d"
+  },
+  "t": 15.833
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_e0509465ec094370a9c5330e845db31b",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Apple's most recent fiscal quarter reported by November 30, 2026 was the quarter ended September 26, 2026. The reported statements list total net sales of $114,477 million and GAAP net income of $30,711 million; converted to dollars, these are $114,477,000,000 and $30,711,000,000.",
+    "grounding": [
+     {
+      "field": "structured.revenue_usd",
+      "citations": [
+       {
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm",
+        "title": "Apple Inc. Form 8-K, Exhibit 99.1"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.net_income_usd",
+      "citations": [
+       {
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm",
+        "title": "Apple Inc. Form 8-K, Exhibit 99.1"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.fiscal_quarter_end",
+      "citations": [
+       {
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm",
+        "title": "Apple Inc. Form 8-K, Exhibit 99.1"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "revenue_usd": 114477000000,
+     "net_income_usd": 30711000000,
+     "fiscal_quarter_end": "2026-09-26"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "What were Apple's total revenue and GAAP net income for its most recent fiscal quarter reported on or before 30 November 2026? Answer in US dollars.",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "revenue_usd",
+      "net_income_usd",
+      "fiscal_quarter_end"
+     ],
+     "properties": {
+      "revenue_usd": {
+       "type": [
+        "number",
+        "null"
+       ],
+       "description": "total revenue for the quarter, in US dollars"
+      },
+      "net_income_usd": {
+       "type": [
+        "number",
+        "null"
+       ],
+       "description": "GAAP net income for the quarter, in US dollars; negative for a loss"
+      },
+      "fiscal_quarter_end": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "YYYY-MM-DD"
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:12:07.773Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:12:26.843Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 19.618
+ }
+]

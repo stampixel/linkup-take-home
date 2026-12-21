@@ -1,0 +1,233 @@
+{
+ "id": "20261220-191152-e4173b",
+ "query": "For each person, find where they work now and their current job title.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Andrew Schneider now works at TruGreen as Chief Marketing Officer, confirmed. Lauren Boyman's current job title is Chief Marketing and Communications Officer, confirmed, but her employer, Broadridge Financial Solutions, is unconfirmed: it rests on one unofficial source, so medium confidence. Mario Sawaya now works at Mace Consult, confirmed, but no source supported a current job title for him, so that question has no answer. Adam Drapczuk now works at Salaera as Chief Financial Officer, confirmed.",
+  "structured": {
+   "rows": [
+    {
+     "person": "Andrew Schneider",
+     "previously_at": "Stanley Steemer International",
+     "current_employer": "TruGreen",
+     "current_title": "Chief Marketing Officer"
+    },
+    {
+     "person": "Lauren Boyman",
+     "previously_at": "KPMG",
+     "current_employer": "Broadridge Financial Solutions",
+     "current_title": "Chief Marketing and Communications Officer"
+    },
+    {
+     "person": "Mario Sawaya",
+     "previously_at": "AECOM",
+     "current_employer": "Mace Consult",
+     "current_title": null
+    },
+    {
+     "person": "Adam Drapczuk",
+     "previously_at": "NEXGEL",
+     "current_employer": "Salaera",
+     "current_title": "Chief Financial Officer"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://lifestyle.floredechampagne.com/story/972670/trugreen-announces-andrew-schneider-as-new-chief-marketing-officer/",
+      "title": "TruGreen Announces Andrew Schneider as New Chief Marketing Officer | lifestyle.floredechampagne.com",
+      "published": "2026-12-03",
+      "quote": "TruGreen, America’s No. 1 lawn care company, today publicly announced the appointment of Andrew Schneider as Chief Marketing Officer (CMO), effective immediately."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://lifestyle.floredechampagne.com/story/972670/trugreen-announces-andrew-schneider-as-new-chief-marketing-officer/",
+      "title": "TruGreen Announces Andrew Schneider as New Chief Marketing Officer | lifestyle.floredechampagne.com",
+      "published": "2026-12-03",
+      "quote": "TruGreen, America’s No. 1 lawn care company, today publicly announced the appointment of Andrew Schneider as Chief Marketing Officer (CMO), effective immediately."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://www.citybiz.co/article/935357/broadridge-appoints-lauren-boyman-as-chief-marketing-and-communications-officer-to-drive-global-growth/",
+      "title": "Broadridge Appoints Lauren Boyman as Chief Marketing and Communications Officer to Drive Global Growth | citybiz",
+      "published": "2026-11-18",
+      "quote": "Broadridge Financial Solutions (NYSE: BR), a global financial technology company, has appointed Lauren Boyman as Chief Marketing and Communications Officer, effective November 23, 2026, strengthening its executive leadership as the company expands its marketing capabilities and supports the transformation of global financial markets."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source; other values seen: Broadridge"
+   },
+   {
+    "field": "rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://www.ariva.de/news/broadridge-names-lauren-boyman-chief-marketing-and-12211810",
+      "title": "Broadridge Names Lauren Boyman Chief Marketing and Communications Officer - 18.11.26 - News - ARIVA.DE",
+      "published": "2026-11-18",
+      "quote": "NEW YORK, Nov. 18, 2026 /PRNewswire/ --[Broadridge](https://edge.prnewswire.com/c/link/?t=0&l=en&o=4825320-1&h=3901632925&u=http%3A%2F%2Fwww.broadridge.com%2F&a=Broadridge) (NYSE: BR) today announced that Lauren Boyman will join the company as Chief Marketing and Communications Officer, effective November 23."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://www.globalconstructionreview.com/mace-consult-appoints-new-president-for-the-americas/",
+      "title": "Mace Consult appoints new president for the Americas - Global Construction Review",
+      "published": "2026-11-27",
+      "quote": "Global programme and project management consultancy Mace Consult has appointed Mario Sawaya as president of its Americas business."
+     },
+     {
+      "url": "https://www.citybiz.co/article/936767/mace-consult-appoints-former-aecom-executive-mario-sawaya-as-president-of-americas/",
+      "title": "Mace Consult Appoints Former AECOM Executive Mario Sawaya as President of Americas | citybiz",
+      "published": "2026-11-19",
+      "quote": "**Mace Consult**, a global program and project management consultancy backed by Goldman Sachs Alternatives, has appointed **Mario Sawaya** as President of its Americas business, strengthening its regional leadership as the company expands its operations across North and South America."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_title",
+    "citations": [],
+    "confidence": null,
+    "note": "no page supported a value; other values seen: President of the Americas",
+    "checked": [
+     "https://insights.aecom.com/insights/author/mariosawaya",
+     "https://www.infrastructure-now.co.uk/article/508230/movers-and-shakers-biggest-construction-and-engineering-appointments-november-2026",
+     "https://www.citybiz.co/article/936767/mace-consult-appoints-former-aecom-executive-mario-sawaya-as-president-of-americas/",
+     "https://www.industrialbriefs.com/mace-consult-americas-expansion/",
+     "https://www.consulting.us/news/14257/mace-consult-appoints-mario-sawaya-as-president-for-americas",
+     "https://lifestyle.middletownlifemagazine.com/story/847472/mace-consult-appoints-new-president-for-the-americas/",
+     "https://www.globalconstructionreview.com/mace-consult-appoints-new-president-for-the-americas/",
+     "https://www.enr.com/articles/64395-mace-consult-snaps-up-aecom-exec-to-lead-americas-expansion",
+     "https://www.enr.com/articles/64395-mace-consult-snaps-up-aecom-exec-to-lead-americas-business",
+     "https://www.building.co.uk/news/mace-consult-brings-in-new-americas-boss-from-aecom/5145278.article",
+     "https://www.advfn.com/stock-market/NASDAQ/NXGL/stock-news/99904551/salaera-appoints-adam-drapczuk-as-chief-financial",
+     "https://www.prnewswire.com/news-releases/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-of-the-board-of-directors-302967909.html",
+     "https://meddeviceguide.com/press-releases/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-of-the-board-of-directors-20261215la20405",
+     "https://jp.advfn.com/exchanges/NASDAQ/NXGL/share-news/99904551/salaera-appoints-adam-drapczuk-as-chief-financial",
+     "https://www.salaera.com/resources/news-and-insights/building-on-salaera-momentum",
+     "https://pittsburgh.newsnetmedia.com/story/636407/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-of-the-board-of-directors/",
+     "https://kr.advfn.com/stock-market/NASDAQ/NXGL/share-news/99904551",
+     "https://www.biospace.com/press-releases/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-of-the-board-of-directors",
+     "https://www.citybiz.co/article/946747/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-board-member/",
+     "https://www.stocktitan.net/news/NXGL/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-7w0kk4pw6ykn.html"
+    ]
+   },
+   {
+    "field": "rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://www.advfn.com/stock-market/NASDAQ/NXGL/stock-news/99904551/salaera-appoints-adam-drapczuk-as-chief-financial",
+      "title": "Salaera Appoints Adam Drapczuk as Chief Financial Officer and Member of the Board of Directors",
+      "published": "2026-12-15",
+      "quote": "LAKEWOOD, N.J., Dec. 15, 2026 /PRNewswire/ -- Salaera, a leading innovator and manufacturer of respiratory care, gas delivery and gas analysis technologies, today announced the appointment of Adam Drapczuk as Chief Financial Officer (CFO) and a member of its Board of Directors, effective December 7, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://www.advfn.com/stock-market/NASDAQ/NXGL/stock-news/99904551/salaera-appoints-adam-drapczuk-as-chief-financial",
+      "title": "Salaera Appoints Adam Drapczuk as Chief Financial Officer and Member of the Board of Directors",
+      "published": "2026-12-15",
+      "quote": "LAKEWOOD, N.J., Dec. 15, 2026 /PRNewswire/ -- Salaera, a leading innovator and manufacturer of respiratory care, gas delivery and gas analysis technologies, today announced the appointment of Adam Drapczuk as Chief Financial Officer (CFO) and a member of its Board of Directors, effective December 7, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": [
+   "rows[2].current_title"
+  ]
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.072998,
+  "linkup": 0.026,
+  "model": 0.046998
+ },
+ "usage": {
+  "searches": 4,
+  "fetches": 8,
+  "rounds": 4,
+  "modelCalls": 15,
+  "inputTokens": 87678,
+  "outputTokens": 5388
+ },
+ "seconds": 45.39,
+ "trace": "results/linkup/medium/traces/20261220-191152-e4173b",
+ "error": null
+}

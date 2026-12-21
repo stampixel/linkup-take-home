@@ -1,0 +1,205 @@
+{
+ "system": "exa",
+ "effort": "low",
+ "task_id": "h-enrich-05",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Heidelberg Materials",
+    "chief_executive": "Dominik von Achten",
+    "head_office_city": "Heidelberg"
+   },
+   {
+    "company": "Continental",
+    "chief_executive": "Christian Kötz",
+    "head_office_city": "Hannover"
+   },
+   {
+    "company": "BASF",
+    "chief_executive": "Markus Kamieth",
+    "head_office_city": "Ludwigshafen"
+   },
+   {
+    "company": "BMW",
+    "chief_executive": "Milan Nedeljković",
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Siemens Energy",
+    "chief_executive": "Christian Bruch",
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Beiersdorf",
+    "chief_executive": "Vincent Warnery",
+    "head_office_city": "Hamburg"
+   }
+  ]
+ },
+ "text": "Chief executive and head office city for each of the six companies:\n\n- Heidelberg Materials — Dominik von Achten, Heidelberg\n- Continental — Christian Kötz, Hannover\n- BASF — Markus Kamieth, Ludwigshafen\n- BMW — Milan Nedeljković, Munich\n- Siemens Energy — Christian Bruch, Munich\n- Beiersdorf — Vincent Warnery, Hamburg",
+ "fields": {
+  "rows[0].company": {
+   "value": "Heidelberg Materials",
+   "confidence": "high",
+   "citations": [
+    "https://heidelbergmaterials.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[0].chief_executive": {
+   "value": "Dominik von Achten",
+   "confidence": "high",
+   "citations": [
+    "https://heidelbergmaterials.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[0].head_office_city": {
+   "value": "Heidelberg",
+   "confidence": "high",
+   "citations": [
+    "https://heidelbergmaterials.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[1].company": {
+   "value": "Continental",
+   "confidence": "high",
+   "citations": [
+    "https://continental.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[1].chief_executive": {
+   "value": "Christian Kötz",
+   "confidence": "high",
+   "citations": [
+    "https://continental.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[1].head_office_city": {
+   "value": "Hannover",
+   "confidence": "high",
+   "citations": [
+    "https://continental.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[2].company": {
+   "value": "BASF",
+   "confidence": "high",
+   "citations": [
+    "https://basf.com/",
+    "https://www.basf.com/global/en/investors/calendar-and-publications/factbook/basf-group/management"
+   ],
+   "granularity": "row"
+  },
+  "rows[2].chief_executive": {
+   "value": "Markus Kamieth",
+   "confidence": "high",
+   "citations": [
+    "https://basf.com/",
+    "https://www.basf.com/global/en/investors/calendar-and-publications/factbook/basf-group/management"
+   ],
+   "granularity": "row"
+  },
+  "rows[2].head_office_city": {
+   "value": "Ludwigshafen",
+   "confidence": "high",
+   "citations": [
+    "https://basf.com/",
+    "https://www.basf.com/global/en/investors/calendar-and-publications/factbook/basf-group/management"
+   ],
+   "granularity": "row"
+  },
+  "rows[3].company": {
+   "value": "BMW",
+   "confidence": "high",
+   "citations": [
+    "https://bmw.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[3].chief_executive": {
+   "value": "Milan Nedeljković",
+   "confidence": "high",
+   "citations": [
+    "https://bmw.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[3].head_office_city": {
+   "value": "Munich",
+   "confidence": "high",
+   "citations": [
+    "https://bmw.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[4].company": {
+   "value": "Siemens Energy",
+   "confidence": "high",
+   "citations": [
+    "https://siemens-energy.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[4].chief_executive": {
+   "value": "Christian Bruch",
+   "confidence": "high",
+   "citations": [
+    "https://siemens-energy.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[4].head_office_city": {
+   "value": "Munich",
+   "confidence": "high",
+   "citations": [
+    "https://siemens-energy.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[5].company": {
+   "value": "Beiersdorf",
+   "confidence": "high",
+   "citations": [
+    "https://beiersdorf-ol.de/"
+   ],
+   "granularity": "row"
+  },
+  "rows[5].chief_executive": {
+   "value": "Vincent Warnery",
+   "confidence": "high",
+   "citations": [
+    "https://beiersdorf-ol.de/"
+   ],
+   "granularity": "row"
+  },
+  "rows[5].head_office_city": {
+   "value": "Hamburg",
+   "confidence": "high",
+   "citations": [
+    "https://beiersdorf-ol.de/"
+   ],
+   "granularity": "row"
+  }
+ },
+ "cost": 0.025,
+ "seconds": 14.293781874934211,
+ "raw_path": "results/exa/low/h-enrich-05.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_72435bb5a2db4b9e912e1bef7fda33a3",
+  "usage": {
+   "emails": 0,
+   "searches": 3,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.1
+  },
+  "events_path": "results/exa/low/h-enrich-05.events.json"
+ }
+}

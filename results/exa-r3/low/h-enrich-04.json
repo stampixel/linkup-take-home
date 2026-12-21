@@ -1,0 +1,208 @@
+{
+ "system": "exa-r3",
+ "effort": "low",
+ "task_id": "h-enrich-04",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "ICG",
+    "chief_executive": "Benoît Durteste",
+    "head_office_city": "London"
+   },
+   {
+    "company": "RELX",
+    "chief_executive": "Erik Engstrom",
+    "head_office_city": "London"
+   },
+   {
+    "company": "Marks & Spencer",
+    "chief_executive": "Stuart Machin",
+    "head_office_city": "London"
+   },
+   {
+    "company": "Aviva",
+    "chief_executive": "Amanda Blanc",
+    "head_office_city": "London"
+   },
+   {
+    "company": "JD Sports",
+    "chief_executive": "Régis Schultz",
+    "head_office_city": "Bury"
+   },
+   {
+    "company": "Associated British Foods",
+    "chief_executive": "George Weston",
+    "head_office_city": "London"
+   }
+  ]
+ },
+ "text": "For each of the six requested companies, the table lists the current chief executive and the city where its head office is located.",
+ "fields": {
+  "rows[0].company": {
+   "value": "ICG",
+   "confidence": "high",
+   "citations": [
+    "https://icgam.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[0].chief_executive": {
+   "value": "Benoît Durteste",
+   "confidence": "high",
+   "citations": [
+    "https://icgam.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[0].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://icgam.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[1].company": {
+   "value": "RELX",
+   "confidence": "high",
+   "citations": [
+    "https://www.relx.com/investors/corporate-governance/board-of-directors",
+    "https://www.relx.com/~/media/Files/R/RELX-Group/documents/reports/20f/relx-form-20f-2025.pdf",
+    "https://www.relx.com/media/press-kit"
+   ],
+   "granularity": "row"
+  },
+  "rows[1].chief_executive": {
+   "value": "Erik Engstrom",
+   "confidence": "high",
+   "citations": [
+    "https://www.relx.com/investors/corporate-governance/board-of-directors",
+    "https://www.relx.com/~/media/Files/R/RELX-Group/documents/reports/20f/relx-form-20f-2025.pdf",
+    "https://www.relx.com/media/press-kit"
+   ],
+   "granularity": "row"
+  },
+  "rows[1].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://www.relx.com/investors/corporate-governance/board-of-directors",
+    "https://www.relx.com/~/media/Files/R/RELX-Group/documents/reports/20f/relx-form-20f-2025.pdf",
+    "https://www.relx.com/media/press-kit"
+   ],
+   "granularity": "row"
+  },
+  "rows[2].company": {
+   "value": "Marks & Spencer",
+   "confidence": "high",
+   "citations": [
+    "https://marksandspencer.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[2].chief_executive": {
+   "value": "Stuart Machin",
+   "confidence": "high",
+   "citations": [
+    "https://marksandspencer.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[2].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://marksandspencer.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[3].company": {
+   "value": "Aviva",
+   "confidence": "high",
+   "citations": [
+    "https://aviva.co.uk/"
+   ],
+   "granularity": "row"
+  },
+  "rows[3].chief_executive": {
+   "value": "Amanda Blanc",
+   "confidence": "high",
+   "citations": [
+    "https://aviva.co.uk/"
+   ],
+   "granularity": "row"
+  },
+  "rows[3].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://aviva.co.uk/"
+   ],
+   "granularity": "row"
+  },
+  "rows[4].company": {
+   "value": "JD Sports",
+   "confidence": "high",
+   "citations": [
+    "https://jdplc.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[4].chief_executive": {
+   "value": "Régis Schultz",
+   "confidence": "high",
+   "citations": [
+    "https://jdplc.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[4].head_office_city": {
+   "value": "Bury",
+   "confidence": "high",
+   "citations": [
+    "https://jdplc.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[5].company": {
+   "value": "Associated British Foods",
+   "confidence": "high",
+   "citations": [
+    "https://abf.co.uk/"
+   ],
+   "granularity": "row"
+  },
+  "rows[5].chief_executive": {
+   "value": "George Weston",
+   "confidence": "high",
+   "citations": [
+    "https://abf.co.uk/"
+   ],
+   "granularity": "row"
+  },
+  "rows[5].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://abf.co.uk/"
+   ],
+   "granularity": "row"
+  }
+ },
+ "cost": 0.025,
+ "seconds": 5.295631084125489,
+ "raw_path": "results/exa-r3/low/h-enrich-04.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_fd78baff79844613ae47a8a0e9646a85",
+  "usage": {
+   "emails": 0,
+   "searches": 3,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.1
+  },
+  "events_path": "results/exa-r3/low/h-enrich-04.events.json"
+ }
+}

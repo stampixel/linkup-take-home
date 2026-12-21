@@ -1,0 +1,92 @@
+{
+ "id": "20261220-190825-4355ff",
+ "query": "For the German company IONOS Group SE (the listed Ionos holding company): which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "IONOS Group SE is registered with the Montabaur local court (Amtsgericht Montabaur, Registergericht), under commercial register number HRB 25386. Its registered seat is in Montabaur.",
+  "structured": {
+   "register_court": "Montabaur",
+   "register_number": "HRB 25386",
+   "seat_city": "Montabaur"
+  },
+  "grounding": [
+   {
+    "field": "register_court",
+    "citations": [
+     {
+      "url": "https://www.ionos-group.com/imprint.html",
+      "title": "Imprint | IONOS Group SE",
+      "published": null,
+      "quote": "Registration Court Montabaur, HRB 25386 · VAT identification number DE350750734 · Electronic Reporting System ·"
+     },
+     {
+      "url": "https://www.online-handelsregister.de/handelsregisterauszug/rp/Montabaur/HRB/25386/IONOS-Group-SE",
+      "title": "Handelsregisterauszug von IONOS Group SE aus Montabaur (HRB 25386)",
+      "published": null,
+      "quote": "Die Firma IONOS Group SE wird im Handelsregister beim Amtsgericht Montabaur in Rheinland-Pfalz unter der Handelsregister-Nummer HRB 25386 geführt."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "register_number",
+    "citations": [
+     {
+      "url": "https://www.ionos-group.com/imprint.html",
+      "title": "Imprint | IONOS Group SE",
+      "published": null,
+      "quote": "Registration Court Montabaur, HRB 25386 · VAT identification number DE350750734 · Electronic Reporting System ·"
+     },
+     {
+      "url": "https://firmeneintrag.creditreform.de/56410/8171113974/IONOS_GROUP_SE",
+      "title": "IONOS Group SE, Montabaur | Firmenauskunft",
+      "published": null,
+      "quote": "Das Unternehmen wird beim Amtsgericht 56410 Montabaur unter der Handelsregister-Nummer HRB 25386 geführt."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "seat_city",
+    "citations": [
+     {
+      "url": "https://firmeneintrag.creditreform.de/56410/8171113974/IONOS_GROUP_SE",
+      "title": "IONOS Group SE, Montabaur | Firmenauskunft",
+      "published": null,
+      "quote": "IONOS Group SE mit Sitz in Montabaur ist im Handelsregister mit der Rechtsform Societas Europaea eingetragen."
+     },
+     {
+      "url": "https://www.northdata.de/IONOS+Group+SE,+Montabaur/HRB+25386",
+      "title": "IONOS Group SE, Montabaur, Amtsgericht Montabaur HRB 25386: Netzwerk, Wirtschaftsinfos",
+      "published": null,
+      "quote": "Gegenstand: 24.01.2017 als Blitz 16-612 SE · Sitzverlegung: Blitz 16-612 SE · Firmensitz: Montabaur"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006478,
+  "linkup": 0.005,
+  "model": 0.001478
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 9307,
+  "outputTokens": 1094
+ },
+ "seconds": 6.79,
+ "trace": "results/linkup/low/traces/20261220-190825-4355ff",
+ "error": null
+}

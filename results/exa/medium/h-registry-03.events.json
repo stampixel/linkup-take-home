@@ -1,0 +1,689 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_20b29d7889784d95a79f7ca23da9250d",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:10:43.790Z"
+  },
+  "t": 0.228
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_20b29d7889784d95a79f7ca23da9250d",
+   "status": "running"
+  },
+  "t": 0.228
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_20b29d7889784d95a79f7ca23da9250d_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "9cf5b9d6-fc01-4f1f-b501-f3f0f1ba6a43",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_20b29d7889784d95a79f7ca23da9250d",
+   "output_index": 0
+  },
+  "t": 12.63
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_20b29d7889784d95a79f7ca23da9250d_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_20b29d7889784d95a79f7ca23da9250d",
+   "output_index": 0
+  },
+  "t": 12.63
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://iten.com/",
+    "title": "ITEN",
+    "callId": "9cf5b9d6-fc01-4f1f-b501-f3f0f1ba6a43"
+   }
+  },
+  "t": 12.63
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/xs1dfwhq2rz",
+    "title": "I-Ten",
+    "callId": "9cf5b9d6-fc01-4f1f-b501-f3f0f1ba6a43"
+   }
+  },
+  "t": 12.63
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://i-ten.fr/",
+    "title": "I-TEN SA",
+    "callId": "9cf5b9d6-fc01-4f1f-b501-f3f0f1ba6a43"
+   }
+  },
+  "t": 12.63
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://inten.fr/",
+    "title": "Inten-FR",
+    "callId": "9cf5b9d6-fc01-4f1f-b501-f3f0f1ba6a43"
+   }
+  },
+  "t": 12.63
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://geci.net/",
+    "title": "Groupe EOLEN",
+    "callId": "9cf5b9d6-fc01-4f1f-b501-f3f0f1ba6a43"
+   }
+  },
+  "t": 12.63
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://insee.fr/",
+    "title": "Insee",
+    "callId": "9cf5b9d6-fc01-4f1f-b501-f3f0f1ba6a43"
+   }
+  },
+  "t": 12.63
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://avis-situation-sirene.insee.fr/",
+    "title": "FORMADESK",
+    "callId": "9cf5b9d6-fc01-4f1f-b501-f3f0f1ba6a43"
+   }
+  },
+  "t": 12.63
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://insee.fr/fr/accueil",
+    "title": "INSEE Guadeloupe - Martinique - Guyane",
+    "callId": "9cf5b9d6-fc01-4f1f-b501-f3f0f1ba6a43"
+   }
+  },
+  "t": 12.63
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://insee.fr/fr/information/2016710",
+    "title": "Insee Centre-Val de Loire",
+    "callId": "9cf5b9d6-fc01-4f1f-b501-f3f0f1ba6a43"
+   }
+  },
+  "t": 12.63
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/insee-ara",
+    "title": "Insee Auvergne-Rhône-Alpes",
+    "callId": "9cf5b9d6-fc01-4f1f-b501-f3f0f1ba6a43"
+   }
+  },
+  "t": 12.63
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "9cf5b9d6-fc01-4f1f-b501-f3f0f1ba6a43"
+  },
+  "t": 12.63
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for ITEN’s French registration details",
+   "tool": "search",
+   "callId": "9cf5b9d6-fc01-4f1f-b501-f3f0f1ba6a43"
+  },
+  "t": 12.63
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_20b29d7889784d95a79f7ca23da9250d_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "26f79f83-2795-4177-866d-d9ae2b3933cf",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_20b29d7889784d95a79f7ca23da9250d",
+   "output_index": 1
+  },
+  "t": 16.434
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_20b29d7889784d95a79f7ca23da9250d_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_20b29d7889784d95a79f7ca23da9250d",
+   "output_index": 1
+  },
+  "t": 16.434
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.pappers.fr/entreprise/i-ten-538712894",
+    "title": "Société I-TEN (538712894) : Chiffre d'affaires, statuts, extrait d'immatriculation",
+    "callId": "26f79f83-2795-4177-866d-d9ae2b3933cf"
+   }
+  },
+  "t": 16.434
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.iten.com/legal/legal-notice",
+    "title": "ITEN Legal Notice for Use of Website and Content",
+    "callId": "26f79f83-2795-4177-866d-d9ae2b3933cf"
+   }
+  },
+  "t": 16.434
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.societe.com/societe/i-ten-538712894.html",
+    "title": "Société I-TEN à DARDILLY (69570). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 538712894",
+    "callId": "26f79f83-2795-4177-866d-d9ae2b3933cf"
+   }
+  },
+  "t": 16.434
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://entreprises.lagazettefrance.fr/entreprise/i-ten-538712894",
+    "title": "Société I-TEN à DARDILLY (69570)",
+    "callId": "26f79f83-2795-4177-866d-d9ae2b3933cf"
+   }
+  },
+  "t": 16.434
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.pagesjaunes.fr/pros/55746734",
+    "title": "I-Ten SA à Dardilly - Matériel d'électricité (adresse, horaires)",
+    "callId": "26f79f83-2795-4177-866d-d9ae2b3933cf"
+   }
+  },
+  "t": 16.434
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/538712894",
+    "title": "I-TEN",
+    "callId": "26f79f83-2795-4177-866d-d9ae2b3933cf"
+   }
+  },
+  "t": 16.434
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.verif.com/societe/I-TEN-538712894/",
+    "title": "I-TEN (53871289400046) , DARDILLY, Verif",
+    "callId": "26f79f83-2795-4177-866d-d9ae2b3933cf"
+   }
+  },
+  "t": 16.434
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.verif.com/en/company/I-TEN-68d9c0a9129923033839e855/",
+    "title": "I-TEN (53871289400046) , DARDILLY, Verif",
+    "callId": "26f79f83-2795-4177-866d-d9ae2b3933cf"
+   }
+  },
+  "t": 16.434
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.iten.com/contact",
+    "title": "Contact ITEN for Solid-State Energy Storage Solutions and Support",
+    "callId": "26f79f83-2795-4177-866d-d9ae2b3933cf"
+   }
+  },
+  "t": 16.434
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.infogreffe.fr/entreprise/4fb6baf8-50ea-49f9-a8b1-f90d525bf8f7",
+    "title": "I-TEN (538712894) à Dardilly - SACAh | Infogreffe",
+    "callId": "26f79f83-2795-4177-866d-d9ae2b3933cf"
+   }
+  },
+  "t": 16.434
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "26f79f83-2795-4177-866d-d9ae2b3933cf"
+  },
+  "t": 16.434
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for I-TEN’s registration details and address",
+   "tool": "search",
+   "callId": "26f79f83-2795-4177-866d-d9ae2b3933cf"
+  },
+  "t": 16.434
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_20b29d7889784d95a79f7ca23da9250d_2",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "cc92ce0a-da57-4f09-81f0-31d9dca830d2",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_20b29d7889784d95a79f7ca23da9250d",
+   "output_index": 2
+  },
+  "t": 19.689
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_20b29d7889784d95a79f7ca23da9250d_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_20b29d7889784d95a79f7ca23da9250d",
+   "output_index": 2
+  },
+  "t": 19.689
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/538712894",
+    "title": "I-TEN",
+    "callId": "cc92ce0a-da57-4f09-81f0-31d9dca830d2"
+   }
+  },
+  "t": 19.689
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.pappers.fr/entreprise/i-ten-538712894",
+    "title": "Société I-TEN (538712894) : Chiffre d'affaires, statuts, extrait d'immatriculation",
+    "callId": "cc92ce0a-da57-4f09-81f0-31d9dca830d2"
+   }
+  },
+  "t": 19.689
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.verif.com/societe/I-TEN-538712894/",
+    "title": "I-TEN (53871289400046) , DARDILLY, Verif",
+    "callId": "cc92ce0a-da57-4f09-81f0-31d9dca830d2"
+   }
+  },
+  "t": 19.689
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.societe.com/societe/i-ten-538712894.html",
+    "title": "Société I-TEN à DARDILLY (69570). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 538712894",
+    "callId": "cc92ce0a-da57-4f09-81f0-31d9dca830d2"
+   }
+  },
+  "t": 19.689
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://entreprises.lefigaro.fr/i-ten-69/entreprise-538712894",
+    "title": "I-TEN (69570) : siret, siren, TVA, bilan gratuit...",
+    "callId": "cc92ce0a-da57-4f09-81f0-31d9dca830d2"
+   }
+  },
+  "t": 19.689
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/spie-facilities-538700022",
+    "title": "Société SPIE FACILITIES à 93400 SAINT-OUEN-SUR-SEINE - SIREN 538 700 022 | L’Annuaire des Entreprises",
+    "callId": "cc92ce0a-da57-4f09-81f0-31d9dca830d2"
+   }
+  },
+  "t": 19.689
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annuaire-entreprises.data.gouv.fr/etablissement/53841728800023",
+    "title": "Siège social - FELIX 53 à 53940 SAINT-BERTHEVIN - SIRET 538 417 288 00023 | L’Annuaire des Entreprises",
+    "callId": "cc92ce0a-da57-4f09-81f0-31d9dca830d2"
+   }
+  },
+  "t": 19.689
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annuaire-entreprises.data.gouv.fr/etablissement/53168044502897",
+    "title": "Etablissement secondaire - RELAIS TOTAL CHAMANT à 60300 CHAMANT - SIRET 531 680 445 02897 | L’Annuaire des Entreprises",
+    "callId": "cc92ce0a-da57-4f09-81f0-31d9dca830d2"
+   }
+  },
+  "t": 19.689
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/epps-532705647",
+    "title": "Société EPPS à 38100 GRENOBLE - SIREN 532 705 647 | L’Annuaire des Entreprises",
+    "callId": "cc92ce0a-da57-4f09-81f0-31d9dca830d2"
+   }
+  },
+  "t": 19.689
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annuaire-entreprises.data.gouv.fr/departements/index.html",
+    "title": "Les entreprises, associations et services publics de france classés par département",
+    "callId": "cc92ce0a-da57-4f09-81f0-31d9dca830d2"
+   }
+  },
+  "t": 19.689
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "cc92ce0a-da57-4f09-81f0-31d9dca830d2"
+  },
+  "t": 19.689
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching official French registries for I-TEN records",
+   "tool": "search",
+   "callId": "cc92ce0a-da57-4f09-81f0-31d9dca830d2"
+  },
+  "t": 19.689
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_20b29d7889784d95a79f7ca23da9250d_3",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "17aafd75-904e-4bb8-b14a-2769323a2af5",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_20b29d7889784d95a79f7ca23da9250d",
+   "output_index": 3
+  },
+  "t": 21.86
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_20b29d7889784d95a79f7ca23da9250d_3",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_20b29d7889784d95a79f7ca23da9250d",
+   "output_index": 3
+  },
+  "t": 21.86
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting I-TEN registration and formation details from French business records",
+   "tool": "contents",
+   "callId": "17aafd75-904e-4bb8-b14a-2769323a2af5"
+  },
+  "t": 21.86
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.pappers.fr/entreprise/i-ten-538712894",
+    "title": "Société I-TEN (538712894) : Chiffre d'affaires, statuts, extrait d'immatriculation",
+    "callId": "17aafd75-904e-4bb8-b14a-2769323a2af5"
+   }
+  },
+  "t": 32.683
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.societe.com/societe/i-ten-538712894.html",
+    "title": "Société I-TEN à DARDILLY (69570). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 538712894",
+    "callId": "17aafd75-904e-4bb8-b14a-2769323a2af5"
+   }
+  },
+  "t": 32.683
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_20b29d7889784d95a79f7ca23da9250d_4",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "4c3bf3dc-10b7-453c-a260-a056d2ab3ab8",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_20b29d7889784d95a79f7ca23da9250d",
+   "output_index": 4
+  },
+  "t": 34.772
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_20b29d7889784d95a79f7ca23da9250d_4",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_20b29d7889784d95a79f7ca23da9250d",
+   "output_index": 4
+  },
+  "t": 34.772
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting I-TEN’s registered address and founding date",
+   "tool": "contents",
+   "callId": "4c3bf3dc-10b7-453c-a260-a056d2ab3ab8"
+  },
+  "t": 34.772
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_20b29d7889784d95a79f7ca23da9250d",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "I-TEN — SIREN 538712894; registered-office postal code 69570; creation date 2011-12-09.",
+    "grounding": [
+     {
+      "field": "structured.siren",
+      "citations": [
+       {
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/538712894",
+        "title": "I-TEN — L’Annuaire des Entreprises"
+       },
+       {
+        "url": "https://www.pappers.fr/entreprise/i-ten-538712894",
+        "title": "Société I-TEN (538712894)"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.registered_office_postal_code",
+      "citations": [
+       {
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/538712894",
+        "title": "I-TEN — L’Annuaire des Entreprises"
+       },
+       {
+        "url": "https://www.pappers.fr/entreprise/i-ten-538712894",
+        "title": "Société I-TEN (538712894)"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.creation_date",
+      "citations": [
+       {
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/538712894",
+        "title": "I-TEN — L’Annuaire des Entreprises"
+       },
+       {
+        "url": "https://www.pappers.fr/entreprise/i-ten-538712894",
+        "title": "Société I-TEN (538712894)"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "siren": "538712894",
+     "creation_date": "2011-12-09",
+     "registered_office_postal_code": "69570"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company ITEN?",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "siren",
+      "registered_office_postal_code",
+      "creation_date"
+     ],
+     "properties": {
+      "siren": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "9 digits"
+      },
+      "creation_date": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "YYYY-MM-DD"
+      },
+      "registered_office_postal_code": {
+       "type": [
+        "string",
+        "null"
+       ]
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:10:43.790Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:11:33.886Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 51.536
+ }
+]

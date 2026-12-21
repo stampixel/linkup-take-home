@@ -1,0 +1,864 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_88e9349bba1c4e84aa339f70256da921",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:14:59.929Z"
+  },
+  "t": 0.255
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_88e9349bba1c4e84aa339f70256da921",
+   "status": "running"
+  },
+  "t": 0.255
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_88e9349bba1c4e84aa339f70256da921_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "aff1eb26-aaa3-4459-89c2-6afedbd89a6e",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_88e9349bba1c4e84aa339f70256da921",
+   "output_index": 0
+  },
+  "t": 5.162
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_88e9349bba1c4e84aa339f70256da921_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_88e9349bba1c4e84aa339f70256da921",
+   "output_index": 0
+  },
+  "t": 5.162
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://apple.com/",
+    "title": "Apple",
+    "callId": "aff1eb26-aaa3-4459-89c2-6afedbd89a6e"
+   }
+  },
+  "t": 5.162
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://apple.com/retail",
+    "title": "Apple Retail Shop",
+    "callId": "aff1eb26-aaa3-4459-89c2-6afedbd89a6e"
+   }
+  },
+  "t": 5.162
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://apps.apple.com/us/app/aibrary-ai-learning-companion/id6744297746",
+    "title": "Botlearn｜Aibrary",
+    "callId": "aff1eb26-aaa3-4459-89c2-6afedbd89a6e"
+   }
+  },
+  "t": 5.162
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://itunes.apple.com/",
+    "title": "iTunes Store",
+    "callId": "aff1eb26-aaa3-4459-89c2-6afedbd89a6e"
+   }
+  },
+  "t": 5.162
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://apps.apple.com/app/id1069511488",
+    "title": "Calculator",
+    "callId": "aff1eb26-aaa3-4459-89c2-6afedbd89a6e"
+   }
+  },
+  "t": 5.162
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/matcha",
+    "title": "Matcha",
+    "callId": "aff1eb26-aaa3-4459-89c2-6afedbd89a6e"
+   }
+  },
+  "t": 5.162
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://apple.com/apple-intelligence",
+    "title": "Siri Inc.",
+    "callId": "aff1eb26-aaa3-4459-89c2-6afedbd89a6e"
+   }
+  },
+  "t": 5.162
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://sec.gov/edgar.shtml",
+    "title": "EDGAR",
+    "callId": "aff1eb26-aaa3-4459-89c2-6afedbd89a6e"
+   }
+  },
+  "t": 5.162
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/3nzdypvq9j1",
+    "title": "Annual Reports of the Major American Companies.",
+    "callId": "aff1eb26-aaa3-4459-89c2-6afedbd89a6e"
+   }
+  },
+  "t": 5.162
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/ld6m7p5ghmg",
+    "title": "Apple 2010",
+    "callId": "aff1eb26-aaa3-4459-89c2-6afedbd89a6e"
+   }
+  },
+  "t": 5.162
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Apple CEO Tim Cook’s appointment date",
+   "tool": "search",
+   "callId": "aff1eb26-aaa3-4459-89c2-6afedbd89a6e"
+  },
+  "t": 5.162
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_88e9349bba1c4e84aa339f70256da921_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "0128ed75-563e-4296-962e-0665197a2d2b",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_88e9349bba1c4e84aa339f70256da921",
+   "output_index": 1
+  },
+  "t": 8.45
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_88e9349bba1c4e84aa339f70256da921_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_88e9349bba1c4e84aa339f70256da921",
+   "output_index": 1
+  },
+  "t": 8.45
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_88e9349bba1c4e84aa339f70256da921_2",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "c4b29fef-263b-45d8-8e63-d4514c7dc4d0",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_88e9349bba1c4e84aa339f70256da921",
+   "output_index": 2
+  },
+  "t": 8.45
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_88e9349bba1c4e84aa339f70256da921_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_88e9349bba1c4e84aa339f70256da921",
+   "output_index": 2
+  },
+  "t": 8.45
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.apple.com/newsroom/2011/08/24Steve-Jobs-Resigns-as-CEO-of-Apple/",
+    "title": "Steve Jobs Resigns as CEO of Apple - Apple",
+    "callId": "0128ed75-563e-4296-962e-0665197a2d2b"
+   }
+  },
+  "t": 8.45
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://apple.com/leadership/tim-cook",
+    "title": "Tim Cook",
+    "callId": "0128ed75-563e-4296-962e-0665197a2d2b"
+   }
+  },
+  "t": 8.45
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.apple.com/newsroom/2011/08/24Letter-from-Steve-Jobs/",
+    "title": "Letter from Steve Jobs - Apple",
+    "callId": "0128ed75-563e-4296-962e-0665197a2d2b"
+   }
+  },
+  "t": 8.45
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000118143111047179/rrd320651.htm",
+    "title": "Apple Inc. Form 8-K filed August 26, 2011",
+    "callId": "0128ed75-563e-4296-962e-0665197a2d2b"
+   }
+  },
+  "t": 8.45
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://techcrunch.com/2011/08/24/apples-coo-tim-cook-replaces-steve-jobs-as-ceo/",
+    "title": "Apple's COO Tim Cook Replaces Steve Jobs As CEO | TechCrunch",
+    "callId": "0128ed75-563e-4296-962e-0665197a2d2b"
+   }
+  },
+  "t": 8.45
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.apple.com/newsroom/archive/?page=165",
+    "title": "All Topics Archive - Apple",
+    "callId": "0128ed75-563e-4296-962e-0665197a2d2b"
+   }
+  },
+  "t": 8.45
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.apple.com/newsroom/2011/10/19October-19-Employee-Celebration-of-Steve-Jobs-Life/",
+    "title": "Photo: Celebration of Steve Jobs' Life - Apple",
+    "callId": "0128ed75-563e-4296-962e-0665197a2d2b"
+   }
+  },
+  "t": 8.45
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.apple.com/newsroom/2011/10/18Apple-Reports-Fourth-Quarter-Results/",
+    "title": "Apple Reports Fourth Quarter Results - Apple",
+    "callId": "0128ed75-563e-4296-962e-0665197a2d2b"
+   }
+  },
+  "t": 8.45
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://investor.apple.com/leadership-and-governance/person-details/",
+    "title": "Leadership and Governance - Person Details - Apple",
+    "callId": "0128ed75-563e-4296-962e-0665197a2d2b"
+   }
+  },
+  "t": 8.45
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://investor.apple.com/sec-filings/sec-filings-details/default.aspx?FilingId=7646530",
+    "title": "SEC Filings - SEC Filings Details - Apple",
+    "callId": "0128ed75-563e-4296-962e-0665197a2d2b"
+   }
+  },
+  "t": 8.45
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "0128ed75-563e-4296-962e-0665197a2d2b"
+  },
+  "t": 8.45
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000130817925000008/0001308179-25-000008.txt",
+    "callId": "c4b29fef-263b-45d8-8e63-d4514c7dc4d0"
+   }
+  },
+  "t": 8.45
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://investor.apple.com/sec-filings/sec-filings-details/default.aspx?FilingId=18101316",
+    "title": "SEC Filings - SEC Filings Details - Apple",
+    "callId": "c4b29fef-263b-45d8-8e63-d4514c7dc4d0"
+   }
+  },
+  "t": 8.45
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000130817925000008/0001308179-25-000008-index.html",
+    "title": "EDGAR Filing Documents for 0001308179-25-000008",
+    "callId": "c4b29fef-263b-45d8-8e63-d4514c7dc4d0"
+   }
+  },
+  "t": 8.45
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://s2.q4cdn.com/470004039/files/doc_financials/2025/Proxy_Statement_2025.pdf",
+    "title": "434032-PDF_EXPORT_LD-5808f6e5-7669-408e-b2a4-b9bb75d2971e.pdf",
+    "callId": "c4b29fef-263b-45d8-8e63-d4514c7dc4d0"
+   }
+  },
+  "t": 8.45
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://9to5mac.com/wp-content/uploads/sites/6/2025/01/aapl_courtesy-pdf.pdf",
+    "title": "Apple Inc.",
+    "callId": "c4b29fef-263b-45d8-8e63-d4514c7dc4d0"
+   }
+  },
+  "t": 8.45
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/0001308179-26-000008.txt",
+    "callId": "c4b29fef-263b-45d8-8e63-d4514c7dc4d0"
+   }
+  },
+  "t": 8.45
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000130817926000008/aapl_courtesy-pdf.pdf",
+    "title": "Apple Inc.",
+    "callId": "c4b29fef-263b-45d8-8e63-d4514c7dc4d0"
+   }
+  },
+  "t": 8.45
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://investor.apple.com/sec-filings/sec-filings-details/default.aspx?FilingId=19051133",
+    "title": "SEC Filings - SEC Filings Details - Apple",
+    "callId": "c4b29fef-263b-45d8-8e63-d4514c7dc4d0"
+   }
+  },
+  "t": 8.45
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://getcomped.ai/filings/0001308179-26-000008",
+    "title": "DEF 14A of Apple Inc., Jan 8, 2026 | Comped",
+    "callId": "c4b29fef-263b-45d8-8e63-d4514c7dc4d0"
+   }
+  },
+  "t": 8.45
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://filingspy.com/securities/AAPL?tab=proxy&view=filings",
+    "title": "AAPL Proxy Statement (DEF 14A) — Apple Inc. - FilingSpy",
+    "callId": "c4b29fef-263b-45d8-8e63-d4514c7dc4d0"
+   }
+  },
+  "t": 8.45
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Tim Cook’s Apple CEO appointment date",
+   "tool": "search",
+   "callId": "0128ed75-563e-4296-962e-0665197a2d2b"
+  },
+  "t": 8.45
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_88e9349bba1c4e84aa339f70256da921_3",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "b79c5110-691b-4693-9262-7b003e1da2cb",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_88e9349bba1c4e84aa339f70256da921",
+   "output_index": 3
+  },
+  "t": 11.176
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_88e9349bba1c4e84aa339f70256da921_3",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_88e9349bba1c4e84aa339f70256da921",
+   "output_index": 3
+  },
+  "t": 11.176
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_88e9349bba1c4e84aa339f70256da921_4",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "9a622fc8-7b52-4c34-b447-06f0d62910c4",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_88e9349bba1c4e84aa339f70256da921",
+   "output_index": 4
+  },
+  "t": 11.176
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_88e9349bba1c4e84aa339f70256da921_4",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_88e9349bba1c4e84aa339f70256da921",
+   "output_index": 4
+  },
+  "t": 11.176
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.reuters.com/legal/transactional/cook-hands-apple-ternus-bigger-richer-catching-up-ai-race-2026-09-01/",
+    "title": "Cook hands Apple to Ternus: bigger and richer, but catching up in AI race | Reuters",
+    "callId": "9a622fc8-7b52-4c34-b447-06f0d62910c4"
+   }
+  },
+  "t": 11.177
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.reuters.com/technology/john-ternus-become-apple-ceo-tim-cook-become-executive-chairman-2026-04-20/",
+    "title": "Apple turns to hardware veteran Ternus as CEO to succeed Cook in AI age | Reuters",
+    "callId": "9a622fc8-7b52-4c34-b447-06f0d62910c4"
+   }
+  },
+  "t": 11.178
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.reuters.com/business/who-is-john-ternus-apples-new-ceo-2026-04-20/",
+    "title": "Who is John Ternus, Apple's new CEO? | Reuters",
+    "callId": "9a622fc8-7b52-4c34-b447-06f0d62910c4"
+   }
+  },
+  "t": 11.178
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.manilatimes.net/2026/09/01/business/foreign-business/new-ceo-to-lead-apple-into-ai-age/2415347",
+    "title": "New CEO to lead Apple into AI age | The Manila Times",
+    "callId": "9a622fc8-7b52-4c34-b447-06f0d62910c4"
+   }
+  },
+  "t": 11.178
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://apnews.com/article/apple-ceo-ternus-tim-cook-2fac80118828b4ada9d160d012c7be32",
+    "title": "Apple has a new CEO for the first time in 15 years as Tim Cook steps aside | AP News",
+    "callId": "9a622fc8-7b52-4c34-b447-06f0d62910c4"
+   }
+  },
+  "t": 11.178
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/",
+    "title": "Apple unveils iPhone Duo - Apple",
+    "callId": "9a622fc8-7b52-4c34-b447-06f0d62910c4"
+   }
+  },
+  "t": 11.178
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/",
+    "title": "Tim Cook to become Apple Executive Chairman John Ternus to become Apple CEO - Apple",
+    "callId": "9a622fc8-7b52-4c34-b447-06f0d62910c4"
+   }
+  },
+  "t": 11.178
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.macrumors.com/2026/09/01/john-ternus-is-now-apple-ceo/",
+    "title": "John Ternus is Now Apple's CEO - MacRumors",
+    "callId": "9a622fc8-7b52-4c34-b447-06f0d62910c4"
+   }
+  },
+  "t": 11.178
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.macrumors.com/2026/09/01/john-ternus-first-memo/",
+    "title": "Read John Ternus' First Memo to Apple Employees as CEO - MacRumors",
+    "callId": "9a622fc8-7b52-4c34-b447-06f0d62910c4"
+   }
+  },
+  "t": 11.178
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/",
+    "title": "Tim Cook to become Apple Executive Chairman John Ternus to become Apple CEO - Apple",
+    "callId": "b79c5110-691b-4693-9262-7b003e1da2cb"
+   }
+  },
+  "t": 11.178
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.apple.com/newsroom/in-the-loop/2026/04/say-hello-to-john/",
+    "title": "In the Loop: Say hello to John - Apple",
+    "callId": "b79c5110-691b-4693-9262-7b003e1da2cb"
+   }
+  },
+  "t": 11.178
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.apple.com/newsroom/in-the-loop/2026/08/thank-you/",
+    "title": "In the Loop: Thank you - Apple",
+    "callId": "b79c5110-691b-4693-9262-7b003e1da2cb"
+   }
+  },
+  "t": 11.178
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.apple.com/newsroom/2026/04/johny-srouji-named-apples-chief-hardware-officer/",
+    "title": "Johny Srouji named Apple’s Chief Hardware Officer - Apple",
+    "callId": "b79c5110-691b-4693-9262-7b003e1da2cb"
+   }
+  },
+  "t": 11.178
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.apple.com/newsroom/topics/company-news/",
+    "title": "Company News - Newsroom - Apple",
+    "callId": "b79c5110-691b-4693-9262-7b003e1da2cb"
+   }
+  },
+  "t": 11.178
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126015711/ef20071035_8k.htm",
+    "callId": "b79c5110-691b-4693-9262-7b003e1da2cb"
+   }
+  },
+  "t": 11.178
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.apple.com/community-letter-from-tim/",
+    "title": "Community Letter from Tim - Apple",
+    "callId": "b79c5110-691b-4693-9262-7b003e1da2cb"
+   }
+  },
+  "t": 11.178
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.reuters.com/technology/john-ternus-become-apple-ceo-tim-cook-become-executive-chairman-2026-04-20/",
+    "title": "Apple turns to hardware veteran Ternus as CEO to succeed Cook in AI age | Reuters",
+    "callId": "b79c5110-691b-4693-9262-7b003e1da2cb"
+   }
+  },
+  "t": 11.178
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bbc.com/news/articles/c1kr19lry18o",
+    "title": "John Ternus named as Apple chief executive to replace Tim Cook",
+    "callId": "b79c5110-691b-4693-9262-7b003e1da2cb"
+   }
+  },
+  "t": 11.178
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://investor.apple.com/leadership-and-governance/person-details/default.aspx?ItemId=74ee6968-1323-4887-a108-d80ab5c35b02",
+    "title": "Leadership and Governance - Person Details - Apple",
+    "callId": "b79c5110-691b-4693-9262-7b003e1da2cb"
+   }
+  },
+  "t": 11.178
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "b79c5110-691b-4693-9262-7b003e1da2cb"
+  },
+  "t": 11.178
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Apple’s 2026 CEO transition વિગતો",
+   "tool": "search",
+   "callId": "b79c5110-691b-4693-9262-7b003e1da2cb"
+  },
+  "t": 11.178
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_88e9349bba1c4e84aa339f70256da921_5",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "e6c7f288-f14d-44f9-9ee5-dfacf4d40e12",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_88e9349bba1c4e84aa339f70256da921",
+   "output_index": 5
+  },
+  "t": 14.282
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_88e9349bba1c4e84aa339f70256da921_5",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_88e9349bba1c4e84aa339f70256da921",
+   "output_index": 5
+  },
+  "t": 14.282
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting contents on John Ternus’s Apple CEO appointment",
+   "tool": "contents",
+   "callId": "e6c7f288-f14d-44f9-9ee5-dfacf4d40e12"
+  },
+  "t": 14.282
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/",
+    "title": "Tim Cook to become Apple Executive Chairman John Ternus to become Apple CEO - Apple",
+    "callId": "e6c7f288-f14d-44f9-9ee5-dfacf4d40e12"
+   }
+  },
+  "t": 18.005
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_88e9349bba1c4e84aa339f70256da921",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "John Ternus is Apple’s current CEO as of December 21, 2026. He took up the role on September 1, 2026.",
+    "grounding": [
+     {
+      "field": "structured.name",
+      "citations": [
+       {
+        "url": "https://investor.apple.com/leadership-and-governance/person-details/default.aspx?ItemId=74ee6968-1323-4887-a108-d80ab5c35b02",
+        "title": "Apple Leadership and Governance — John Ternus"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.start_date",
+      "citations": [
+       {
+        "url": "https://www.apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/",
+        "title": "Apple: Tim Cook to become Apple Executive Chairman, John Ternus to become Apple CEO"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "name": "John Ternus",
+     "start_date": "2026-09-01"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "Who is the current Chief Executive Officer of Apple, and on what date did they take up the role?",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "name",
+      "start_date"
+     ],
+     "properties": {
+      "name": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "start_date": {
+       "type": [
+        "string",
+        "null"
+       ]
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:14:59.929Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:15:18.164Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 19.094
+ }
+]

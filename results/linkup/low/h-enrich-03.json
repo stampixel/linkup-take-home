@@ -1,0 +1,200 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "h-enrich-03",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "HSBC",
+    "chief_executive": "Georges Elhedery",
+    "head_office_city": "London"
+   },
+   {
+    "company": "British American Tobacco",
+    "chief_executive": "Tadeu Marroco",
+    "head_office_city": "London"
+   },
+   {
+    "company": "Informa",
+    "chief_executive": "Stephen A. Carter",
+    "head_office_city": "London"
+   },
+   {
+    "company": "Segro",
+    "chief_executive": "David Sleath",
+    "head_office_city": "London"
+   },
+   {
+    "company": "Anglo American",
+    "chief_executive": "Duncan Wanblad",
+    "head_office_city": "London"
+   },
+   {
+    "company": "National Grid",
+    "chief_executive": null,
+    "head_office_city": "London"
+   }
+  ]
+ },
+ "text": "HSBC's head office is confirmed in London, and its chief executive is reported as Georges Elhedery, but that comes from one unofficial source and is unconfirmed. British American Tobacco's chief executive is confirmed as Tadeu Marroco, but its London head office rests on one unofficial source and is unconfirmed. Informa's chief executive is confirmed as Stephen A. Carter, with its head office confirmed in London. Segro's head office is confirmed in London, but its chief executive David Sleath is unconfirmed, based on one unofficial source. Anglo American's head office is confirmed in London, and its chief executive Duncan Wanblad is unconfirmed because the supporting source is undated or older than 12 months. For National Grid, no chief executive was found by any source, so that question has no answer, and its London head office is unconfirmed, based on one unofficial source.",
+ "fields": {
+  "rows[0].company": {
+   "value": "HSBC",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Georges Elhedery",
+   "confidence": "medium",
+   "citations": [
+    "https://www.bankingnewsai.com/banks/hsbc"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://www.hsbc.com/who-we-are"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "British American Tobacco",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Tadeu Marroco",
+   "confidence": "high",
+   "citations": [
+    "https://www.tradingview.com/news/reuters.com,2026-12-08:newsml_RSH2664Ga:0-reg-british-amer-tobacco-2026-h2-pre-close-trading-update/",
+    "https://www.ticker.app/lse/BATS/rns/2026-12-03/DirectorPDMR-Shareholding/7918F"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "London",
+   "confidence": "medium",
+   "citations": [
+    "https://graphiq.ai/dossier/british-american-tobacco"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Informa",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Stephen A. Carter",
+   "confidence": "high",
+   "citations": [
+    "https://www.informa.com/globalassets/documents/investor-relations/2026/informa-plc---appointment-of-tom-glocer-as-chair-elect.pdf",
+    "https://www.tsnn.com/trade-shows-conferences/informa-seals-2-96b-clarion-deal-bets-big-on-2027-with-new-divisional-overhaul"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://www.informa.com/globalassets/global/promo-items/about-us/informaataglance.pdf",
+    "https://lydiaa.bnb.dweb3.wtf/wiki/Informa.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "Segro",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "David Sleath",
+   "confidence": "medium",
+   "citations": [
+    "https://www.lse.co.uk/news/press-segro-ceo-defends-growth-plan-amid-prologis-takeover-bid-obyckrh1f0mky1y.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://www.segro.com/investors/debt/debt-investor-relations-contacts"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Anglo American",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Duncan Wanblad",
+   "confidence": "medium",
+   "citations": [
+    "https://southafrica.angloamerican.com/media/press-releases/2021/03-11-2021",
+    "https://www.angloamerican.com/about-us/chief-executive"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://www.angloamerican.com/investors/shareholder-and-other-information/registrars"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "National Grid",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].head_office_city": {
+   "value": "London",
+   "confidence": "medium",
+   "citations": [
+    "https://graphiq.ai/dossier/national-grid"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.019992,
+ "seconds": 20.63,
+ "raw_path": "results/linkup/low/h-enrich-03.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-191007-935b29",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 26349,
+   "outputTokens": 4715
+  },
+  "cost_split": {
+   "total": 0.019992,
+   "linkup": 0.015,
+   "model": 0.004992
+  },
+  "agent_status": "completed"
+ }
+}

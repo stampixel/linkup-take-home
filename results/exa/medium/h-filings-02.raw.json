@@ -1,0 +1,109 @@
+{
+ "id": "agent_run_02517d2c369f4c13a261287d17b545fb",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Booking Holdings’ most recent fiscal quarter reported by November 30, 2026 was the quarter ended September 30, 2026. Total revenue was $8,893,000,000 and GAAP net income was $2,717,000,000.",
+  "grounding": [
+   {
+    "field": "structured.revenue_usd",
+    "citations": [
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm",
+      "title": "Booking Holdings Inc. Form 10-Q for the period ended September 30, 2026"
+     },
+     {
+      "url": "https://www.bookingholdings.com/wp-content/uploads/2026/11/Q3-26-BKNG-Earnings-Release-Final.pdf",
+      "title": "Booking Holdings Reports Third Quarter 2026 Financial Results"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.net_income_usd",
+    "citations": [
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm",
+      "title": "Booking Holdings Inc. Form 10-Q for the period ended September 30, 2026"
+     },
+     {
+      "url": "https://www.bookingholdings.com/wp-content/uploads/2026/11/Q3-26-BKNG-Earnings-Release-Final.pdf",
+      "title": "Booking Holdings Reports Third Quarter 2026 Financial Results"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.fiscal_quarter_end",
+    "citations": [
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm",
+      "title": "Booking Holdings Inc. Form 10-Q for the period ended September 30, 2026"
+     },
+     {
+      "url": "https://www.bookingholdings.com/wp-content/uploads/2026/11/Q3-26-BKNG-Earnings-Release-Final.pdf",
+      "title": "Booking Holdings Reports Third Quarter 2026 Financial Results"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "revenue_usd": 8893000000,
+   "net_income_usd": 2717000000,
+   "fiscal_quarter_end": "2026-09-30"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What were Booking Holdings's total revenue and GAAP net income for its most recent fiscal quarter reported on or before 30 November 2026? Answer in US dollars.",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "revenue_usd",
+    "net_income_usd",
+    "fiscal_quarter_end"
+   ],
+   "properties": {
+    "revenue_usd": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "total revenue for the quarter, in US dollars"
+    },
+    "net_income_usd": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "GAAP net income for the quarter, in US dollars; negative for a loss"
+    },
+    "fiscal_quarter_end": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "YYYY-MM-DD"
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:11:39.865Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:11:51.052Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

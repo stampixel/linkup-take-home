@@ -1,0 +1,480 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_a59129e0cb494f62872d5ea24bca39a9",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:08:01.387Z"
+  },
+  "t": 0.383
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_a59129e0cb494f62872d5ea24bca39a9",
+   "status": "running"
+  },
+  "t": 0.383
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_a59129e0cb494f62872d5ea24bca39a9_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "4cf8516c-d175-4d1f-aaf1-2752c6ced9fc",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_a59129e0cb494f62872d5ea24bca39a9",
+   "output_index": 0
+  },
+  "t": 4.073
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_a59129e0cb494f62872d5ea24bca39a9_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_a59129e0cb494f62872d5ea24bca39a9",
+   "output_index": 0
+  },
+  "t": 4.073
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://atoss.com/",
+    "title": "ATOSS Software SE",
+    "callId": "4cf8516c-d175-4d1f-aaf1-2752c6ced9fc"
+   }
+  },
+  "t": 4.073
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://atoss-csd.de/",
+    "title": "ATOSS CSD Software GmbH",
+    "callId": "4cf8516c-d175-4d1f-aaf1-2752c6ced9fc"
+   }
+  },
+  "t": 4.073
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://crewmeister.com/",
+    "title": "Crewmeister",
+    "callId": "4cf8516c-d175-4d1f-aaf1-2752c6ced9fc"
+   }
+  },
+  "t": 4.073
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/5lqhdfd04l0",
+    "title": "ATOSS",
+    "callId": "4cf8516c-d175-4d1f-aaf1-2752c6ced9fc"
+   }
+  },
+  "t": 4.073
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://atoss.jp/",
+    "title": "Atoss International",
+    "callId": "4cf8516c-d175-4d1f-aaf1-2752c6ced9fc"
+   }
+  },
+  "t": 4.076
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/dmbyx510cq1",
+    "title": "Atoss Corporation",
+    "callId": "4cf8516c-d175-4d1f-aaf1-2752c6ced9fc"
+   }
+  },
+  "t": 4.076
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/k8kj7y92sfn",
+    "title": "Atoss International",
+    "callId": "4cf8516c-d175-4d1f-aaf1-2752c6ced9fc"
+   }
+  },
+  "t": 4.076
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://tacoss.de/",
+    "title": "Tacoss Software GmbH",
+    "callId": "4cf8516c-d175-4d1f-aaf1-2752c6ced9fc"
+   }
+  },
+  "t": 4.076
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://cycos.com/",
+    "title": "cycos AG, an Atos business",
+    "callId": "4cf8516c-d175-4d1f-aaf1-2752c6ced9fc"
+   }
+  },
+  "t": 4.076
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://atoss.in/",
+    "title": "ATOSS",
+    "callId": "4cf8516c-d175-4d1f-aaf1-2752c6ced9fc"
+   }
+  },
+  "t": 4.076
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "4cf8516c-d175-4d1f-aaf1-2752c6ced9fc"
+  },
+  "t": 4.076
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for ATOSS Software’s commercial register details",
+   "tool": "search",
+   "callId": "4cf8516c-d175-4d1f-aaf1-2752c6ced9fc"
+  },
+  "t": 4.076
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_a59129e0cb494f62872d5ea24bca39a9_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "a396fcab-0e1b-45f3-ac30-e96c464adb33",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_a59129e0cb494f62872d5ea24bca39a9",
+   "output_index": 1
+  },
+  "t": 4.076
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_a59129e0cb494f62872d5ea24bca39a9_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_a59129e0cb494f62872d5ea24bca39a9",
+   "output_index": 1
+  },
+  "t": 4.076
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_a59129e0cb494f62872d5ea24bca39a9_2",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "690a2441-b8a9-4ab9-a793-2d66768d3a5e",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_a59129e0cb494f62872d5ea24bca39a9",
+   "output_index": 2
+  },
+  "t": 4.076
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_a59129e0cb494f62872d5ea24bca39a9_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_a59129e0cb494f62872d5ea24bca39a9",
+   "output_index": 2
+  },
+  "t": 4.076
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.atoss.com/de/impressum",
+    "title": "Impressum und Kontakt der ATOSS Software SE",
+    "callId": "a396fcab-0e1b-45f3-ac30-e96c464adb33"
+   }
+  },
+  "t": 4.076
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.registercheck.de/companies/atoss-software-se",
+    "title": "ATOSS Software SE, München | Registercheck",
+    "callId": "a396fcab-0e1b-45f3-ac30-e96c464adb33"
+   }
+  },
+  "t": 4.077
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.atoss.com/de/unternehmen/standorte",
+    "title": "Alle ATOSS Standorte im Überblick",
+    "callId": "a396fcab-0e1b-45f3-ac30-e96c464adb33"
+   }
+  },
+  "t": 4.077
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://handelsregister-online.de/firma/atoss-software-se-muenchen-hrb-293304",
+    "title": "ATOSS Software SE – Handelsregisterauszug HRB 293304 München",
+    "callId": "a396fcab-0e1b-45f3-ac30-e96c464adb33"
+   }
+  },
+  "t": 4.077
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.northdata.de/ATOSS%20Software%20SE,%20M%C3%BCnchen/HRB%20293304",
+    "title": "ATOSS Software SE, München, Amtsgericht München HRB 293304: Netzwerk, Wirtschaftsinfos",
+    "callId": "a396fcab-0e1b-45f3-ac30-e96c464adb33"
+   }
+  },
+  "t": 4.077
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.atoss.com/de/unternehmen/investor-relations/nachrichten/atoss-se-umwandlung-erfolgreich-abgeschlossen",
+    "title": "ATOSS Software SE: SE-Umwandlung erfolgreich abgeschlossen",
+    "callId": "a396fcab-0e1b-45f3-ac30-e96c464adb33"
+   }
+  },
+  "t": 4.077
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://backend.atoss.com/sites/default/files/2026-03/atoss-sustainability-report-2025.pdf",
+    "title": "ATOSS SUSTAINABILITY REPORT",
+    "callId": "a396fcab-0e1b-45f3-ac30-e96c464adb33"
+   }
+  },
+  "t": 4.077
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://handelsregister.ai/de/o/atoss-software-se-20d0a836bcb0b75c52a3eade5a4ec85c",
+    "title": "ATOSS Software SE · München · handelsregister.ai",
+    "callId": "a396fcab-0e1b-45f3-ac30-e96c464adb33"
+   }
+  },
+  "t": 4.077
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://firmenregisterdaten.de/firma/atoss-software-se-muenchen--lei-529900q9g9280adnoa39",
+    "title": "ATOSS Software SE, München: 1 öffentlicher Auftrag",
+    "callId": "a396fcab-0e1b-45f3-ac30-e96c464adb33"
+   }
+  },
+  "t": 4.077
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://fusionbase.com/en/data/organization/20d0a836bcb0b75c52a3eade5a4ec85c/ATOSS%20Software%20AG",
+    "title": "ATOSS Software SE",
+    "callId": "a396fcab-0e1b-45f3-ac30-e96c464adb33"
+   }
+  },
+  "t": 4.077
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "a396fcab-0e1b-45f3-ac30-e96c464adb33"
+  },
+  "t": 4.077
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://atoss.com/",
+    "title": "ATOSS: Smart New Work für Produktivität und People Experience",
+    "callId": "690a2441-b8a9-4ab9-a793-2d66768d3a5e"
+   }
+  },
+  "t": 7.912
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_a59129e0cb494f62872d5ea24bca39a9",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Atoss Software SE is registered in Germany's commercial register at the Amtsgericht München under number HRB 293304, with its registered seat in München.",
+    "grounding": [
+     {
+      "field": "structured.register_court",
+      "citations": [
+       {
+        "url": "https://www.atoss.com/de/impressum",
+        "title": "Impressum und Kontakt der ATOSS Software SE"
+       },
+       {
+        "url": "https://www.registercheck.de/companies/atoss-software-se",
+        "title": "ATOSS Software SE, München | Registercheck"
+       },
+       {
+        "url": "https://handelsregister-online.de/firma/atoss-software-se-muenchen-hrb-293304",
+        "title": "ATOSS Software SE – Handelsregisterauszug HRB 293304 München"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.register_number",
+      "citations": [
+       {
+        "url": "https://www.atoss.com/de/impressum",
+        "title": "Impressum und Kontakt der ATOSS Software SE"
+       },
+       {
+        "url": "https://www.registercheck.de/companies/atoss-software-se",
+        "title": "ATOSS Software SE, München | Registercheck"
+       },
+       {
+        "url": "https://handelsregister-online.de/firma/atoss-software-se-muenchen-hrb-293304",
+        "title": "ATOSS Software SE – Handelsregisterauszug HRB 293304 München"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.seat_city",
+      "citations": [
+       {
+        "url": "https://www.atoss.com/de/impressum",
+        "title": "Impressum und Kontakt der ATOSS Software SE"
+       },
+       {
+        "url": "https://www.registercheck.de/companies/atoss-software-se",
+        "title": "ATOSS Software SE, München | Registercheck"
+       },
+       {
+        "url": "https://handelsregister-online.de/firma/atoss-software-se-muenchen-hrb-293304",
+        "title": "ATOSS Software SE – Handelsregisterauszug HRB 293304 München"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "seat_city": "München",
+     "register_court": "Amtsgericht München",
+     "register_number": "HRB 293304"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "For the German company Atoss Software: which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "register_court",
+      "register_number",
+      "seat_city"
+     ],
+     "properties": {
+      "seat_city": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "register_court": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "register_number": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "for example HRB 12345"
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:08:01.387Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:08:09.576Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 8.625
+ }
+]

@@ -1,0 +1,121 @@
+{
+ "id": "agent_run_4696083043f842378000faad60eb0fe1",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Analog Devices's most recent fiscal quarter reported on or before 30 November 2026 was fiscal Q3 2026, ended 1 August 2026. Total revenue was $4,021,899,000 and GAAP net income was $1,340,090,000.",
+  "grounding": [
+   {
+    "field": "structured.revenue_usd",
+    "citations": [
+     {
+      "url": "https://investor.analog.com/news-releases/news-release-details/analog-devices-reports-record-fiscal-third-quarter-2026/",
+      "title": "Analog Devices Reports Record Fiscal Third Quarter 2026 Financial Results | Analog Devices"
+     },
+     {
+      "url": "https://analogdevices.gcs-web.com/static-files/fb0a99cc-0785-4736-a2ab-4916d94a1813",
+      "title": "Form 10-Q for Analog Devices INC filed 08/19/2026"
+     },
+     {
+      "url": "https://www.prnewswire.com/news-releases/analog-devices-reports-record-fiscal-third-quarter-2026-financial-results-302854642.html",
+      "title": "Analog Devices Reports Record Fiscal Third Quarter 2026 Financial Results"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.net_income_usd",
+    "citations": [
+     {
+      "url": "https://investor.analog.com/news-releases/news-release-details/analog-devices-reports-record-fiscal-third-quarter-2026/",
+      "title": "Analog Devices Reports Record Fiscal Third Quarter 2026 Financial Results | Analog Devices"
+     },
+     {
+      "url": "https://analogdevices.gcs-web.com/static-files/fb0a99cc-0785-4736-a2ab-4916d94a1813",
+      "title": "Form 10-Q for Analog Devices INC filed 08/19/2026"
+     },
+     {
+      "url": "https://www.prnewswire.com/news-releases/analog-devices-reports-record-fiscal-third-quarter-2026-financial-results-302854642.html",
+      "title": "Analog Devices Reports Record Fiscal Third Quarter 2026 Financial Results"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.fiscal_quarter_end",
+    "citations": [
+     {
+      "url": "https://investor.analog.com/news-releases/news-release-details/analog-devices-reports-record-fiscal-third-quarter-2026/",
+      "title": "Analog Devices Reports Record Fiscal Third Quarter 2026 Financial Results | Analog Devices"
+     },
+     {
+      "url": "https://analogdevices.gcs-web.com/static-files/fb0a99cc-0785-4736-a2ab-4916d94a1813",
+      "title": "Form 10-Q for Analog Devices INC filed 08/19/2026"
+     },
+     {
+      "url": "https://www.prnewswire.com/news-releases/analog-devices-reports-record-fiscal-third-quarter-2026-financial-results-302854642.html",
+      "title": "Analog Devices Reports Record Fiscal Third Quarter 2026 Financial Results"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "revenue_usd": 4021899000,
+   "net_income_usd": 1340090000,
+   "fiscal_quarter_end": "2026-08-01"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What were Analog Devices's total revenue and GAAP net income for its most recent fiscal quarter reported on or before 30 November 2026? Answer in US dollars.",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "revenue_usd",
+    "net_income_usd",
+    "fiscal_quarter_end"
+   ],
+   "properties": {
+    "revenue_usd": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "total revenue for the quarter, in US dollars"
+    },
+    "net_income_usd": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "GAAP net income for the quarter, in US dollars; negative for a loss"
+    },
+    "fiscal_quarter_end": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "YYYY-MM-DD"
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:08:14.468Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:08:21.124Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

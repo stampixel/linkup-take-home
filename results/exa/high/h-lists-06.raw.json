@@ -1,0 +1,178 @@
+{
+ "id": "agent_run_206c46785740416cbd2ac95aafda0337",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 60,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 2
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "",
+  "grounding": [
+   {
+    "field": "structured.members[0]",
+    "citations": [
+     {
+      "url": "https://www.federalreserve.gov/aboutthefed/bios/board/boardmembership.htm"
+     },
+     {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomc.htm?lv=true"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.members[1]",
+    "citations": [
+     {
+      "url": "https://www.federalreserve.gov/aboutthefed/bios/board/boardmembership.htm"
+     },
+     {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomc.htm?lv=true"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.members[2]",
+    "citations": [
+     {
+      "url": "https://www.federalreserve.gov/aboutthefed/bios/board/boardmembership.htm"
+     },
+     {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomc.htm?lv=true"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.members[3]",
+    "citations": [
+     {
+      "url": "https://www.federalreserve.gov/aboutthefed/bios/board/boardmembership.htm"
+     },
+     {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomc.htm?lv=true"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.members[4]",
+    "citations": [
+     {
+      "url": "https://www.federalreserve.gov/aboutthefed/bios/board/boardmembership.htm"
+     },
+     {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomc.htm?lv=true"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.members[5]",
+    "citations": [
+     {
+      "url": "https://www.federalreserve.gov/aboutthefed/bios/board/boardmembership.htm"
+     },
+     {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomc.htm?lv=true"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.members[6]",
+    "citations": [
+     {
+      "url": "https://www.federalreserve.gov/aboutthefed/bios/board/boardmembership.htm"
+     },
+     {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomc.htm?lv=true"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "members": [
+    {
+     "name": "Kevin Warsh",
+     "role": "Chair"
+    },
+    {
+     "name": "Philip N. Jefferson",
+     "role": "Vice Chair"
+    },
+    {
+     "name": "Michelle W. Bowman",
+     "role": "Vice Chair for Supervision"
+    },
+    {
+     "name": "Michael S. Barr",
+     "role": "Governor"
+    },
+    {
+     "name": "Lisa D. Cook",
+     "role": "Governor"
+    },
+    {
+     "name": "Jerome H. Powell",
+     "role": "Governor"
+    },
+    {
+     "name": "Christopher J. Waller",
+     "role": "Governor"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Who are the current members of the Board of Governors of the US Federal Reserve System as of 20 December 2026? Give each member and their role (Chair, Vice Chair, Vice Chair for Supervision, or Governor).",
+  "effort": "high",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "members"
+   ],
+   "properties": {
+    "members": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "name",
+       "role"
+      ],
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "role": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "Chair, Vice Chair, Vice Chair for Supervision, or Governor"
+       }
+      }
+     },
+     "maxItems": 12
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:16:34.889Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:16:48.024Z",
+ "costDollars": {
+  "total": 0.5,
+  "emails": 0,
+  "search": 0.3,
+  "agentCompute": 0.2,
+  "phoneNumbers": 0
+ }
+}

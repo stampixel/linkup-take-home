@@ -1,0 +1,144 @@
+{
+ "results": [
+  {
+   "name": "Release History - The Go Programming Language",
+   "url": "https://go.dev/doc/devel/release",
+   "content": "## go1.27.0 (released 2026-08-19)  \nGo 1.27.0 is a major release of Go.\ngo1.27.2 (released 2026-10-08) includes security fixes to the `go` command, and the `crypto/tls`, `html/template`, `net/http`, `net/textproto`, and `os` packages, as well as bug fixes to the compiler, the linker, the runtime, the `cover` tool, the `go fix` command, vet, and the `compress/flate`, `crypto/mlkem`, `encoding/json`, `encoding/json/v2`, `net/http`, and `os` packages. See the [Go 1.27.2 milestone](https://github.com/golang/go/issues?q=milestone%3AGo1.27.2%20label%3ACherryPickApproved) on our issue tracker for details.  \ngo1.27.3 (released 2026-10-19) includes security fixes to the `crypto/x509` package. See the [Go 1.27.3 milestone](https://github.com/golang/go/issues?q=milestone%3AGo1.27.3%20label%3ACherryPickApproved) on our issue tracker for details.",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "Our Response To The eMudhra Key Disclosure Incident - The Go Programming Language",
+   "url": "https://go.dev/blog/emudhra-incident",
+   "content": "On October 19, the Go team initiated an expedited [security release](https://groups.google.com/g/golang-announce/c/66pojueaQek) to protect Go users and their applications from a critical public key infrastructure (PKI) compromise involving certificates issued by eMudhra.  \nWithin approximately seven and a half hours of being notified, we shipped a targeted patch, which was included in our first-ever [URGENT track](https://go.dev/doc/security/policy#urgent) security release.\n**15:00 PDT**  \nWe began the process to release minor Go versions 1.27.3 and 1.26.10 containing our patch. Due to the urgent nature of this issue and its exploitability, and with the belief that the private keys would likely become publicly known within hours, we decided an immediate release was the most prudent option.\nIf you run Go binaries which interact with network services using TLS (such as directly via `net/http` or `crypto/tls` or via a dependency such as gRPC), ensure you are running on the latest minor releases. Binaries rebuilt with Go 1.27.3 and 1.26.10 will automatically reject certificates issued by the compromised eMudhra intermediates.  \nYou can verify your current toolchain version using `go version` and you can check the version of Go a binary was built with using `go version -m <path_to_your_binary>`.\n```\n$ GOTOOLCHAIN=go1.27.3+auto go install golang.org/x/vuln/cmd/govulncheck@latest\n$ govulncheck -mode=binary <path_to_your_binary>",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "go1.27.3 command - golang.org/dl/go1.27.3 - Go Packages",
+   "url": "https://pkg.go.dev/golang.org/dl/go1.27.3",
+   "content": "The go1.27.3 command runs the go command from Go 1.27.3. Opens a new window with list of versions in this module. This package is not in the latest version of its module.\nOpens a new window with license information. Imports: 1\nThe Go module system was introduced in Go 1.11 and is the official dependency management solution for Go.",
+   "favicon": "https://favicons.linkup.so?domain=pkg.go.dev",
+   "type": "text"
+  },
+  {
+   "name": "go1.27rc3 command - golang.org/dl/go1.27rc3 - Go Packages",
+   "url": "https://pkg.go.dev/golang.org/dl/go1.27rc3",
+   "content": "The go1.27rc3 command runs the go command from Go 1.27rc3. Opens a new window with list of versions in this module. This package is not in the latest version of its module.\nAnd then use the go1.27rc3 command as if it were your normal go command.\nSee the release notes at https://tip.golang.org/doc/go1.27.\nThis package is not in the latest version of its module. Go to latest Published: Sep 1, 2026 License: BSD-3-Clause",
+   "favicon": "https://favicons.linkup.so?domain=pkg.go.dev",
+   "type": "text"
+  },
+  {
+   "name": "Go Security Policy - The Go Programming Language",
+   "url": "https://go.dev/doc/security/policy",
+   "content": "PRIVATE track issues are **fixed in the next scheduled [minor releases](https://go.dev/wiki/MinorReleases)**, and are kept private until then.  \nThree to seven days before the release, a pre-announcement is sent to golang-announce, announcing the presence of one or more security fixes in the upcoming releases, and whether the issues affect the standard library, the toolchain, or both, as well as reserved CVE IDs for each of the fixes.\n### URGENT  \nURGENT track issues are a threat to the Go ecosystem’s integrity, or are being actively exploited in the wild leading to severe damage. One such example is the [Go 1.27.3 and Go 1.26.10 release](https://groups.google.com/g/golang-announce/c/66pojueaQek).\nURGENT track issues are fixed in private, and **trigger an immediate dedicated security release**, possibly with no pre-announcement.\n6. On the date that the fixes are applied, announcements are sent to  \n[golang-announce](https://groups.google.com/group/golang-announce),[golang-dev](https://groups.google.com/group/golang-dev), and[golang-nuts](https://groups.google.com/group/golang-nuts).",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "Go Turns 17 - The Go Programming Language",
+   "url": "https://go.dev/blog/17years",
+   "content": "Within seven and a half hours of initial notification, the Go Security team shipped a targeted block in our first-ever URGENT track…\nWithin seven and a half hours of initial notification, the Go Security team shipped a targeted block in our first-ever URGENT track security release (Go 1.27.3 and Go 1.26.10) alongside an updated Go vulnerability database entry so govulncheck could flag affected binaries, giving Go users everything they needed to protect their deployments before the weak keys were publicly disclosed the next morning.\nOver the past year, we released Go 1.26 in February and Go 1.27 in August, alongside a steady stream of releases across our golang.org/x libraries and developer tools.\nIn the language itself, Go 1.26 and 1.27 addressed several long-standing restrictions in generics and everyday Go syntax, guided by years of real-world experience. When generics first landed in Go 1.18, methods could not declare their own type parameters, which sometimes forced awkward package-level functions and “inside-out” nested calls.\nConcurrency is one of Go’s greatest strengths, but goroutines accidentally left blocked on abandoned channels or locks can silently leak memory and CPU in long-running services, and traditional goroutine profiles cannot distinguish leaked goroutines from ones legitimately waiting for work. First previewed in Go 1.26 and now generally available in Go 1.27, the new goroutine leak profiler (goroutineleak in runtime/pprof and /debug/pprof/goroutineleak in net/http/pprof) solves this for production services.",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "Installing Go from source - The Go Programming Language",
+   "url": "https://go.dev/doc/install/source",
+   "content": "## Keeping up with releases  \nNew releases are announced on the [golang-announce](https://groups.google.com/group/golang-announce) mailing list. Each announcement mentions the latest release tag, for instance, `go1.9`.  \nTo update an existing tree to the latest release, you can run:  \n```\n$ cd go/src\n$ git fetch\n$ git checkout <tag>\n$ ./all.bash\n```  \nWhere `<tag>` is the version string of the release.",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "Security Best Practices for Go Developers - The Go Programming Language",
+   "url": "https://go.dev/doc/security/best-practices",
+   "content": "Review the [Go release history](https://go.dev/doc/devel/release) to see what changes have been made to Go between releases. The Go team issues point releases throughout the release cycle to address security bugs. Be sure to update to the latest minor Go version to ensure you have the latest security fixes.\n## Subscribe to golang-announce for notification of security releases  \nGo releases containing security fixes are pre-announced to the low-volume mailing list [golang-announce@googlegroups.com](https://groups.google.com/group/golang-announce). If you want to know when security fixes to Go itself are on the way, subscribe.",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "Go 1.27 is released - The Go Programming Language",
+   "url": "https://go.dev/blog/go1.27",
+   "content": "# Go 1.27 is released  \nToday the Go team is pleased to release Go 1.27. You can find its binary archives and installers on the [download page](https://go.dev/dl/).  \nGo 1.27 brings major enhancements across the language, toolchain, runtime, and standard library.\nGo 1.27 introduces three notable updates to the [language specification](https://go.dev/doc/go1.27#language).  \nFirst, generic methods are now supported. For example, see `math/rand/v2.\nSecond, a key in a [struct literal](https://go.dev/ref/spec#Composite_literals) may now be any valid [field selector](https://go.dev/ref/spec#Selectors) for the struct type, allowing fields in nested or embedded structs to be initialized directly:\n```  \nFinally, function type inference has been generalized to apply in all assignment contexts. Generic functions can now be used without explicit type arguments in composite literals, type conversions, and channel sends:\n## Standard library additions  \n- provides high-level JSON processing with configurable options and stricter defaults, alongside`encoding/json/v2`for low-level streaming. The existing`encoding/json/jsontext`package is now backed by the v2 implementation for faster unmarshaling while maintaining backwards compatibility.`encoding/json`\n- implements the post-quantum ML-DSA signature scheme (FIPS 204), integrated into`crypto/mldsa`and`crypto/x509`.`crypto/tls`\n- provides native support for generating and parsing UUIDs.`uuid`\n- and architecture-specific`simd`provide experimental SIMD support.`simd/archsimd`\n- adds`net/http/httptest`, providing an in-memory fake network suitable for use with the`NewTestServer`package.`testing/synctest`  \nPlease read the [Go 1.27 release notes](https://go.dev/doc/go1.27) for the complete list of changes and details.",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "go1.27.2 command - golang.org/dl/go1.27.2 - Go Packages",
+   "url": "https://pkg.go.dev/golang.org/dl/go1.27.2",
+   "content": "The go1.27.2 command runs the go command from Go 1.27.2. Opens a new window with list of versions in this module. This package is not in the latest version of its module.\nThis package is not in the latest version of its module. Go to latest Published: Oct 8, 2026 License: BSD-3-Clause · Opens a new window with license information. Imports: 1",
+   "favicon": "https://favicons.linkup.so?domain=pkg.go.dev",
+   "type": "text"
+  },
+  {
+   "name": "Go Wiki: Home - The Go Programming Language",
+   "url": "https://go.dev/wiki/",
+   "content": "- To get just our release announcements, join [golang-announce](https://groups.google.com/forum/#!forum/golang-announce)\n- Go releases happen at \\~6-month intervals. [See here for more information](https://go.dev/wiki/Go-Release-Cycle)",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "Go 1.27 Release Notes - The Go Programming Language",
+   "url": "https://go.dev/doc/go1.27",
+   "content": "The latest Go release, version 1.27, arrives in [August 2026](https://go.dev/doc/devel/release#go1.27.0), six months after [Go 1.26](https://go.dev/doc/go1.26). Most of its changes are in the implementation of the toolchain, runtime, and libraries. As always, the release maintains the Go 1 [promise of compatibility](https://go.dev/doc/go1compat). We expect almost all Go programs to continue to compile and run as before.\nThis release includes a fix to the logic used by `gofmt` (and `go/format`) in deciding column alignment. The previous logic caused the behavior of `gofmt` to vary slightly across CPU architectures. The new logic changes the alignment decision for a small number of files, so running `gofmt` from Go 1.27 on previously formatted code may produce minor whitespace changes.\n### Darwin  \nAs [announced](https://go.dev/doc/go1.27/go1.26#darwin) in the Go 1.26 release notes, Go 1.27 requires macOS 13 Ventura or later; support for previous versions has been discontinued.",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "Help - The Go Programming Language",
+   "url": "https://go.dev/help",
+   "content": "## Stay informed  \n### [Go Announcements Mailing List](https://groups.google.com/group/golang-announce)  \nSubscribe to [golang-announce](https://groups.google.com/group/golang-announce) for important announcements, such as the availability of new Go releases.",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "Go becomes more stable - The Go Programming Language",
+   "url": "https://go.dev/blog/stable-releases",
+   "content": "Since Go’s launch we have been making releases approximately once a week. Accompanying each release are [notes describing what changed](https://go.dev/doc/devel/release.html), with any backwards-incompatible changes signposted.\nWith this week’s release we’re introducing a new release tagging scheme. We intend to continue with our weekly releases, but have renamed the existing tags from `release` to `weekly`. The `release` tag will now be applied to one hand-picked stable release each month or two.\nAs we tag each stable release we will post an announcement to the new [golang-announce](http://groups.google.com/group/golang-announce) mailing list.\nYou can continue to keep your Go installation updated using `hg update release`, but now you should only need to update when we tag a new stable release. If you wish to stay at the leading edge, you should switch to the weekly tag with `hg update weekly`.",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "Platform-independent SIMD in Go - The Go Programming Language",
+   "url": "https://go.dev/blog/simd-experiment",
+   "content": "Go 1.26 and 1.27 include experimental APIs for Single Instruction Multiple Data (SIMD) operations.\nGo 1.26 introduced a SIMD API for amd64, and Go 1.27 added APIs for arm64 (specifically NEON) and wasm. However, a basic challenge for a SIMD API is the enormous variation between platforms, not simply in what operations they support, but even in how vectors are represented.\nBut Go 1.27 goes beyond these architecture-dependent APIs and introduces an experimental, fully portable, platform- and size-agnostic SIMD interface, loosely based on Highway for C++. The goal is to support write-once near-asm-performance “simd” code on platforms with SIMD support, and to provide a competent emulation on those platforms that do not (yet) have SIMD support.\nThis example also shows one of the limitations of the first experimental release of this package; because there’s no common way to sum across all the elements of a vector, it’s not supported by simd in Go 1.27, though ReduceSum will appear in the next release so sum can be replaced with just simd.ReduceSum.",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "Go 1.26 Release Notes - The Go Programming Language",
+   "url": "https://go.dev/doc/go1.26",
+   "content": "If Certificate.PrivateKey implements crypto.MessageSigner, its SignMessage method is used instead of Sign in TLS 1.2 and later. The following GODEBUG settings introduced in Go 1.22 and Go 1.23 will be removed in the next major Go release. Starting in Go 1.27, the new behavior will apply regardless of GODEBUG setting or go.mod language version. tlsunsafeekm: ConnectionState.ExportKeyingMaterial will require TLS 1.3 or Extended Master Secret.\nPrograms that update the ValuePos field of BasicLits produced by the parser may need to also update or clear the ValueEnd field to avoid minor differences in formatted output. The new File.End convenience method returns the file’s end position. The gotypesalias GODEBUG setting introduced in Go 1.22 will be removed in the next major Go release. Starting in Go 1.27, the go/types package will always produce an Alias type for the representation of type aliases regardless of GODEBUG setting or go.mod language version.\nRunning go mod init using a toolchain of version 1.N.X will create a go.mod file specifying the Go version go 1.(N-1).0. Pre-release versions of 1.N will create go.mod files specifying go 1.(N-2).0. For example, the Go 1.26 release candidates will create go.mod files with go 1.24.0, and Go 1.26 and its minor releases will create go.mod files with go 1.25.0.\nThe asynctimerchan GODEBUG setting introduced in Go 1.23 will be removed in the next major Go release. Starting in Go 1.27, the time package will always use unbuffered (synchronous) channels for timers regardless of GODEBUG setting or go.mod language version.",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "- The Go Programming Language",
+   "url": "https://go.dev/src/go/types/version.go",
+   "content": "16// A goVersion is a Go language version string of the form \"go1.%d\"\n17// where d is the minor version number. goVersion strings don't\n18// contain release numbers (\"go1.20.1\" is not a valid goVersion).\n50go1_27 = asGoVersion(\"go1.27\")",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "Go 1.28 Release Notes - The Go Programming Language",
+   "url": "https://go.dev/doc/go1.28",
+   "content": "HTTP servers can guard against ... HTTP/2 connections. Security gets stronger as Go accelerates its transition to post-quantum…\nHTTP servers can guard against oversized inputs with a hardened form-parsing API, while clients get a rewritten net/http.Transport connection pool with consistent limits across HTTP/1 and HTTP/2 and fewer redundant HTTP/2 connections. Security gets stronger as Go accelerates its transition to post-quantum cryptography, adding ML-DSA-44 verification for sum.golang.org and tightening TLS defaults and controls around 256-bit ECC, alongside optimizations that speed up ML-KEM, ML-DSA, and SHA-3.\nThe GOFIPS140=certified alias now selects v1.26.0 of the FIPS 140-3 Go Cryptographic Module, which obtained CMVP Certificate #5581. The GOAMD64 environment variable now accepts a new value local, which selects the highest microarchitecture level (v1–v4) supported by the local CPU. When verifying signatures from sum.golang.org, the Go command now requires an ML-DSA-44 signature in addition to the existing Ed25519 signature.\nA system component such as rustls/upki is necessary to populate and maintain this cache. This may be provided by your operating system, or installed as a user. The GODEBUG setting tlsupki=0 disables automatic discovery. Programs targeting Go 1.27 or earlier can opt in with tlsupki=1.\nThe printf analyzer now reports formatting a pointer or channel value with %d (for files targeting Go 1.27 or later).",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "Go Wiki: Go-Release-Cycle - The Go Programming Language",
+   "url": "https://go.dev/wiki/Go-Release-Cycle",
+   "content": "# Go Wiki: Go-Release-Cycle  \nThis wiki page is maintained by the Go team.\nShort link: [https://go.dev/s/release](https://go.dev/s/release).\n#### January / July week 1: Planning for release begins.  \nPlanning of major work for upcoming release cycle is announced on [golang-dev](https://groups.google.com/group/golang-dev).",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "How to Write Go Code - The Go Programming Language",
+   "url": "https://go.dev/doc/code",
+   "content": "Subscribe to the [golang-announce](https://groups.google.com/group/golang-announce) mailing list to be notified when a new stable version of Go is released.",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  }
+ ]
+}

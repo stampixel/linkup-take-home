@@ -1,0 +1,63 @@
+{
+ "system": "linkup",
+ "effort": "high",
+ "task_id": "h-filings-07",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 12874000000.0,
+  "net_income_usd": 3.0,
+  "fiscal_quarter_end": "2026-09-30"
+ },
+ "text": "Netflix's total revenue for its most recent fiscal quarter reported on or before 30 November 2026, which ended 2026-09-30 (Q3 2026), was $12,874 million. GAAP net income for that quarter was not found: the source checked reported free cash flow of $2.9B instead, which is a different measure, so the net income figure remains unanswered.",
+ "fields": {
+  "revenue_usd": {
+   "value": 12874000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm",
+    "https://walnutinvest.com/stocks/nflx/earnings"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 3.0,
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-09-30",
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm",
+    "https://www.atlas-stocks.com/calendar/earnings/NFLX/q3-2026"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.057285,
+ "seconds": 22.12,
+ "raw_path": "results/linkup/high/h-filings-07.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/high/traces/20261220-191853-953346",
+  "schema_valid": true,
+  "usage": {
+   "searches": 4,
+   "fetches": 5,
+   "rounds": 4,
+   "modelCalls": 14,
+   "inputTokens": 70940,
+   "outputTokens": 3999
+  },
+  "cost_split": {
+   "total": 0.057285,
+   "linkup": 0.025,
+   "model": 0.032285
+  },
+  "agent_status": "completed"
+ }
+}

@@ -1,0 +1,505 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_b0ac30a89cf749b485f4a2b212f0885a",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:08:34.533Z"
+  },
+  "t": 0.24
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_b0ac30a89cf749b485f4a2b212f0885a",
+   "status": "running"
+  },
+  "t": 0.24
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_b0ac30a89cf749b485f4a2b212f0885a_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "418072a7-f045-4959-8868-bcd1acfefd5d",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_b0ac30a89cf749b485f4a2b212f0885a",
+   "output_index": 0
+  },
+  "t": 4.591
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_b0ac30a89cf749b485f4a2b212f0885a_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_b0ac30a89cf749b485f4a2b212f0885a",
+   "output_index": 0
+  },
+  "t": 4.591
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_b0ac30a89cf749b485f4a2b212f0885a_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "3781c9bc-ec23-464f-bfc3-2b078b4ff796",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_b0ac30a89cf749b485f4a2b212f0885a",
+   "output_index": 1
+  },
+  "t": 4.591
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_b0ac30a89cf749b485f4a2b212f0885a_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_b0ac30a89cf749b485f4a2b212f0885a",
+   "output_index": 1
+  },
+  "t": 4.591
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://marsh.com/en/home.html",
+    "title": "Marsh McLennan",
+    "callId": "3781c9bc-ec23-464f-bfc3-2b078b4ff796"
+   }
+  },
+  "t": 4.591
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://marsh.com/",
+    "title": "Marsh",
+    "callId": "3781c9bc-ec23-464f-bfc3-2b078b4ff796"
+   }
+  },
+  "t": 4.591
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/l3xdfjtrwmm",
+    "title": "Marsh",
+    "callId": "3781c9bc-ec23-464f-bfc3-2b078b4ff796"
+   }
+  },
+  "t": 4.591
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://marshmma.com/",
+    "title": "Marsh Agency",
+    "callId": "3781c9bc-ec23-464f-bfc3-2b078b4ff796"
+   }
+  },
+  "t": 4.591
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/dzkcwzk41my",
+    "title": "Guy Carpenter",
+    "callId": "3781c9bc-ec23-464f-bfc3-2b078b4ff796"
+   }
+  },
+  "t": 4.591
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://mercer.com/",
+    "title": "Mercer",
+    "callId": "3781c9bc-ec23-464f-bfc3-2b078b4ff796"
+   }
+  },
+  "t": 4.591
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://oliverwyman.com/",
+    "title": "Oliver Wyman",
+    "callId": "3781c9bc-ec23-464f-bfc3-2b078b4ff796"
+   }
+  },
+  "t": 4.591
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/xqbjvtq3j3m",
+    "title": "Jardine Lloyd Thompson",
+    "callId": "3781c9bc-ec23-464f-bfc3-2b078b4ff796"
+   }
+  },
+  "t": 4.591
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/jardine-lloyd-thompson",
+    "title": "JLT Group",
+    "callId": "3781c9bc-ec23-464f-bfc3-2b078b4ff796"
+   }
+  },
+  "t": 4.594
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://marshmma.com/ca/en/home.html",
+    "title": "Marsh Agency Canada",
+    "callId": "3781c9bc-ec23-464f-bfc3-2b078b4ff796"
+   }
+  },
+  "t": 4.594
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "3781c9bc-ec23-464f-bfc3-2b078b4ff796"
+  },
+  "t": 4.594
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://steeldynamics.com/",
+    "title": "Steel Dynamics, Inc",
+    "callId": "418072a7-f045-4959-8868-bcd1acfefd5d"
+   }
+  },
+  "t": 4.594
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/steel-dynamics-llc",
+    "title": "Steel Dynamics LLC",
+    "callId": "418072a7-f045-4959-8868-bcd1acfefd5d"
+   }
+  },
+  "t": 4.594
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/steel-dynamics",
+    "title": "Steel Dynamics",
+    "callId": "418072a7-f045-4959-8868-bcd1acfefd5d"
+   }
+  },
+  "t": 4.594
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://nanoal.com/",
+    "title": "NanoAL, a division of Steel Dynamics Inc. (SDI)",
+    "callId": "418072a7-f045-4959-8868-bcd1acfefd5d"
+   }
+  },
+  "t": 4.594
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://steel-dynamics.co.uk/",
+    "title": "Steel Dynamics UK Ltd",
+    "callId": "418072a7-f045-4959-8868-bcd1acfefd5d"
+   }
+  },
+  "t": 4.594
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://vulc.com/",
+    "title": "Vulcan Steel Products",
+    "callId": "418072a7-f045-4959-8868-bcd1acfefd5d"
+   }
+  },
+  "t": 4.595
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://cmc.com/",
+    "title": "CMC",
+    "callId": "418072a7-f045-4959-8868-bcd1acfefd5d"
+   }
+  },
+  "t": 4.595
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://worldsteeldynamics.com/",
+    "title": "World Steel Dynamics",
+    "callId": "418072a7-f045-4959-8868-bcd1acfefd5d"
+   }
+  },
+  "t": 4.595
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://severstal.com/",
+    "title": "Severstal",
+    "callId": "418072a7-f045-4959-8868-bcd1acfefd5d"
+   }
+  },
+  "t": 4.595
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://vulcanmaterials.com/",
+    "title": "Vulcan Materials Company",
+    "callId": "418072a7-f045-4959-8868-bcd1acfefd5d"
+   }
+  },
+  "t": 4.595
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "418072a7-f045-4959-8868-bcd1acfefd5d"
+  },
+  "t": 4.595
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for four companies’ CEOs and headquarters locations",
+   "tool": "search",
+   "callId": "418072a7-f045-4959-8868-bcd1acfefd5d"
+  },
+  "t": 4.595
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_b0ac30a89cf749b485f4a2b212f0885a",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "The listed chief executives and head-office cities were identified for all six companies: Steel Dynamics, Kinder Morgan, Atmos Energy, FedEx, Marsh McLennan, and Veralto.",
+    "grounding": [
+     {
+      "field": "structured.rows[0]",
+      "citations": [
+       {
+        "url": "https://steeldynamics.com/",
+        "title": "Steel Dynamics, Inc"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[1]",
+      "citations": [
+       {
+        "url": "https://kindermorgan.com/",
+        "title": "Kinder Morgan, Inc."
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[2]",
+      "citations": [
+       {
+        "url": "https://atmosenergy.com/",
+        "title": "Atmos Energy"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[3]",
+      "citations": [
+       {
+        "url": "https://fedex.com/",
+        "title": "FedEx"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[4]",
+      "citations": [
+       {
+        "url": "https://marsh.com/en/home.html",
+        "title": "Marsh McLennan"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[5]",
+      "citations": [
+       {
+        "url": "https://veralto.com/",
+        "title": "Veralto"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "rows": [
+      {
+       "company": "Steel Dynamics",
+       "chief_executive": "Mark D. Millett",
+       "head_office_city": "Fort Wayne"
+      },
+      {
+       "company": "Kinder Morgan",
+       "chief_executive": "Kimberly A. Dang",
+       "head_office_city": "Houston"
+      },
+      {
+       "company": "Atmos Energy",
+       "chief_executive": "J. Kevin Akers",
+       "head_office_city": "Dallas"
+      },
+      {
+       "company": "FedEx",
+       "chief_executive": "Raj Subramaniam",
+       "head_office_city": "Memphis"
+      },
+      {
+       "company": "Marsh McLennan",
+       "chief_executive": "John Q. Doyle",
+       "head_office_city": "New York City"
+      },
+      {
+       "company": "Veralto",
+       "chief_executive": "Jennifer L. Honeycutt",
+       "head_office_city": "Waltham"
+      }
+     ]
+    }
+   },
+   "status": "completed",
+   "request": {
+    "input": {
+     "data": [
+      {
+       "company": "Steel Dynamics"
+      },
+      {
+       "company": "Kinder Morgan"
+      },
+      {
+       "company": "Atmos Energy"
+      },
+      {
+       "company": "FedEx"
+      },
+      {
+       "company": "Marsh McLennan"
+      },
+      {
+       "company": "Veralto"
+      }
+     ]
+    },
+    "query": "For each company, find the name of its chief executive and the city of its head office.",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "rows"
+     ],
+     "properties": {
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "company",
+         "chief_executive",
+         "head_office_city"
+        ],
+        "properties": {
+         "company": {
+          "type": "string"
+         },
+         "chief_executive": {
+          "type": [
+           "string",
+           "null"
+          ]
+         },
+         "head_office_city": {
+          "type": [
+           "string",
+           "null"
+          ]
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:08:34.533Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:08:42.161Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 8.069
+ }
+]

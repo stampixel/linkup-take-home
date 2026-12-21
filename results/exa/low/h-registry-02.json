@@ -1,0 +1,56 @@
+{
+ "system": "exa",
+ "effort": "low",
+ "task_id": "h-registry-02",
+ "status": "completed",
+ "structured": {
+  "siren": "851035329",
+  "creation_date": "2019-05-16",
+  "registered_office_postal_code": "92150"
+ },
+ "text": "Chapsvision's registered details are: SIREN 851035329, registered office postal code 92150 (Suresnes), and creation date 2019-05-16.",
+ "fields": {
+  "siren": {
+   "value": "851035329",
+   "confidence": "high",
+   "citations": [
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/851035329",
+    "https://exa.ai/library/organization/0zrccm953rf"
+   ],
+   "granularity": "field"
+  },
+  "creation_date": {
+   "value": "2019-05-16",
+   "confidence": "high",
+   "citations": [
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/851035329",
+    "https://exa.ai/library/organization/0zrccm953rf"
+   ],
+   "granularity": "field"
+  },
+  "registered_office_postal_code": {
+   "value": "92150",
+   "confidence": "high",
+   "citations": [
+    "https://annuaire-entreprises.data.gouv.fr/etablissement/85103532900024",
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/851035329"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.025,
+ "seconds": 7.404186208965257,
+ "raw_path": "results/exa/low/h-registry-02.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_1e5e7cfe034b4e65848a76ba210d5820",
+  "usage": {
+   "emails": 0,
+   "searches": 3,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.1
+  },
+  "events_path": "results/exa/low/h-registry-02.events.json"
+ }
+}

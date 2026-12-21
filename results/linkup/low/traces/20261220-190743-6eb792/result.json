@@ -1,0 +1,210 @@
+{
+ "id": "20261220-190743-6eb792",
+ "query": "For each person, find where they work now and their current job title.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Zach Gates now works at OTAVA as Vice President of Engineering, and Suroor Raheemullah works at Inventus Power as Chief Human Resources Officer. Ken Torre works at Cornerstone Capital Bank as Executive Vice President of Capital Markets. For Dana Worth, one unofficial source reports Upside Foods and the title president, but this is medium confidence because only one unofficial source supports it and it was not confirmed.",
+  "structured": {
+   "rows": [
+    {
+     "person": "Dana Worth",
+     "previously_at": "Plenty",
+     "current_employer": "Upside Foods",
+     "current_title": "president"
+    },
+    {
+     "person": "Zach Gates",
+     "previously_at": "Bevel Work",
+     "current_employer": "OTAVA",
+     "current_title": "Vice President of Engineering"
+    },
+    {
+     "person": "Suroor Raheemullah",
+     "previously_at": "Univar Solutions",
+     "current_employer": "Inventus Power",
+     "current_title": "Chief Human Resources Officer"
+    },
+    {
+     "person": "Ken Torre",
+     "previously_at": "Planet Home Lending",
+     "current_employer": "Cornerstone Capital Bank",
+     "current_title": "Executive Vice President of Capital Markets"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://www.provisioneronline.com/articles/121665-upside-foods-names-president-to-lead-commercial-expansion",
+      "title": "Upside Foods names president to lead commercial expansion | The National Provisioner",
+      "published": "2026-12-15",
+      "quote": "Cultivated protein company Upside Foods is appointing Dana Worth as president."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://www.provisioneronline.com/articles/121665-upside-foods-names-president-to-lead-commercial-expansion",
+      "title": "Upside Foods names president to lead commercial expansion | The National Provisioner",
+      "published": "2026-12-15",
+      "quote": "Cultivated protein company Upside Foods is appointing Dana Worth as president."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/otava-appoints-zach-gates-as-vice-president-of-engineering-302960631.html",
+      "title": "OTAVA Appoints Zach Gates as Vice President of Engineering",
+      "published": "2026-12-08",
+      "quote": "OTAVA®, a leader in secure and compliant multi-cloud solutions, today announced the appointment of Zach Gates as Vice President of Engineering."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/otava-appoints-zach-gates-as-vice-president-of-engineering-302960631.html",
+      "title": "OTAVA Appoints Zach Gates as Vice President of Engineering",
+      "published": "2026-12-08",
+      "quote": "today announced the appointment of Zach Gates as Vice President of Engineering."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://www.tmcnet.com/usubmit/-inventus-power-expands-executive-team-with-suroor-raheemullah-/2026/12/16/10497370.htm",
+      "title": "Inventus Power Expands Executive Team with Suroor Raheemullah as Chief Human Resources Officer and Miller Joyce as Chief of Staff, Building on H.I.G. Capital Investment",
+      "published": "2026-12-16",
+      "quote": "Inventus Power, a global leader in advanced battery and power systems, today announced the appointment of Suroor Raheemullah as Chief Human Resources Officer, effective December 1, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://www.tmcnet.com/usubmit/-inventus-power-expands-executive-team-with-suroor-raheemullah-/2026/12/16/10497370.htm",
+      "title": "Inventus Power Expands Executive Team with Suroor Raheemullah as Chief Human Resources Officer and Miller Joyce as Chief of Staff, Building on H.I.G. Capital Investment",
+      "published": "2026-12-16",
+      "quote": "today announced the appointment of Suroor Raheemullah as Chief Human Resources Officer, effective December 1, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://www.webull.com/news/16024172046590976",
+      "title": "Cornerstone Capital Bank Names Ken Torre EVP, Capital Markets",
+      "published": "2026-12-02",
+      "quote": "Cornerstone Capital Bank announced that Ken Torre has joined the company as Executive Vice President of Capital Markets, effective December 1."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://www.webull.com/news/16024172046590976",
+      "title": "Cornerstone Capital Bank Names Ken Torre EVP, Capital Markets",
+      "published": "2026-12-02",
+      "quote": "Cornerstone Capital Bank announced that Ken Torre has joined the company as Executive Vice President of Capital Markets, effective December 1."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.00724,
+  "linkup": 0.005,
+  "model": 0.00224
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 11547,
+  "outputTokens": 2170
+ },
+ "seconds": 10.32,
+ "trace": "results/linkup/low/traces/20261220-190743-6eb792",
+ "error": null
+}

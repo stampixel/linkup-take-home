@@ -1,0 +1,252 @@
+{
+ "id": "20261220-191136-3d300e",
+ "query": "For each person, find where they work now and their current job title.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Anand Iqbal Gulati, formerly at Rheinmetall, now works at GomSpace as Vice President Sales, APAC. Michael Bettini, formerly at RedSail Technologies, now works at Aventria Health Group as Chief Commercial Officer. Carnell Elliott, formerly at Henry Schein One, now works at TriNetX as Chief Commercial Officer. David Vanuch, formerly at C3.ai, now works at VIA Science as Senior Vice President of Contracts and Government Affairs.",
+  "structured": {
+   "rows": [
+    {
+     "person": "Anand Iqbal Gulati",
+     "previously_at": "Rheinmetall",
+     "current_employer": "GomSpace",
+     "current_title": "Vice President Sales, APAC"
+    },
+    {
+     "person": "Michael Bettini",
+     "previously_at": "RedSail Technologies",
+     "current_employer": "Aventria Health Group",
+     "current_title": "Chief Commercial Officer"
+    },
+    {
+     "person": "Carnell Elliott",
+     "previously_at": "Henry Schein One",
+     "current_employer": "TriNetX",
+     "current_title": "Chief Commercial Officer"
+    },
+    {
+     "person": "David Vanuch",
+     "previously_at": "C3.ai",
+     "current_employer": "VIA Science",
+     "current_title": "Senior Vice President of Contracts and Government Affairs"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/gomspace-strengthens-global-commercial-organization-with-appointment-of-new-vice-presidents-of-sales-for-apac-and-emea-302929034.html",
+      "title": "GomSpace Strengthens Global Commercial Organization with Appointment of New Vice Presidents of Sales for APAC and EMEA",
+      "published": "2026-11-04",
+      "quote": "GomSpace, announces the appointment of Anand Iqbal Gulati as Vice President Sales, APAC and Benjamin Hamel as Vice President Sales, EMEA."
+     },
+     {
+      "url": "https://www.exterrajsc.com/p/regional-sales-chiefs-named-by-gomspace",
+      "title": "Regional Sales Chiefs Named by GomSpace for Asia-Pacific, EMEA Markets",
+      "published": "2026-11-25",
+      "quote": "Anand Iqbal Gulati is vice president of sales for APAC."
+     },
+     {
+      "url": "https://ae.marketscreener.com/news/gomspace-appoints-two-regional-sales-heads-ce785fded08ef323",
+      "title": "Gomspace appoints two regional sales heads | MarketScreener UAE Emirates",
+      "published": "2026-11-04",
+      "quote": "Nanosatellite company Gomspace has appointed Anand Iqbal Gulati as head of sales for the Asia-Pacific region, APAC, and Benjamin Hamel as head of sales for Europe, the Middle East and Africa, EMEA."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Mil-Com Aerospace Group"
+   },
+   {
+    "field": "rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/gomspace-strengthens-global-commercial-organization-with-appointment-of-new-vice-presidents-of-sales-for-apac-and-emea-302929034.html",
+      "title": "GomSpace Strengthens Global Commercial Organization with Appointment of New Vice Presidents of Sales for APAC and EMEA",
+      "published": "2026-11-04",
+      "quote": "Anand Iqbal Gulati joins GomSpace as Vice President Sales, APAC, bringing extensive experience in sales, business development, and strategic market expansion across Asia."
+     },
+     {
+      "url": "https://www.exterrajsc.com/p/regional-sales-chiefs-named-by-gomspace",
+      "title": "Regional Sales Chiefs Named by GomSpace for Asia-Pacific, EMEA Markets",
+      "published": "2026-11-25",
+      "quote": "Anand Iqbal Gulati is vice president of sales for APAC."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://fairsonline.org/aventria-health-group-names-michael-bettini-chief-commercial-officer",
+      "title": "Aventria Health Group names Michael Bettini chief commercial officer | FairsOnline",
+      "published": "2026-12-11",
+      "quote": "Aventria Health Group appointed Michael Bettini as Chief Commercial Officer, effective December 7, 2026, to lead commercial strategy for its ReCaptRx prescription recovery technology."
+     },
+     {
+      "url": "https://www.aventriahealth.com/news/michael-bettini-chief-commercial-officer",
+      "title": "Aventria Health Group Names Michael Bettini as Chief Commercial Officer | Aventria Health Group",
+      "published": "2026-12-07",
+      "quote": "Aventria Health Group today announced the appointment of **Michael Bettini**as **Chief Commercial Officer, effective December 7, 2026.**"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://fairsonline.org/aventria-health-group-names-michael-bettini-chief-commercial-officer",
+      "title": "Aventria Health Group names Michael Bettini chief commercial officer | FairsOnline",
+      "published": "2026-12-11",
+      "quote": "Aventria Health Group appointed Michael Bettini as Chief Commercial Officer, effective December 7, 2026, to lead commercial strategy for its ReCaptRx prescription recovery technology."
+     },
+     {
+      "url": "https://www.aventriahealth.com/news/michael-bettini-chief-commercial-officer",
+      "title": "Aventria Health Group Names Michael Bettini as Chief Commercial Officer | Aventria Health Group",
+      "published": "2026-12-07",
+      "quote": "Aventria Health Group today announced the appointment of **Michael Bettini**as **Chief Commercial Officer, effective December 7, 2026.**"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/trinetx-names-carnell-elliott-chief-commercial-officer-302940824.html",
+      "title": "TriNetX Names Carnell Elliott Chief Commercial Officer",
+      "published": "2026-11-17",
+      "quote": "17, 2026 /PRNewswire/ -- TriNetX®, the world's leading federated health data network, today announced the appointment of Carnell Elliott as Chief Commercial Officer to lead its sales, global healthcare partnerships, and marketing teams as the company enters its next chapter of growth."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/trinetx-names-carnell-elliott-chief-commercial-officer-302940824.html",
+      "title": "TriNetX Names Carnell Elliott Chief Commercial Officer",
+      "published": "2026-11-17",
+      "quote": "17, 2026 /PRNewswire/ -- TriNetX®, the world's leading federated health data network, today announced the appointment of Carnell Elliott as Chief Commercial Officer to lead its sales, global healthcare partnerships, and marketing teams as the company enters its next chapter of growth."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://fairsonline.org/science-hires-ex-c3ai-contracts-chief-vanuch-svp",
+      "title": "VIA Science Hires Ex-C3.ai Contracts Chief Vanuch as SVP | FairsOnline",
+      "published": "2026-11-04",
+      "quote": "BOSTON – November 03, 2026 -- VIA Science, Inc. has appointed David Vanuch, a former National Guard Bureau contracting chief who oversaw more than $5 billion in annual contracting, as Senior Vice President of Contracts and Government Affairs."
+     },
+     {
+      "url": "https://www.citybiz.co/article/928488/via-science-appoints-david-vanuch-senior-vice-president-of-contracts-and-government-affairs/",
+      "title": "VIA Science Appoints David Vanuch Senior Vice President of Contracts and Government Affairs | citybiz",
+      "published": "2026-11-03",
+      "quote": "VIA Science has appointed David Vanuch as Senior Vice President of Contracts and Government Affairs, adding a veteran federal procurement executive as the Boston-based software company expands its business with defense, law enforcement and humanitarian organizations."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://fairsonline.org/science-hires-ex-c3ai-contracts-chief-vanuch-svp",
+      "title": "VIA Science Hires Ex-C3.ai Contracts Chief Vanuch as SVP | FairsOnline",
+      "published": "2026-11-04",
+      "quote": "BOSTON – November 03, 2026 -- VIA Science, Inc. has appointed David Vanuch, a former National Guard Bureau contracting chief who oversaw more than $5 billion in annual contracting, as Senior Vice President of Contracts and Government Affairs."
+     },
+     {
+      "url": "https://www.solvewithvia.com/via-taps-david-vanuch-to-lead-government-affairs/",
+      "title": "VIA Taps David Vanuch to Lead Government Affairs - VIA",
+      "published": "2026-11-03",
+      "quote": "David Vanuch has been appointed VIA’s Senior Vice President of Contracts and Government Affairs to accelerate technology adoption across…"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.06318,
+  "linkup": 0.033,
+  "model": 0.03018
+ },
+ "usage": {
+  "searches": 6,
+  "fetches": 3,
+  "rounds": 2,
+  "modelCalls": 12,
+  "inputTokens": 68871,
+  "outputTokens": 5440
+ },
+ "seconds": 21.13,
+ "trace": "results/linkup/medium/traces/20261220-191136-3d300e",
+ "error": null
+}

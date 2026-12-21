@@ -1,0 +1,96 @@
+{
+ "id": "agent_run_b57c85656571401a95f4ee607563c736",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Qonto : SIREN 819489626, siège social au code postal 75010, créée le 4 avril 2016.",
+  "grounding": [
+   {
+    "field": "structured.siren",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/819489626",
+      "title": "Société QONTO (QONTO) — L’Annuaire des Entreprises"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.registered_office_postal_code",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/819489626",
+      "title": "Société QONTO (QONTO) — L’Annuaire des Entreprises"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.creation_date",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/819489626",
+      "title": "Société QONTO (QONTO) — L’Annuaire des Entreprises"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "siren": "819489626",
+   "creation_date": "2016-04-04",
+   "registered_office_postal_code": "75010"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company Qonto?",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "siren",
+    "registered_office_postal_code",
+    "creation_date"
+   ],
+   "properties": {
+    "siren": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "9 digits"
+    },
+    "creation_date": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "YYYY-MM-DD"
+    },
+    "registered_office_postal_code": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:10:49.459Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:11:18.511Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

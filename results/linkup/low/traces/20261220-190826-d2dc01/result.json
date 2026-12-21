@@ -1,0 +1,80 @@
+{
+ "id": "20261220-190826-d2dc01",
+ "query": "For the German company Atoss Software: which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The register number of Atoss Software AG is HRB 293304, which is confirmed. The court keeping the entry is reported as Amtsgericht München, and the registered seat as München, but these are unconfirmed because sources disagree and neither the date nor the official status of the sources settles the question.",
+  "structured": {
+   "register_court": "Amtsgericht München",
+   "register_number": "HRB 293304",
+   "seat_city": "München"
+  },
+  "grounding": [
+   {
+    "field": "register_court",
+    "citations": [
+     {
+      "url": "https://www.atoss.com/de/impressum",
+      "title": "Impressum und Kontakt der ATOSS Software SE",
+      "published": null,
+      "quote": "Handelsregister – Abteilung B (HRB) 29 33 04 Amtsgericht München · Umsatzsteueridentifikationsnummer DE 812 622 540"
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: Munich"
+   },
+   {
+    "field": "register_number",
+    "citations": [
+     {
+      "url": "https://www.atoss.com/de/impressum",
+      "title": "Impressum und Kontakt der ATOSS Software SE",
+      "published": null,
+      "quote": "Handelsregister – Abteilung B (HRB) 29 33 04 Amtsgericht München · Umsatzsteueridentifikationsnummer DE 812 622 540"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "seat_city",
+    "citations": [
+     {
+      "url": "https://backend.atoss.com/sites/default/files/2024-10/atoss-software-se-satzung-10102024_0.pdf",
+      "title": "ey n u | 7 i ft. UVZ-Nr. ° ~ 4 19024 vom 30.04.2024 V Satzungsbescheinigung",
+      "published": null,
+      "quote": "Die Gesellschaft hat ihren Sitz in München."
+     },
+     {
+      "url": "https://www.northdata.de/Scherf,+Burkhard,+Uedem/psp",
+      "title": "Burkhard Scherf, Uedem",
+      "published": null,
+      "quote": "(3 Firmen) · Kapital: 4.025.667 € · Firmensitz: München · Rechtsform: AG · Name: ATOSS Software AG …"
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: Munich"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.014737,
+  "linkup": 0.011,
+  "model": 0.003737
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 1,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 20132,
+  "outputTokens": 3447
+ },
+ "seconds": 16.0,
+ "trace": "results/linkup/low/traces/20261220-190826-d2dc01",
+ "error": null
+}

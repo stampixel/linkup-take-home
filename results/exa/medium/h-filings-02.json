@@ -1,0 +1,56 @@
+{
+ "system": "exa",
+ "effort": "medium",
+ "task_id": "h-filings-02",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 8893000000,
+  "net_income_usd": 2717000000,
+  "fiscal_quarter_end": "2026-09-30"
+ },
+ "text": "Booking Holdings’ most recent fiscal quarter reported by November 30, 2026 was the quarter ended September 30, 2026. Total revenue was $8,893,000,000 and GAAP net income was $2,717,000,000.",
+ "fields": {
+  "revenue_usd": {
+   "value": 8893000000,
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm",
+    "https://www.bookingholdings.com/wp-content/uploads/2026/11/Q3-26-BKNG-Earnings-Release-Final.pdf"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 2717000000,
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm",
+    "https://www.bookingholdings.com/wp-content/uploads/2026/11/Q3-26-BKNG-Earnings-Release-Final.pdf"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-09-30",
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm",
+    "https://www.bookingholdings.com/wp-content/uploads/2026/11/Q3-26-BKNG-Earnings-Release-Final.pdf"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.1,
+ "seconds": 11.507637459086254,
+ "raw_path": "results/exa/medium/h-filings-02.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_02517d2c369f4c13a261287d17b545fb",
+  "usage": {
+   "emails": 0,
+   "searches": 12,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.4
+  },
+  "events_path": "results/exa/medium/h-filings-02.events.json"
+ }
+}

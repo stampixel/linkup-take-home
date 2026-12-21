@@ -1,0 +1,199 @@
+{
+ "id": "agent_run_af0773cf58924b77a9eefd1b4c4646f6",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Current employer and title information as of December 21, 2026.",
+  "grounding": [
+   {
+    "field": "structured.rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://uk.advfn.com/stock-market/share-news/TruGreen-Announces-Andrew-Schneider-as-New-Chief-M/99836867",
+      "title": "TruGreen Announces Andrew Schneider as New Chief Marketing Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://uk.advfn.com/stock-market/share-news/TruGreen-Announces-Andrew-Schneider-as-New-Chief-M/99836867",
+      "title": "TruGreen Announces Andrew Schneider as New Chief Marketing Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/broadridge-names-lauren-boyman-chief-marketing-and-communications-officer-302943222.html",
+      "title": "Broadridge Names Lauren Boyman Chief Marketing and Communications Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/broadridge-names-lauren-boyman-chief-marketing-and-communications-officer-302943222.html",
+      "title": "Broadridge Names Lauren Boyman Chief Marketing and Communications Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://www.macegroup.com/news/mace-consult-appoints-new-president-for-the-americas/",
+      "title": "Mace Consult appoints new President for the Americas"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://www.macegroup.com/news/mace-consult-appoints-new-president-for-the-americas/",
+      "title": "Mace Consult appoints new President for the Americas"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://www.salaera.com/company",
+      "title": "Salaera company leadership"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://www.salaera.com/company",
+      "title": "Salaera company leadership"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "person": "Andrew Schneider",
+     "current_title": "Chief Marketing Officer",
+     "previously_at": "Stanley Steemer International",
+     "current_employer": "TruGreen"
+    },
+    {
+     "person": "Lauren Boyman",
+     "current_title": "Chief Marketing and Communications Officer",
+     "previously_at": "KPMG",
+     "current_employer": "Broadridge"
+    },
+    {
+     "person": "Mario Sawaya",
+     "current_title": "President for the Americas",
+     "previously_at": "AECOM",
+     "current_employer": "Mace Consult"
+    },
+    {
+     "person": "Adam Drapczuk",
+     "current_title": "Chief Financial Officer",
+     "previously_at": "NEXGEL",
+     "current_employer": "Salaera"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "person": "Andrew Schneider",
+     "previously_at": "Stanley Steemer International"
+    },
+    {
+     "person": "Lauren Boyman",
+     "previously_at": "KPMG"
+    },
+    {
+     "person": "Mario Sawaya",
+     "previously_at": "AECOM"
+    },
+    {
+     "person": "Adam Drapczuk",
+     "previously_at": "NEXGEL"
+    }
+   ]
+  },
+  "query": "For each person, find where they work now and their current job title.",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "rows"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "person",
+       "previously_at",
+       "current_employer",
+       "current_title"
+      ],
+      "properties": {
+       "person": {
+        "type": "string"
+       },
+       "current_title": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "previously_at": {
+        "type": "string"
+       },
+       "current_employer": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:07:34.487Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:07:43.480Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

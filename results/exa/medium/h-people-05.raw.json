@@ -1,0 +1,231 @@
+{
+ "id": "agent_run_c8428d8e926a4697866d3c7ae611a116",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Current employers and titles identified from recent company leadership pages and appointment announcements dated November–December 2026.",
+  "grounding": [
+   {
+    "field": "structured.rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://content.trugreen.com/newsroom/executive-staff",
+      "title": "TruGreen Executive Team | TruGreen"
+     },
+     {
+      "url": "https://www.prnewswire.com/news-releases/trugreen-announces-andrew-schneider-as-new-chief-marketing-officer-302956633.html",
+      "title": "TruGreen Announces Andrew Schneider as New Chief Marketing Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://content.trugreen.com/newsroom/executive-staff",
+      "title": "TruGreen Executive Team | TruGreen"
+     },
+     {
+      "url": "https://www.prnewswire.com/news-releases/trugreen-announces-andrew-schneider-as-new-chief-marketing-officer-302956633.html",
+      "title": "TruGreen Announces Andrew Schneider as New Chief Marketing Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://www.broadridge.com/our-leadership-team",
+      "title": "Broadridge - Our leadership team"
+     },
+     {
+      "url": "https://www.prnewswire.com/news-releases/broadridge-names-lauren-boyman-chief-marketing-and-communications-officer-302943222.html",
+      "title": "Broadridge Names Lauren Boyman Chief Marketing and Communications Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://www.broadridge.com/our-leadership-team",
+      "title": "Broadridge - Our leadership team"
+     },
+     {
+      "url": "https://www.prnewswire.com/news-releases/broadridge-names-lauren-boyman-chief-marketing-and-communications-officer-302943222.html",
+      "title": "Broadridge Names Lauren Boyman Chief Marketing and Communications Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://www.macegroup.com/leadership-mace-consult/mario-sawaya",
+      "title": "Mace | Mario Sawaya"
+     },
+     {
+      "url": "https://www.macegroup.com/news/mace-consult-appoints-new-president-for-the-americas/",
+      "title": "Mace Consult appoints new President for the Americas"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://www.macegroup.com/leadership-mace-consult/mario-sawaya",
+      "title": "Mace | Mario Sawaya"
+     },
+     {
+      "url": "https://www.macegroup.com/news/mace-consult-appoints-new-president-for-the-americas/",
+      "title": "Mace Consult appoints new President for the Americas"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-of-the-board-of-directors-302967909.html",
+      "title": "Salaera Appoints Adam Drapczuk as Chief Financial Officer and Member of the Board of Directors"
+     },
+     {
+      "url": "https://www.salaera.com/resources/news-and-insights",
+      "title": "Building on Salaera's Momentum"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-of-the-board-of-directors-302967909.html",
+      "title": "Salaera Appoints Adam Drapczuk as Chief Financial Officer and Member of the Board of Directors"
+     },
+     {
+      "url": "https://www.salaera.com/resources/news-and-insights",
+      "title": "Building on Salaera's Momentum"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "person": "Andrew Schneider",
+     "current_title": "Senior Vice President and Chief Marketing Officer",
+     "previously_at": "Stanley Steemer International",
+     "current_employer": "TruGreen"
+    },
+    {
+     "person": "Lauren Boyman",
+     "current_title": "Chief Marketing and Communications Officer",
+     "previously_at": "KPMG",
+     "current_employer": "Broadridge Financial Solutions, Inc."
+    },
+    {
+     "person": "Mario Sawaya",
+     "current_title": "President for the Americas",
+     "previously_at": "AECOM",
+     "current_employer": "Mace Consult"
+    },
+    {
+     "person": "Adam Drapczuk",
+     "current_title": "Chief Financial Officer",
+     "previously_at": "NEXGEL",
+     "current_employer": "Salaera"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "person": "Andrew Schneider",
+     "previously_at": "Stanley Steemer International"
+    },
+    {
+     "person": "Lauren Boyman",
+     "previously_at": "KPMG"
+    },
+    {
+     "person": "Mario Sawaya",
+     "previously_at": "AECOM"
+    },
+    {
+     "person": "Adam Drapczuk",
+     "previously_at": "NEXGEL"
+    }
+   ]
+  },
+  "query": "For each person, find where they work now and their current job title.",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "rows"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "person",
+       "previously_at",
+       "current_employer",
+       "current_title"
+      ],
+      "properties": {
+       "person": {
+        "type": "string"
+       },
+       "current_title": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "previously_at": {
+        "type": "string"
+       },
+       "current_employer": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:09:45.771Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:10:23.569Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

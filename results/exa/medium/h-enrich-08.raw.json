@@ -1,0 +1,207 @@
+{
+ "id": "agent_run_a8cb797cbe994f99911c7244cd5da0c6",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Chief executives and head-office cities for the six specified companies.",
+  "grounding": [
+   {
+    "field": "structured.rows[0]",
+    "citations": [
+     {
+      "url": "https://totalenergies.com/company/identity/governance/executive-committee-performance",
+      "title": "TotalEnergies’ Executive Committee and Performance Management Committee"
+     },
+     {
+      "url": "https://totalenergies.com/sites/g/files/nytnzq121/files/documents/totalenergies%5Fstatuts%5F2026%5Ffr.pdf",
+      "title": "TotalEnergies SE Articles of Association"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1]",
+    "citations": [
+     {
+      "url": "https://www.safran-group.com/download/media/450818",
+      "title": "Safran 2025 Universal Registration Document"
+     },
+     {
+      "url": "https://www.safran-group.com/locations/france/safran-headquarter-2077137",
+      "title": "Safran SA - Headquarters"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2]",
+    "citations": [
+     {
+      "url": "https://www.societegenerale.com/en/group/governance/general-management",
+      "title": "General Management - Société Générale"
+     },
+     {
+      "url": "https://investors.societegenerale.com/en/legal-information",
+      "title": "Legal information - Société Générale"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3]",
+    "citations": [
+     {
+      "url": "https://www.airliquide.com/group/executive-committee",
+      "title": "Executive Committee - Air Liquide"
+     },
+     {
+      "url": "https://www.airliquide.com/legal-notice",
+      "title": "Legal notice - Air Liquide"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[4]",
+    "citations": [
+     {
+      "url": "https://www.airbus.com/en/about-us/our-governance/guillaume-faury",
+      "title": "Guillaume Faury - Airbus"
+     },
+     {
+      "url": "https://www.airbus.com/en/airbus-contact-us",
+      "title": "Contact us - Airbus"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[5]",
+    "citations": [
+     {
+      "url": "https://group.bureauveritas.com/about-us/governance/our-executive-committee",
+      "title": "Our Executive Committee - Bureau Veritas"
+     },
+     {
+      "url": "https://group.bureauveritas.com/legal-notice",
+      "title": "Legal notice - Bureau Veritas"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "company": "TotalEnergies",
+     "chief_executive": "Patrick Pouyanné",
+     "head_office_city": "Courbevoie"
+    },
+    {
+     "company": "Safran",
+     "chief_executive": "Olivier Andriès",
+     "head_office_city": "Paris"
+    },
+    {
+     "company": "Société Générale",
+     "chief_executive": "Slawomir Krupa",
+     "head_office_city": "Paris"
+    },
+    {
+     "company": "Air Liquide",
+     "chief_executive": "François Jackow",
+     "head_office_city": "Paris"
+    },
+    {
+     "company": "Airbus",
+     "chief_executive": "Guillaume Faury",
+     "head_office_city": "Leiden"
+    },
+    {
+     "company": "Bureau Veritas",
+     "chief_executive": "Hinda Gharbi",
+     "head_office_city": "Courbevoie"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "company": "TotalEnergies"
+    },
+    {
+     "company": "Safran"
+    },
+    {
+     "company": "Société Générale"
+    },
+    {
+     "company": "Air Liquide"
+    },
+    {
+     "company": "Airbus"
+    },
+    {
+     "company": "Bureau Veritas"
+    }
+   ]
+  },
+  "query": "For each company, find the name of its chief executive and the city of its head office.",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "rows"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "company",
+       "chief_executive",
+       "head_office_city"
+      ],
+      "properties": {
+       "company": {
+        "type": "string"
+       },
+       "chief_executive": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "head_office_city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:14:33.674Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:15:25.161Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

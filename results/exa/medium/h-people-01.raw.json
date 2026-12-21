@@ -1,0 +1,199 @@
+{
+ "id": "agent_run_30aa7433bc65445cbbb230bd46892c1d",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Current employers and titles verified from recent company announcements and leadership pages dated November–December 2026.",
+  "grounding": [
+   {
+    "field": "structured.rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://www.onec1.com/who-we-are/leadership/vikesh-gumpalli",
+      "title": "Vikesh Gumpalli | C1"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://www.onec1.com/who-we-are/leadership/vikesh-gumpalli",
+      "title": "Vikesh Gumpalli | C1"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/cerifi-appoints-chris-ball-as-chief-executive-officer-302955910.html",
+      "title": "CeriFi Appoints Chris Ball as Chief Executive Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/cerifi-appoints-chris-ball-as-chief-executive-officer-302955910.html",
+      "title": "CeriFi Appoints Chris Ball as Chief Executive Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://www.maptician.com/news/trey-hicks-joins-maptician-as-vice-president-of-strategic-partnerships-and-growth/",
+      "title": "Trey Hicks Joins Maptician as VP of Strategic Partnerships and Growth"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://www.maptician.com/news/trey-hicks-joins-maptician-as-vice-president-of-strategic-partnerships-and-growth/",
+      "title": "Trey Hicks Joins Maptician as VP of Strategic Partnerships and Growth"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/weatherford-capital-expands-sports-investment-team-names-grant-roach-as-vice-president-302943503.html",
+      "title": "Weatherford Capital Names Grant Roach Vice President"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/weatherford-capital-expands-sports-investment-team-names-grant-roach-as-vice-president-302943503.html",
+      "title": "Weatherford Capital Names Grant Roach Vice President"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "person": "Vikesh Gumpalli",
+     "current_title": "Chief Executive Officer",
+     "previously_at": "NTT DATA",
+     "current_employer": "C1"
+    },
+    {
+     "person": "Chris Ball",
+     "current_title": "Chief Executive Officer",
+     "previously_at": "6sense",
+     "current_employer": "CeriFi"
+    },
+    {
+     "person": "Trey Hicks",
+     "current_title": "Vice President of Strategic Partnerships and Growth",
+     "previously_at": "Visix Inc.",
+     "current_employer": "Maptician"
+    },
+    {
+     "person": "Grant Roach",
+     "current_title": "Vice President",
+     "previously_at": "Ares Management",
+     "current_employer": "Weatherford Capital"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "person": "Vikesh Gumpalli",
+     "previously_at": "NTT DATA"
+    },
+    {
+     "person": "Chris Ball",
+     "previously_at": "6sense"
+    },
+    {
+     "person": "Trey Hicks",
+     "previously_at": "Visix Inc."
+    },
+    {
+     "person": "Grant Roach",
+     "previously_at": "Ares Management"
+    }
+   ]
+  },
+  "query": "For each person, find where they work now and their current job title.",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "rows"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "person",
+       "previously_at",
+       "current_employer",
+       "current_title"
+      ],
+      "properties": {
+       "person": {
+        "type": "string"
+       },
+       "current_title": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "previously_at": {
+        "type": "string"
+       },
+       "current_employer": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:09:28.204Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:09:45.316Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

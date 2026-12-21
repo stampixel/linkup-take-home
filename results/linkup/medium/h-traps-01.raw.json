@@ -1,0 +1,60 @@
+{
+ "id": "20261220-191658-670cca",
+ "query": "Who is the current Chief Executive Officer of Cascale, and on what date did they take up the role?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "The current Chief Executive Officer of Cascale (formerly the Sustainable Apparel Coalition) is Ying McGuire, who took up the role on 1 June 2026.",
+  "structured": {
+   "name": "Ying McGuire",
+   "start_date": "2026-06-01"
+  },
+  "grounding": [
+   {
+    "field": "name",
+    "citations": [
+     {
+      "url": "https://cascale.org/resources/press-news/press-releases/cascale-announces-ceo-appointment/",
+      "title": "Cascale Announces CEO Appointment | Cascale",
+      "published": "2026-06-01",
+      "quote": "Cascale announced the appointment of Ying McGuire as Chief Executive Officer, effective June 1, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "start_date",
+    "citations": [
+     {
+      "url": "https://cascale.org/resources/press-news/press-releases/cascale-announces-ceo-appointment/",
+      "title": "Cascale Announces CEO Appointment | Cascale",
+      "published": "2026-06-01",
+      "quote": "Cascale announced the appointment of Ying McGuire as Chief Executive Officer, effective June 1, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.010926,
+  "linkup": 0.005,
+  "model": 0.005926
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 11218,
+  "outputTokens": 799
+ },
+ "seconds": 7.84,
+ "trace": "results/linkup/medium/traces/20261220-191658-670cca",
+ "error": null
+}

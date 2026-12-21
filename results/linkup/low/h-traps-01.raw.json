@@ -1,0 +1,66 @@
+{
+ "id": "20261220-191048-d58757",
+ "query": "Who is the current Chief Executive Officer of Cascale, and on what date did they take up the role?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Ying McGuire is the current Chief Executive Officer of Cascale (formerly the Sustainable Apparel Coalition), and she took up the role on 1 June 2026.",
+  "structured": {
+   "name": "Ying McGuire",
+   "start_date": "2026-06-01"
+  },
+  "grounding": [
+   {
+    "field": "name",
+    "citations": [
+     {
+      "url": "https://www.accessnewswire.com/newsroom/en/business-and-professional-services/cascale-policy-report-calls-for-clean-power-resilience-1554451",
+      "title": "Cascale Policy Report Calls for Clean Power Resilience",
+      "published": "2026-12-16",
+      "quote": "\"Energy volatility has become a structural business risk for our industry, and manufacturers feel it first,\" said **Ying McGuire, chief executive officer at Cascale**."
+     },
+     {
+      "url": "https://cascale.org/resource-topic/leadership/",
+      "title": "Why Should My Company Join Cascale, and What’s Coming Next? - Cascale",
+      "published": "2026-05-31",
+      "quote": "Cascale announced the appointment of Ying McGuire as Chief Executive Officer, effective June 1, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "start_date",
+    "citations": [
+     {
+      "url": "https://cascale.org/resources/press-news/press-releases/cascale-announces-ceo-appointment/",
+      "title": "Cascale Announces CEO Appointment | Cascale",
+      "published": "2026-06-01",
+      "quote": "Cascale announced the appointment of Ying McGuire as Chief Executive Officer, effective June 1, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006753,
+  "linkup": 0.005,
+  "model": 0.001753
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 10509,
+  "outputTokens": 1404
+ },
+ "seconds": 9.6,
+ "trace": "results/linkup/low/traces/20261220-191048-d58757",
+ "error": null
+}

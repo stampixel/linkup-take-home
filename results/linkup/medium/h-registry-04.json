@@ -1,0 +1,66 @@
+{
+ "system": "linkup",
+ "effort": "medium",
+ "task_id": "h-registry-04",
+ "status": "completed",
+ "structured": {
+  "siren": "819 489 626",
+  "registered_office_postal_code": "75009",
+  "creation_date": "2016-04-20"
+ },
+ "text": "Qonto (Olinda SAS) has SIREN number 819 489 626, its registered office postal code is 75009, and its creation date (date of registration) is 2016-04-20. All three facts were confirmed against their sources.",
+ "fields": {
+  "siren": {
+   "value": "819 489 626",
+   "confidence": "high",
+   "citations": [
+    "https://www.societe.com/societe/qonto-819489626.html",
+    "https://entreprises.lefigaro.fr/olinda-75/entreprise-819489626",
+    "https://www.pappers.fr/banque/qonto"
+   ],
+   "granularity": "field"
+  },
+  "registered_office_postal_code": {
+   "value": "75009",
+   "confidence": "high",
+   "citations": [
+    "https://www.pappers.fr/entreprise/pokameha-pm-montrouge-952181204/documents/POKAMEHA%20PM%20MONTROUGE%20-%20Statuts%20constitutifs%2008-06-2023.pdf",
+    "https://www.societe.com/etablissement/qonto-81948962600013.html"
+   ],
+   "granularity": "field"
+  },
+  "creation_date": {
+   "value": "2016-04-20",
+   "confidence": "high",
+   "citations": [
+    "https://www.infogreffe.fr/entreprise/2a12318e-1174-406e-8b7b-7c7687e01356",
+    "https://entreprises.lefigaro.fr/qonto-75/entreprise-819489626",
+    "https://www.societe.com/etablissement/qonto-81948962600013.html"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.048335,
+ "seconds": 22.63,
+ "raw_path": "results/linkup/medium/h-registry-04.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/medium/traces/20261220-191258-ebc893",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 6,
+   "rounds": 3,
+   "modelCalls": 12,
+   "inputTokens": 65402,
+   "outputTokens": 3906
+  },
+  "cost_split": {
+   "total": 0.048335,
+   "linkup": 0.02,
+   "model": 0.028335
+  },
+  "agent_status": "completed"
+ }
+}

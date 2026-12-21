@@ -1,0 +1,93 @@
+{
+ "id": "agent_run_933479230afe4bcf99eee02b61e416a8",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 60,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 2
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "",
+  "grounding": [
+   {
+    "field": "structured.siren",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/gitguardian-gitguardian-833611742"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.registered_office_postal_code",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/gitguardian-gitguardian-833611742"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.creation_date",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/gitguardian-gitguardian-833611742"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "siren": "833611742",
+   "creation_date": "2017-11-20",
+   "registered_office_postal_code": "75006"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company GitGuardian?",
+  "effort": "high",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "siren",
+    "registered_office_postal_code",
+    "creation_date"
+   ],
+   "properties": {
+    "siren": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "9 digits"
+    },
+    "creation_date": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "YYYY-MM-DD"
+    },
+    "registered_office_postal_code": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:16:10.717Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:16:18.285Z",
+ "costDollars": {
+  "total": 0.5,
+  "emails": 0,
+  "search": 0.3,
+  "agentCompute": 0.2,
+  "phoneNumbers": 0
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "id": "agent_run_6932c42108aa4651acff585134495975",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "The French company ITEN has SIREN 438791899, its registered office postal code is 75009 (Paris), and its creation date is 2001-07-20.",
+  "grounding": [
+   {
+    "field": "structured.siren",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/438791899",
+      "title": "ITEN"
+     },
+     {
+      "url": "https://www.pappers.fr/entreprise/iten-438791899",
+      "title": "Société ITEN (438791899) : Chiffre d'affaires, statuts, extrait d'immatriculation"
+     },
+     {
+      "url": "https://www.societe.com/societe/iten-438791899.html",
+      "title": "Société ITEN à PARIS (75009). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 438791899"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.registered_office_postal_code",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/438791899",
+      "title": "ITEN"
+     },
+     {
+      "url": "https://www.pappers.fr/entreprise/iten-438791899",
+      "title": "Société ITEN (438791899) : Chiffre d'affaires, statuts, extrait d'immatriculation"
+     },
+     {
+      "url": "https://www.societe.com/societe/iten-438791899.html",
+      "title": "Société ITEN à PARIS (75009). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 438791899"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.creation_date",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/438791899",
+      "title": "ITEN"
+     },
+     {
+      "url": "https://www.pappers.fr/entreprise/iten-438791899",
+      "title": "Société ITEN (438791899) : Chiffre d'affaires, statuts, extrait d'immatriculation"
+     },
+     {
+      "url": "https://www.societe.com/societe/iten-438791899.html",
+      "title": "Société ITEN à PARIS (75009). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 438791899"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "siren": "438791899",
+   "creation_date": "2001-07-20",
+   "registered_office_postal_code": "75009"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company ITEN?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "siren",
+    "registered_office_postal_code",
+    "creation_date"
+   ],
+   "properties": {
+    "siren": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "9 digits"
+    },
+    "creation_date": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "YYYY-MM-DD"
+    },
+    "registered_office_postal_code": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:07:53.599Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:07:59.220Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "id": "agent_run_285aee9cc639495eb44d670d6808e620",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "ATOSS Software SE is registered with the Amtsgericht München under HRB 293304, and its registered seat is München.",
+  "grounding": [
+   {
+    "field": "structured.register_court",
+    "citations": [
+     {
+      "url": "https://www.atoss.com/de/impressum",
+      "title": "Impressum und Kontakt der ATOSS Software SE"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.register_number",
+    "citations": [
+     {
+      "url": "https://www.atoss.com/de/impressum",
+      "title": "Impressum und Kontakt der ATOSS Software SE"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.seat_city",
+    "citations": [
+     {
+      "url": "https://www.atoss.com/de/impressum",
+      "title": "Impressum und Kontakt der ATOSS Software SE"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "seat_city": "München",
+   "register_court": "Amtsgericht München",
+   "register_number": "HRB 293304"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "For the German company Atoss Software: which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "register_court",
+    "register_number",
+    "seat_city"
+   ],
+   "properties": {
+    "seat_city": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "register_court": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "register_number": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "for example HRB 12345"
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:11:31.314Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:11:39.419Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

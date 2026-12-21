@@ -1,0 +1,74 @@
+{
+ "id": "20261220-190808-323ac5",
+ "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company ITEN?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The postal code of ITEN's registered office is confirmed as 75009. The SIREN number 438791899 was found in one unofficial source only, so it is uncertain and should be verified against an official register such as INPI or Infogreffe. The creation date 2021-02-22 likewise comes from one unofficial source with medium confidence and is uncertain for the same reason.",
+  "structured": {
+   "siren": "438791899",
+   "registered_office_postal_code": "75009",
+   "creation_date": "2021-02-22"
+  },
+  "grounding": [
+   {
+    "field": "siren",
+    "citations": [
+     {
+      "url": "https://www.pappers.fr/entreprise/iten-438791899",
+      "title": "Société ITEN (438791899) : Chiffre d'affaires, statuts, extrait d'immatriculation",
+      "published": null,
+      "quote": "SIREN :: 438 791 899 · SIRET (siège) :: 438 791 899 00026 · Forme juridique :: SARL, société à responsabilité limitée · Numéro de TVA :: FR58438791899"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "registered_office_postal_code",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/iten-438791899",
+      "title": "Société ITEN à 75009 PARIS - SIREN 438 791 899 | L’Annuaire des Entreprises",
+      "published": null,
+      "quote": "Son siège social est domicilié au 15 RUE TAITBOUT 75009 PARIS."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "creation_date",
+    "citations": [
+     {
+      "url": "https://www.pappers.fr/entreprise/iten-894440445",
+      "title": "Société ITEN (894440445) : Chiffre d'affaires, statuts, extrait d'immatriculation",
+      "published": null,
+      "quote": "Établissements: Adresse : 8 RUE JEAN LURCAT, 69500 BRON · Date de création : 22/02/2021 · Date de clôture : 22/12/2025"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.014727,
+  "linkup": 0.011,
+  "model": 0.003727
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 1,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 20669,
+  "outputTokens": 3320
+ },
+ "seconds": 18.79,
+ "trace": "results/linkup/low/traces/20261220-190808-323ac5",
+ "error": null
+}

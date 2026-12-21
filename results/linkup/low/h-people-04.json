@@ -1,0 +1,173 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "h-people-04",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "person": "Patrick O'Kain",
+    "previously_at": "Borderless Capital",
+    "current_employer": "SVRN",
+    "current_title": "chief operating officer"
+   },
+   {
+    "person": "Allan Camhi",
+    "previously_at": "Tanium",
+    "current_employer": "iboss",
+    "current_title": "Vice President, Americas Sales"
+   },
+   {
+    "person": "David Cooperman",
+    "previously_at": "Hunter Douglas",
+    "current_employer": "Bazooka Brands",
+    "current_title": "Chief Financial Officer"
+   },
+   {
+    "person": "Alexander Barnett",
+    "previously_at": "Core Education Services",
+    "current_employer": "National Association for Healthcare Quality (NAHQ)",
+    "current_title": "Chief Financial Officer"
+   }
+  ]
+ },
+ "text": "Allan Camhi works at iboss as Vice President, Americas Sales, and Alexander Barnett works at the National Association for Healthcare Quality (NAHQ) as Chief Financial Officer; both are confirmed. Patrick O'Kain is reported to work at SVRN as chief operating officer, and David Cooperman is reported to work at Bazooka Brands as Chief Financial Officer, but both findings rest on one unofficial source each with medium confidence, so they are uncertain.",
+ "fields": {
+  "rows[0].person": {
+   "value": "Patrick O'Kain",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].previously_at": {
+   "value": "Borderless Capital",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].current_employer": {
+   "value": "SVRN",
+   "confidence": "medium",
+   "citations": [
+    "https://www.tradingview.com/news/seekingalpha:c20e1e48a094b:0-svrn-names-patrick-o-kain-as-coo/"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].current_title": {
+   "value": "chief operating officer",
+   "confidence": "medium",
+   "citations": [
+    "https://www.tradingview.com/news/seekingalpha:c20e1e48a094b:0-svrn-names-patrick-o-kain-as-coo/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].person": {
+   "value": "Allan Camhi",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].previously_at": {
+   "value": "Tanium",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].current_employer": {
+   "value": "iboss",
+   "confidence": "high",
+   "citations": [
+    "https://www.antirootkit.com/iboss-appoints-allan-camhi-as-vice-president-americas-sales/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].current_title": {
+   "value": "Vice President, Americas Sales",
+   "confidence": "high",
+   "citations": [
+    "https://www.antirootkit.com/iboss-appoints-allan-camhi-as-vice-president-americas-sales/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].person": {
+   "value": "David Cooperman",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].previously_at": {
+   "value": "Hunter Douglas",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].current_employer": {
+   "value": "Bazooka Brands",
+   "confidence": "medium",
+   "citations": [
+    "https://fairsonline.org/bazooka-brands-names-david-cooperman-cfo-hunter-douglas"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].current_title": {
+   "value": "Chief Financial Officer",
+   "confidence": "medium",
+   "citations": [
+    "https://fairsonline.org/bazooka-brands-names-david-cooperman-cfo-hunter-douglas"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].person": {
+   "value": "Alexander Barnett",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].previously_at": {
+   "value": "Core Education Services",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].current_employer": {
+   "value": "National Association for Healthcare Quality (NAHQ)",
+   "confidence": "high",
+   "citations": [
+    "https://fairsonline.org/nahq-names-alexander-barnett-cfo-effective-december-14-2026",
+    "https://www.nahq.org/news-media/news/nahq-welcomes-alexander-barnett-as-chief-financial-officer/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].current_title": {
+   "value": "Chief Financial Officer",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/nahq-welcomes-alexander-barnett-as-chief-financial-officer-302967000.html"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.015219,
+ "seconds": 15.08,
+ "raw_path": "results/linkup/low/h-people-04.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-190742-ae4790",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 26807,
+   "outputTokens": 3077
+  },
+  "cost_split": {
+   "total": 0.015219,
+   "linkup": 0.011,
+   "model": 0.004219
+  },
+  "agent_status": "completed"
+ }
+}

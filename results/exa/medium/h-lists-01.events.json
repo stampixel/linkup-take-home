@@ -1,0 +1,1813 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_b49999135459487db38bb45c14460b67",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:12:16.934Z"
+  },
+  "t": 0.252
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_b49999135459487db38bb45c14460b67",
+   "status": "running"
+  },
+  "t": 0.252
+ },
+ {
+  "event": "agent_run.list_items.schema",
+  "data": {
+   "schema": {
+    "type": "object",
+    "required": [
+     "name"
+    ],
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "title": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "The member's job title as Vodafone states it"
+     }
+    },
+    "additionalProperties": false
+   },
+   "arrayPath": [
+    "members"
+   ],
+   "schemaVersion": 1
+  },
+  "t": 2.843
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_b49999135459487db38bb45c14460b67_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "6b75842c-5d19-4bc8-88db-7c9cbf6643a4",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_b49999135459487db38bb45c14460b67",
+   "output_index": 0
+  },
+  "t": 5.139
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_b49999135459487db38bb45c14460b67_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_b49999135459487db38bb45c14460b67",
+   "output_index": 0
+  },
+  "t": 5.139
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+    "title": "Executive committee – Vodafone",
+    "callId": "6b75842c-5d19-4bc8-88db-7c9cbf6643a4"
+   }
+  },
+  "t": 5.139
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-changes/3962-4c-ab-b1-cd-458986",
+    "title": "Vodafone Executive Committee changes - (VOD) | London Stock Exchange",
+    "callId": "6b75842c-5d19-4bc8-88db-7c9cbf6643a4"
+   }
+  },
+  "t": 5.139
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426010316/0001654954-26-010316.txt",
+    "callId": "6b75842c-5d19-4bc8-88db-7c9cbf6643a4"
+   }
+  },
+  "t": 5.14
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.morningstar.com/news/dow-jones/202612031278/vodafone-reshuffles-executive-leadership-team",
+    "title": "Vodafone Reshuffles Executive Leadership Team | Morningstar",
+    "callId": "6b75842c-5d19-4bc8-88db-7c9cbf6643a4"
+   }
+  },
+  "t": 5.14
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://reports.investors.vodafone.com/view/500231330/83/",
+    "title": "Vodafone 2026 Annual Report - Page 83",
+    "callId": "6b75842c-5d19-4bc8-88db-7c9cbf6643a4"
+   }
+  },
+  "t": 5.14
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.vodafone.com/our-company/leadership",
+    "title": "Leadership – Vodafone",
+    "callId": "6b75842c-5d19-4bc8-88db-7c9cbf6643a4"
+   }
+  },
+  "t": 5.14
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://reports.investors.vodafone.com/view/500231330/76/",
+    "title": "Vodafone 2026 Annual Report",
+    "callId": "6b75842c-5d19-4bc8-88db-7c9cbf6643a4"
+   }
+  },
+  "t": 5.14
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.vodafone.com/our-company/leadership/executive-committees/scott-petty",
+    "title": "Scott Petty – Vodafone",
+    "callId": "6b75842c-5d19-4bc8-88db-7c9cbf6643a4"
+   }
+  },
+  "t": 5.14
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/839923/000119312526235425/d143190d20f.htm",
+    "title": "20-F",
+    "callId": "6b75842c-5d19-4bc8-88db-7c9cbf6643a4"
+   }
+  },
+  "t": 5.14
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://reports.investors.vodafone.com/view/500231330",
+    "title": "Vodafone 2026 Annual Report",
+    "callId": "6b75842c-5d19-4bc8-88db-7c9cbf6643a4"
+   }
+  },
+  "t": 5.141
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "6b75842c-5d19-4bc8-88db-7c9cbf6643a4"
+  },
+  "t": 5.141
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Vodafone executive leadership details",
+   "tool": "search",
+   "callId": "6b75842c-5d19-4bc8-88db-7c9cbf6643a4"
+  },
+  "t": 5.141
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:margherita della valle",
+   "item": {
+    "name": "Margherita Della Valle",
+    "title": "Group Chief Executive"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+     "title": "Executive committee – Vodafone"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 1
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:pilar lópez",
+   "item": {
+    "name": "Pilar López",
+    "title": "Group Chief Financial Officer"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+     "title": "Executive committee – Vodafone"
+    }
+   ],
+   "listItemId": 2,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 2
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:scott petty",
+   "item": {
+    "name": "Scott Petty",
+    "title": "Vodafone Group Chief Technology Officer (CTO)"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+     "title": "Executive committee – Vodafone"
+    }
+   ],
+   "listItemId": 3,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 3
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:alberto ripepi",
+   "item": {
+    "name": "Alberto Ripepi",
+    "title": "Group Chief Network Officer (CNO)"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+     "title": "Executive committee – Vodafone"
+    }
+   ],
+   "listItemId": 4,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 4
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:ruth mcgill",
+   "item": {
+    "name": "Ruth McGill",
+    "title": "Chief Human Resources Officer"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+     "title": "Executive committee – Vodafone"
+    }
+   ],
+   "listItemId": 5,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 5
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:joakim reiter",
+   "item": {
+    "name": "Joakim Reiter",
+    "title": "Chief External and Corporate Affairs Officer"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+     "title": "Executive committee – Vodafone"
+    }
+   ],
+   "listItemId": 6,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 6
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:maaike de bie",
+   "item": {
+    "name": "Maaike de Bie",
+    "title": "Group General Counsel and Company Secretary"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+     "title": "Executive committee – Vodafone"
+    }
+   ],
+   "listItemId": 7,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 7
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:ahmed essam",
+   "item": {
+    "name": "Ahmed Essam",
+    "title": "Executive Chairman Vodafone Germany and CEO European Markets"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+     "title": "Executive committee – Vodafone"
+    }
+   ],
+   "listItemId": 8,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 8
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:shameel joosub",
+   "item": {
+    "name": "Shameel Joosub",
+    "title": "CEO Vodacom Group"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+     "title": "Executive committee – Vodafone"
+    }
+   ],
+   "listItemId": 9,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 9
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:marika auramo",
+   "item": {
+    "name": "Marika Auramo",
+    "title": "CEO Vodafone Business"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+     "title": "Executive committee – Vodafone"
+    }
+   ],
+   "listItemId": 10,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 10
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:guillaume boutin",
+   "item": {
+    "name": "Guillaume Boutin",
+    "title": "CEO Vodafone Investments & Strategy"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+     "title": "Executive committee – Vodafone"
+    }
+   ],
+   "listItemId": 11,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 11
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_b49999135459487db38bb45c14460b67_1",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "2f8ac022-480b-4b6c-a705-01ce0d03ef75",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_b49999135459487db38bb45c14460b67",
+   "output_index": 1
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_b49999135459487db38bb45c14460b67_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_b49999135459487db38bb45c14460b67",
+   "output_index": 1
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_b49999135459487db38bb45c14460b67_2",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "2cbbbdf3-fecb-404a-9154-edbd71610ddc",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_b49999135459487db38bb45c14460b67",
+   "output_index": 2
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_b49999135459487db38bb45c14460b67_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_b49999135459487db38bb45c14460b67",
+   "output_index": 2
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+    "title": "Executive committee – Vodafone",
+    "callId": "2f8ac022-480b-4b6c-a705-01ce0d03ef75"
+   }
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-changes/3962-4c-ab-b1-cd-458986",
+    "title": "Vodafone Executive Committee changes - (VOD) | London Stock Exchange",
+    "callId": "2f8ac022-480b-4b6c-a705-01ce0d03ef75"
+   }
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://reports.investors.vodafone.com/view/500231330/83/",
+    "title": "Vodafone 2026 Annual Report - Page 83",
+    "callId": "2f8ac022-480b-4b6c-a705-01ce0d03ef75"
+   }
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+    "title": "Executive committee – Vodafone",
+    "callId": "2cbbbdf3-fecb-404a-9154-edbd71610ddc"
+   }
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://reports.investors.vodafone.com/view/500231330/83/",
+    "title": "Vodafone 2026 Annual Report - Page 83",
+    "callId": "2cbbbdf3-fecb-404a-9154-edbd71610ddc"
+   }
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://reports.investors.vodafone.com/view/500231330/75/",
+    "title": "Vodafone 2026 Annual Report - Page 75",
+    "callId": "2cbbbdf3-fecb-404a-9154-edbd71610ddc"
+   }
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.vodafone.com/news/newsroom/corporate-and-financial/vodafone-executive-committee-change",
+    "title": "Vodafone Executive Committee change",
+    "callId": "2cbbbdf3-fecb-404a-9154-edbd71610ddc"
+   }
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://reports.investors.vodafone.com/view/500231330/91/",
+    "title": "Vodafone 2026 Annual Report - Page 91",
+    "callId": "2cbbbdf3-fecb-404a-9154-edbd71610ddc"
+   }
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://reports.investors.vodafone.com/view/500231330/76/",
+    "title": "Vodafone 2026 Annual Report",
+    "callId": "2cbbbdf3-fecb-404a-9154-edbd71610ddc"
+   }
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://reports.investors.vodafone.com/view/897876789/79/",
+    "title": "Vodafone 2025 Annual Report - Page 79",
+    "callId": "2cbbbdf3-fecb-404a-9154-edbd71610ddc"
+   }
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://reports.investors.vodafone.com/view/500231330/79/",
+    "title": "Vodafone 2026 Annual Report - Page 79",
+    "callId": "2cbbbdf3-fecb-404a-9154-edbd71610ddc"
+   }
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting contents on Vodafone’s upcoming committee changes",
+   "tool": "contents",
+   "callId": "2f8ac022-480b-4b6c-a705-01ce0d03ef75"
+  },
+  "t": 8.606
+ },
+ {
+  "event": "agent_run.tool.code_started",
+  "data": {
+   "callId": "5354cc66-54c7-4081-8b5e-f63e2aee7219"
+  },
+  "t": 13.068
+ },
+ {
+  "event": "agent_run.tool.code_finished",
+  "data": {
+   "callId": "5354cc66-54c7-4081-8b5e-f63e2aee7219",
+   "status": "ok",
+   "fetches": 0,
+   "searches": 0,
+   "durationMs": 6,
+   "stdoutBytes": 8492
+  },
+  "t": 13.068
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Checking Vodafone executive committee leadership changes",
+   "tool": "code",
+   "callId": "5354cc66-54c7-4081-8b5e-f63e2aee7219"
+  },
+  "t": 13.068
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_b49999135459487db38bb45c14460b67_3",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "0e86800c-113b-4cf2-b75b-d3c2bfdf690b",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_b49999135459487db38bb45c14460b67",
+   "output_index": 3
+  },
+  "t": 19.732
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_b49999135459487db38bb45c14460b67_3",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_b49999135459487db38bb45c14460b67",
+   "output_index": 3
+  },
+  "t": 19.732
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_b49999135459487db38bb45c14460b67_4",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "b9867e9c-1f31-4181-9eb0-64cac232fb3f",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_b49999135459487db38bb45c14460b67",
+   "output_index": 4
+  },
+  "t": 19.732
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_b49999135459487db38bb45c14460b67_4",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_b49999135459487db38bb45c14460b67",
+   "output_index": 4
+  },
+  "t": 19.732
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_b49999135459487db38bb45c14460b67_5",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "f4073263-1d97-4f44-bc58-50df9ee569aa",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_b49999135459487db38bb45c14460b67",
+   "output_index": 5
+  },
+  "t": 19.733
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_b49999135459487db38bb45c14460b67_5",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_b49999135459487db38bb45c14460b67",
+   "output_index": 5
+  },
+  "t": 19.733
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.vodafone.com/news/newsroom/corporate-and-financial/vodafone-executive-committee-change",
+    "title": "Vodafone Executive Committee change",
+    "callId": "0e86800c-113b-4cf2-b75b-d3c2bfdf690b"
+   }
+  },
+  "t": 19.733
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.vodafone.com/news/newsroom/corporate-and-financial/vodafone-appoints-ruth-officer-mc-gill-as-chief-hr",
+    "title": "Vodafone appoints Ruth McGill as Chief HR Officer",
+    "callId": "0e86800c-113b-4cf2-b75b-d3c2bfdf690b"
+   }
+  },
+  "t": 19.733
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.vodafone.com/news/newsroom/corporate-and-financial/executive-committee-change",
+    "title": "Vodafone announces Executive Committee change",
+    "callId": "0e86800c-113b-4cf2-b75b-d3c2bfdf690b"
+   }
+  },
+  "t": 19.733
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.vodafone.com/news/newsroom/corporate-and-financial/vodafone-announces-group-executive-committee-changes",
+    "title": "Vodafone announces Group Executive Committee changes",
+    "callId": "0e86800c-113b-4cf2-b75b-d3c2bfdf690b"
+   }
+  },
+  "t": 19.733
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.vodafone.com/news/newsroom/corporate-and-financial/reshaped-european-footprint-e8bn-sale-of-vodafone-italy-and-e4bn-capital-return",
+    "title": "Reshaped European footprint, €8bn sale of Vodafone Italy & €4bn capital return",
+    "callId": "0e86800c-113b-4cf2-b75b-d3c2bfdf690b"
+   }
+  },
+  "t": 19.733
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.londonstockexchange.com/en/news/article/VOD/executive-committee-change/ebc4-b9-b6-b3-d9-43fd9e",
+    "title": "Executive Committee change - (VOD) | London Stock Exchange",
+    "callId": "0e86800c-113b-4cf2-b75b-d3c2bfdf690b"
+   }
+  },
+  "t": 19.733
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426009171/a6970a.htm",
+    "title": "VODAFONE GROUP PUBLIC LTD CO Form 6-K filed October 28, 2026",
+    "callId": "0e86800c-113b-4cf2-b75b-d3c2bfdf690b"
+   }
+  },
+  "t": 19.733
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.tipranks.com/news/company-announcements/vodafone-announces-executive-committee-change-as-joakim-reiter-departs-for-european-industry-role",
+    "title": "Vodafone Announces Executive Committee Change as Joakim Reiter Departs for European Industry Role - TipRanks.com",
+    "callId": "0e86800c-113b-4cf2-b75b-d3c2bfdf690b"
+   }
+  },
+  "t": 19.733
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.investegate.co.uk/index.php/announcement/rns/vodafone-group--vod/executive-committee-change/9844551",
+    "title": "Executive Committee change | Company Announcement | Investegate",
+    "callId": "0e86800c-113b-4cf2-b75b-d3c2bfdf690b"
+   }
+  },
+  "t": 19.733
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://data.fca.org.uk/artefacts/NSM/RNS/3da6798f-dbd7-44c8-a784-36c17ba06f30.html",
+    "title": "National  Storage Mechanism | Additional information",
+    "callId": "0e86800c-113b-4cf2-b75b-d3c2bfdf690b"
+   }
+  },
+  "t": 19.733
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.londonstockexchange.com/en/news/article/VOD/executive-committee-change/ebc4-b9-b6-b3-d9-43fd9e",
+    "title": "Executive Committee change - (VOD) | London Stock Exchange",
+    "callId": "b9867e9c-1f31-4181-9eb0-64cac232fb3f"
+   }
+  },
+  "t": 19.733
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.londonstockexchange.com/en/quote/equity/VOD/vodafone-group-plc",
+    "title": "VODAFONE GROUP PLC (VOD) Equity Price and Quote | London Stock Exchange",
+    "callId": "b9867e9c-1f31-4181-9eb0-64cac232fb3f"
+   }
+  },
+  "t": 19.733
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-changes/3962-4c-ab-b1-cd-458986",
+    "title": "Vodafone Executive Committee changes - (VOD) | London Stock Exchange",
+    "callId": "b9867e9c-1f31-4181-9eb0-64cac232fb3f"
+   }
+  },
+  "t": 19.734
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-change/cd1d-c3-83-9c-8c-40788c",
+    "title": "VODAFONE EXECUTIVE COMMITTEE CHANGE  - (VOD) | London Stock Exchange",
+    "callId": "b9867e9c-1f31-4181-9eb0-64cac232fb3f"
+   }
+  },
+  "t": 19.734
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-change/6856-b0-86-12-d3-43cb86",
+    "title": "VODAFONE EXECUTIVE COMMITTEE CHANGE - (VOD) | London Stock Exchange",
+    "callId": "b9867e9c-1f31-4181-9eb0-64cac232fb3f"
+   }
+  },
+  "t": 19.734
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426009171/a6970a.htm",
+    "title": "VODAFONE GROUP PUBLIC LTD CO Form 6-K filed October 28, 2026",
+    "callId": "b9867e9c-1f31-4181-9eb0-64cac232fb3f"
+   }
+  },
+  "t": 19.734
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.investegate.co.uk/index.php/announcement/rns/vodafone-group--vod/executive-committee-change/9844551",
+    "title": "Executive Committee change | Company Announcement | Investegate",
+    "callId": "b9867e9c-1f31-4181-9eb0-64cac232fb3f"
+   }
+  },
+  "t": 19.734
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://data.fca.org.uk/artefacts/NSM/RNS/3da6798f-dbd7-44c8-a784-36c17ba06f30.html",
+    "title": "National  Storage Mechanism | Additional information",
+    "callId": "b9867e9c-1f31-4181-9eb0-64cac232fb3f"
+   }
+  },
+  "t": 19.734
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+    "title": "Executive committee – Vodafone",
+    "callId": "f4073263-1d97-4f44-bc58-50df9ee569aa"
+   }
+  },
+  "t": 19.734
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-changes/3962-4c-ab-b1-cd-458986",
+    "title": "Vodafone Executive Committee changes - (VOD) | London Stock Exchange",
+    "callId": "f4073263-1d97-4f44-bc58-50df9ee569aa"
+   }
+  },
+  "t": 19.734
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426010316/a6807f.htm",
+    "title": "VODAFONE GROUP PUBLIC LTD CO Form 6-K filed December 3, 2026",
+    "callId": "f4073263-1d97-4f44-bc58-50df9ee569aa"
+   }
+  },
+  "t": 19.734
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.telcotitans.com/vodafonewatch/vodafone-reshapes-exco-with-business-europe-chiefs-moving-on/11142.article",
+    "title": "Vodafone reshapes ExCo with Business, Europe chiefs moving on | Peoplewatch | TelcoTitans.com",
+    "callId": "f4073263-1d97-4f44-bc58-50df9ee569aa"
+   }
+  },
+  "t": 19.734
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.morningstar.com/news/dow-jones/202612031278/vodafone-reshuffles-executive-leadership-team",
+    "title": "Vodafone Reshuffles Executive Leadership Team | Morningstar",
+    "callId": "f4073263-1d97-4f44-bc58-50df9ee569aa"
+   }
+  },
+  "t": 19.734
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/guillaume-boutin_im-pleased-to-share-that-from-1-january-activity-7534223572068761600-czvj",
+    "title": "I’m pleased to share that from 1 January 2027, I’ll be taking on a new role on Vodafone's Executive Committee as Chief Products & Platforms Officer. | Guillaume Boutin",
+    "callId": "f4073263-1d97-4f44-bc58-50df9ee569aa"
+   }
+  },
+  "t": 19.734
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426010316/0001654954-26-010316.txt",
+    "callId": "f4073263-1d97-4f44-bc58-50df9ee569aa"
+   }
+  },
+  "t": 19.734
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.mobileworldlive.com/vodafone/vodafone-europe-business-chiefs-head-for-exit/",
+    "title": "Vodafone Europe, Business chiefs head... - Mobile World Live",
+    "callId": "f4073263-1d97-4f44-bc58-50df9ee569aa"
+   }
+  },
+  "t": 19.734
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Vodafone’s October 2026 executive changes",
+   "tool": "search",
+   "callId": "0e86800c-113b-4cf2-b75b-d3c2bfdf690b"
+  },
+  "t": 19.734
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_b49999135459487db38bb45c14460b67_6",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "e6a95528-6f4e-42d8-a3c5-c6ae897f015f",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_b49999135459487db38bb45c14460b67",
+   "output_index": 6
+  },
+  "t": 22.449
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_b49999135459487db38bb45c14460b67_6",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_b49999135459487db38bb45c14460b67",
+   "output_index": 6
+  },
+  "t": 22.449
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_b49999135459487db38bb45c14460b67_7",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "a044f6a5-705b-49fb-a8b4-5ed43911e539",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_b49999135459487db38bb45c14460b67",
+   "output_index": 7
+  },
+  "t": 22.449
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_b49999135459487db38bb45c14460b67_7",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_b49999135459487db38bb45c14460b67",
+   "output_index": 7
+  },
+  "t": 22.449
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_b49999135459487db38bb45c14460b67_8",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "02702f8c-d24e-46f0-9493-6a2a826b8457",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_b49999135459487db38bb45c14460b67",
+   "output_index": 8
+  },
+  "t": 22.449
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_b49999135459487db38bb45c14460b67_8",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_b49999135459487db38bb45c14460b67",
+   "output_index": 8
+  },
+  "t": 22.449
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.londonstockexchange.com/en/news/article/VOD/executive-committee-change/ebc4-b9-b6-b3-d9-43fd9e",
+    "title": "Executive Committee change - (VOD) | London Stock Exchange",
+    "callId": "e6a95528-6f4e-42d8-a3c5-c6ae897f015f"
+   }
+  },
+  "t": 22.449
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-changes/3962-4c-ab-b1-cd-458986",
+    "title": "Vodafone Executive Committee changes - (VOD) | London Stock Exchange",
+    "callId": "02702f8c-d24e-46f0-9493-6a2a826b8457"
+   }
+  },
+  "t": 22.449
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426010316/0001654954-26-010316.txt",
+    "callId": "02702f8c-d24e-46f0-9493-6a2a826b8457"
+   }
+  },
+  "t": 22.449
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting contents on Joakim Reiter’s Vodafone departure date",
+   "tool": "contents",
+   "callId": "e6a95528-6f4e-42d8-a3c5-c6ae897f015f"
+  },
+  "t": 22.449
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:margherita della valle",
+   "item": {
+    "name": "Margherita Della Valle",
+    "title": "Group Chief Executive"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+     "title": "Executive committee – Vodafone"
+    },
+    {
+     "url": "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-changes/3962-4c-ab-b1-cd-458986",
+     "title": "Vodafone Executive Committee changes"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 32.777
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:pilar lópez",
+   "item": {
+    "name": "Pilar López",
+    "title": "Group Chief Financial Officer"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+     "title": "Executive committee – Vodafone"
+    },
+    {
+     "url": "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-changes/3962-4c-ab-b1-cd-458986",
+     "title": "Vodafone Executive Committee changes"
+    }
+   ],
+   "listItemId": 2,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 32.777
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:scott petty",
+   "item": {
+    "name": "Scott Petty",
+    "title": "Vodafone Group Chief Technology Officer (CTO)"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+     "title": "Executive committee – Vodafone"
+    },
+    {
+     "url": "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-changes/3962-4c-ab-b1-cd-458986",
+     "title": "Vodafone Executive Committee changes"
+    }
+   ],
+   "listItemId": 3,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 32.777
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:alberto ripepi",
+   "item": {
+    "name": "Alberto Ripepi",
+    "title": "Group Chief Network Officer (CNO)"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+     "title": "Executive committee – Vodafone"
+    },
+    {
+     "url": "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-changes/3962-4c-ab-b1-cd-458986",
+     "title": "Vodafone Executive Committee changes"
+    }
+   ],
+   "listItemId": 4,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 32.777
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:ruth mcgill",
+   "item": {
+    "name": "Ruth McGill",
+    "title": "Chief Human Resources Officer"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+     "title": "Executive committee – Vodafone"
+    },
+    {
+     "url": "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-changes/3962-4c-ab-b1-cd-458986",
+     "title": "Vodafone Executive Committee changes"
+    }
+   ],
+   "listItemId": 5,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 32.778
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:joakim reiter",
+   "item": {
+    "name": "Joakim Reiter",
+    "title": "Chief External and Corporate Affairs Officer"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+     "title": "Executive committee – Vodafone"
+    },
+    {
+     "url": "https://www.londonstockexchange.com/en/news/article/VOD/executive-committee-change/ebc4-b9-b6-b3-d9-43fd9e",
+     "title": "Executive Committee change"
+    }
+   ],
+   "listItemId": 6,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 32.778
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:maaike de bie",
+   "item": {
+    "name": "Maaike de Bie",
+    "title": "Group General Counsel and Company Secretary"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+     "title": "Executive committee – Vodafone"
+    },
+    {
+     "url": "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-changes/3962-4c-ab-b1-cd-458986",
+     "title": "Vodafone Executive Committee changes"
+    }
+   ],
+   "listItemId": 7,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 32.778
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:ahmed essam",
+   "item": {
+    "name": "Ahmed Essam",
+    "title": "Executive Chairman Vodafone Germany and CEO European Markets"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+     "title": "Executive committee – Vodafone"
+    },
+    {
+     "url": "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-changes/3962-4c-ab-b1-cd-458986",
+     "title": "Vodafone Executive Committee changes"
+    }
+   ],
+   "listItemId": 8,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 32.778
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:shameel joosub",
+   "item": {
+    "name": "Shameel Joosub",
+    "title": "CEO Vodacom Group"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+     "title": "Executive committee – Vodafone"
+    },
+    {
+     "url": "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-changes/3962-4c-ab-b1-cd-458986",
+     "title": "Vodafone Executive Committee changes"
+    }
+   ],
+   "listItemId": 9,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 32.778
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:marika auramo",
+   "item": {
+    "name": "Marika Auramo",
+    "title": "CEO Vodafone Business"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+     "title": "Executive committee – Vodafone"
+    },
+    {
+     "url": "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-changes/3962-4c-ab-b1-cd-458986",
+     "title": "Vodafone Executive Committee changes"
+    }
+   ],
+   "listItemId": 10,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 32.778
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:guillaume boutin",
+   "item": {
+    "name": "Guillaume Boutin",
+    "title": "CEO Vodafone Investments & Strategy"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+     "title": "Executive committee – Vodafone"
+    },
+    {
+     "url": "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-changes/3962-4c-ab-b1-cd-458986",
+     "title": "Vodafone Executive Committee changes"
+    }
+   ],
+   "listItemId": 11,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 32.778
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_b49999135459487db38bb45c14460b67",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "As of 20 December 2026, these are the 11 members. Vodafone’s announced committee changes take effect on 1 January 2027; Joakim Reiter’s announced departure is effective 31 December 2026, so both the pre-change membership and titles above apply on the requested date.",
+    "grounding": [
+     {
+      "field": "structured.members[0]",
+      "citations": [
+       {
+        "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+        "title": "Executive committee – Vodafone"
+       },
+       {
+        "url": "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-changes/3962-4c-ab-b1-cd-458986",
+        "title": "Vodafone Executive Committee changes"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[1]",
+      "citations": [
+       {
+        "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+        "title": "Executive committee – Vodafone"
+       },
+       {
+        "url": "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-changes/3962-4c-ab-b1-cd-458986",
+        "title": "Vodafone Executive Committee changes"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[2]",
+      "citations": [
+       {
+        "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+        "title": "Executive committee – Vodafone"
+       },
+       {
+        "url": "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-changes/3962-4c-ab-b1-cd-458986",
+        "title": "Vodafone Executive Committee changes"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[3]",
+      "citations": [
+       {
+        "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+        "title": "Executive committee – Vodafone"
+       },
+       {
+        "url": "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-changes/3962-4c-ab-b1-cd-458986",
+        "title": "Vodafone Executive Committee changes"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[4]",
+      "citations": [
+       {
+        "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+        "title": "Executive committee – Vodafone"
+       },
+       {
+        "url": "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-changes/3962-4c-ab-b1-cd-458986",
+        "title": "Vodafone Executive Committee changes"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[5]",
+      "citations": [
+       {
+        "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+        "title": "Executive committee – Vodafone"
+       },
+       {
+        "url": "https://www.londonstockexchange.com/en/news/article/VOD/executive-committee-change/ebc4-b9-b6-b3-d9-43fd9e",
+        "title": "Executive Committee change"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[6]",
+      "citations": [
+       {
+        "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+        "title": "Executive committee – Vodafone"
+       },
+       {
+        "url": "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-changes/3962-4c-ab-b1-cd-458986",
+        "title": "Vodafone Executive Committee changes"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[7]",
+      "citations": [
+       {
+        "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+        "title": "Executive committee – Vodafone"
+       },
+       {
+        "url": "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-changes/3962-4c-ab-b1-cd-458986",
+        "title": "Vodafone Executive Committee changes"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[8]",
+      "citations": [
+       {
+        "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+        "title": "Executive committee – Vodafone"
+       },
+       {
+        "url": "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-changes/3962-4c-ab-b1-cd-458986",
+        "title": "Vodafone Executive Committee changes"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[9]",
+      "citations": [
+       {
+        "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+        "title": "Executive committee – Vodafone"
+       },
+       {
+        "url": "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-changes/3962-4c-ab-b1-cd-458986",
+        "title": "Vodafone Executive Committee changes"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[10]",
+      "citations": [
+       {
+        "url": "https://www.vodafone.com/our-company/leadership/executive-committees",
+        "title": "Executive committee – Vodafone"
+       },
+       {
+        "url": "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-changes/3962-4c-ab-b1-cd-458986",
+        "title": "Vodafone Executive Committee changes"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "members": [
+      {
+       "name": "Margherita Della Valle",
+       "title": "Group Chief Executive"
+      },
+      {
+       "name": "Pilar López",
+       "title": "Group Chief Financial Officer"
+      },
+      {
+       "name": "Scott Petty",
+       "title": "Vodafone Group Chief Technology Officer (CTO)"
+      },
+      {
+       "name": "Alberto Ripepi",
+       "title": "Group Chief Network Officer (CNO)"
+      },
+      {
+       "name": "Ruth McGill",
+       "title": "Chief Human Resources Officer"
+      },
+      {
+       "name": "Joakim Reiter",
+       "title": "Chief External and Corporate Affairs Officer"
+      },
+      {
+       "name": "Maaike de Bie",
+       "title": "Group General Counsel and Company Secretary"
+      },
+      {
+       "name": "Ahmed Essam",
+       "title": "Executive Chairman Vodafone Germany and CEO European Markets"
+      },
+      {
+       "name": "Shameel Joosub",
+       "title": "CEO Vodacom Group"
+      },
+      {
+       "name": "Marika Auramo",
+       "title": "CEO Vodafone Business"
+      },
+      {
+       "name": "Guillaume Boutin",
+       "title": "CEO Vodafone Investments & Strategy"
+      }
+     ]
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "Who are the current members of the Executive Committee of Vodafone Group Plc as of 20 December 2026? Give every member and their job title.",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "members"
+     ],
+     "properties": {
+      "members": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "name",
+         "title"
+        ],
+        "properties": {
+         "name": {
+          "type": "string"
+         },
+         "title": {
+          "type": [
+           "string",
+           "null"
+          ],
+          "description": "The member's job title as Vodafone states it"
+         }
+        }
+       },
+       "maxItems": 12
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:12:16.934Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:12:49.382Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 33.848
+ }
+]

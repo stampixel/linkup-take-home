@@ -1,0 +1,119 @@
+{
+ "id": "agent_run_a59129e0cb494f62872d5ea24bca39a9",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Atoss Software SE is registered in Germany's commercial register at the Amtsgericht München under number HRB 293304, with its registered seat in München.",
+  "grounding": [
+   {
+    "field": "structured.register_court",
+    "citations": [
+     {
+      "url": "https://www.atoss.com/de/impressum",
+      "title": "Impressum und Kontakt der ATOSS Software SE"
+     },
+     {
+      "url": "https://www.registercheck.de/companies/atoss-software-se",
+      "title": "ATOSS Software SE, München | Registercheck"
+     },
+     {
+      "url": "https://handelsregister-online.de/firma/atoss-software-se-muenchen-hrb-293304",
+      "title": "ATOSS Software SE – Handelsregisterauszug HRB 293304 München"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.register_number",
+    "citations": [
+     {
+      "url": "https://www.atoss.com/de/impressum",
+      "title": "Impressum und Kontakt der ATOSS Software SE"
+     },
+     {
+      "url": "https://www.registercheck.de/companies/atoss-software-se",
+      "title": "ATOSS Software SE, München | Registercheck"
+     },
+     {
+      "url": "https://handelsregister-online.de/firma/atoss-software-se-muenchen-hrb-293304",
+      "title": "ATOSS Software SE – Handelsregisterauszug HRB 293304 München"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.seat_city",
+    "citations": [
+     {
+      "url": "https://www.atoss.com/de/impressum",
+      "title": "Impressum und Kontakt der ATOSS Software SE"
+     },
+     {
+      "url": "https://www.registercheck.de/companies/atoss-software-se",
+      "title": "ATOSS Software SE, München | Registercheck"
+     },
+     {
+      "url": "https://handelsregister-online.de/firma/atoss-software-se-muenchen-hrb-293304",
+      "title": "ATOSS Software SE – Handelsregisterauszug HRB 293304 München"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "seat_city": "München",
+   "register_court": "Amtsgericht München",
+   "register_number": "HRB 293304"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "For the German company Atoss Software: which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "register_court",
+    "register_number",
+    "seat_city"
+   ],
+   "properties": {
+    "seat_city": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "register_court": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "register_number": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "for example HRB 12345"
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:08:01.387Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:08:09.576Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

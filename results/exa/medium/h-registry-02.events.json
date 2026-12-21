@@ -1,0 +1,598 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_ac1c8742909148f8bfeaa7bb09f3e84e",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:10:37.368Z"
+  },
+  "t": 0.225
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_ac1c8742909148f8bfeaa7bb09f3e84e",
+   "status": "running"
+  },
+  "t": 0.225
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_ac1c8742909148f8bfeaa7bb09f3e84e_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "e9755c17-1d83-421c-86b8-bbb255cab547",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_ac1c8742909148f8bfeaa7bb09f3e84e",
+   "output_index": 0
+  },
+  "t": 13.57
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_ac1c8742909148f8bfeaa7bb09f3e84e_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_ac1c8742909148f8bfeaa7bb09f3e84e",
+   "output_index": 0
+  },
+  "t": 13.57
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_ac1c8742909148f8bfeaa7bb09f3e84e_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "ffed2744-28aa-48c8-80ab-dcf023c7d73b",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_ac1c8742909148f8bfeaa7bb09f3e84e",
+   "output_index": 1
+  },
+  "t": 13.57
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_ac1c8742909148f8bfeaa7bb09f3e84e_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_ac1c8742909148f8bfeaa7bb09f3e84e",
+   "output_index": 1
+  },
+  "t": 13.57
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://chapsvision.com/",
+    "title": "ChapsVision",
+    "callId": "e9755c17-1d83-421c-86b8-bbb255cab547"
+   }
+  },
+  "t": 13.57
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/0zrccm953rf",
+    "title": "ChapsVision",
+    "callId": "e9755c17-1d83-421c-86b8-bbb255cab547"
+   }
+  },
+  "t": 13.57
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://chapsvision.com/fr/solutions/entreprise/commerce-unifie",
+    "title": "Octipas",
+    "callId": "e9755c17-1d83-421c-86b8-bbb255cab547"
+   }
+  },
+  "t": 13.57
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://chapsvision.com/fr/solutions/gouvernement/investigation",
+    "title": "Ockham Solutions",
+    "callId": "e9755c17-1d83-421c-86b8-bbb255cab547"
+   }
+  },
+  "t": 13.57
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://systransoft.com/",
+    "title": "Systran by ChapsVision",
+    "callId": "e9755c17-1d83-421c-86b8-bbb255cab547"
+   }
+  },
+  "t": 13.57
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annuaire-entreprises.data.gouv.fr/",
+    "title": "L'Annuaire des Entreprises - DINUM",
+    "callId": "e9755c17-1d83-421c-86b8-bbb255cab547"
+   }
+  },
+  "t": 13.57
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/avrenvision-917522278",
+    "title": "AVRENVISION",
+    "callId": "e9755c17-1d83-421c-86b8-bbb255cab547"
+   }
+  },
+  "t": 13.57
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/az-reno-480242015",
+    "title": "AZ RÉNO",
+    "callId": "e9755c17-1d83-421c-86b8-bbb255cab547"
+   }
+  },
+  "t": 13.57
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/geodata-services-887709723",
+    "title": "GEODATA SERVICES",
+    "callId": "e9755c17-1d83-421c-86b8-bbb255cab547"
+   }
+  },
+  "t": 13.57
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/janalis-822008280",
+    "title": "Janalis",
+    "callId": "e9755c17-1d83-421c-86b8-bbb255cab547"
+   }
+  },
+  "t": 13.57
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "e9755c17-1d83-421c-86b8-bbb255cab547"
+  },
+  "t": 13.57
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.chapsvision.com/fr/mentions-legales/",
+    "title": "Mentions légales - ChapsVision",
+    "callId": "ffed2744-28aa-48c8-80ab-dcf023c7d73b"
+   }
+  },
+  "t": 13.57
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/851035329",
+    "title": "CHAPSVISION",
+    "callId": "ffed2744-28aa-48c8-80ab-dcf023c7d73b"
+   }
+  },
+  "t": 13.57
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annuaire-entreprises.data.gouv.fr/etablissement/85103532900024",
+    "title": "Siège social - CHAPSVISION à 92150 SURESNES - SIRET 851 035 329 00024 | L’Annuaire des Entreprises",
+    "callId": "ffed2744-28aa-48c8-80ab-dcf023c7d73b"
+   }
+  },
+  "t": 13.57
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.chapsvision.com/wp-content/uploads/2026/06/Certificat-Qualiopi-CHAPSVISION.pdf",
+    "title": "ChapsVision",
+    "callId": "ffed2744-28aa-48c8-80ab-dcf023c7d73b"
+   }
+  },
+  "t": 13.57
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.pappers.fr/entreprise/chapsvision-851035329",
+    "title": "Société CHAPSVISION : Chiffre d'affaires, statuts, extrait d'immatriculation",
+    "callId": "ffed2744-28aa-48c8-80ab-dcf023c7d73b"
+   }
+  },
+  "t": 13.57
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.chapsvision.com/fr/a-propos/",
+    "title": "À propos - ChapsVision",
+    "callId": "ffed2744-28aa-48c8-80ab-dcf023c7d73b"
+   }
+  },
+  "t": 13.57
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://fr.wikipedia.org/wiki/ChapsVision",
+    "title": "ChapsVision",
+    "callId": "ffed2744-28aa-48c8-80ab-dcf023c7d73b"
+   }
+  },
+  "t": 13.57
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.societe.com/societe/chapsvision-851035329.html",
+    "title": "Société CHAPSVISION à SURESNES (92150). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 851035329",
+    "callId": "ffed2744-28aa-48c8-80ab-dcf023c7d73b"
+   }
+  },
+  "t": 13.57
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Chapsvision’s registration and headquarters details",
+   "tool": "search",
+   "callId": "e9755c17-1d83-421c-86b8-bbb255cab547"
+  },
+  "t": 13.57
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_ac1c8742909148f8bfeaa7bb09f3e84e_2",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "a052cec3-4efb-489f-ae97-1db352c222ae",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_ac1c8742909148f8bfeaa7bb09f3e84e",
+   "output_index": 2
+  },
+  "t": 16.383
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_ac1c8742909148f8bfeaa7bb09f3e84e_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_ac1c8742909148f8bfeaa7bb09f3e84e",
+   "output_index": 2
+  },
+  "t": 16.383
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_ac1c8742909148f8bfeaa7bb09f3e84e_3",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "808d4707-8f32-4f5c-a027-53e4ef11d5f1",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_ac1c8742909148f8bfeaa7bb09f3e84e",
+   "output_index": 3
+  },
+  "t": 16.383
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_ac1c8742909148f8bfeaa7bb09f3e84e_3",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_ac1c8742909148f8bfeaa7bb09f3e84e",
+   "output_index": 3
+  },
+  "t": 16.383
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.pappers.fr/entreprise/chapsvision-851035329",
+    "title": "Société CHAPSVISION : Chiffre d'affaires, statuts, extrait d'immatriculation",
+    "callId": "808d4707-8f32-4f5c-a027-53e4ef11d5f1"
+   }
+  },
+  "t": 16.383
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://entreprises.lefigaro.fr/chapsvision-92/entreprise-851035329",
+    "title": "CHAPSVISION (92150) : siret, siren, TVA, bilan gratuit...",
+    "callId": "808d4707-8f32-4f5c-a027-53e4ef11d5f1"
+   }
+  },
+  "t": 16.383
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://auregistre.fr/entreprise/chapsvision-851035329",
+    "title": "Chapsvision (Suresnes) : dirigeants et annonces, SIREN 851 035 329",
+    "callId": "808d4707-8f32-4f5c-a027-53e4ef11d5f1"
+   }
+  },
+  "t": 16.383
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://fichesociete.fr/entreprise/chapsvision-851035329",
+    "title": "CHAPSVISION (Suresnes) : SIRET, SIREN, TVA",
+    "callId": "808d4707-8f32-4f5c-a027-53e4ef11d5f1"
+   }
+  },
+  "t": 16.383
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://openbase.fr/entreprise/chapsvision-851035329",
+    "title": "CHAPSVISION à SURESNES — SIREN 851 035 329 | OpenBase",
+    "callId": "808d4707-8f32-4f5c-a027-53e4ef11d5f1"
+   }
+  },
+  "t": 16.383
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.chapsvision.com/fr/mentions-legales/",
+    "title": "Mentions légales - ChapsVision",
+    "callId": "808d4707-8f32-4f5c-a027-53e4ef11d5f1"
+   }
+  },
+  "t": 16.383
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annuaire-entreprises.data.gouv.fr/etablissement/85103532900024",
+    "title": "Siège social - CHAPSVISION à 92150 SURESNES - SIRET 851 035 329 00024 | L’Annuaire des Entreprises",
+    "callId": "808d4707-8f32-4f5c-a027-53e4ef11d5f1"
+   }
+  },
+  "t": 16.384
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/851035329",
+    "title": "CHAPSVISION",
+    "callId": "808d4707-8f32-4f5c-a027-53e4ef11d5f1"
+   }
+  },
+  "t": 16.384
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.pagesjaunes.fr/pros/61046041",
+    "title": "Chapsvision à Suresnes - Editeurs de logiciels (adresse, horaires)",
+    "callId": "808d4707-8f32-4f5c-a027-53e4ef11d5f1"
+   }
+  },
+  "t": 16.384
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting Chapsvision’s registered details and founding date",
+   "tool": "contents",
+   "callId": "a052cec3-4efb-489f-ae97-1db352c222ae"
+  },
+  "t": 16.384
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.chapsvision.com/fr/mentions-legales/",
+    "title": "Mentions légales - ChapsVision",
+    "callId": "a052cec3-4efb-489f-ae97-1db352c222ae"
+   }
+  },
+  "t": 26.175
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annuaire-entreprises.data.gouv.fr/etablissement/85103532900024",
+    "title": "Siège social - CHAPSVISION à 92150 SURESNES - SIRET 851 035 329 00024 | L’Annuaire des Entreprises",
+    "callId": "a052cec3-4efb-489f-ae97-1db352c222ae"
+   }
+  },
+  "t": 26.175
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.pappers.fr/entreprise/chapsvision-851035329",
+    "title": "Société CHAPSVISION : Chiffre d'affaires, statuts, extrait d'immatriculation",
+    "callId": "a052cec3-4efb-489f-ae97-1db352c222ae"
+   }
+  },
+  "t": 26.175
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_ac1c8742909148f8bfeaa7bb09f3e84e",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Informations légales de ChapsVision (CHAPSVISION).",
+    "grounding": [
+     {
+      "field": "structured.siren",
+      "citations": [
+       {
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/851035329",
+        "title": "CHAPSVISION — L’Annuaire des Entreprises"
+       },
+       {
+        "url": "https://www.chapsvision.com/fr/mentions-legales/",
+        "title": "Mentions légales — ChapsVision"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.registered_office_postal_code",
+      "citations": [
+       {
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/851035329",
+        "title": "CHAPSVISION — L’Annuaire des Entreprises"
+       },
+       {
+        "url": "https://annuaire-entreprises.data.gouv.fr/etablissement/85103532900024",
+        "title": "Siège social — CHAPSVISION à 92150 SURESNES"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.creation_date",
+      "citations": [
+       {
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/851035329",
+        "title": "CHAPSVISION — L’Annuaire des Entreprises"
+       },
+       {
+        "url": "https://annuaire-entreprises.data.gouv.fr/etablissement/85103532900024",
+        "title": "Siège social — CHAPSVISION à 92150 SURESNES"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "siren": "851035329",
+     "creation_date": "2019-05-16",
+     "registered_office_postal_code": "92150"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company Chapsvision?",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "siren",
+      "registered_office_postal_code",
+      "creation_date"
+     ],
+     "properties": {
+      "siren": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "9 digits"
+      },
+      "creation_date": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "YYYY-MM-DD"
+      },
+      "registered_office_postal_code": {
+       "type": [
+        "string",
+        "null"
+       ]
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:10:37.368Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:11:05.222Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 28.355
+ }
+]

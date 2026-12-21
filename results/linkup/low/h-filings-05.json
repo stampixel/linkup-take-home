@@ -1,0 +1,61 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "h-filings-05",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 127600000000.0,
+  "net_income_usd": 26200000000.0,
+  "fiscal_quarter_end": "2026-09-30"
+ },
+ "text": "Alphabet's most recent quarter reported on or before 30 November 2026 ended 2026-09-30, and its GAAP net income for that quarter was $26.2 billion (confirmed). Its total revenue for that quarter is reported as $127.6 billion, but this is unconfirmed: it comes from only one unofficial source, so it should be treated with caution until checked against Alphabet's official earnings release.",
+ "fields": {
+  "revenue_usd": {
+   "value": 127600000000.0,
+   "confidence": "medium",
+   "citations": [
+    "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 26200000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-09-30",
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006898,
+ "seconds": 10.07,
+ "raw_path": "results/linkup/low/h-filings-05.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-190844-656f40",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 10706,
+   "outputTokens": 1655
+  },
+  "cost_split": {
+   "total": 0.006898,
+   "linkup": 0.005,
+   "model": 0.001898
+  },
+  "agent_status": "completed"
+ }
+}

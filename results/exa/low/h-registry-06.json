@@ -1,0 +1,59 @@
+{
+ "system": "exa",
+ "effort": "low",
+ "task_id": "h-registry-06",
+ "status": "completed",
+ "structured": {
+  "seat_city": "Bonn",
+  "register_court": "Amtsgericht Bonn",
+  "register_number": "HRB 6794"
+ },
+ "text": "Deutsche Telekom AG’s commercial register entry is kept by the Amtsgericht Bonn (Bonn District Court) under register number HRB 6794, and its registered seat is in Bonn, Germany.",
+ "fields": {
+  "seat_city": {
+   "value": "Bonn",
+   "confidence": "high",
+   "citations": [
+    "https://www.telekom.com/de/allgemein/impressum",
+    "https://www.telekom.com/en/general/legal-notice",
+    "https://www.online-handelsregister.de/handelsregisterauszug/nw/Bonn/HRB/6794/Deutsche-Telekom-AG"
+   ],
+   "granularity": "field"
+  },
+  "register_court": {
+   "value": "Amtsgericht Bonn",
+   "confidence": "high",
+   "citations": [
+    "https://www.telekom.com/de/allgemein/impressum",
+    "https://www.telekom.com/en/general/legal-notice",
+    "https://www.online-handelsregister.de/handelsregisterauszug/nw/Bonn/HRB/6794/Deutsche-Telekom-AG"
+   ],
+   "granularity": "field"
+  },
+  "register_number": {
+   "value": "HRB 6794",
+   "confidence": "high",
+   "citations": [
+    "https://www.telekom.com/de/allgemein/impressum",
+    "https://www.telekom.com/en/general/legal-notice",
+    "https://www.online-handelsregister.de/handelsregisterauszug/nw/Bonn/HRB/6794/Deutsche-Telekom-AG"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.025,
+ "seconds": 3.550379541935399,
+ "raw_path": "results/exa/low/h-registry-06.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_c351d166ab6a4d358b7b58605cfcb46f",
+  "usage": {
+   "emails": 0,
+   "searches": 3,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.1
+  },
+  "events_path": "results/exa/low/h-registry-06.events.json"
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "id": "agent_run_9bf4a9bbe7e54e3780765ca171602e23",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 60,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 2
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "",
+  "grounding": [
+   {
+    "field": "structured.name",
+    "citations": [
+     {
+      "url": "https://cascale.org/resources/press-news/press-releases/cascale-announces-ceo-appointment/"
+     },
+     {
+      "url": "https://www.accessnewswire.com/newsroom/en/business-and-professional-services/cascale-policy-report-calls-for-clean-power-resilience-1554451"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.start_date",
+    "citations": [
+     {
+      "url": "https://cascale.org/resources/press-news/press-releases/cascale-announces-ceo-appointment/"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "name": "Ying McGuire",
+   "start_date": "2026-06-01"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Who is the current Chief Executive Officer of Cascale, and on what date did they take up the role?",
+  "effort": "high",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "name",
+    "start_date"
+   ],
+   "properties": {
+    "name": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "start_date": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:16:48.461Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:16:58.122Z",
+ "costDollars": {
+  "total": 0.5,
+  "emails": 0,
+  "search": 0.3,
+  "agentCompute": 0.2,
+  "phoneNumbers": 0
+ }
+}

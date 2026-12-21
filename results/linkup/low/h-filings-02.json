@@ -1,0 +1,64 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "h-filings-02",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 8900000000.0,
+  "net_income_usd": 2717000000.0,
+  "fiscal_quarter_end": "2026-09-30"
+ },
+ "text": "Booking Holdings reported total revenue of $8.9 billion and GAAP net income of $2.717 billion for its most recent fiscal quarter reported on or before 30 November 2026. The quarter's end date is unconfirmed: the only source is one unofficial source, giving 2026-09-30 with medium confidence, so the exact quarter those figures belong to is not fully verified.",
+ "fields": {
+  "revenue_usd": {
+   "value": 8900000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://s25.q4cdn.com/383369491/files/content_files/BKNG-Q3-2026-Earnings-Release.pdf",
+    "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001075531/bccfb822-7a26-41d6-89a3-83cbf4a57724.pdf",
+    "https://www.stocktitan.net/sec-filings/BKNG/10-q-booking-holdings-inc-quarterly-earnings-report-594d0fb89457.html"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 2717000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://www.stocktitan.net/sec-filings/BKNG/10-q-booking-holdings-inc-quarterly-earnings-report-594d0fb89457.html",
+    "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001075531/bccfb822-7a26-41d6-89a3-83cbf4a57724.pdf"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-09-30",
+   "confidence": "medium",
+   "citations": [
+    "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001075531/bccfb822-7a26-41d6-89a3-83cbf4a57724.pdf"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.007433,
+ "seconds": 10.58,
+ "raw_path": "results/linkup/low/h-filings-02.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-190833-7c487c",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 15476,
+   "outputTokens": 1770
+  },
+  "cost_split": {
+   "total": 0.007433,
+   "linkup": 0.005,
+   "model": 0.002433
+  },
+  "agent_status": "completed"
+ }
+}

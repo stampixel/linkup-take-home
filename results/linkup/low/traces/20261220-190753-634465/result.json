@@ -1,0 +1,222 @@
+{
+ "id": "20261220-190753-634465",
+ "query": "For each person, find where they work now and their current job title.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Chuck Shehadi now works at unspun as Chief Executive Officer. Simon Kendall now works at Rhone as President. Brian Matthews now works at Cisive as Chief Executive Officer. For Kevin Marcus, one unofficial source suggests he works at Green Street as CEO, but this is only medium confidence because it rests on a single unofficial source and was not independently verified.",
+  "structured": {
+   "rows": [
+    {
+     "person": "Chuck Shehadi",
+     "previously_at": "Solugen",
+     "current_employer": "unspun",
+     "current_title": "Chief Executive Officer"
+    },
+    {
+     "person": "Simon Kendall",
+     "previously_at": "TOM FORD FASHION",
+     "current_employer": "Rhone",
+     "current_title": "President"
+    },
+    {
+     "person": "Brian Matthews",
+     "previously_at": "itel",
+     "current_employer": "Cisive",
+     "current_title": "Chief Executive Officer"
+    },
+    {
+     "person": "Kevin Marcus",
+     "previously_at": "WestCap",
+     "current_employer": "Green Street",
+     "current_title": "CEO"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://finance.yahoo.com/technology/articles/unspun-appoints-chuck-shehadi-chief-140000509.html",
+      "title": "unspun Appoints Chuck Shehadi as Chief Executive Officer",
+      "published": "2026-11-16",
+      "quote": "unspun, the B Corp behind OneWeave™ 3D weaving, has named Chuck Shehadi as Chief Executive Officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://finance.yahoo.com/technology/articles/unspun-appoints-chuck-shehadi-chief-140000509.html",
+      "title": "unspun Appoints Chuck Shehadi as Chief Executive Officer",
+      "published": "2026-11-16",
+      "quote": "unspun, the B Corp behind OneWeave™ 3D weaving, has named Chuck Shehadi as Chief Executive Officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://www.webull.com/news/16024408258978816",
+      "title": "Rhone Appoints Simon Kendall as Its First-Ever President",
+      "published": "2026-12-02",
+      "quote": "Rhone, the performance-led lifestyle brand built to drive sustained progress, today announced the appointment of Simon Kendall as its first-ever President."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://www.webull.com/news/16024408258978816",
+      "title": "Rhone Appoints Simon Kendall as Its First-Ever President",
+      "published": "2026-12-02",
+      "quote": "Rhone, the performance-led lifestyle brand built to drive sustained progress, today announced the appointment of Simon Kendall as its first-ever President."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/cisive-appoints-brian-matthews-as-chief-executive-officer-302925442.html",
+      "title": "Cisive Appoints Brian Matthews as Chief Executive Officer",
+      "published": "2026-11-02",
+      "quote": "He previously served as CEO of itel, where he led the strategic transformation of the business, evolving the company from a services-focused offering to a premier data and analytics platform serving the P&C insurance industry."
+     },
+     {
+      "url": "https://pulse2.com/cisive-appoints-brian-matthews-as-ceo-to-expand-background-screening-and-workforce-risk-management/",
+      "title": "Cisive Appoints Brian Matthews As CEO To Expand Background Screening And Workforce Risk Management",
+      "published": null,
+      "quote": "has appointed Brian Matthews as Chief Executive Officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://hrtechedge.com/hr-technology/cisive-names-brian-matthews-ceo-to-drive-hrtech-growth/",
+      "title": "Cisive Names Brian Matthews CEO to Lead Growth",
+      "published": "2026-11-03",
+      "quote": "Cisive has appointed Brian Matthews as its new Chief Executive Officer, replacing Margaret Keane, who will remain on the company's Board of Directors."
+     },
+     {
+      "url": "https://www.cisive.com/blog/welcoming-brian-matthews",
+      "title": "Cisive Appoints Brian Matthews as Chief Executive Officer | Cisive",
+      "published": null,
+      "quote": "Cisive has appointed Brian Matthews as CEO. He succeeds Margaret Keane, who remains on the Board of Directors."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://www.commercialsearch.com/news/cre-people-on-the-move/",
+      "title": "CRE People on the Move (Week of December 14, 2026) - Commercial Property Executive",
+      "published": "2026-12-14",
+      "quote": "Kevin Marcus has joined Green Street as CEO, succeeding Jeff Stuek Jr., who has become executive chair & board member."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://www.commercialsearch.com/news/cre-people-on-the-move/",
+      "title": "CRE People on the Move (Week of December 14, 2026) - Commercial Property Executive",
+      "published": "2026-12-14",
+      "quote": "Kevin Marcus has joined Green Street as CEO, succeeding Jeff Stuek Jr., who has become executive chair & board member."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.018597,
+  "linkup": 0.015,
+  "model": 0.003597
+ },
+ "usage": {
+  "searches": 3,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 20918,
+  "outputTokens": 3011
+ },
+ "seconds": 14.57,
+ "trace": "results/linkup/low/traces/20261220-190753-634465",
+ "error": null
+}

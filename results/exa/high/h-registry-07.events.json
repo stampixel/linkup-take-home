@@ -1,0 +1,337 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_4c540366ac274a76aa05fbccfc5030df",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:16:18.699Z"
+  },
+  "t": 0.243
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_4c540366ac274a76aa05fbccfc5030df",
+   "status": "running"
+  },
+  "t": 0.243
+ },
+ {
+  "event": "agent_run.tool.code_started",
+  "data": {
+   "callId": "385c4f97-b83e-4aa8-958f-04f156426bfa"
+  },
+  "t": 4.092
+ },
+ {
+  "event": "agent_run.tool.code_finished",
+  "data": {
+   "callId": "385c4f97-b83e-4aa8-958f-04f156426bfa",
+   "status": "ok",
+   "fetches": 0,
+   "searches": 0,
+   "durationMs": 844,
+   "stdoutBytes": 106
+  },
+  "t": 4.092
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Clarifying IONOS Group’s corporate structure",
+   "tool": "code",
+   "callId": "385c4f97-b83e-4aa8-958f-04f156426bfa"
+  },
+  "t": 4.092
+ },
+ {
+  "event": "agent_run.tool.code_started",
+  "data": {
+   "callId": "559d4872-37a0-4a22-ba6d-a5a832d0b301"
+  },
+  "t": 6.673
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_4c540366ac274a76aa05fbccfc5030df_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "245f6ff0-63f9-4f57-868c-935e0a7744f1",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_4c540366ac274a76aa05fbccfc5030df",
+   "output_index": 0
+  },
+  "t": 6.673
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_4c540366ac274a76aa05fbccfc5030df_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_4c540366ac274a76aa05fbccfc5030df",
+   "output_index": 0
+  },
+  "t": 6.673
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ionos-group.com/imprint.html",
+    "title": "Imprint | IONOS Group SE",
+    "callId": "559d4872-37a0-4a22-ba6d-a5a832d0b301"
+   }
+  },
+  "t": 6.673
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ionos-group.com/fileadmin/Publications/Berichte/IONOS_Prospekt_20230127.PDF",
+    "title": "IONOS Group SE (formerly: IONOS TopCo SE), Montabaur Consolidated statement of financial position as of September 30, 2022 in €k",
+    "callId": "559d4872-37a0-4a22-ba6d-a5a832d0b301"
+   }
+  },
+  "t": 6.673
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.online-handelsregister.de/handelsregisterauszug/rp/Montabaur/HRB/25386/IONOS-Group-SE",
+    "title": "Handelsregisterauszug von IONOS Group SE aus Montabaur (HRB 25386)",
+    "callId": "559d4872-37a0-4a22-ba6d-a5a832d0b301"
+   }
+  },
+  "t": 6.673
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.registercheck.de/companies/ionos-group-se",
+    "title": "IONOS Group SE, Montabaur | Registercheck",
+    "callId": "559d4872-37a0-4a22-ba6d-a5a832d0b301"
+   }
+  },
+  "t": 6.673
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://firmendata.com/de/unternehmen/montabaur/HRB25386/ionos-group-se",
+    "title": "IONOS Group SE, Montabaur: Handelsregister & Bilanz | FirmenData",
+    "callId": "559d4872-37a0-4a22-ba6d-a5a832d0b301"
+   }
+  },
+  "t": 6.673
+ },
+ {
+  "event": "agent_run.tool.code_finished",
+  "data": {
+   "callId": "559d4872-37a0-4a22-ba6d-a5a832d0b301",
+   "status": "ok",
+   "fetches": 0,
+   "searches": 1,
+   "durationMs": 174,
+   "stdoutBytes": 11401
+  },
+  "t": 6.673
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Verifying IONOS Group’s registered office and company details",
+   "tool": "code",
+   "callId": "559d4872-37a0-4a22-ba6d-a5a832d0b301"
+  },
+  "t": 6.673
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_4c540366ac274a76aa05fbccfc5030df_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "cd14dec6-7b86-4072-abf9-e139f637723e",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_4c540366ac274a76aa05fbccfc5030df",
+   "output_index": 1
+  },
+  "t": 6.673
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_4c540366ac274a76aa05fbccfc5030df_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_4c540366ac274a76aa05fbccfc5030df",
+   "output_index": 1
+  },
+  "t": 6.673
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ionos-group.com/fileadmin/Corporate_Governance/Satzung/Satzung_IONOS_Group_SE_August_2023.pdf",
+    "title": "IONOS Group SE",
+    "callId": "cd14dec6-7b86-4072-abf9-e139f637723e"
+   }
+  },
+  "t": 6.673
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ionos-group.com/fileadmin/Corporate_Governance/Satzung/Articles_IONOS_Group_SE_September_2026.pdf",
+    "title": "Articles of Association of the",
+    "callId": "cd14dec6-7b86-4072-abf9-e139f637723e"
+   }
+  },
+  "t": 6.673
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ionos-group.com/imprint.html",
+    "title": "Imprint | IONOS Group SE",
+    "callId": "cd14dec6-7b86-4072-abf9-e139f637723e"
+   }
+  },
+  "t": 6.673
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ionos-group.com/investor-relations/corporate-governance.html",
+    "title": "Corporate Governance | IONOS Group SE",
+    "callId": "cd14dec6-7b86-4072-abf9-e139f637723e"
+   }
+  },
+  "t": 6.673
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ionos-group.com/fileadmin/Publications/Berichte/IONOS_Prospekt_20230127.PDF",
+    "title": "IONOS Group SE (formerly: IONOS TopCo SE), Montabaur Consolidated statement of financial position as of September 30, 2022 in €k",
+    "callId": "cd14dec6-7b86-4072-abf9-e139f637723e"
+   }
+  },
+  "t": 6.673
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_4c540366ac274a76aa05fbccfc5030df",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 60,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 2
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "",
+    "grounding": [
+     {
+      "field": "structured.register_court",
+      "citations": [
+       {
+        "url": "https://www.ionos-group.com/fileadmin/Publications/Berichte/IONOS_Prospekt_20230127.PDF"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.register_number",
+      "citations": [
+       {
+        "url": "https://www.ionos-group.com/imprint.html"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.seat_city",
+      "citations": [
+       {
+        "url": "https://www.ionos-group.com/fileadmin/Corporate_Governance/Satzung/Articles_IONOS_Group_SE_September_2026.pdf"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "seat_city": "Montabaur",
+     "register_court": "Amtsgericht Montabaur",
+     "register_number": "HRB 25386"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "For the German company IONOS Group SE (the listed Ionos holding company): which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+    "effort": "high",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "register_court",
+      "register_number",
+      "seat_city"
+     ],
+     "properties": {
+      "seat_city": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "register_court": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "register_number": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "for example HRB 12345"
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:16:18.699Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:16:27.088Z",
+   "costDollars": {
+    "total": 0.5,
+    "emails": 0,
+    "search": 0.3,
+    "agentCompute": 0.2,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 8.808
+ }
+]

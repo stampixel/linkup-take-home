@@ -1,0 +1,56 @@
+{
+ "system": "exa",
+ "effort": "low",
+ "task_id": "h-filings-04",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 11031000000,
+  "net_income_usd": 8101000000,
+  "fiscal_quarter_end": "2026-10-02"
+ },
+ "text": "Sandisk's most recent fiscal quarter reported on or before 30 November 2026 was fiscal Q1 2027, reported on 29 October 2026 for the quarter ended 2 October 2026. Total revenue was $11,031,000,000, and GAAP net income was $8,101,000,000.",
+ "fields": {
+  "revenue_usd": {
+   "value": 11031000000,
+   "confidence": "high",
+   "citations": [
+    "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-10-29-sandisk-reports-fiscal-first-quarter-2027-financial-results",
+    "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068243/sndkq1-27ex991xpressrelease.htm"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 8101000000,
+   "confidence": "high",
+   "citations": [
+    "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-10-29-sandisk-reports-fiscal-first-quarter-2027-financial-results",
+    "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068243/sndkq1-27ex991xpressrelease.htm"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-10-02",
+   "confidence": "high",
+   "citations": [
+    "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-10-29-sandisk-reports-fiscal-first-quarter-2027-financial-results",
+    "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068243/sndkq1-27ex991xpressrelease.htm"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.025,
+ "seconds": 9.435228916117921,
+ "raw_path": "results/exa/low/h-filings-04.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_fa8bea129db9407c9f57125f3bed8544",
+  "usage": {
+   "emails": 0,
+   "searches": 3,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.1
+  },
+  "events_path": "results/exa/low/h-filings-04.events.json"
+ }
+}

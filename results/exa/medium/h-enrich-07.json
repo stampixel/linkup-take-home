@@ -1,0 +1,190 @@
+{
+ "system": "exa",
+ "effort": "medium",
+ "task_id": "h-enrich-07",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "L'Oréal",
+    "chief_executive": "Nicolas Hieronimus",
+    "head_office_city": "Clichy"
+   },
+   {
+    "company": "Carrefour",
+    "chief_executive": "Alexandre Bompard",
+    "head_office_city": "Massy"
+   },
+   {
+    "company": "Pernod Ricard",
+    "chief_executive": "Alexandre Ricard",
+    "head_office_city": "Paris"
+   },
+   {
+    "company": "Axa",
+    "chief_executive": "Thomas Buberl",
+    "head_office_city": "Paris"
+   },
+   {
+    "company": "Stellantis",
+    "chief_executive": "Antonio Filosa",
+    "head_office_city": "Hoofddorp"
+   },
+   {
+    "company": "Michelin",
+    "chief_executive": "Florent Menegaux",
+    "head_office_city": "Clermont-Ferrand"
+   }
+  ]
+ },
+ "text": "Chief executives and head-office cities for the six requested companies, current to 21 December 2026.",
+ "fields": {
+  "rows[0].company": {
+   "value": "L'Oréal",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Nicolas Hieronimus",
+   "confidence": "high",
+   "citations": [
+    "https://www.loreal-finance.com/eng/2025-universal-registration-document/en/article/66/"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Clichy",
+   "confidence": "high",
+   "citations": [
+    "https://www.loreal.com/en/press-release/group/l-oreal-becomes-the-exclusive-beauty-partner-of-the-plenitude-arena/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Carrefour",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Alexandre Bompard",
+   "confidence": "high",
+   "citations": [
+    "https://www.carrefour.com/en/alexandre-bompard"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Massy",
+   "confidence": "high",
+   "citations": [
+    "https://www.carrefour.com/en/legal-notices"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Pernod Ricard",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Alexandre Ricard",
+   "confidence": "high",
+   "citations": [
+    "https://www.pernod-ricard.com/en/our-group/our-governance/alexandre-ricard"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Paris",
+   "confidence": "high",
+   "citations": [
+    "https://www.pernod-ricard.com/en/contact"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "Axa",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Thomas Buberl",
+   "confidence": "high",
+   "citations": [
+    "https://www.axa.com/en/about-us/profile/thomas-buberl"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Paris",
+   "confidence": "high",
+   "citations": [
+    "https://www.axa.com/en/about-us/axa-contacts"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Stellantis",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Antonio Filosa",
+   "confidence": "high",
+   "citations": [
+    "https://www.stellantis.com/en/company/governance/stellantis-leadership-team/antonio-filosa"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "Hoofddorp",
+   "confidence": "high",
+   "citations": [
+    "https://www.stellantis.com/en/legal-notes"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Michelin",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Florent Menegaux",
+   "confidence": "high",
+   "citations": [
+    "https://www.michelin.com/en/publications/group/michelin-congratulates-asm-clermont-auvergne"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Clermont-Ferrand",
+   "confidence": "high",
+   "citations": [
+    "https://www.michelin.com/en/publications/group/michelin-congratulates-asm-clermont-auvergne"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.1,
+ "seconds": 58.7106479590293,
+ "raw_path": "results/exa/medium/h-enrich-07.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_e11ce171ad9c4e26a2a0df802c0fd2ca",
+  "usage": {
+   "emails": 0,
+   "searches": 12,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.4
+  },
+  "events_path": "results/exa/medium/h-enrich-07.events.json"
+ }
+}

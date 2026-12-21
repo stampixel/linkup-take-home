@@ -1,0 +1,293 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_57e06cfc4d2247c3be41e02142fadc0c",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:07:53.639Z"
+  },
+  "t": 0.24
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_57e06cfc4d2247c3be41e02142fadc0c",
+   "status": "running"
+  },
+  "t": 0.24
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_57e06cfc4d2247c3be41e02142fadc0c_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "1da9acd2-5a10-4761-8198-3e8392ddb407",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_57e06cfc4d2247c3be41e02142fadc0c",
+   "output_index": 0
+  },
+  "t": 3.863
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_57e06cfc4d2247c3be41e02142fadc0c_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_57e06cfc4d2247c3be41e02142fadc0c",
+   "output_index": 0
+  },
+  "t": 3.863
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/qonto-qonto-819489626",
+    "title": "Société QONTO (QONTO) à 75010 PARIS - SIREN 819 489 626 | L’Annuaire des Entreprises",
+    "callId": "1da9acd2-5a10-4761-8198-3e8392ddb407"
+   }
+  },
+  "t": 3.863
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://recherche-entreprises.api.gouv.fr/search?q=819489626",
+    "callId": "1da9acd2-5a10-4761-8198-3e8392ddb407"
+   }
+  },
+  "t": 3.863
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.pappers.fr/entreprise/qonto-819489626",
+    "title": "Société QONTO (819489626) : Chiffre d'affaires, statuts, extrait d'immatriculation",
+    "callId": "1da9acd2-5a10-4761-8198-3e8392ddb407"
+   }
+  },
+  "t": 3.863
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.abosociete.fr/entreprise/819489626",
+    "title": "QONTO - Extrait KBIS et Informations légales",
+    "callId": "1da9acd2-5a10-4761-8198-3e8392ddb407"
+   }
+  },
+  "t": 3.863
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.societe.com/societe/qonto-819489626.html",
+    "title": "Société QONTO à PARIS (75010). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 819489626",
+    "callId": "1da9acd2-5a10-4761-8198-3e8392ddb407"
+   }
+  },
+  "t": 3.863
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://qonto.pactsafe.io/versions/6afc1a74906940932ab868fc.pdf",
+    "title": "Mentions Legales - FR",
+    "callId": "1da9acd2-5a10-4761-8198-3e8392ddb407"
+   }
+  },
+  "t": 3.863
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.registrius.com/entreprise/qonto-819489626",
+    "title": "QONTO à Paris 10e – SIREN 819 489 626 | Registrius",
+    "callId": "1da9acd2-5a10-4761-8198-3e8392ddb407"
+   }
+  },
+  "t": 3.863
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://profils.ai/entreprise/qonto-819489626",
+    "title": "QONTO (SIREN 819 489 626) | Profils.ai",
+    "callId": "1da9acd2-5a10-4761-8198-3e8392ddb407"
+   }
+  },
+  "t": 3.863
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://datapublic.ai/ile-de-france/paris/paris-10/qonto-819489626",
+    "title": "Qonto à Paris (75) — SIREN 819489626, dirigeants, comptes — DataPublic",
+    "callId": "1da9acd2-5a10-4761-8198-3e8392ddb407"
+   }
+  },
+  "t": 3.863
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://entreprise.wiki/qonto",
+    "title": "Qonto : services financiers professionnels | EntrepriseWiki",
+    "callId": "1da9acd2-5a10-4761-8198-3e8392ddb407"
+   }
+  },
+  "t": 3.863
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "1da9acd2-5a10-4761-8198-3e8392ddb407"
+  },
+  "t": 3.863
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Qonto’s French company registration details",
+   "tool": "search",
+   "callId": "1da9acd2-5a10-4761-8198-3e8392ddb407"
+  },
+  "t": 3.863
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_57e06cfc4d2247c3be41e02142fadc0c",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Qonto's French company details are: SIREN **819489626**, registered office postal code **75010** (6 Impasse Bonne Nouvelle, Paris), and creation date **2016-04-04**.",
+    "grounding": [
+     {
+      "field": "structured.siren",
+      "citations": [
+       {
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/qonto-qonto-819489626",
+        "title": "Société QONTO (QONTO) à 75010 PARIS - SIREN 819 489 626 | L’Annuaire des Entreprises"
+       },
+       {
+        "url": "https://recherche-entreprises.api.gouv.fr/search?q=819489626"
+       },
+       {
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/819489626",
+        "title": "QONTO"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.registered_office_postal_code",
+      "citations": [
+       {
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/qonto-qonto-819489626",
+        "title": "Société QONTO (QONTO) à 75010 PARIS - SIREN 819 489 626 | L’Annuaire des Entreprises"
+       },
+       {
+        "url": "https://recherche-entreprises.api.gouv.fr/search?q=819489626"
+       },
+       {
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/819489626",
+        "title": "QONTO"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.creation_date",
+      "citations": [
+       {
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/qonto-qonto-819489626",
+        "title": "Société QONTO (QONTO) à 75010 PARIS - SIREN 819 489 626 | L’Annuaire des Entreprises"
+       },
+       {
+        "url": "https://recherche-entreprises.api.gouv.fr/search?q=819489626"
+       },
+       {
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/819489626",
+        "title": "QONTO"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "siren": "819489626",
+     "creation_date": "2016-04-04",
+     "registered_office_postal_code": "75010"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company Qonto?",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "siren",
+      "registered_office_postal_code",
+      "creation_date"
+     ],
+     "properties": {
+      "siren": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "9 digits"
+      },
+      "creation_date": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "YYYY-MM-DD"
+      },
+      "registered_office_postal_code": {
+       "type": [
+        "string",
+        "null"
+       ]
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:07:53.639Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:07:57.590Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 4.304
+ }
+]

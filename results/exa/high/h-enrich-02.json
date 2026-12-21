@@ -1,0 +1,190 @@
+{
+ "system": "exa",
+ "effort": "high",
+ "task_id": "h-enrich-02",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Steel Dynamics",
+    "chief_executive": "Mark D. Millett",
+    "head_office_city": "Fort Wayne"
+   },
+   {
+    "company": "Kinder Morgan",
+    "chief_executive": "Kimberly Allen Dang",
+    "head_office_city": "Houston"
+   },
+   {
+    "company": "Atmos Energy",
+    "chief_executive": "J. Kevin Akers",
+    "head_office_city": "Dallas"
+   },
+   {
+    "company": "FedEx",
+    "chief_executive": "Raj Subramaniam",
+    "head_office_city": "Memphis"
+   },
+   {
+    "company": "Marsh McLennan",
+    "chief_executive": "John Q. Doyle",
+    "head_office_city": "New York City"
+   },
+   {
+    "company": "Veralto",
+    "chief_executive": "Jennifer L. Honeycutt",
+    "head_office_city": "Waltham"
+   }
+  ]
+ },
+ "text": "",
+ "fields": {
+  "rows[0].company": {
+   "value": "Steel Dynamics",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Mark D. Millett",
+   "confidence": "high",
+   "citations": [
+    "https://ir.steeldynamics.com/theresa-e-wagler-to-become-steel-dynamics-president-and-chief-executive-officer-mark-d-millett-to-become-steel-dynamics-executive-chairman/"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Fort Wayne",
+   "confidence": "high",
+   "citations": [
+    "http://steeldynamics.com"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Kinder Morgan",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Kimberly Allen Dang",
+   "confidence": "high",
+   "citations": [
+    "https://www.kindermorgan.com/About-Us/Management"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Houston",
+   "confidence": "high",
+   "citations": [
+    "http://kindermorgan.com"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Atmos Energy",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "J. Kevin Akers",
+   "confidence": "high",
+   "citations": [
+    "https://www.investors.atmosenergy.com/news/news-details/2026/Atmos-Energy-Corporation-Announces-Retirement-of-Kim-R--Cocklin-and-Appointment-of-J--Kevin-Akers-as-Chairman-of-the-Board-of-Directors/default.aspx"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Dallas",
+   "confidence": "high",
+   "citations": [
+    "http://atmosenergy.com"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "FedEx",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Raj Subramaniam",
+   "confidence": "high",
+   "citations": [
+    "https://www.fedex.com/en-us/about/leadership/raj-subramaniam.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Memphis",
+   "confidence": "high",
+   "citations": [
+    "http://www.fedex.com/us"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Marsh McLennan",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "John Q. Doyle",
+   "confidence": "high",
+   "citations": [
+    "https://www.marsh.com/en/corp/about/leadership/john-q-doyle.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "New York City",
+   "confidence": "high",
+   "citations": [
+    "http://mmc.com"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Veralto",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Jennifer L. Honeycutt",
+   "confidence": "high",
+   "citations": [
+    "https://www.veralto.com/leader/jennifer-l-honeycutt/"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Waltham",
+   "confidence": "high",
+   "citations": [
+    "https://veralto.com"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.5,
+ "seconds": 20.73636008403264,
+ "raw_path": "results/exa/high/h-enrich-02.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_eadea7946dc74f448868ed9f6fce8980",
+  "usage": {
+   "emails": 0,
+   "searches": 60,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 2
+  },
+  "events_path": "results/exa/high/h-enrich-02.events.json"
+ }
+}

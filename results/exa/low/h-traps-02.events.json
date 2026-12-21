@@ -1,0 +1,405 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_a980a71889a448e4855c2520bc44f849",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:09:01.131Z"
+  },
+  "t": 0.25
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_a980a71889a448e4855c2520bc44f849",
+   "status": "running"
+  },
+  "t": 0.25
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_a980a71889a448e4855c2520bc44f849_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "694f488c-5790-43ad-82ba-f08e29b8c584",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_a980a71889a448e4855c2520bc44f849",
+   "output_index": 0
+  },
+  "t": 3.711
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_a980a71889a448e4855c2520bc44f849_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_a980a71889a448e4855c2520bc44f849",
+   "output_index": 0
+  },
+  "t": 3.711
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.apple.com/newsroom/2011/08/24Steve-Jobs-Resigns-as-CEO-of-Apple/",
+    "title": "Steve Jobs Resigns as CEO of Apple - Apple",
+    "callId": "694f488c-5790-43ad-82ba-f08e29b8c584"
+   }
+  },
+  "t": 3.711
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://apple.com/leadership/tim-cook",
+    "title": "Tim Cook",
+    "callId": "694f488c-5790-43ad-82ba-f08e29b8c584"
+   }
+  },
+  "t": 3.711
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000118143111047179/rrd320651.htm",
+    "title": "Apple Inc. Form 8-K filed August 26, 2011",
+    "callId": "694f488c-5790-43ad-82ba-f08e29b8c584"
+   }
+  },
+  "t": 3.711
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://en.wikipedia.org/wiki/Tim_Cook",
+    "title": "Tim Cook",
+    "callId": "694f488c-5790-43ad-82ba-f08e29b8c584"
+   }
+  },
+  "t": 3.711
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://appleinsider.com/articles/20/08/24/tim-cook-took-charge-of-apple-on-this-day-in-2011",
+    "title": "Tim Cook took charge of Apple on August 24, 2011",
+    "callId": "694f488c-5790-43ad-82ba-f08e29b8c584"
+   }
+  },
+  "t": 3.711
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://techcrunch.com/2011/08/24/apples-coo-tim-cook-replaces-steve-jobs-as-ceo/",
+    "title": "Apple's COO Tim Cook Replaces Steve Jobs As CEO | TechCrunch",
+    "callId": "694f488c-5790-43ad-82ba-f08e29b8c584"
+   }
+  },
+  "t": 3.711
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.theverge.com/2011/08/24/537369/tim-cook-apples-ceo",
+    "title": "Tim Cook, Apple’s new CEO | The Verge",
+    "callId": "694f488c-5790-43ad-82ba-f08e29b8c584"
+   }
+  },
+  "t": 3.711
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://id.loc.gov/authorities/names/no2013001387.html",
+    "title": "Cook, Timothy D., 1960- - LC Linked Data Service: Authorities and Vocabularies | Library of Congress",
+    "callId": "694f488c-5790-43ad-82ba-f08e29b8c584"
+   }
+  },
+  "t": 3.711
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.macobserver.com/news/tim-cook-became-apple-ceo-15-years-ago-today-and-his-tenure-ends-next-week/",
+    "title": "Tim Cook Became Apple CEO 15 Years Ago Today, and His Tenure Ends Next Week",
+    "callId": "694f488c-5790-43ad-82ba-f08e29b8c584"
+   }
+  },
+  "t": 3.712
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.biography.com/business-leaders/tim-cook",
+    "title": "Tim Cook - Apple, Education & Career",
+    "callId": "694f488c-5790-43ad-82ba-f08e29b8c584"
+   }
+  },
+  "t": 3.712
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Tim Cook’s Apple CEO start date",
+   "tool": "search",
+   "callId": "694f488c-5790-43ad-82ba-f08e29b8c584"
+  },
+  "t": 3.712
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_a980a71889a448e4855c2520bc44f849_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "39822821-b9f5-4457-82d3-6a4bb6701f18",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_a980a71889a448e4855c2520bc44f849",
+   "output_index": 1
+  },
+  "t": 3.712
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_a980a71889a448e4855c2520bc44f849_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_a980a71889a448e4855c2520bc44f849",
+   "output_index": 1
+  },
+  "t": 3.712
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/",
+    "title": "Tim Cook to become Apple Executive Chairman John Ternus to become Apple CEO - Apple",
+    "callId": "39822821-b9f5-4457-82d3-6a4bb6701f18"
+   }
+  },
+  "t": 3.712
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://apnews.com/article/apple-ceo-ternus-tim-cook-2fac80118828b4ada9d160d012c7be32",
+    "title": "Apple has a new CEO for the first time in 15 years as Tim Cook steps aside | AP News",
+    "callId": "39822821-b9f5-4457-82d3-6a4bb6701f18"
+   }
+  },
+  "t": 3.712
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bbc.com/news/articles/c1kr19lry18o",
+    "title": "John Ternus named as Apple chief executive to replace Tim Cook",
+    "callId": "39822821-b9f5-4457-82d3-6a4bb6701f18"
+   }
+  },
+  "t": 3.712
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.reuters.com/technology/john-ternus-become-apple-ceo-tim-cook-become-executive-chairman-2026-04-20/",
+    "title": "Apple turns to hardware veteran Ternus as CEO to succeed Cook in AI age | Reuters",
+    "callId": "39822821-b9f5-4457-82d3-6a4bb6701f18"
+   }
+  },
+  "t": 3.712
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.reuters.com/business/who-is-john-ternus-apples-new-ceo-2026-04-20/",
+    "title": "Who is John Ternus, Apple's new CEO? | Reuters",
+    "callId": "39822821-b9f5-4457-82d3-6a4bb6701f18"
+   }
+  },
+  "t": 3.712
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.cnbc.com/2026/04/20/apple-names-john-ternus-ceo-replacing-tim-cook-who-becomes-chairman.html",
+    "title": "Apple taps John Ternus as CEO to replace Tim Cook, becoming chairman",
+    "callId": "39822821-b9f5-4457-82d3-6a4bb6701f18"
+   }
+  },
+  "t": 3.712
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://english.news.cn/20260902/ded98c55c78f4b4d85731281b6912177/c.html",
+    "title": "John Ternus succeeds Tim Cook as Apple CEO-Xinhua",
+    "callId": "39822821-b9f5-4457-82d3-6a4bb6701f18"
+   }
+  },
+  "t": 3.712
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126015711/ef20071035_8k.htm",
+    "callId": "39822821-b9f5-4457-82d3-6a4bb6701f18"
+   }
+  },
+  "t": 3.712
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://today.rtl.lu/news/world/john-ternus-takes-over-as-apple-enters-era-of-ai-foldable-phones-892085213",
+    "title": "Ending Cook's 15-year run: John Ternus takes over as Apple enters era of AI, foldable phones - RTL Today",
+    "callId": "39822821-b9f5-4457-82d3-6a4bb6701f18"
+   }
+  },
+  "t": 3.712
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bloomberg.com/news/articles/2026-04-20/apple-names-ternus-as-next-ceo-with-cook-becoming-chairman?srnd=phx-technology",
+    "title": "Apple (AAPL) Names John Ternus as Next CEO, With Tim Cook Becoming Chairman - Bloomberg",
+    "callId": "39822821-b9f5-4457-82d3-6a4bb6701f18"
+   }
+  },
+  "t": 3.712
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "39822821-b9f5-4457-82d3-6a4bb6701f18"
+  },
+  "t": 3.712
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_a980a71889a448e4855c2520bc44f849",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Apple's current CEO is John Ternus, who took up the role on September 1, 2026, succeeding Tim Cook (who became executive chairman).",
+    "grounding": [
+     {
+      "field": "structured.name",
+      "citations": [
+       {
+        "url": "https://www.apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/",
+        "title": "Tim Cook to become Apple Executive Chairman John Ternus to become Apple CEO - Apple"
+       },
+       {
+        "url": "https://www.apple.com/leadership/john-ternus/",
+        "title": "Apple Leadership - John Ternus - Apple"
+       },
+       {
+        "url": "https://english.news.cn/20260902/ded98c55c78f4b4d85731281b6912177/c.html",
+        "title": "John Ternus succeeds Tim Cook as Apple CEO-Xinhua"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.start_date",
+      "citations": [
+       {
+        "url": "https://www.apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/",
+        "title": "Tim Cook to become Apple Executive Chairman John Ternus to become Apple CEO - Apple"
+       },
+       {
+        "url": "https://english.news.cn/20260902/ded98c55c78f4b4d85731281b6912177/c.html",
+        "title": "John Ternus succeeds Tim Cook as Apple CEO-Xinhua"
+       },
+       {
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126015711/ef20071035_8k.htm"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "name": "John Ternus",
+     "start_date": "2026-09-01"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "Who is the current Chief Executive Officer of Apple, and on what date did they take up the role?",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "name",
+      "start_date"
+     ],
+     "properties": {
+      "name": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "start_date": {
+       "type": [
+        "string",
+        "null"
+       ]
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:09:01.131Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:09:05.744Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 5.017
+ }
+]

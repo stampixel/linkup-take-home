@@ -1,0 +1,108 @@
+{
+ "id": "agent_run_ca7da2b45dc6449c94c32118b3938db0",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "The 2026 Kyoto Prize laureates are Tsutomu Miyasaka (Electronics), Farooq Azam (Biological Sciences), and Laurie Anderson (Music).",
+  "grounding": [
+   {
+    "field": "structured.laureates[0]",
+    "citations": [
+     {
+      "url": "https://www.kyotoprize.org/en/laureates/tsutomu_miyasaka/",
+      "title": "Tsutomu Miyasaka | Kyoto Prize"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.laureates[1]",
+    "citations": [
+     {
+      "url": "https://www.kyotoprize.org/en/laureates/farooq_azam/",
+      "title": "Farooq Azam | Kyoto Prize"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.laureates[2]",
+    "citations": [
+     {
+      "url": "https://www.kyotoprize.org/en/laureates/laurie_anderson/",
+      "title": "Laurie Anderson | Kyoto Prize"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "laureates": [
+    {
+     "name": "Tsutomu Miyasaka",
+     "field": "Electronics"
+    },
+    {
+     "name": "Farooq Azam",
+     "field": "Biological Sciences"
+    },
+    {
+     "name": "Laurie Anderson",
+     "field": "Music"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "List every laureate of the 2026 Kyoto Prize, with the field in which each was awarded (for example 'Electronics' within Advanced Technology).",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "laureates"
+   ],
+   "properties": {
+    "laureates": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "name",
+       "field"
+      ],
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "field": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "The prize field (sub-category) of the award"
+       }
+      }
+     },
+     "maxItems": 12
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:13:01.057Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:13:13.688Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "system": "linkup",
+ "effort": "high",
+ "task_id": "h-enrich-06",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "MTU Aero Engines",
+    "chief_executive": "Dr. Johannes Bussmann",
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Symrise",
+    "chief_executive": "Jean-Yves Parisot",
+    "head_office_city": "Holzminden"
+   },
+   {
+    "company": "RWE",
+    "chief_executive": "Markus Krebber",
+    "head_office_city": "Essen"
+   },
+   {
+    "company": "Fresenius",
+    "chief_executive": "Michael Sen",
+    "head_office_city": "Bad Homburg vor der Höhe"
+   },
+   {
+    "company": "Siemens",
+    "chief_executive": null,
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Airbus",
+    "chief_executive": "Guillaume Faury",
+    "head_office_city": "Blagnac"
+   }
+  ]
+ },
+ "text": "MTU Aero Engines: CEO Dr. Johannes Bussmann (confirmed); head office city Munich, but this is unconfirmed because sources disagree and neither date nor officialness settles it. Symrise: CEO Jean-Yves Parisot and head office Holzminden (both confirmed). RWE: CEO Markus Krebber and head office Essen (both confirmed). Fresenius SE: CEO Michael Sen and head office Bad Homburg vor der Höhe (both confirmed). Siemens AG: head office Munich (confirmed), but no CEO answer was found because no page supported a value. Airbus: CEO Guillaume Faury (confirmed); head office city Blagnac, but this is unconfirmed because sources disagree and neither date nor officialness settles it.",
+ "fields": {
+  "rows[0].company": {
+   "value": "MTU Aero Engines",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Dr. Johannes Bussmann",
+   "confidence": "high",
+   "citations": [
+    "https://www.investing.com/news/transcripts/earnings-call-transcript-mtu-aero-engines-lifts-outlook-in-q3-2026-update-93CH-4982766",
+    "https://www.aviationoutlook.com/p/mtu-aero-engines-company-analysis-outlook-report",
+    "https://www.forbes.com/companies/mtu-aero-engines-ag/"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Munich",
+   "confidence": "low",
+   "citations": [
+    "https://www.mtu.de/newsroom/press/latest-press-releases/press-release-detail/lars-wagner-will-not-renew-his-term-as-ceo/",
+    "https://baike.baidu.com/en/item/MTU%20Aero%20Engines%20AG/2266383",
+    "https://www.militaryperiscope.com/defense-companies/mtu-aero-engines/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Symrise",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Jean-Yves Parisot",
+   "confidence": "high",
+   "citations": [
+    "https://www.symrise.com/newsroom/article/?tx_news_pi1%5Bnews%5D=26213&cHash=08badfe7c3741d7d4b1e78c5bd01213c",
+    "https://www.ad-hoc-news.de/boerse/news/corporate-news/symrise-stock-ceo-targets-fragrance-and-wellness-acquisitions/70666239"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Holzminden",
+   "confidence": "high",
+   "citations": [
+    "https://petfood.symrise.com/newsroom/detail/symrise-acquisition-of-wing-pet-food-in-apac-now-completed-1/",
+    "https://www.symrise.com/careers/where-we-are/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "RWE",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Markus Krebber",
+   "confidence": "high",
+   "citations": [
+    "https://www.rwe.com/en/investor-relations/financial-calendar-and-publications/news-and-ad-hoc-announcements/news/news-2026-11-03/",
+    "https://www.modernpowersystems.com/news/rwe-americas-announces-leadership-changes/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Essen",
+   "confidence": "high",
+   "citations": [
+    "https://www.cbinsights.com/company/rwe",
+    "https://graphiq.ai/dossier/rwe",
+    "https://www.globaldata.com/company-profile/rwe-ag/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "Fresenius",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Michael Sen",
+   "confidence": "high",
+   "citations": [
+    "https://www.fresenius.com/node/7311",
+    "https://koalagains.com/stocks/XETRA/FRE/management-team"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Bad Homburg vor der Höhe",
+   "confidence": "high",
+   "citations": [
+    "https://www.everythingstartups.com/vc-funds/fresenius-ventures",
+    "https://www.ad-hoc-news.de/boerse/news/ueberblick/eqs-news-fresenius-gruendet-venture-fonds-mit-mindestens-200-millionen/69848899",
+    "https://en.wikipedia.org/wiki/Fresenius_(company)"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Siemens",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].head_office_city": {
+   "value": "Munich",
+   "confidence": "high",
+   "citations": [
+    "https://unanswered.io/guide/siemens-headquarters",
+    "https://www.companieshistory.com/siemens/"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Airbus",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Guillaume Faury",
+   "confidence": "high",
+   "citations": [
+    "https://www.thestar.com.my/business/business-news/2026/10/05/airbus-board-appointments-herald-ceo-decision-next-year-sources-say",
+    "https://simplywall.st/stocks/us/capital-goods/otc-eads.y/airbus/management"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Blagnac",
+   "confidence": "low",
+   "citations": [
+    "https://ifann.net/wiki/airbus",
+    "https://www.verityrank.com/companies/airbus-se",
+    "https://www.wikiwand.com/en/Airbus"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.219524,
+ "seconds": 67.05,
+ "raw_path": "results/linkup/high/h-enrich-06.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup/high/traces/20261220-192022-69d1d6",
+  "schema_valid": true,
+  "usage": {
+   "searches": 22,
+   "fetches": 11,
+   "rounds": 8,
+   "modelCalls": 42,
+   "inputTokens": 199091,
+   "outputTokens": 17086
+  },
+  "cost_split": {
+   "total": 0.219524,
+   "linkup": 0.121,
+   "model": 0.098524
+  },
+  "agent_status": "completed"
+ }
+}

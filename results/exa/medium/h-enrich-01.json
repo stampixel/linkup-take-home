@@ -1,0 +1,190 @@
+{
+ "system": "exa",
+ "effort": "medium",
+ "task_id": "h-enrich-01",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Emcor",
+    "chief_executive": "Anthony J. Guzzi",
+    "head_office_city": "Norwalk"
+   },
+   {
+    "company": "Waters Corporation",
+    "chief_executive": "Udit Batra",
+    "head_office_city": "Milford"
+   },
+   {
+    "company": "C.H. Robinson",
+    "chief_executive": "David Bozeman",
+    "head_office_city": "Eden Prairie"
+   },
+   {
+    "company": "NiSource",
+    "chief_executive": "Lloyd Yates",
+    "head_office_city": "Merrillville"
+   },
+   {
+    "company": "Amcor",
+    "chief_executive": "Peter Konieczny",
+    "head_office_city": "Zürich"
+   },
+   {
+    "company": "Apollo Global Management",
+    "chief_executive": "Marc Rowan",
+    "head_office_city": "New York"
+   }
+  ]
+ },
+ "text": "",
+ "fields": {
+  "rows[0].company": {
+   "value": "Emcor",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Anthony J. Guzzi",
+   "confidence": "high",
+   "citations": [
+    "https://emcorgroup.com/about-us/executive-team/anthony-j-guzzi"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Norwalk",
+   "confidence": "high",
+   "citations": [
+    "https://emcorgroup.com/application/files/4717/7669/8561/2025_EMCOR_10-K_print-version.pdf"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Waters Corporation",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Udit Batra",
+   "confidence": "high",
+   "citations": [
+    "https://ir.waters.com/News--Events/newsroom/news-details/2026/Waters-Corporation-NYSE-WAT-Reports-Third-Quarter-2026-Financial-Results/default.aspx"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Milford",
+   "confidence": "high",
+   "citations": [
+    "https://www.waters.com/content/dam/waters/en/library/corporate/esg-reports/2025/2025-sustainability-report.pdf"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "C.H. Robinson",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "David Bozeman",
+   "confidence": "high",
+   "citations": [
+    "https://www.chrobinson.com/en-us/about-us/leadership/dave-bozeman/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Eden Prairie",
+   "confidence": "high",
+   "citations": [
+    "https://www.chrobinson.com/en-us/contact/find-an-office/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "NiSource",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Lloyd Yates",
+   "confidence": "high",
+   "citations": [
+    "https://www.nisource.com/company/leadership/lloyd-yates"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Merrillville",
+   "confidence": "high",
+   "citations": [
+    "https://www.nisource.com/docs/librariesprovider2/sustainability-archives/2025/nisource_2025_annual_report.pdf?sfvrsn=8eacf651_5"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Amcor",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Peter Konieczny",
+   "confidence": "high",
+   "citations": [
+    "https://www.amcor.com/about/executive-officers"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "Zürich",
+   "confidence": "high",
+   "citations": [
+    "https://www.amcor.com/contact-us"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Apollo Global Management",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Marc Rowan",
+   "confidence": "high",
+   "citations": [
+    "https://www.apollo.com/aboutus/leadership-and-people/marc-rowan"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "New York",
+   "confidence": "high",
+   "citations": [
+    "https://www.apollo.com/aboutus/our-locations"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.1,
+ "seconds": 55.67802933300845,
+ "raw_path": "results/exa/medium/h-enrich-01.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_bb3425026feb49399ec28b95fba9c7e1",
+  "usage": {
+   "emails": 0,
+   "searches": 12,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.4
+  },
+  "events_path": "results/exa/medium/h-enrich-01.events.json"
+ }
+}

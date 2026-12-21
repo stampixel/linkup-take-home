@@ -1,0 +1,63 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "h-registry-04",
+ "status": "completed",
+ "structured": {
+  "siren": "819489626",
+  "registered_office_postal_code": "75010",
+  "creation_date": "2016-04-20"
+ },
+ "text": "Le numéro SIREN de Qonto est 819489626, et le code postal de son siège social est 75010. Sa date de création est le 20 avril 2016 (2016-04-20). Ces trois informations ont été confirmées par vérification auprès de leurs sources.",
+ "fields": {
+  "siren": {
+   "value": "819489626",
+   "confidence": "high",
+   "citations": [
+    "https://legal.qonto.com",
+    "https://qonto.pactsafe.io/versions/6afc4e7d5884e32b402adb88.pdf"
+   ],
+   "granularity": "field"
+  },
+  "registered_office_postal_code": {
+   "value": "75010",
+   "confidence": "high",
+   "citations": [
+    "https://qonto.pactsafe.io/versions/6afc4e7d5884e32b402adb88.pdf",
+    "https://www.comparabanques.fr/banque-pro/qonto/contact"
+   ],
+   "granularity": "field"
+  },
+  "creation_date": {
+   "value": "2016-04-20",
+   "confidence": "high",
+   "citations": [
+    "https://www.infogreffe.fr/entreprise/2a12318e-1174-406e-8b7b-7c7687e01356"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.007098,
+ "seconds": 12.27,
+ "raw_path": "results/linkup/low/h-registry-04.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-190813-c5ab96",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 9104,
+   "outputTokens": 2375
+  },
+  "cost_split": {
+   "total": 0.007098,
+   "linkup": 0.005,
+   "model": 0.002098
+  },
+  "agent_status": "completed"
+ }
+}

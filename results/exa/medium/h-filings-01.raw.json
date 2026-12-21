@@ -1,0 +1,97 @@
+{
+ "id": "agent_run_ff59123f700a45ad9b5a7c50139cda9a",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Hilton's most recent fiscal quarter reported by November 30, 2026 was the quarter ended September 30, 2026.",
+  "grounding": [
+   {
+    "field": "structured.revenue_usd",
+    "citations": [
+     {
+      "url": "https://ir.hilton.com/sec-filings/all-sec-filings/content/0001585689-26-000054/0001585689-26-000054.pdf",
+      "title": "Hilton Worldwide Holdings Inc. Form 10-Q"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.net_income_usd",
+    "citations": [
+     {
+      "url": "https://ir.hilton.com/sec-filings/all-sec-filings/content/0001585689-26-000054/0001585689-26-000054.pdf",
+      "title": "Hilton Worldwide Holdings Inc. Form 10-Q"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.fiscal_quarter_end",
+    "citations": [
+     {
+      "url": "https://ir.hilton.com/sec-filings/all-sec-filings/content/0001585689-26-000054/0001585689-26-000054.pdf",
+      "title": "Hilton Worldwide Holdings Inc. Form 10-Q"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "revenue_usd": 3325000000,
+   "net_income_usd": 536000000,
+   "fiscal_quarter_end": "2026-09-30"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What were Hilton Worldwide's total revenue and GAAP net income for its most recent fiscal quarter reported on or before 30 November 2026? Answer in US dollars.",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "revenue_usd",
+    "net_income_usd",
+    "fiscal_quarter_end"
+   ],
+   "properties": {
+    "revenue_usd": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "total revenue for the quarter, in US dollars"
+    },
+    "net_income_usd": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "GAAP net income for the quarter, in US dollars; negative for a loss"
+    },
+    "fiscal_quarter_end": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "YYYY-MM-DD"
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:11:35.349Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:11:50.239Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

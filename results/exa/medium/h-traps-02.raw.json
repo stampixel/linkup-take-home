@@ -1,0 +1,76 @@
+{
+ "id": "agent_run_88e9349bba1c4e84aa339f70256da921",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "John Ternus is Apple’s current CEO as of December 21, 2026. He took up the role on September 1, 2026.",
+  "grounding": [
+   {
+    "field": "structured.name",
+    "citations": [
+     {
+      "url": "https://investor.apple.com/leadership-and-governance/person-details/default.aspx?ItemId=74ee6968-1323-4887-a108-d80ab5c35b02",
+      "title": "Apple Leadership and Governance — John Ternus"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.start_date",
+    "citations": [
+     {
+      "url": "https://www.apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/",
+      "title": "Apple: Tim Cook to become Apple Executive Chairman, John Ternus to become Apple CEO"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "name": "John Ternus",
+   "start_date": "2026-09-01"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Who is the current Chief Executive Officer of Apple, and on what date did they take up the role?",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "name",
+    "start_date"
+   ],
+   "properties": {
+    "name": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "start_date": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:14:59.929Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:15:18.164Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

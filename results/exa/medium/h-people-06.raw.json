@@ -1,0 +1,159 @@
+{
+ "id": "agent_run_9f8d2985ee56435b83ef967d2321d3d0",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Current employer and title for each person, based on announcements and company reporting dated December 2026.",
+  "grounding": [
+   {
+    "field": "structured.rows[0]",
+    "citations": [
+     {
+      "url": "https://www.citybiz.co/article/947109/upside-foods-appoints-former-impossible-foods-executive-dana-worth-as-president/",
+      "title": "UPSIDE Foods Appoints Former Impossible Foods Executive Dana Worth as President"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1]",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/otava-appoints-zach-gates-as-vice-president-of-engineering-302960631.html",
+      "title": "OTAVA Appoints Zach Gates as Vice President of Engineering"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2]",
+    "citations": [
+     {
+      "url": "https://finance.yahoo.com/small-business/articles/inventus-power-expands-executive-team-173500768.html",
+      "title": "Inventus Power Expands Executive Team with Suroor Raheemullah as Chief Human Resources Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3]",
+    "citations": [
+     {
+      "url": "https://www.cornerstonecapital.com/news/cornerstone-capital-bank-names-ken-torre-evp-capital-markets/",
+      "title": "Cornerstone Capital Bank Names Ken Torre EVP, Capital Markets"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "person": "Dana Worth",
+     "current_title": "President",
+     "previously_at": "Plenty",
+     "current_employer": "UPSIDE Foods"
+    },
+    {
+     "person": "Zach Gates",
+     "current_title": "Vice President of Engineering",
+     "previously_at": "Bevel Work",
+     "current_employer": "OTAVA"
+    },
+    {
+     "person": "Suroor Raheemullah",
+     "current_title": "Chief Human Resources Officer",
+     "previously_at": "Univar Solutions",
+     "current_employer": "Inventus Power"
+    },
+    {
+     "person": "Ken Torre",
+     "current_title": "Executive Vice President of Capital Markets",
+     "previously_at": "Planet Home Lending",
+     "current_employer": "Cornerstone Capital Bank"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "person": "Dana Worth",
+     "previously_at": "Plenty"
+    },
+    {
+     "person": "Zach Gates",
+     "previously_at": "Bevel Work"
+    },
+    {
+     "person": "Suroor Raheemullah",
+     "previously_at": "Univar Solutions"
+    },
+    {
+     "person": "Ken Torre",
+     "previously_at": "Planet Home Lending"
+    }
+   ]
+  },
+  "query": "For each person, find where they work now and their current job title.",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "rows"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "person",
+       "previously_at",
+       "current_employer",
+       "current_title"
+      ],
+      "properties": {
+       "person": {
+        "type": "string"
+       },
+       "current_title": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "previously_at": {
+        "type": "string"
+       },
+       "current_employer": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:09:52.850Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:10:20.488Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

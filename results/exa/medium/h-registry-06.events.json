@@ -1,0 +1,594 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_e9ed24672c524014826a51e55afebfdc",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:11:19.115Z"
+  },
+  "t": 0.239
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_e9ed24672c524014826a51e55afebfdc",
+   "status": "running"
+  },
+  "t": 0.239
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_e9ed24672c524014826a51e55afebfdc_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "1c5d2b08-1b81-4a8b-aa1e-b510cc4657c9",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_e9ed24672c524014826a51e55afebfdc",
+   "output_index": 0
+  },
+  "t": 5.059
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_e9ed24672c524014826a51e55afebfdc_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_e9ed24672c524014826a51e55afebfdc",
+   "output_index": 0
+  },
+  "t": 5.059
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/kkbkcp6fdqz",
+    "title": "DEUTSCHE TELEKOM AG",
+    "callId": "1c5d2b08-1b81-4a8b-aa1e-b510cc4657c9"
+   }
+  },
+  "t": 5.059
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/deutsche-telekom-uk-limited",
+    "title": "Deutsche Telekom UK Limited",
+    "callId": "1c5d2b08-1b81-4a8b-aa1e-b510cc4657c9"
+   }
+  },
+  "t": 5.059
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://telekom.com/en/company/details/t-gallery-441512",
+    "title": "T Gallery",
+    "callId": "1c5d2b08-1b81-4a8b-aa1e-b510cc4657c9"
+   }
+  },
+  "t": 5.059
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://myt-systems.sk/",
+    "title": "Deutsche Telekom",
+    "callId": "1c5d2b08-1b81-4a8b-aa1e-b510cc4657c9"
+   }
+  },
+  "t": 5.059
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/945tsjkkp0f",
+    "title": "Deutsche Telekom Europe Holding",
+    "callId": "1c5d2b08-1b81-4a8b-aa1e-b510cc4657c9"
+   }
+  },
+  "t": 5.059
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Deutsche Telekom's official registry details",
+   "tool": "search",
+   "callId": "1c5d2b08-1b81-4a8b-aa1e-b510cc4657c9"
+  },
+  "t": 5.059
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_e9ed24672c524014826a51e55afebfdc_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "b1d9f10f-62d4-4978-8c98-4fef5f688626",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_e9ed24672c524014826a51e55afebfdc",
+   "output_index": 1
+  },
+  "t": 7.237
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_e9ed24672c524014826a51e55afebfdc_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_e9ed24672c524014826a51e55afebfdc",
+   "output_index": 1
+  },
+  "t": 7.237
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_e9ed24672c524014826a51e55afebfdc_2",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "4dcccdd4-966b-4f00-a3c9-8802ec9d5cbd",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_e9ed24672c524014826a51e55afebfdc",
+   "output_index": 2
+  },
+  "t": 7.237
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_e9ed24672c524014826a51e55afebfdc_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_e9ed24672c524014826a51e55afebfdc",
+   "output_index": 2
+  },
+  "t": 7.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.telekom.com/de/allgemein/impressum",
+    "title": "Impressum | Deutsche Telekom",
+    "callId": "b1d9f10f-62d4-4978-8c98-4fef5f688626"
+   }
+  },
+  "t": 7.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.telekom.com/de/ueber-uns/unternehmensprofil",
+    "title": "Unternehmensprofil | Deutsche Telekom",
+    "callId": "b1d9f10f-62d4-4978-8c98-4fef5f688626"
+   }
+  },
+  "t": 7.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://bericht.telekom.com/geschaeftsbericht-2025/anhang/grundlagen-und-methoden/allgemeine-angaben.html",
+    "title": "Allgemeine Angaben - Deutsche Telekom Geschäftsbericht 2025",
+    "callId": "b1d9f10f-62d4-4978-8c98-4fef5f688626"
+   }
+  },
+  "t": 7.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.telekom.com/de/sites/pflichtangaben-dtag",
+    "title": "Pflichtangaben DTAG | Deutsche Telekom",
+    "callId": "b1d9f10f-62d4-4978-8c98-4fef5f688626"
+   }
+  },
+  "t": 7.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://careers.telekom.com/de/imprint",
+    "title": "Imprint Telekom Careers| Deutsche Telekom Group | Global Career Website",
+    "callId": "b1d9f10f-62d4-4978-8c98-4fef5f688626"
+   }
+  },
+  "t": 7.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.telekom.com/de/investor-relations/aktie",
+    "title": "Aktie | Deutsche Telekom",
+    "callId": "b1d9f10f-62d4-4978-8c98-4fef5f688626"
+   }
+  },
+  "t": 7.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://business.telekom.com/global-de/impressum/",
+    "title": "Impressum",
+    "callId": "b1d9f10f-62d4-4978-8c98-4fef5f688626"
+   }
+  },
+  "t": 7.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.telekom.com/en/general/legal-notice",
+    "title": "Legal Notice | Deutsche Telekom",
+    "callId": "b1d9f10f-62d4-4978-8c98-4fef5f688626"
+   }
+  },
+  "t": 7.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.online-handelsregister.de/handelsregisterauszug/nw/Bonn/HRB/6794/Deutsche-Telekom-AG",
+    "title": "Handelsregisterauszug von Deutsche Telekom AG aus Bonn (HRB 6794)",
+    "callId": "b1d9f10f-62d4-4978-8c98-4fef5f688626"
+   }
+  },
+  "t": 7.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/deutsche-telekom-ag_2021.pdf",
+    "title": "FINANCIAL YEAR2021",
+    "callId": "4dcccdd4-966b-4f00-a3c9-8802ec9d5cbd"
+   }
+  },
+  "t": 7.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "http://www.m.annualreports.com/Click/19604",
+    "callId": "4dcccdd4-966b-4f00-a3c9-8802ec9d5cbd"
+   }
+  },
+  "t": 7.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.annualreports.com/Company/deutsche-telekom-ag",
+    "title": "Deutsche Telekom AG - AnnualReports.com",
+    "callId": "4dcccdd4-966b-4f00-a3c9-8802ec9d5cbd"
+   }
+  },
+  "t": 7.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "http://www.ideacellular.annualreports.com/Click/19604",
+    "callId": "4dcccdd4-966b-4f00-a3c9-8802ec9d5cbd"
+   }
+  },
+  "t": 7.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/OTC_DPSGY_2014.pdf",
+    "title": "2014 Annual Report",
+    "callId": "4dcccdd4-966b-4f00-a3c9-8802ec9d5cbd"
+   }
+  },
+  "t": 7.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://report.telekom.com/annual-report-2025/notes/summary-of-accounting-policies/general-information.html",
+    "title": "General information - Deutsche Telekom Annual Report 2025",
+    "callId": "4dcccdd4-966b-4f00-a3c9-8802ec9d5cbd"
+   }
+  },
+  "t": 7.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://report.telekom.com/annual-report-2025/_assets/downloads/entire-dtag-ar25.pdf",
+    "title": "Deutsche Telekom",
+    "callId": "4dcccdd4-966b-4f00-a3c9-8802ec9d5cbd"
+   }
+  },
+  "t": 7.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.telekom.com/en/general/legal-notice",
+    "title": "Legal Notice | Deutsche Telekom",
+    "callId": "4dcccdd4-966b-4f00-a3c9-8802ec9d5cbd"
+   }
+  },
+  "t": 7.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://report.telekom.com/annual-report-2025/services/legal-notice.html",
+    "title": "Legal notice - Deutsche Telekom Annual Report 2025",
+    "callId": "4dcccdd4-966b-4f00-a3c9-8802ec9d5cbd"
+   }
+  },
+  "t": 7.237
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.telekom.com/en/about-us/company-profile",
+    "title": "Company Profile | Deutsche Telekom",
+    "callId": "4dcccdd4-966b-4f00-a3c9-8802ec9d5cbd"
+   }
+  },
+  "t": 7.237
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_e9ed24672c524014826a51e55afebfdc_3",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "9e325662-56d2-4d0c-b1c1-c43cf800d329",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_e9ed24672c524014826a51e55afebfdc",
+   "output_index": 3
+  },
+  "t": 9.998
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_e9ed24672c524014826a51e55afebfdc_3",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_e9ed24672c524014826a51e55afebfdc",
+   "output_index": 3
+  },
+  "t": 9.998
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_e9ed24672c524014826a51e55afebfdc_4",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "d44e413e-f65f-4684-b27f-47f38b2e8b3a",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_e9ed24672c524014826a51e55afebfdc",
+   "output_index": 4
+  },
+  "t": 9.998
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_e9ed24672c524014826a51e55afebfdc_4",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_e9ed24672c524014826a51e55afebfdc",
+   "output_index": 4
+  },
+  "t": 9.998
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.telekom.com/de/allgemein/impressum",
+    "title": "Impressum | Deutsche Telekom",
+    "callId": "9e325662-56d2-4d0c-b1c1-c43cf800d329"
+   }
+  },
+  "t": 9.998
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.telekom.com/en/general/legal-notice",
+    "title": "Legal Notice | Deutsche Telekom",
+    "callId": "9e325662-56d2-4d0c-b1c1-c43cf800d329"
+   }
+  },
+  "t": 9.998
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://bericht.telekom.com/geschaeftsbericht-2025/anhang/grundlagen-und-methoden/allgemeine-angaben.html",
+    "title": "Allgemeine Angaben - Deutsche Telekom Geschäftsbericht 2025",
+    "callId": "d44e413e-f65f-4684-b27f-47f38b2e8b3a"
+   }
+  },
+  "t": 9.998
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://report.telekom.com/annual-report-2025/notes/summary-of-accounting-policies/general-information.html",
+    "title": "General information - Deutsche Telekom Annual Report 2025",
+    "callId": "d44e413e-f65f-4684-b27f-47f38b2e8b3a"
+   }
+  },
+  "t": 9.998
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting contents on Deutsche Telekom’s registration details",
+   "tool": "contents",
+   "callId": "9e325662-56d2-4d0c-b1c1-c43cf800d329"
+  },
+  "t": 9.998
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_e9ed24672c524014826a51e55afebfdc",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Deutsche Telekom AG’s commercial register entry is kept by Amtsgericht Bonn under HRB 6794; its registered seat is Bonn.",
+    "grounding": [
+     {
+      "field": "structured.register_court",
+      "citations": [
+       {
+        "url": "https://www.telekom.com/de/allgemein/impressum",
+        "title": "Impressum | Deutsche Telekom"
+       },
+       {
+        "url": "https://bericht.telekom.com/geschaeftsbericht-2025/anhang/grundlagen-und-methoden/allgemeine-angaben.html",
+        "title": "Allgemeine Angaben - Deutsche Telekom Geschäftsbericht 2025"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.register_number",
+      "citations": [
+       {
+        "url": "https://www.telekom.com/de/allgemein/impressum",
+        "title": "Impressum | Deutsche Telekom"
+       },
+       {
+        "url": "https://bericht.telekom.com/geschaeftsbericht-2025/anhang/grundlagen-und-methoden/allgemeine-angaben.html",
+        "title": "Allgemeine Angaben - Deutsche Telekom Geschäftsbericht 2025"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.seat_city",
+      "citations": [
+       {
+        "url": "https://www.telekom.com/de/allgemein/impressum",
+        "title": "Impressum | Deutsche Telekom"
+       },
+       {
+        "url": "https://bericht.telekom.com/geschaeftsbericht-2025/anhang/grundlagen-und-methoden/allgemeine-angaben.html",
+        "title": "Allgemeine Angaben - Deutsche Telekom Geschäftsbericht 2025"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "seat_city": "Bonn",
+     "register_court": "Amtsgericht Bonn",
+     "register_number": "HRB 6794"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "For the German company Deutsche Telekom: which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "register_court",
+      "register_number",
+      "seat_city"
+     ],
+     "properties": {
+      "seat_city": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "register_court": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "register_number": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "for example HRB 12345"
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:11:19.115Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:11:30.896Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 12.186
+ }
+]

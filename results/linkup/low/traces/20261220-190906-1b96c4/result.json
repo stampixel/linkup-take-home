@@ -1,0 +1,214 @@
+{
+ "id": "20261220-190906-1b96c4",
+ "query": "List every release of Go 1.27 published up to 20 December 2026 (go1.27.0 and all of its minor revisions; exclude betas and release candidates), with the release date of each.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "None of the Go 1.27 releases could be confirmed; each entry rests on one unofficial source at medium confidence. That source gives go1.27.0 as 2026-08-19, go1.27.1 as 2026-09-01, go1.27.2 as 2026-10-08, go1.27.3 as 2026-10-19, go1.27.4 as 2026-11-10, and go1.27.5 as 2026-12-08, and all six are marked as meeting the task's conditions. Because no official Go release source was checked, these dates and version numbers remain unverified, and the list may be incomplete or inaccurate.",
+  "structured": {
+   "releases": [
+    {
+     "version": "go1.27.0",
+     "release_date": "2026-08-19"
+    },
+    {
+     "version": "go1.27.1",
+     "release_date": "2026-09-01"
+    },
+    {
+     "version": "go1.27.2",
+     "release_date": "2026-10-08"
+    },
+    {
+     "version": "go1.27.3",
+     "release_date": "2026-10-19"
+    },
+    {
+     "version": "go1.27.4",
+     "release_date": "2026-11-10"
+    },
+    {
+     "version": "go1.27.5",
+     "release_date": "2026-12-08"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "releases[0].version",
+    "citations": [
+     {
+      "url": "https://hidekazu-konishi.com/entry/go_release_and_support_timeline.html",
+      "title": "Go Release and Support Timeline - Release History, the Release Policy, and the Go 1 Compatibility Promise | hidekazu-konishi.com",
+      "published": "2026-10-02",
+      "quote": "**Go 1.27.0 was released.**"
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[0].release_date",
+    "citations": [
+     {
+      "url": "https://iotdigitaltwinplm.com/go-1-27-release-guide-new-features-performance-changes-and-how-to-upgrade-production-services-2026/",
+      "title": "Go 1.27 Release Guide: Features, Performance, Upgrades",
+      "published": "2026-11-17",
+      "quote": "Go 1.27.0 was released on 19 August 2026, six months after Go 1.26, and announced on the official Go blog by Nicholas Husin on behalf of the Go team."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[1].version",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language",
+      "published": "2026-09-01",
+      "quote": "go1.27.1 (released 2026-09-01) includes fixes to cgo, the compiler, the runtime, the go fix command, and the database/sql, debug/elf, encoding/json, net/http, os, simd, and simd/archsimd packages."
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[1].release_date",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language",
+      "published": "2026-09-01",
+      "quote": "go1.27.1 (released 2026-09-01) includes fixes to cgo, the compiler, the runtime, the go fix command, and the database/sql, debug/elf, encoding/json, net/http, os, simd, and simd/archsimd packages."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[2].version",
+    "citations": [
+     {
+      "url": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI/m/bAPU-QKAAQAJ",
+      "title": "[security] Go 1.27.2 and Go 1.26.9 are released",
+      "published": null,
+      "quote": "We have just released Go versions 1.27.2 and 1.26.9, minor point releases."
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[2].release_date",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language",
+      "published": "2026-08-19",
+      "quote": "go1.27.2 (released 2026-10-08) includes security fixes to the `go` command, and the `crypto/tls`, `html/template`, `net/http`, `net/textproto`, and `os` packages, as well as bug fixes to the compiler, the linker, the runtime, the `cover` tool, the `go fix` command, vet, and the `compress/flate`, `crypto/mlkem`, `encoding/json`, `encoding/json/v2`, `net/http`, and `os` packages."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[3].version",
+    "citations": [
+     {
+      "url": "https://iotdigitaltwinplm.com/go-1-27-release-guide-new-features-performance-changes-and-how-to-upgrade-production-services-2026/",
+      "title": "Go 1.27 Release Guide: Features, Performance, Upgrades",
+      "published": "2026-11-17",
+      "quote": "The official [release history](https://go.dev/doc/devel/release) lists go1.27.0 on 2026-08-19, followed by go1.27.1 (1 September), go1.27.2 (8 October, with security fixes to the `go` command, `crypto/tls`, `html/template`, `net/http`, `net/textproto` and `os`), go1.27.3 (19 October, a `crypto/x509` security fix) and go1.27.4 (10 November, security fixes touching cgo, the `go` command, the compiler, the linker and `net/http`)."
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[3].release_date",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language",
+      "published": "2026-08-19",
+      "quote": "go1.27.3 (released 2026-10-19) includes security fixes to the `crypto/x509` package."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[4].version",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language",
+      "published": "2026-09-01",
+      "quote": "go1.27.4 (released 2026-11-10) includes security fixes to cgo, the go command, the compiler, the linker, and the net/http package, as well as bug fixes to the assembler, the compiler, the runtime, toolchain bootstrapping, and the crypto/fips140, crypto/hkdf, crypto/rsa, crypto/tls, and net packages."
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[4].release_date",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language",
+      "published": "2026-09-01",
+      "quote": "go1.27.4 (released 2026-11-10) includes security fixes to cgo, the go command, the compiler, the linker, and the net/http package, as well as bug fixes to the assembler, the compiler, the runtime, toolchain bootstrapping, and the crypto/fips140, crypto/hkdf, crypto/rsa, crypto/tls, and net packages."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[5].version",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language",
+      "published": "2026-09-01",
+      "quote": "go1.27.5 (released 2026-12-08) includes security fixes to the encoding/json, encoding/json/v2, mime, mime/multipart, and net/http packages, as well as bug fixes to cgo, the go command, the compiler, the runtime, and the crypto/fips140, crypto/tls, encoding/json, net, net/http, and time packages."
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[5].release_date",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language",
+      "published": "2026-09-01",
+      "quote": "go1.27.5 (released 2026-12-08) includes security fixes to the encoding/json, encoding/json/v2, mime, mime/multipart, and net/http packages, as well as bug fixes to cgo, the go command, the compiler, the runtime, and the crypto/fips140, crypto/tls, encoding/json, net, net/http, and time packages."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.017466,
+  "linkup": 0.011,
+  "model": 0.006466
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 1,
+  "rounds": 2,
+  "modelCalls": 7,
+  "inputTokens": 31388,
+  "outputTokens": 6654
+ },
+ "seconds": 30.84,
+ "trace": "results/linkup/low/traces/20261220-190906-1b96c4",
+ "error": null
+}

@@ -1,0 +1,46 @@
+{
+ "id": "20261220-191102-e714a6",
+ "query": "Who is the current Chief Executive Officer of Dollar General?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Todd Vasos is the Chief Executive Officer of Dollar General Corporation, according to the confirmed fact. The check did not find any sign that he has left or been replaced.",
+  "structured": {
+   "name": "Todd Vasos"
+  },
+  "grounding": [
+   {
+    "field": "name",
+    "citations": [
+     {
+      "url": "https://investor.dollargeneral.com/news-detail/dollar-general-corporation-reports-third-quarter-2026-results/7c1a8c7e-01ff-48d3-ad86-95c0b7c1198c",
+      "title": "Dollar General Corporation Reports Third Quarter 2026 Results",
+      "published": "2026-12-03",
+      "quote": "said Todd Vasos, dollar General’s chief executive officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.014088,
+  "linkup": 0.011,
+  "model": 0.003088
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 1,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 22458,
+  "outputTokens": 1684
+ },
+ "seconds": 10.92,
+ "trace": "results/linkup/low/traces/20261220-191102-e714a6",
+ "error": null
+}

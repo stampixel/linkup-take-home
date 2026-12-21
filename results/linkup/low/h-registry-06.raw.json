@@ -1,0 +1,86 @@
+{
+ "id": "20261220-190824-c6d732",
+ "query": "For the German company Deutsche Telekom: which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Das Handelsregister der Deutschen Telekom AG wird vom Amtsgericht Bonn geführt, die Registernummer lautet HRB 6794, und der eingetragene Sitz befindet sich in Bonn.",
+  "structured": {
+   "register_court": "Amtsgericht Bonn",
+   "register_number": "HRB 6794",
+   "seat_city": "Bonn"
+  },
+  "grounding": [
+   {
+    "field": "register_court",
+    "citations": [
+     {
+      "url": "https://business.telekom.com/global-de/impressum/",
+      "title": "Impressum",
+      "published": null,
+      "quote": "Adresse: Deutsche Telekom AG Friedrich-Ebert-Allee 140 53113 Bonn Deutschland · Handelsregister: Amtsgericht Bonn, HRB 6794 Sitz der Gesellschaft Bonn"
+     },
+     {
+      "url": "https://www.online-handelsregister.de/handelsregisterauszug/nw/Bonn/HRB/6794/Deutsche-Telekom-AG",
+      "title": "Handelsregisterauszug von Deutsche Telekom AG aus Bonn (HRB 6794)",
+      "published": null,
+      "quote": "Die Firma Deutsche Telekom AG wird im Handelsregister beim Amtsgericht Bonn in Nordrhein-Westfalen unter der Handelsregister-Nummer HRB 6794 geführt."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "register_number",
+    "citations": [
+     {
+      "url": "https://www.telekom.com/de/allgemein/impressum",
+      "title": "Impressum | Deutsche Telekom",
+      "published": "2026-09-01",
+      "quote": "Amtsgericht Bonn HRB 6794, Sitz der Gesellschaft Bonn"
+     },
+     {
+      "url": "https://www.online-handelsregister.de/handelsregisterauszug/nw/Bonn/HRB/6794/Deutsche-Telekom-AG",
+      "title": "Handelsregisterauszug von Deutsche Telekom AG aus Bonn (HRB 6794)",
+      "published": null,
+      "quote": "Die Firma Deutsche Telekom AG wird im Handelsregister beim Amtsgericht Bonn in Nordrhein-Westfalen unter der Handelsregister-Nummer HRB 6794 geführt."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "seat_city",
+    "citations": [
+     {
+      "url": "https://www.telekom.com/de/allgemein/impressum",
+      "title": "Impressum | Deutsche Telekom",
+      "published": "2026-09-01",
+      "quote": "Amtsgericht Bonn HRB 6794, Sitz der Gesellschaft Bonn"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006618,
+  "linkup": 0.005,
+  "model": 0.001618
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 9969,
+  "outputTokens": 1243
+ },
+ "seconds": 8.67,
+ "trace": "results/linkup/low/traces/20261220-190824-c6d732",
+ "error": null
+}

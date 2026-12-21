@@ -1,0 +1,267 @@
+{
+ "id": "20261220-191915-df05c0",
+ "query": "Who are the current members of the Executive Board of the Deutsche Bundesbank as of 20 December 2026? Give each member and their role on the board (President, First Deputy Governor, or Member).",
+ "effort": "high",
+ "status": "completed",
+ "output": {
+  "text": "As of 20 December 2026, the confirmed members of the Deutsche Bundesbank Executive Board are: Prof. Dr. Joachim Nagel as President (confirmed role, though his name rests on one unofficial source), Dr Philipp Nimmermann as Member, Prof. Dr. Fritzi Köhler-Geib as Member, Lutz Lienenkämper as Member, Michael Theurer as Member, and Burkhard Balz as a member whose role could not be confirmed by any source. Dr. Sabine Mauderer is listed as First Deputy Governor, but that role is low confidence because sources disagree and I could not settle it on date or officialness. No source confirmed a role for Burkhard Balz, so his role is unanswered.",
+  "structured": {
+   "members": [
+    {
+     "name": "Dr Philipp Nimmermann",
+     "role": "Member"
+    },
+    {
+     "name": "Prof. Dr. Fritzi Köhler-Geib",
+     "role": "Member"
+    },
+    {
+     "name": "Burkhard Balz",
+     "role": null
+    },
+    {
+     "name": "Lutz Lienenkämper",
+     "role": "Member"
+    },
+    {
+     "name": "Michael Theurer",
+     "role": "Member"
+    },
+    {
+     "name": "Prof. Dr. Joachim Nagel",
+     "role": "President"
+    },
+    {
+     "name": "Dr. Sabine Mauderer",
+     "role": "First Deputy Governor"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "members[0].name",
+    "citations": [
+     {
+      "url": "https://www.bundesbank.de/action/en/723378/bbksearch?pageNumString=15",
+      "title": "General Search | Deutsche Bundesbank",
+      "published": "2026-11-01",
+      "quote": "Dr Philipp Nimmermann Member of the Executive Board of the Deutsche Bundesbank**Since Noember 2026**"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "members[0].role",
+    "citations": [
+     {
+      "url": "https://www.bundesbank.de/en/bundesbank/organisation/executive-board",
+      "title": "Executive Board of the Deutsche Bundesbank | Deutsche Bundesbank",
+      "published": null,
+      "quote": "It comprises the President, the First Deputy Governor and four other members."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "members[1].name",
+    "citations": [
+     {
+      "url": "https://publikationen.bundesbank.de/publikationen-de/berichte-studien/geschaeftsberichte/geschaeftsbericht-2025-953698?article=vorstand-und-ehrentafel-967398",
+      "title": "Vorstand und Ehrentafel | Publikationen der Bundesbank",
+      "published": null,
+      "quote": "Prof. Dr. Joachim Nagel Präsident der Deutschen Bundesbank Dr. Sabine Mauderer Vizepräsidentin der Deutschen Bundesbank Prof. Dr. Fritzi Köhler-Geib"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "members[1].role",
+    "citations": [
+     {
+      "url": "https://www.bundesbank.de/en/bundesbank/organisation/executive-board",
+      "title": "Executive Board of the Deutsche Bundesbank | Deutsche Bundesbank",
+      "published": null,
+      "quote": "It comprises the President, the First Deputy Governor and four other members."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "members[2].name",
+    "citations": [
+     {
+      "url": "https://publikationen.bundesbank.de/content/944024",
+      "title": "Vorstand und Ehrentafel | Publikationen der Bundesbank",
+      "published": null,
+      "quote": "Mitglieder des Vorstands der Deutschen Bundesbank von links: Burkhard Balz, Fritzi Köhler-Geib, Joachim Nagel, Sabine Mauderer, Michael…"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "members[2].role",
+    "citations": [],
+    "confidence": null,
+    "note": "no page supported a value",
+    "checked": [
+     "https://www.bundesbank.de/de/presse/pressemitteilungen/neue-geschaeftsverteilung-im-vorstand-der-deutschen-bundesbank-1013792",
+     "https://www.bundesbank.de/resource/blob/604160/b4718705d0628732d25226eb17cb2142/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf",
+     "https://publikationen.bundesbank.de/publikationen-de/berichte-studien/geschaeftsberichte/geschaeftsbericht-2025-953698?article=vorstand-und-ehrentafel-967398",
+     "https://publikationen.bundesbank.de/publikationen-de/berichte-studien/klimaberichte/klimabezogene-berichterstattung-der-deutschen-bundesbank-2026-957478?article=2-governance-991546",
+     "https://www.bundesbank.de/de/bundesbank/organisation/vorstand",
+     "https://www.bundesbank.de/resource/blob/604160/695bf2dd308c623a91eb61f14289463e/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf",
+     "https://www.bundesbank.de/de/presse/pressemitteilungen/beschluss-ueber-die-geschaeftsverteilung-im-vorstand-der-deutschen-bundesbank-939208",
+     "https://www.bundesbank.de/de/presse/pressemitteilungen/neue-geschaeftsverteilung-im-vorstand-der-deutschen-bundesbank-964686",
+     "https://www.bundesbank.de/de/bundesbank/organisation/vorstand/sabine-mauderer-758274",
+     "https://www.bundesbank.de/de/aufgaben/themen/innovation-und-ki-bundespraesident-steinmeier-zu-besuch-in-der-bundesbank-931074",
+     "https://www.bundesbank.de/de/presse/pressematerial/bildarchiv/vorstandsmitglieder-645056",
+     "https://www.bundesbank.de/resource/blob/604160/e2f811af5d27c40e2af197deac8e0a51/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf",
+     "https://www.bundesbank.de/de/presse/pressemitteilungen/beschluss-ueber-die-geschaeftsverteilung-im-vorstand-der-deutschen-bundesbank-848952",
+     "https://www.bundesbank.de/resource/blob/604160/d2e0da9ae3625712888c1d9f3c154fd0/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf",
+     "https://www.bundesbank.de/de/presse/gastbeitraege",
+     "https://www.bundesbank.de/resource/blob/604160/0d74d980c456a52964081b69c51a750f/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf",
+     "https://www.bundesbank.de/resource/blob/604160/9509edb823542c464f3fd4d5a249ed04/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf",
+     "https://www.bundesbank.de/de/presse/interviews",
+     "https://www.bundesbank.de/de/service/mediathek",
+     "https://www.bundesbank.de/resource/blob/604160/d955895eff62e138197106884f68f85e/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf"
+    ]
+   },
+   {
+    "field": "members[3].name",
+    "citations": [
+     {
+      "url": "https://www.bundesbank.de/en/press/press-materials/pictures-archive/executive-board-646944",
+      "title": "Executive Board | Deutsche Bundesbank",
+      "published": null,
+      "quote": "Pictures of the Executive Board members: Dr Joachim Nagel, Dr Sabine Mauderer, Burkhard Balz, Lutz Lienenkämper, Michael Theurer and Fritzi Köhler-Geib."
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "members[3].role",
+    "citations": [
+     {
+      "url": "https://www.bundesbank.de/en/bundesbank/organisation/executive-board",
+      "title": "Executive Board of the Deutsche Bundesbank | Deutsche Bundesbank",
+      "published": null,
+      "quote": "It comprises the President, the First Deputy Governor and four other members."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "members[4].name",
+    "citations": [
+     {
+      "url": "https://www.bundesbank.de/en/press/press-materials/pictures-archive/executive-board-646944",
+      "title": "Executive Board | Deutsche Bundesbank",
+      "published": null,
+      "quote": "Pictures of the Executive Board members: Dr Joachim Nagel, Dr Sabine Mauderer, Burkhard Balz, Lutz Lienenkämper, Michael Theurer and Fritzi Köhler-Geib."
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "members[4].role",
+    "citations": [
+     {
+      "url": "https://www.bundesbank.de/en/bundesbank/organisation/executive-board",
+      "title": "Executive Board of the Deutsche Bundesbank | Deutsche Bundesbank",
+      "published": null,
+      "quote": "It comprises the President, the First Deputy Governor and four other members."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "members[5].name",
+    "citations": [
+     {
+      "url": "https://tradersunion.com/de/news/central-banks/show/4075570-bundesbank-vorstand-neuordnung-nimmermann/",
+      "title": "Deutsche Bundesbank ordnet Ressorts im Vorstand nach Nimmermann-Berufung neu",
+      "published": "2026-11-03",
+      "quote": "Präsident Prof. Dr. Joachim Nagel verantwortet Kommunikation, Recht, Strategie und Innovation, Volkswirtschaft sowie Vorstandsangelegenheiten und Internationales."
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "members[5].role",
+    "citations": [
+     {
+      "url": "https://www.bundesbank.de/en/press/press-materials/pictures-archive/executive-board-646944",
+      "title": "Executive Board | Deutsche Bundesbank",
+      "published": null,
+      "quote": "President - Dr Joachim Nagel"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Deutsche_Bundesbank",
+      "title": "Deutsche Bundesbank",
+      "published": null,
+      "quote": "* Joachim Nagel (President)"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "members[6].name",
+    "citations": [
+     {
+      "url": "https://tradersunion.com/de/news/central-banks/show/4075570-bundesbank-vorstand-neuordnung-nimmermann/",
+      "title": "Deutsche Bundesbank ordnet Ressorts im Vorstand nach Nimmermann-Berufung neu",
+      "published": "2026-11-03",
+      "quote": "Vizepräsidentin Dr. Sabine Mauderer übernimmt Bargeld, den digitalen Euro sowie Zahlungsverkehr und Abwicklungssysteme."
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "members[6].role",
+    "citations": [
+     {
+      "url": "https://www.bundesbank.de/en/press/press-materials/pictures-archive/executive-board-646944",
+      "title": "Executive Board | Deutsche Bundesbank",
+      "published": null,
+      "quote": "First Deputy Governor – Dr Sabine Mauderer"
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: Vice-President, Member"
+   }
+  ],
+  "unfilled": [
+   "members[2].role"
+  ]
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.143847,
+  "linkup": 0.058,
+  "model": 0.085847
+ },
+ "usage": {
+  "searches": 9,
+  "fetches": 16,
+  "rounds": 8,
+  "modelCalls": 34,
+  "inputTokens": 164109,
+  "outputTokens": 19287
+ },
+ "seconds": 133.32,
+ "trace": "results/linkup/high/traces/20261220-191915-df05c0",
+ "error": null
+}

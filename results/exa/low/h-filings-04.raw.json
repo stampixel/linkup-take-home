@@ -1,0 +1,109 @@
+{
+ "id": "agent_run_fa8bea129db9407c9f57125f3bed8544",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Sandisk's most recent fiscal quarter reported on or before 30 November 2026 was fiscal Q1 2027, reported on 29 October 2026 for the quarter ended 2 October 2026. Total revenue was $11,031,000,000, and GAAP net income was $8,101,000,000.",
+  "grounding": [
+   {
+    "field": "structured.revenue_usd",
+    "citations": [
+     {
+      "url": "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-10-29-sandisk-reports-fiscal-first-quarter-2027-financial-results",
+      "title": "Sandisk Reports Fiscal First Quarter 2027 Financial Results | Sandisk"
+     },
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068243/sndkq1-27ex991xpressrelease.htm",
+      "title": "Sandisk Corp Form 8-K filed October 29, 2026: Exhibit 99.1"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.net_income_usd",
+    "citations": [
+     {
+      "url": "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-10-29-sandisk-reports-fiscal-first-quarter-2027-financial-results",
+      "title": "Sandisk Reports Fiscal First Quarter 2027 Financial Results | Sandisk"
+     },
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068243/sndkq1-27ex991xpressrelease.htm",
+      "title": "Sandisk Corp Form 8-K filed October 29, 2026: Exhibit 99.1"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.fiscal_quarter_end",
+    "citations": [
+     {
+      "url": "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-10-29-sandisk-reports-fiscal-first-quarter-2027-financial-results",
+      "title": "Sandisk Reports Fiscal First Quarter 2027 Financial Results | Sandisk"
+     },
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068243/sndkq1-27ex991xpressrelease.htm",
+      "title": "Sandisk Corp Form 8-K filed October 29, 2026: Exhibit 99.1"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "revenue_usd": 11031000000,
+   "net_income_usd": 8101000000,
+   "fiscal_quarter_end": "2026-10-02"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What were Sandisk's total revenue and GAAP net income for its most recent fiscal quarter reported on or before 30 November 2026? Answer in US dollars.",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "revenue_usd",
+    "net_income_usd",
+    "fiscal_quarter_end"
+   ],
+   "properties": {
+    "revenue_usd": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "total revenue for the quarter, in US dollars"
+    },
+    "net_income_usd": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "GAAP net income for the quarter, in US dollars; negative for a loss"
+    },
+    "fiscal_quarter_end": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "YYYY-MM-DD"
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:08:08.935Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:08:17.983Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

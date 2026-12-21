@@ -1,0 +1,63 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "h-registry-01",
+ "status": "completed",
+ "structured": {
+  "siren": "833 611 742",
+  "registered_office_postal_code": "75006",
+  "creation_date": "2017-11-20"
+ },
+ "text": "The French company GitGuardian SAS has SIREN number 833 611 742, registered office postal code 75006, and creation date 2017-11-20. All three facts were confirmed against their sources.",
+ "fields": {
+  "siren": {
+   "value": "833 611 742",
+   "confidence": "high",
+   "citations": [
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/gitguardian-gitguardian-833611742",
+    "https://www.pappers.fr/entreprise/gitguardian-833611742"
+   ],
+   "granularity": "field"
+  },
+  "registered_office_postal_code": {
+   "value": "75006",
+   "confidence": "high",
+   "citations": [
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/gitguardian-gitguardian-833611742",
+    "https://www.pappers.fr/entreprise/gitguardian-833611742"
+   ],
+   "granularity": "field"
+  },
+  "creation_date": {
+   "value": "2017-11-20",
+   "confidence": "high",
+   "citations": [
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/gitguardian-gitguardian-833611742"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006726,
+ "seconds": 7.51,
+ "raw_path": "results/linkup/low/h-registry-01.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-190800-c02546",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 11127,
+   "outputTokens": 1226
+  },
+  "cost_split": {
+   "total": 0.006726,
+   "linkup": 0.005,
+   "model": 0.001726
+  },
+  "agent_status": "completed"
+ }
+}

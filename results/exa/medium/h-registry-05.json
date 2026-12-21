@@ -1,0 +1,53 @@
+{
+ "system": "exa",
+ "effort": "medium",
+ "task_id": "h-registry-05",
+ "status": "completed",
+ "structured": {
+  "seat_city": "Taufkirchen",
+  "register_court": "Amtsgericht München",
+  "register_number": "HRB 258711"
+ },
+ "text": "HENSOLDT AG is registered with the Munich Local Court under HRB 258711; its registered seat is Taufkirchen.",
+ "fields": {
+  "seat_city": {
+   "value": "Taufkirchen",
+   "confidence": "high",
+   "citations": [
+    "https://investors.hensoldt.net/media/document/52174a50-d672-44e3-bd32-b700c748f77d/assets/HENSOLDT_AG_Einzelabschluss_und_zusammengefasster_Lagebericht_2025.pdf?disposition=inline"
+   ],
+   "granularity": "field"
+  },
+  "register_court": {
+   "value": "Amtsgericht München",
+   "confidence": "high",
+   "citations": [
+    "https://www.hensoldt.net/de/legal-notice"
+   ],
+   "granularity": "field"
+  },
+  "register_number": {
+   "value": "HRB 258711",
+   "confidence": "high",
+   "citations": [
+    "https://www.hensoldt.net/de/legal-notice"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.1,
+ "seconds": 24.13273383420892,
+ "raw_path": "results/exa/medium/h-registry-05.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_751032b2e0274401aabd7b6d0be84f25",
+  "usage": {
+   "emails": 0,
+   "searches": 12,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.4
+  },
+  "events_path": "results/exa/medium/h-registry-05.events.json"
+ }
+}

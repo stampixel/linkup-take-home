@@ -1,0 +1,92 @@
+{
+ "id": "20261220-191314-6eb5ac",
+ "query": "For the German company Deutsche Telekom: which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Deutsche Telekom AG's commercial register entry is kept by the Amtsgericht Bonn, under register number HRB 6794. Its registered seat is in Bonn.",
+  "structured": {
+   "register_court": "Amtsgericht Bonn",
+   "register_number": "HRB 6794",
+   "seat_city": "Bonn"
+  },
+  "grounding": [
+   {
+    "field": "register_court",
+    "citations": [
+     {
+      "url": "https://www.telekom.com/de/allgemein/impressum",
+      "title": "Impressum | Deutsche Telekom",
+      "published": "2026-09-01",
+      "quote": "Amtsgericht Bonn HRB 6794,"
+     },
+     {
+      "url": "https://www.online-handelsregister.de/handelsregisterauszug/nw/Bonn/HRB/6794/Deutsche-Telekom-AG",
+      "title": "Handelsregisterauszug von Deutsche Telekom AG aus Bonn (HRB 6794)",
+      "published": null,
+      "quote": "Die Firma Deutsche Telekom AG wird im Handelsregister beim Amtsgericht Bonn in Nordrhein-Westfalen unter der Handelsregister-Nummer HRB 6794 geführt."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "register_number",
+    "citations": [
+     {
+      "url": "https://www.telekom.com/de/allgemein/impressum",
+      "title": "Impressum | Deutsche Telekom",
+      "published": "2026-09-01",
+      "quote": "Amtsgericht Bonn HRB 6794,"
+     },
+     {
+      "url": "https://www.online-handelsregister.de/handelsregisterauszug/nw/Bonn/HRB/6794/Deutsche-Telekom-AG",
+      "title": "Handelsregisterauszug von Deutsche Telekom AG aus Bonn (HRB 6794)",
+      "published": null,
+      "quote": "Deutsche Telekom AG ist beim Handelsregister Bonn unter der Handelsregisternummer HRB 6794 eingetragen."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "seat_city",
+    "citations": [
+     {
+      "url": "https://www.telekom.com/de/telekom/impressum-1812",
+      "title": "Impressum | Deutsche Telekom",
+      "published": null,
+      "quote": "Sitz der Gesellschaft Bonn"
+     },
+     {
+      "url": "https://bericht.telekom.com/geschaeftsbericht-2018/anhang/grundlagen-und-methoden/allgemeine-angaben.html",
+      "title": "Allgemeine Angaben - Deutsche Telekom AG Geschäftsbericht 2018",
+      "published": null,
+      "quote": "Sitz der Gesellschaft ist Bonn, Deutschland."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.012258,
+  "linkup": 0.005,
+  "model": 0.007258
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 8703,
+  "outputTokens": 1204
+ },
+ "seconds": 10.3,
+ "trace": "results/linkup/medium/traces/20261220-191314-6eb5ac",
+ "error": null
+}

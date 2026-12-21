@@ -1,0 +1,1262 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_30aa7433bc65445cbbb230bd46892c1d",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:09:28.204Z"
+  },
+  "t": 0.277
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_30aa7433bc65445cbbb230bd46892c1d",
+   "status": "running"
+  },
+  "t": 0.277
+ },
+ {
+  "event": "agent_run.list_items.schema",
+  "data": {
+   "schema": {
+    "type": "object",
+    "required": [
+     "person"
+    ],
+    "properties": {
+     "person": {
+      "type": "string"
+     },
+     "current_title": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "previously_at": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "current_employer": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    },
+    "additionalProperties": false
+   },
+   "arrayPath": [
+    "rows"
+   ],
+   "schemaVersion": 1
+  },
+  "t": 2.855
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_30aa7433bc65445cbbb230bd46892c1d_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "84c0efa7-acba-4afd-9737-a32bdebdfc6e",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_30aa7433bc65445cbbb230bd46892c1d",
+   "output_index": 0
+  },
+  "t": 6.481
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_30aa7433bc65445cbbb230bd46892c1d_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_30aa7433bc65445cbbb230bd46892c1d",
+   "output_index": 0
+  },
+  "t": 6.481
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.onec1.com/who-we-are/leadership/vikesh-gumpalli",
+    "title": "Vikesh Gumpalli | C1",
+    "callId": "84c0efa7-acba-4afd-9737-a32bdebdfc6e"
+   }
+  },
+  "t": 6.481
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/vgumpalli",
+    "title": "Vikesh Gumpalli",
+    "callId": "84c0efa7-acba-4afd-9737-a32bdebdfc6e"
+   }
+  },
+  "t": 6.481
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://onec1.mediaroom.com/2026-12-09-C1-Appoints-Vikesh-Gumpalli-as-Chief-Executive-Officer",
+    "title": "C1 Appoints Vikesh Gumpalli as Chief Executive Officer - Dec 9, 2026",
+    "callId": "84c0efa7-acba-4afd-9737-a32bdebdfc6e"
+   }
+  },
+  "t": 6.481
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bizjournals.com/dallas/potmsearch/detail/submission/6581750/Vikesh_Gumpalli",
+    "title": "Vikesh Gumpalli | People on the Move - Dallas Business Journal",
+    "callId": "84c0efa7-acba-4afd-9737-a32bdebdfc6e"
+   }
+  },
+  "t": 6.481
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://people.equilar.com/bio/person/vikesh-gumpalli-c/45766542",
+    "title": "Vikesh Gumpalli - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+    "callId": "84c0efa7-acba-4afd-9737-a32bdebdfc6e"
+   }
+  },
+  "t": 6.481
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.nttdata.com/en-us/about-us/leadership/vikesh-gumpalli",
+    "title": "Vikesh Gumpalli | NTT DATA",
+    "callId": "84c0efa7-acba-4afd-9737-a32bdebdfc6e"
+   }
+  },
+  "t": 6.481
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/podcast/5dpdz2pfgd6/episode/wd0qxvkx99t",
+    "title": "#592: Why most enterprise AI fails (and how to succeed)",
+    "callId": "84c0efa7-acba-4afd-9737-a32bdebdfc6e"
+   }
+  },
+  "t": 6.481
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7501625351408824321",
+    "title": "Data, signals, and agents are rewriting GTM playbooks. The companies that figure out agentic go-to-market in the next twelve months will set the standard for the next decade. This is exactly the …",
+    "callId": "84c0efa7-acba-4afd-9737-a32bdebdfc6e"
+   }
+  },
+  "t": 6.481
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/legal/entity/b4nfvbn8x1d",
+    "title": "6SENSE INSIGHTS, INC.",
+    "callId": "84c0efa7-acba-4afd-9737-a32bdebdfc6e"
+   }
+  },
+  "t": 6.482
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://6sense.com/news/6sense-welcomes-chris-ball-as-ceo",
+    "title": "6sense Welcomes Chris Ball as CEO; Jason Zintak Continues as Chairman of the Board | 6sense",
+    "callId": "84c0efa7-acba-4afd-9737-a32bdebdfc6e"
+   }
+  },
+  "t": 6.482
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "84c0efa7-acba-4afd-9737-a32bdebdfc6e"
+  },
+  "t": 6.482
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for four professionals’ current roles",
+   "tool": "search",
+   "callId": "84c0efa7-acba-4afd-9737-a32bdebdfc6e"
+  },
+  "t": 6.482
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:vikesh gumpalli",
+   "item": {
+    "person": "Vikesh Gumpalli",
+    "current_title": "Chief Executive Officer",
+    "previously_at": "NTT DATA",
+    "current_employer": "C1"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.onec1.com/who-we-are/leadership/vikesh-gumpalli",
+     "title": "Vikesh Gumpalli | C1"
+    },
+    {
+     "url": "https://onec1.mediaroom.com/2026-12-09-C1-Appoints-Vikesh-Gumpalli-as-Chief-Executive-Officer",
+     "title": "C1 Appoints Vikesh Gumpalli as Chief Executive Officer - Dec 9, 2026"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 6.482
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 1
+  },
+  "t": 6.482
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_30aa7433bc65445cbbb230bd46892c1d_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "38b53dd5-294f-4dcb-8eab-6f1846d70dbe",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_30aa7433bc65445cbbb230bd46892c1d",
+   "output_index": 1
+  },
+  "t": 10.217
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_30aa7433bc65445cbbb230bd46892c1d_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_30aa7433bc65445cbbb230bd46892c1d",
+   "output_index": 1
+  },
+  "t": 10.217
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_30aa7433bc65445cbbb230bd46892c1d_2",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "215e945b-122c-40ad-826e-4a2744bbd716",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_30aa7433bc65445cbbb230bd46892c1d",
+   "output_index": 2
+  },
+  "t": 10.217
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_30aa7433bc65445cbbb230bd46892c1d_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_30aa7433bc65445cbbb230bd46892c1d",
+   "output_index": 2
+  },
+  "t": 10.217
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_30aa7433bc65445cbbb230bd46892c1d_3",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "35419adc-c6a1-44c9-b6c8-bd73e5dc9b03",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_30aa7433bc65445cbbb230bd46892c1d",
+   "output_index": 3
+  },
+  "t": 10.217
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_30aa7433bc65445cbbb230bd46892c1d_3",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_30aa7433bc65445cbbb230bd46892c1d",
+   "output_index": 3
+  },
+  "t": 10.217
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_30aa7433bc65445cbbb230bd46892c1d_4",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "ef8fb592-8b20-4e1c-b4a2-33f9aed09814",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_30aa7433bc65445cbbb230bd46892c1d",
+   "output_index": 4
+  },
+  "t": 10.217
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_30aa7433bc65445cbbb230bd46892c1d_4",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_30aa7433bc65445cbbb230bd46892c1d",
+   "output_index": 4
+  },
+  "t": 10.217
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.onec1.com/who-we-are/leadership/vikesh-gumpalli",
+    "title": "Vikesh Gumpalli | C1",
+    "callId": "215e945b-122c-40ad-826e-4a2744bbd716"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://onec1.mediaroom.com/2026-12-09-C1-Appoints-Vikesh-Gumpalli-as-Chief-Executive-Officer",
+    "title": "C1 Appoints Vikesh Gumpalli as Chief Executive Officer - Dec 9, 2026",
+    "callId": "215e945b-122c-40ad-826e-4a2744bbd716"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/onec1_onec1-leadership-activity-7536452124243783681-wMyD",
+    "title": "We are excited to welcome Vikesh Gumpalli as C1’s new CEO. Vikesh brings deep industry experience and strong client and partner relationships to lead C1’s next phase of growth. | C1",
+    "callId": "215e945b-122c-40ad-826e-4a2744bbd716"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.onec1.com/who-we-are/leadership",
+    "title": "C1 Leadership",
+    "callId": "215e945b-122c-40ad-826e-4a2744bbd716"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.prnewswire.com/news-releases/c1-appoints-vikesh-gumpalli-as-chief-executive-officer-302961588.html",
+    "title": "C1 Appoints Vikesh Gumpalli as Chief Executive Officer",
+    "callId": "215e945b-122c-40ad-826e-4a2744bbd716"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.onec1.com/c1-global-innovation-center",
+    "title": "C1 Global Innovation & Capability Center",
+    "callId": "215e945b-122c-40ad-826e-4a2744bbd716"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.onec1.com/sitemap",
+    "title": "Sitemap",
+    "callId": "215e945b-122c-40ad-826e-4a2744bbd716"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.onec1.com/blog/navigating-the-dynamic-infrastructure-landscape",
+    "title": "Navigating the Dynamic Infrastructure Landscape",
+    "callId": "215e945b-122c-40ad-826e-4a2744bbd716"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/amir-ravandoust-29201812_data-signals-and-agents-are-rewriting-gtm-activity-7501625351408824321-7aGG",
+    "title": "Data, signals, and agents are rewriting GTM playbooks. The companies that figure out agentic go-to-market in the next twelve months will set the standard for the next decade. This is exactly the … | Amir Ravandoust",
+    "callId": "38b53dd5-294f-4dcb-8eab-6f1846d70dbe"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.theofficialboard.com/news/6sense",
+    "title": "6sense updates: news & description",
+    "callId": "38b53dd5-294f-4dcb-8eab-6f1846d70dbe"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://people.equilar.com/bio/person/chris-ball-sense-insights-inc/24306875",
+    "title": "Chris F. Ball - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+    "callId": "38b53dd5-294f-4dcb-8eab-6f1846d70dbe"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.theofficialboard.com/biography/chris-ball-9e2g1",
+    "title": "Chris Ball Bio – CeriFi CEO",
+    "callId": "38b53dd5-294f-4dcb-8eab-6f1846d70dbe"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/6sense_activity-7501643741481545730-IZ6D",
+    "title": "6sense reshared Amir Ravandoust: Data, signals, and agents are rewriting GTM playbooks. The companies that figure out agentic go-to-market in the next twelve months will set the standard for the next decade. This is exactly the …",
+    "callId": "38b53dd5-294f-4dcb-8eab-6f1846d70dbe"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.prnewswire.com/news-releases/cerifi-appoints-chris-ball-as-chief-executive-officer-302955910.html",
+    "title": "CeriFi Appoints Chris Ball as Chief Executive Officer",
+    "callId": "38b53dd5-294f-4dcb-8eab-6f1846d70dbe"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.kohlercompany.com/who-we-are/leadership-team/chris-ball/",
+    "title": "Chris Ball  | President Kitchen & Bath | Kohler",
+    "callId": "38b53dd5-294f-4dcb-8eab-6f1846d70dbe"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.citybiz.co/article/941220/cerifi-appoints-former-6sense-ceo-chris-ball-as-chief-executive-officer/",
+    "title": "CeriFi Appoints Former 6sense CEO Chris Ball as Chief Executive Officer | citybiz",
+    "callId": "38b53dd5-294f-4dcb-8eab-6f1846d70dbe"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/chrisball",
+    "title": "Chris Ball",
+    "callId": "38b53dd5-294f-4dcb-8eab-6f1846d70dbe"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.prnewswire.com/news-releases/kohler-co-names-chris-ball-and-heath-holtz-co-ceos-of-kohler-kitchen--bath-302949563.html",
+    "title": "Kohler Co. Names Chris Ball and Heath Holtz Co-CEOs of Kohler Kitchen & Bath",
+    "callId": "38b53dd5-294f-4dcb-8eab-6f1846d70dbe"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "38b53dd5-294f-4dcb-8eab-6f1846d70dbe"
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.maptician.com/news/trey-hicks-joins-maptician-as-vice-president-of-strategic-partnerships-and-growth/",
+    "title": "News: Trey Hicks Joins Maptician as VP of Strategic Partnerships and Growth",
+    "callId": "35419adc-c6a1-44c9-b6c8-bd73e5dc9b03"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.maptician.com/team/",
+    "title": "Leadership Team and Board of Directors | Maptician",
+    "callId": "35419adc-c6a1-44c9-b6c8-bd73e5dc9b03"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/maptician_maptician-newhire-strategicpartnerships-activity-7530691116401053697-wv9s",
+    "title": "Please join us in welcoming Trey Hicks to Maptician as Vice President of Strategic Partnerships and Growth. | Maptician",
+    "callId": "35419adc-c6a1-44c9-b6c8-bd73e5dc9b03"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/trey-hicks-62030b3_maptician-workplacetechnology-strategicpartnerships-activity-7525625001820192770-C5A4",
+    "title": "Exciting news! 🚀 I'm thrilled to share that I've joined Maptician as Vice President of Strategic Partnerships and Growth! | Trey Hicks",
+    "callId": "35419adc-c6a1-44c9-b6c8-bd73e5dc9b03"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.maptician.com/news/",
+    "title": "News and Press Releases | Maptician",
+    "callId": "35419adc-c6a1-44c9-b6c8-bd73e5dc9b03"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.maptician.com/podcast/beyond-the-screen-using-signage-to-drive-employee-experience/",
+    "title": "Digital Signage and Employee Experience | Maptician",
+    "callId": "35419adc-c6a1-44c9-b6c8-bd73e5dc9b03"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.maptician.com/article/assembling-your-dream-team-alaa-pasha-of-maptician-on-how-ceos-business-leaders-can-build-lead-high-performing-executive-teams/",
+    "title": "Building High-Performing Executive Teams | Maptician",
+    "callId": "35419adc-c6a1-44c9-b6c8-bd73e5dc9b03"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.prnewswire.com/news-releases/weatherford-capital-expands-sports-investment-team-names-grant-roach-as-vice-president-302943503.html",
+    "title": "Weatherford Capital Expands Sports Investment Team, Names Grant Roach as Vice President",
+    "callId": "ef8fb592-8b20-4e1c-b4a2-33f9aed09814"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/weatherford-capital_weatherford-capital-is-pleased-to-welcome-activity-7528877817506308096-1P4u",
+    "title": "Weatherford Capital is pleased to welcome Grant Roach to our sports investment team as a Vice President. | Weatherford Capital",
+    "callId": "ef8fb592-8b20-4e1c-b4a2-33f9aed09814"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/grantroach_privateequity-sportsbusiness-activity-7528882434273214465-Cll7",
+    "title": "I’m excited to share that I’ve joined Weatherford Capital as a Vice President on the sports investment team. I’ll be working alongside Drew Weatherford and Todd Marcy on the Firm’s Sports Continuum … | Grant Roach",
+    "callId": "ef8fb592-8b20-4e1c-b4a2-33f9aed09814"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/grantroach",
+    "title": "Grant Roach",
+    "callId": "ef8fb592-8b20-4e1c-b4a2-33f9aed09814"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/drewweatherford_excited-to-welcome-grant-roach-to-weatherford-activity-7528910291808583680-6Xqu",
+    "title": "Excited to welcome Grant Roach to Weatherford Capital's sports investment team! | Drew Weatherford",
+    "callId": "ef8fb592-8b20-4e1c-b4a2-33f9aed09814"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.weatherfordcapital.com/team",
+    "title": "Team | Partner with Confidence — Explore Our Team — Weatherford Capital",
+    "callId": "ef8fb592-8b20-4e1c-b4a2-33f9aed09814"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.weatherfordcapital.com/",
+    "title": "Weatherford Capital | Partner for Long-Term Growth",
+    "callId": "ef8fb592-8b20-4e1c-b4a2-33f9aed09814"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.weatherfordcapital.com/portfolio",
+    "title": "Portfolio | Explore Investment Opportunities Today — Weatherford Capital",
+    "callId": "ef8fb592-8b20-4e1c-b4a2-33f9aed09814"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.weatherfordcapital.com/media",
+    "title": "Media | Discover Investment Insights Today — Weatherford Capital",
+    "callId": "ef8fb592-8b20-4e1c-b4a2-33f9aed09814"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.weatherfordcapital.com/flagshipstrategy",
+    "title": "Flagship Strategy | Discover Investment Opportunities Today — Weatherford Capital",
+    "callId": "ef8fb592-8b20-4e1c-b4a2-33f9aed09814"
+   }
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Chris Ball’s current role at 6sense",
+   "tool": "search",
+   "callId": "38b53dd5-294f-4dcb-8eab-6f1846d70dbe"
+  },
+  "t": 10.218
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_30aa7433bc65445cbbb230bd46892c1d_5",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "9c002150-b674-4d55-aa16-765df84f0bc6",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_30aa7433bc65445cbbb230bd46892c1d",
+   "output_index": 5
+  },
+  "t": 13.655
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_30aa7433bc65445cbbb230bd46892c1d_5",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_30aa7433bc65445cbbb230bd46892c1d",
+   "output_index": 5
+  },
+  "t": 13.655
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_30aa7433bc65445cbbb230bd46892c1d_6",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "afa2d5a4-14b0-4d17-bbfe-173d2c14080e",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_30aa7433bc65445cbbb230bd46892c1d",
+   "output_index": 6
+  },
+  "t": 13.655
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_30aa7433bc65445cbbb230bd46892c1d_6",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_30aa7433bc65445cbbb230bd46892c1d",
+   "output_index": 6
+  },
+  "t": 13.655
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_30aa7433bc65445cbbb230bd46892c1d_7",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "5c9082b3-80d2-4aae-9dda-aefc7de6a90f",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_30aa7433bc65445cbbb230bd46892c1d",
+   "output_index": 7
+  },
+  "t": 13.656
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_30aa7433bc65445cbbb230bd46892c1d_7",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_30aa7433bc65445cbbb230bd46892c1d",
+   "output_index": 7
+  },
+  "t": 13.656
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_30aa7433bc65445cbbb230bd46892c1d_8",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "74886f69-b312-4bf5-bd98-c9e2b5494f8c",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_30aa7433bc65445cbbb230bd46892c1d",
+   "output_index": 8
+  },
+  "t": 13.656
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_30aa7433bc65445cbbb230bd46892c1d_8",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_30aa7433bc65445cbbb230bd46892c1d",
+   "output_index": 8
+  },
+  "t": 13.656
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.prnewswire.com/news-releases/weatherford-capital-expands-sports-investment-team-names-grant-roach-as-vice-president-302943503.html",
+    "title": "Weatherford Capital Expands Sports Investment Team, Names Grant Roach as Vice President",
+    "callId": "74886f69-b312-4bf5-bd98-c9e2b5494f8c"
+   }
+  },
+  "t": 13.656
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.maptician.com/news/trey-hicks-joins-maptician-as-vice-president-of-strategic-partnerships-and-growth/",
+    "title": "News: Trey Hicks Joins Maptician as VP of Strategic Partnerships and Growth",
+    "callId": "5c9082b3-80d2-4aae-9dda-aefc7de6a90f"
+   }
+  },
+  "t": 13.656
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.maptician.com/team/",
+    "title": "Leadership Team and Board of Directors | Maptician",
+    "callId": "5c9082b3-80d2-4aae-9dda-aefc7de6a90f"
+   }
+  },
+  "t": 13.656
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.prnewswire.com/news-releases/cerifi-appoints-chris-ball-as-chief-executive-officer-302955910.html",
+    "title": "CeriFi Appoints Chris Ball as Chief Executive Officer",
+    "callId": "9c002150-b674-4d55-aa16-765df84f0bc6"
+   }
+  },
+  "t": 13.656
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.onec1.com/who-we-are/leadership/vikesh-gumpalli",
+    "title": "Vikesh Gumpalli | C1",
+    "callId": "afa2d5a4-14b0-4d17-bbfe-173d2c14080e"
+   }
+  },
+  "t": 13.656
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting contents on Chris Ball’s Cerifi appointment",
+   "tool": "contents",
+   "callId": "9c002150-b674-4d55-aa16-765df84f0bc6"
+  },
+  "t": 13.656
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:vikesh gumpalli",
+   "item": {
+    "person": "Vikesh Gumpalli",
+    "current_title": "Chief Executive Officer",
+    "previously_at": "NTT DATA",
+    "current_employer": "C1"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.onec1.com/who-we-are/leadership/vikesh-gumpalli",
+     "title": "Vikesh Gumpalli | C1"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 17.596
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:chris ball",
+   "item": {
+    "person": "Chris Ball",
+    "current_title": "Chief Executive Officer",
+    "previously_at": "6sense",
+    "current_employer": "CeriFi"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/cerifi-appoints-chris-ball-as-chief-executive-officer-302955910.html",
+     "title": "CeriFi Appoints Chris Ball as Chief Executive Officer"
+    }
+   ],
+   "listItemId": 2,
+   "provisional": false,
+   "entityVersion": 1
+  },
+  "t": 17.596
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 2
+  },
+  "t": 17.596
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:trey hicks",
+   "item": {
+    "person": "Trey Hicks",
+    "current_title": "Vice President of Strategic Partnerships and Growth",
+    "previously_at": "Visix Inc.",
+    "current_employer": "Maptician"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.maptician.com/news/trey-hicks-joins-maptician-as-vice-president-of-strategic-partnerships-and-growth/",
+     "title": "Trey Hicks Joins Maptician as VP of Strategic Partnerships and Growth"
+    }
+   ],
+   "listItemId": 3,
+   "provisional": false,
+   "entityVersion": 1
+  },
+  "t": 17.597
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 3
+  },
+  "t": 17.597
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:grant roach",
+   "item": {
+    "person": "Grant Roach",
+    "current_title": "Vice President",
+    "previously_at": "Ares Management",
+    "current_employer": "Weatherford Capital"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/weatherford-capital-expands-sports-investment-team-names-grant-roach-as-vice-president-302943503.html",
+     "title": "Weatherford Capital Names Grant Roach Vice President"
+    }
+   ],
+   "listItemId": 4,
+   "provisional": false,
+   "entityVersion": 1
+  },
+  "t": 17.597
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 4
+  },
+  "t": 17.597
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_30aa7433bc65445cbbb230bd46892c1d",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Current employers and titles verified from recent company announcements and leadership pages dated November–December 2026.",
+    "grounding": [
+     {
+      "field": "structured.rows[0].current_employer",
+      "citations": [
+       {
+        "url": "https://www.onec1.com/who-we-are/leadership/vikesh-gumpalli",
+        "title": "Vikesh Gumpalli | C1"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[0].current_title",
+      "citations": [
+       {
+        "url": "https://www.onec1.com/who-we-are/leadership/vikesh-gumpalli",
+        "title": "Vikesh Gumpalli | C1"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[1].current_employer",
+      "citations": [
+       {
+        "url": "https://www.prnewswire.com/news-releases/cerifi-appoints-chris-ball-as-chief-executive-officer-302955910.html",
+        "title": "CeriFi Appoints Chris Ball as Chief Executive Officer"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[1].current_title",
+      "citations": [
+       {
+        "url": "https://www.prnewswire.com/news-releases/cerifi-appoints-chris-ball-as-chief-executive-officer-302955910.html",
+        "title": "CeriFi Appoints Chris Ball as Chief Executive Officer"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[2].current_employer",
+      "citations": [
+       {
+        "url": "https://www.maptician.com/news/trey-hicks-joins-maptician-as-vice-president-of-strategic-partnerships-and-growth/",
+        "title": "Trey Hicks Joins Maptician as VP of Strategic Partnerships and Growth"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[2].current_title",
+      "citations": [
+       {
+        "url": "https://www.maptician.com/news/trey-hicks-joins-maptician-as-vice-president-of-strategic-partnerships-and-growth/",
+        "title": "Trey Hicks Joins Maptician as VP of Strategic Partnerships and Growth"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[3].current_employer",
+      "citations": [
+       {
+        "url": "https://www.prnewswire.com/news-releases/weatherford-capital-expands-sports-investment-team-names-grant-roach-as-vice-president-302943503.html",
+        "title": "Weatherford Capital Names Grant Roach Vice President"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[3].current_title",
+      "citations": [
+       {
+        "url": "https://www.prnewswire.com/news-releases/weatherford-capital-expands-sports-investment-team-names-grant-roach-as-vice-president-302943503.html",
+        "title": "Weatherford Capital Names Grant Roach Vice President"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "rows": [
+      {
+       "person": "Vikesh Gumpalli",
+       "current_title": "Chief Executive Officer",
+       "previously_at": "NTT DATA",
+       "current_employer": "C1"
+      },
+      {
+       "person": "Chris Ball",
+       "current_title": "Chief Executive Officer",
+       "previously_at": "6sense",
+       "current_employer": "CeriFi"
+      },
+      {
+       "person": "Trey Hicks",
+       "current_title": "Vice President of Strategic Partnerships and Growth",
+       "previously_at": "Visix Inc.",
+       "current_employer": "Maptician"
+      },
+      {
+       "person": "Grant Roach",
+       "current_title": "Vice President",
+       "previously_at": "Ares Management",
+       "current_employer": "Weatherford Capital"
+      }
+     ]
+    }
+   },
+   "status": "completed",
+   "request": {
+    "input": {
+     "data": [
+      {
+       "person": "Vikesh Gumpalli",
+       "previously_at": "NTT DATA"
+      },
+      {
+       "person": "Chris Ball",
+       "previously_at": "6sense"
+      },
+      {
+       "person": "Trey Hicks",
+       "previously_at": "Visix Inc."
+      },
+      {
+       "person": "Grant Roach",
+       "previously_at": "Ares Management"
+      }
+     ]
+    },
+    "query": "For each person, find where they work now and their current job title.",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "rows"
+     ],
+     "properties": {
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "person",
+         "previously_at",
+         "current_employer",
+         "current_title"
+        ],
+        "properties": {
+         "person": {
+          "type": "string"
+         },
+         "current_title": {
+          "type": [
+           "string",
+           "null"
+          ]
+         },
+         "previously_at": {
+          "type": "string"
+         },
+         "current_employer": {
+          "type": [
+           "string",
+           "null"
+          ]
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:09:28.204Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:09:45.316Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 17.597
+ }
+]

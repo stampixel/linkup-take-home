@@ -1,0 +1,72 @@
+{
+ "id": "20261220-192057-2f3ec8",
+ "query": "Who is the current Chief Executive Officer of Cascale, and on what date did they take up the role?",
+ "effort": "high",
+ "status": "completed",
+ "output": {
+  "text": "The current CEO of Cascale (formerly the Sustainable Apparel Coalition) is Ying McGuire, who started in the role on 1 June 2026.",
+  "structured": {
+   "name": "Ying McGuire",
+   "start_date": "2026-06-01"
+  },
+  "grounding": [
+   {
+    "field": "name",
+    "citations": [
+     {
+      "url": "https://cascale.org/resources/press-news/press-releases/cascale-announces-ceo-appointment/",
+      "title": "Cascale Announces CEO Appointment | Cascale",
+      "published": "2026-06-01",
+      "quote": "Cascale announced the appointment of Ying McGuire as Chief Executive Officer, effective June 1, 2026."
+     },
+     {
+      "url": "https://trellis.net/article/cascale-ceo-ying-mcguire/",
+      "title": "Cascale names Ying McGuire as new CEO",
+      "published": "2026-02-10",
+      "quote": "Set to start in June, McGuire brings extensive experience scaling nonprofits and directing global supply chains."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "start_date",
+    "citations": [
+     {
+      "url": "https://cascale.org/resources/press-news/press-releases/cascale-announces-ceo-appointment/",
+      "title": "Cascale Announces CEO Appointment | Cascale",
+      "published": "2026-06-01",
+      "quote": "Cascale announced the appointment of Ying McGuire as Chief Executive Officer, effective June 1, 2026."
+     },
+     {
+      "url": "https://fashionunited.nz/news/people/cascale-names-new-ceo/2026021040538",
+      "title": "Cascale names new CEO",
+      "published": "2026-06-01",
+      "quote": "She will take up the role from June 1, 2026, succeeding Harsh Saini, who is stepping down from her interim position."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.01147,
+  "linkup": 0.005,
+  "model": 0.00647
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 12199,
+  "outputTokens": 855
+ },
+ "seconds": 9.52,
+ "trace": "results/linkup/high/traces/20261220-192057-2f3ec8",
+ "error": null
+}

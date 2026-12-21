@@ -1,0 +1,212 @@
+{
+ "system": "linkup",
+ "effort": "high",
+ "task_id": "h-enrich-02",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Steel Dynamics",
+    "chief_executive": "Mark D. Millett",
+    "head_office_city": "Fort Wayne, Indiana"
+   },
+   {
+    "company": "Kinder Morgan",
+    "chief_executive": "Kimberly A. Dang",
+    "head_office_city": "Houston, Texas"
+   },
+   {
+    "company": "Atmos Energy",
+    "chief_executive": null,
+    "head_office_city": "Dallas"
+   },
+   {
+    "company": "FedEx",
+    "chief_executive": "Rajesh Subramaniam",
+    "head_office_city": "Memphis"
+   },
+   {
+    "company": "Marsh McLennan",
+    "chief_executive": "John Q. Doyle",
+    "head_office_city": "New York City"
+   },
+   {
+    "company": "Veralto",
+    "chief_executive": "Jennifer L. Honeycutt",
+    "head_office_city": "Waltham, Massachusetts"
+   }
+  ]
+ },
+ "text": "Steel Dynamics: CEO Mark D. Millett, headquartered in Fort Wayne, Indiana. Kinder Morgan: headquartered in Houston, Texas; its CEO is given as Kimberly A. Dang, but this is unconfirmed because sources disagree and neither the date nor the officialness of the claim could be settled. Atmos Energy: headquartered in Dallas, but no page supported a value for its CEO, so that question has no answer. FedEx: CEO Rajesh Subramaniam, headquartered in Memphis. Marsh McLennan: CEO John Q. Doyle, headquartered in New York City. Veralto: CEO Jennifer L. Honeycutt, headquartered in Waltham, Massachusetts.",
+ "fields": {
+  "rows[0].company": {
+   "value": "Steel Dynamics",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Mark D. Millett",
+   "confidence": "high",
+   "citations": [
+    "https://ceotracker.co.uk/company/STLD",
+    "https://cityfort.co/stocks/steel-dynamics"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Fort Wayne, Indiana",
+   "confidence": "high",
+   "citations": [
+    "https://www.reveliolabs.com/companies/steel-dynamics/employees",
+    "https://www.cience.com/company/steel-dynamics/3440057675849023670",
+    "https://fwnbc.marketminute.com/quote/NQ:STLD/faq"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Kinder Morgan",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Kimberly A. Dang",
+   "confidence": "low",
+   "citations": [
+    "https://ir.kindermorgan.com/financials/quarterly-results/default.aspx",
+    "https://www.kindermorgan.com/About-Us/Governance",
+    "https://steadybase.io/company/kinder-morgan-inc/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Houston, Texas",
+   "confidence": "high",
+   "citations": [
+    "https://ca.finance.yahoo.com/quote/KMI/profile/",
+    "https://www.zoominfo.com/hq/kinder-morgan-inc-office-address/65750983"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Atmos Energy",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].head_office_city": {
+   "value": "Dallas",
+   "confidence": "high",
+   "citations": [
+    "https://graphiq.ai/dossier/atmos-energy",
+    "https://www.cience.com/company/atmos-energy/-4367971000133911302",
+    "https://pitchbook.com/profiles/company/41068-09"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "FedEx",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Rajesh Subramaniam",
+   "confidence": "high",
+   "citations": [
+    "https://newsroom.fedex.com/newsroom/global-english/fedex-names-jamere-jackson-as-executive-vice-president-and-chief-financial-officer",
+    "https://investors.fedex.com/governance/board-of-directors/person-details/default.aspx?ItemId=62c3c5b5-661c-44e4-9523-4013627fbaeb",
+    "https://www.fedex.com/en-us/about/leadership/raj-subramaniam.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Memphis",
+   "confidence": "high",
+   "citations": [
+    "https://www.fedex.com/en-us/about/company-structure.html",
+    "https://exa.ai/exapedia/fedex"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Marsh McLennan",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "John Q. Doyle",
+   "confidence": "high",
+   "citations": [
+    "https://rallies.ai/news/marsh-mclennan-ceo-john-q-doyle-sells-358-million-in-common-shares-85b906f603751794",
+    "https://corpdigest.com/company/marsh-mclennan/ceo-history"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "New York City",
+   "confidence": "high",
+   "citations": [
+    "https://corpdigest.com/company/marsh-mclennan",
+    "https://en.wikipedia.org/wiki/Marsh_McLennan"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Veralto",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Jennifer L. Honeycutt",
+   "confidence": "high",
+   "citations": [
+    "https://www.ariva.de/news/veralto-reports-third-quarter-2026-results-12187723",
+    "https://www.veralto.com/leadership/",
+    "https://ceotracker.co.uk/company/VLTO"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Waltham, Massachusetts",
+   "confidence": "high",
+   "citations": [
+    "https://www.veralto.com/contact/",
+    "https://newikis.com/en/Veralto"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.230669,
+ "seconds": 79.68,
+ "raw_path": "results/linkup/high/h-enrich-02.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup/high/traces/20261220-191937-b23beb",
+  "schema_valid": true,
+  "usage": {
+   "searches": 23,
+   "fetches": 14,
+   "rounds": 8,
+   "modelCalls": 43,
+   "inputTokens": 238161,
+   "outputTokens": 17685
+  },
+  "cost_split": {
+   "total": 0.230669,
+   "linkup": 0.126,
+   "model": 0.104669
+  },
+  "agent_status": "completed"
+ }
+}

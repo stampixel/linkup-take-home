@@ -1,0 +1,46 @@
+{
+ "id": "20261220-191714-45488f",
+ "query": "Who is the current Chief Executive Officer of General Mills?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "The only finding is unconfirmed: sources describe the CEO of General Mills as the Chairman of the Board and CEO, but this support is medium confidence because it is undated or older than 12 months. The sources do not name the person, so I cannot say who the current CEO is or whether they have recently left or been replaced, as of today, December 20, 2026.",
+  "structured": {
+   "name": "Chairman of the Board and CEO"
+  },
+  "grounding": [
+   {
+    "field": "name",
+    "citations": [
+     {
+      "url": "https://www.generalmills.com/about/leadership",
+      "title": "Leadership | General Mills",
+      "published": null,
+      "quote": "Chairman of the Board and CEO"
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months; other values seen: Dana McNabb, Jeff Harmening"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.068598,
+  "linkup": 0.037,
+  "model": 0.031598
+ },
+ "usage": {
+  "searches": 6,
+  "fetches": 7,
+  "rounds": 4,
+  "modelCalls": 18,
+  "inputTokens": 74242,
+  "outputTokens": 6977
+ },
+ "seconds": 27.85,
+ "trace": "results/linkup/medium/traces/20261220-191714-45488f",
+ "error": null
+}

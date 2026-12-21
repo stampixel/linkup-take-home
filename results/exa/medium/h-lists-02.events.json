@@ -1,0 +1,1458 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_9602140a82994488b470d814893c9867",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:12:18.325Z"
+  },
+  "t": 0.257
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_9602140a82994488b470d814893c9867",
+   "status": "running"
+  },
+  "t": 0.257
+ },
+ {
+  "event": "agent_run.list_items.schema",
+  "data": {
+   "schema": {
+    "type": "object",
+    "required": [
+     "name"
+    ],
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "role": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "The member's role as dsm-firmenich states it"
+     }
+    },
+    "additionalProperties": false
+   },
+   "arrayPath": [
+    "members"
+   ],
+   "schemaVersion": 1
+  },
+  "t": 2.841
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_9602140a82994488b470d814893c9867_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "729562ba-bdf3-4c07-96eb-70952d1ee649",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_9602140a82994488b470d814893c9867",
+   "output_index": 0
+  },
+  "t": 5.435
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_9602140a82994488b470d814893c9867_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_9602140a82994488b470d814893c9867",
+   "output_index": 0
+  },
+  "t": 5.435
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_9602140a82994488b470d814893c9867_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "b9a11b12-443c-4c52-868c-de73535458f1",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_9602140a82994488b470d814893c9867",
+   "output_index": 1
+  },
+  "t": 5.435
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_9602140a82994488b470d814893c9867_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_9602140a82994488b470d814893c9867",
+   "output_index": 1
+  },
+  "t": 5.435
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://dsm-firmenich.com/",
+    "title": "dsm-firmenich",
+    "callId": "729562ba-bdf3-4c07-96eb-70952d1ee649"
+   }
+  },
+  "t": 5.435
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://dsm-firmenich.com/en/businesses/health-nutrition-care.html",
+    "title": "dsm-firmenich - Health, Nutrition & Care",
+    "callId": "729562ba-bdf3-4c07-96eb-70952d1ee649"
+   }
+  },
+  "t": 5.435
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://brandcenter.dsm-firmenich.com/",
+    "title": "DSM",
+    "callId": "729562ba-bdf3-4c07-96eb-70952d1ee649"
+   }
+  },
+  "t": 5.435
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://dsm-firmenich.com/en/home.html",
+    "title": "Firmenich",
+    "callId": "729562ba-bdf3-4c07-96eb-70952d1ee649"
+   }
+  },
+  "t": 5.435
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/fg8sd7tfxnt",
+    "title": "DSM-Firmenich AG",
+    "callId": "729562ba-bdf3-4c07-96eb-70952d1ee649"
+   }
+  },
+  "t": 5.435
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://dsm.com/",
+    "title": "dsm-firmenich Animal Nutrition & Health",
+    "callId": "729562ba-bdf3-4c07-96eb-70952d1ee649"
+   }
+  },
+  "t": 5.435
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+    "title": "Executive Committee",
+    "callId": "729562ba-bdf3-4c07-96eb-70952d1ee649"
+   }
+  },
+  "t": 5.435
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annualreport.dsm-firmenich.com/2025/governance-risk-management-and-business-ethics/executive-committee.html",
+    "title": "Executive Committee - dsm-firmenich Integrated Annual Report 2025",
+    "callId": "729562ba-bdf3-4c07-96eb-70952d1ee649"
+   }
+  },
+  "t": 5.435
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://our-company.dsm-firmenich.com/en/our-company/news/media-downloads.html",
+    "title": "Media downloads",
+    "callId": "729562ba-bdf3-4c07-96eb-70952d1ee649"
+   }
+  },
+  "t": 5.435
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership.html",
+    "title": "Our leadership",
+    "callId": "729562ba-bdf3-4c07-96eb-70952d1ee649"
+   }
+  },
+  "t": 5.435
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "729562ba-bdf3-4c07-96eb-70952d1ee649"
+  },
+  "t": 5.435
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annualreport.dsm-firmenich.com/2025/governance-risk-management-and-business-ethics/executive-committee.html",
+    "title": "Executive Committee - dsm-firmenich Integrated Annual Report 2025",
+    "callId": "b9a11b12-443c-4c52-868c-de73535458f1"
+   }
+  },
+  "t": 5.435
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annualreport.dsm-firmenich.com/2025/_assets/downloads/entire-dsmfirmenich-iar25.pdf",
+    "title": "Integrated Annual Report 2025",
+    "callId": "b9a11b12-443c-4c52-868c-de73535458f1"
+   }
+  },
+  "t": 5.435
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+    "title": "Executive Committee",
+    "callId": "b9a11b12-443c-4c52-868c-de73535458f1"
+   }
+  },
+  "t": 5.435
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annualreport.dsm-firmenich.com/2025/compensation/introduction.html",
+    "title": "Introduction - dsm-firmenich Integrated Annual Report 2025",
+    "callId": "b9a11b12-443c-4c52-868c-de73535458f1"
+   }
+  },
+  "t": 5.435
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://our-company.dsm-firmenich.com/en/our-company/news/media-downloads.html",
+    "title": "Media downloads",
+    "callId": "b9a11b12-443c-4c52-868c-de73535458f1"
+   }
+  },
+  "t": 5.435
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.dsm-firmenich.com/content/dam/dsm-firmenich/investors/documents/corporate-governance/general-shareholder-meetings/annual-general-meetings/2026/entire-dsmfirmenich-iar25.pdf",
+    "title": "Integrated Annual Report 2025",
+    "callId": "b9a11b12-443c-4c52-868c-de73535458f1"
+   }
+  },
+  "t": 5.435
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for dsm-firmenich executive leadership",
+   "tool": "search",
+   "callId": "729562ba-bdf3-4c07-96eb-70952d1ee649"
+  },
+  "t": 5.435
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:alessandre m k",
+   "item": {
+    "name": "Alessandre M. K.",
+    "role": "President Health, Nutrition & Care (HNC); Executive Committee Member"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "dsm-firmenich",
+     "workforce": {
+      "total": 28662
+     },
+     "financials": {
+      "fundingTotal": 2748500861,
+      "fundingLatestRound": {
+       "date": "2025-03-19",
+       "name": "POST_IPO_DEBT",
+       "amount": 783799987
+      }
+     },
+     "webTraffic": {
+      "countryRank": 113332,
+      "visitsMonthly": 245768
+     },
+     "description": "We are dsm-firmenich – innovators in nutrition, health, and beauty. We bring progress to life by combining the essential, the desirable, and the sustainable. \n\nFrom our master perfumers and flavorists to our expert nutritionists and scientists, our trailblazing teams work closely with customers, supporting their ambitions with 150+ years of R&D expertise. \n\nWith a passionate and talented team of close to 30,000 employees, we are determined to be a force for good. And to work together to positively impact people and planet. \n\n#webringprogresstolife",
+     "foundedYear": 1869,
+     "headquarters": {
+      "city": "Kaiseraugst",
+      "country": "Switzerland"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://dsm-firmenich.com/",
+     "title": "dsm-firmenich"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 5.435
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 1
+  },
+  "t": 5.435
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_9602140a82994488b470d814893c9867_2",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "89053f23-1848-42d6-bcb7-7397cefb247c",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_9602140a82994488b470d814893c9867",
+   "output_index": 2
+  },
+  "t": 9.77
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_9602140a82994488b470d814893c9867_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_9602140a82994488b470d814893c9867",
+   "output_index": 2
+  },
+  "t": 9.77
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_9602140a82994488b470d814893c9867_3",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "fdadd32e-944f-42b1-85a7-92b2575b7f7e",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_9602140a82994488b470d814893c9867",
+   "output_index": 3
+  },
+  "t": 9.77
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_9602140a82994488b470d814893c9867_3",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_9602140a82994488b470d814893c9867",
+   "output_index": 3
+  },
+  "t": 9.77
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_9602140a82994488b470d814893c9867_4",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "b368c9e9-8fe7-4e1e-9af4-dcbc36b4871c",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_9602140a82994488b470d814893c9867",
+   "output_index": 4
+  },
+  "t": 9.774
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_9602140a82994488b470d814893c9867_4",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_9602140a82994488b470d814893c9867",
+   "output_index": 4
+  },
+  "t": 9.774
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+    "title": "Executive Committee",
+    "callId": "89053f23-1848-42d6-bcb7-7397cefb247c"
+   }
+  },
+  "t": 9.774
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annualreport.dsm-firmenich.com/2025/governance-risk-management-and-business-ethics/executive-committee.html",
+    "title": "Executive Committee - dsm-firmenich Integrated Annual Report 2025",
+    "callId": "fdadd32e-944f-42b1-85a7-92b2575b7f7e"
+   }
+  },
+  "t": 9.774
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://our-company.dsm-firmenich.com/en/our-company/news/press-releases/2026/dsm-firmenich-appoints-nikeisha-van-sleeuwen-as-chief-human-resources-officer.html",
+    "title": "dsm-firmenich appoints Nikeisha van Sleeuwen as Chief Human Resources Officer",
+    "callId": "b368c9e9-8fe7-4e1e-9af4-dcbc36b4871c"
+   }
+  },
+  "t": 9.774
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee/nikeisha-van-sleeuwen.html",
+    "title": "Nikeisha van Sleeuwen",
+    "callId": "b368c9e9-8fe7-4e1e-9af4-dcbc36b4871c"
+   }
+  },
+  "t": 9.774
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annualreport.dsm-firmenich.com/2025/governance-risk-management-and-business-ethics/executive-committee.html",
+    "title": "Executive Committee - dsm-firmenich Integrated Annual Report 2025",
+    "callId": "b368c9e9-8fe7-4e1e-9af4-dcbc36b4871c"
+   }
+  },
+  "t": 9.774
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+    "title": "Executive Committee",
+    "callId": "b368c9e9-8fe7-4e1e-9af4-dcbc36b4871c"
+   }
+  },
+  "t": 9.774
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.dsm-firmenich.com/content/dam/dsm-firmenich/investors/documents/historical-information/debt-credit/dsm-ecp-update-2026-information-memorandum.pdf",
+    "title": "DSM B.V.",
+    "callId": "b368c9e9-8fe7-4e1e-9af4-dcbc36b4871c"
+   }
+  },
+  "t": 9.774
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee/dr-sarah-reisinger.html",
+    "title": "Dr. Sarah Reisinger",
+    "callId": "b368c9e9-8fe7-4e1e-9af4-dcbc36b4871c"
+   }
+  },
+  "t": 9.774
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://our-company.dsm-firmenich.com/en/our-company/news/media-downloads.html",
+    "title": "Media downloads",
+    "callId": "b368c9e9-8fe7-4e1e-9af4-dcbc36b4871c"
+   }
+  },
+  "t": 9.774
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://our-company.dsm-firmenich.com/en/our-company/news/press-releases/2025/dsm-firmenich-strengthens-its-executive-committee-for-future-growth-as-a-consumer-focused-company.html",
+    "title": "dsm-firmenich strengthens its Executive Committee for future growth as a consumer-focused company",
+    "callId": "b368c9e9-8fe7-4e1e-9af4-dcbc36b4871c"
+   }
+  },
+  "t": 9.774
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://our-company.dsm-firmenich.com/en/our-company/news/trade-news/2026/dsm-firmenich-appoints-inge-massen-biemans-as-chief-sustainability-officer.html",
+    "title": "dsm-firmenich appoints Inge Massen-Biemans as Chief Sustainability Officer",
+    "callId": "b368c9e9-8fe7-4e1e-9af4-dcbc36b4871c"
+   }
+  },
+  "t": 9.774
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annualreport.dsm-firmenich.com/2025/compensation/introduction.html",
+    "title": "Introduction - dsm-firmenich Integrated Annual Report 2025",
+    "callId": "b368c9e9-8fe7-4e1e-9af4-dcbc36b4871c"
+   }
+  },
+  "t": 9.774
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting current dsm-firmenich committee members and roles",
+   "tool": "contents",
+   "callId": "89053f23-1848-42d6-bcb7-7397cefb247c"
+  },
+  "t": 9.774
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_9602140a82994488b470d814893c9867_5",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "df3e0874-3366-4f66-bdc4-2ebae8f6a718",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_9602140a82994488b470d814893c9867",
+   "output_index": 5
+  },
+  "t": 16.471
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_9602140a82994488b470d814893c9867_5",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_9602140a82994488b470d814893c9867",
+   "output_index": 5
+  },
+  "t": 16.471
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_9602140a82994488b470d814893c9867_6",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "57b10608-a5a1-45c4-916f-28342f884a0f",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_9602140a82994488b470d814893c9867",
+   "output_index": 6
+  },
+  "t": 16.471
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_9602140a82994488b470d814893c9867_6",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_9602140a82994488b470d814893c9867",
+   "output_index": 6
+  },
+  "t": 16.471
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://our-company.dsm-firmenich.com/en/our-company/news/trade-news/2026/dsm-firmenich-appoints-inge-massen-biemans-as-chief-sustainability-officer.html",
+    "title": "dsm-firmenich appoints Inge Massen-Biemans as Chief Sustainability Officer",
+    "callId": "57b10608-a5a1-45c4-916f-28342f884a0f"
+   }
+  },
+  "t": 16.471
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://our-company.dsm-firmenich.com/en/our-company/news/media-downloads.html",
+    "title": "Media downloads",
+    "callId": "df3e0874-3366-4f66-bdc4-2ebae8f6a718"
+   }
+  },
+  "t": 16.471
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://our-company.dsm-firmenich.com/en/our-company/news/press-releases/2025/dsm-firmenich-strengthens-its-executive-committee-for-future-growth-as-a-consumer-focused-company.html",
+    "title": "dsm-firmenich strengthens its Executive Committee for future growth as a consumer-focused company",
+    "callId": "df3e0874-3366-4f66-bdc4-2ebae8f6a718"
+   }
+  },
+  "t": 16.471
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://our-company.dsm-firmenich.com/en/our-company/news/press-releases/2026/dsm-firmenich-appoints-nikeisha-van-sleeuwen-as-chief-human-resources-officer.html",
+    "title": "dsm-firmenich appoints Nikeisha van Sleeuwen as Chief Human Resources Officer",
+    "callId": "df3e0874-3366-4f66-bdc4-2ebae8f6a718"
+   }
+  },
+  "t": 16.471
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://our-company.dsm-firmenich.com/en/our-company/news/press-releases/2025/dsm-firmenich-shareholders-approve-all-resolutions-at-annual-general-meeting-2025.html",
+    "title": "dsm-firmenich shareholders approve all resolutions at Annual General Meeting 2025",
+    "callId": "df3e0874-3366-4f66-bdc4-2ebae8f6a718"
+   }
+  },
+  "t": 16.472
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://our-company.dsm-firmenich.com/en/our-company/news/press-releases/2026/dsm-firmenich-shareholders-approve-all-resolutions-at-annual-general-meeting-2026.html",
+    "title": "dsm-firmenich shareholders approve all resolutions at Annual General Meeting 2026",
+    "callId": "df3e0874-3366-4f66-bdc4-2ebae8f6a718"
+   }
+  },
+  "t": 16.472
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://our-company.dsm-firmenich.com/en/our-company/news/trade-news/2026/dsm-firmenich-appoints-inge-massen-biemans-as-chief-sustainability-officer.html",
+    "title": "dsm-firmenich appoints Inge Massen-Biemans as Chief Sustainability Officer",
+    "callId": "df3e0874-3366-4f66-bdc4-2ebae8f6a718"
+   }
+  },
+  "t": 16.472
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://our-company.dsm-firmenich.com/en/our-company/news/press-releases/2025/laetitia-pictet-appointed-chief-legal-risk-and-compliance-officer-of-dsm-firmenich.html",
+    "title": "Laetitia Pictet appointed Chief Legal, Risk and Compliance Officer of dsm-firmenich",
+    "callId": "df3e0874-3366-4f66-bdc4-2ebae8f6a718"
+   }
+  },
+  "t": 16.472
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for 2026 dsm-firmenich leadership updates",
+   "tool": "search",
+   "callId": "df3e0874-3366-4f66-bdc4-2ebae8f6a718"
+  },
+  "t": 16.472
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:dimitri de vreeze",
+   "item": {
+    "name": "Dimitri de Vreeze",
+    "role": "Chief Executive Officer"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+     "title": "Executive Committee"
+    }
+   ],
+   "listItemId": 2,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 18.646
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 2
+  },
+  "t": 18.646
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:ralf schmeitz",
+   "item": {
+    "name": "Ralf Schmeitz",
+    "role": "Chief Financial Officer"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+     "title": "Executive Committee"
+    }
+   ],
+   "listItemId": 3,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 18.646
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 3
+  },
+  "t": 18.646
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:emmanuel butstraen",
+   "item": {
+    "name": "Emmanuel Butstraen",
+    "role": "BU President Perfumery & Beauty Chief Operating Officer"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+     "title": "Executive Committee"
+    }
+   ],
+   "listItemId": 4,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 18.646
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 4
+  },
+  "t": 18.646
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:laetitia pictet",
+   "item": {
+    "name": "Laetitia Pictet",
+    "role": "Chief Legal, Risk and Compliance Officer"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+     "title": "Executive Committee"
+    }
+   ],
+   "listItemId": 5,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 18.647
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 5
+  },
+  "t": 18.647
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:nikeisha van sleeuwen",
+   "item": {
+    "name": "Nikeisha van Sleeuwen",
+    "role": "Chief HR Officer"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+     "title": "Executive Committee"
+    }
+   ],
+   "listItemId": 6,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 18.647
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 6
+  },
+  "t": 18.647
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:philip eykerman",
+   "item": {
+    "name": "Philip Eykerman",
+    "role": "Chief Strategy, M&A and Transformation Officer"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+     "title": "Executive Committee"
+    }
+   ],
+   "listItemId": 7,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 18.647
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 7
+  },
+  "t": 18.647
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:alessandre keller",
+   "item": {
+    "name": "Alessandre Keller",
+    "role": "BU President Health, Nutrition & Care"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+     "title": "Executive Committee"
+    }
+   ],
+   "listItemId": 8,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 18.647
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 8
+  },
+  "t": 18.647
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:maurizio clementi",
+   "item": {
+    "name": "Maurizio Clementi",
+    "role": "BU President Taste, Texture & Health"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+     "title": "Executive Committee"
+    }
+   ],
+   "listItemId": 9,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 18.647
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 9
+  },
+  "t": 18.647
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:dr sarah reisinger",
+   "item": {
+    "name": "Dr. Sarah Reisinger",
+    "role": "Chief Science & Research Officer"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+     "title": "Executive Committee"
+    }
+   ],
+   "listItemId": 10,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 18.647
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 10
+  },
+  "t": 18.647
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:dimitri de vreeze",
+   "item": {
+    "name": "Dimitri de Vreeze",
+    "role": "Chief Executive Officer"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+     "title": "Executive Committee"
+    }
+   ],
+   "listItemId": 2,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 24.633
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:ralf schmeitz",
+   "item": {
+    "name": "Ralf Schmeitz",
+    "role": "Chief Financial Officer"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+     "title": "Executive Committee"
+    }
+   ],
+   "listItemId": 3,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 24.633
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:emmanuel butstraen",
+   "item": {
+    "name": "Emmanuel Butstraen",
+    "role": "BU President Perfumery & Beauty Chief Operating Officer"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+     "title": "Executive Committee"
+    }
+   ],
+   "listItemId": 4,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 24.633
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:laetitia pictet",
+   "item": {
+    "name": "Laetitia Pictet",
+    "role": "Chief Legal, Risk and Compliance Officer"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+     "title": "Executive Committee"
+    }
+   ],
+   "listItemId": 5,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 24.633
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:nikeisha van sleeuwen",
+   "item": {
+    "name": "Nikeisha van Sleeuwen",
+    "role": "Chief HR Officer"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+     "title": "Executive Committee"
+    },
+    {
+     "url": "https://our-company.dsm-firmenich.com/en/our-company/news/press-releases/2026/dsm-firmenich-appoints-nikeisha-van-sleeuwen-as-chief-human-resources-officer.html",
+     "title": "dsm-firmenich appoints Nikeisha van Sleeuwen as Chief Human Resources Officer"
+    }
+   ],
+   "listItemId": 6,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 24.633
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:philip eykerman",
+   "item": {
+    "name": "Philip Eykerman",
+    "role": "Chief Strategy, M&A and Transformation Officer"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+     "title": "Executive Committee"
+    },
+    {
+     "url": "https://annualreport.dsm-firmenich.com/2025/governance-risk-management-and-business-ethics/executive-committee.html",
+     "title": "Executive Committee — Integrated Annual Report 2025"
+    }
+   ],
+   "listItemId": 7,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 24.634
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:alessandre keller",
+   "item": {
+    "name": "Alessandre Keller",
+    "role": "BU President Health, Nutrition & Care"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+     "title": "Executive Committee"
+    },
+    {
+     "url": "https://annualreport.dsm-firmenich.com/2025/governance-risk-management-and-business-ethics/executive-committee.html",
+     "title": "Executive Committee — Integrated Annual Report 2025"
+    }
+   ],
+   "listItemId": 8,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 24.634
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:maurizio clementi",
+   "item": {
+    "name": "Maurizio Clementi",
+    "role": "BU President Taste, Texture & Health"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+     "title": "Executive Committee"
+    },
+    {
+     "url": "https://annualreport.dsm-firmenich.com/2025/governance-risk-management-and-business-ethics/executive-committee.html",
+     "title": "Executive Committee — Integrated Annual Report 2025"
+    }
+   ],
+   "listItemId": 9,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 24.634
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:dr sarah reisinger",
+   "item": {
+    "name": "Dr. Sarah Reisinger",
+    "role": "Chief Science & Research Officer"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+     "title": "Executive Committee"
+    },
+    {
+     "url": "https://annualreport.dsm-firmenich.com/2025/governance-risk-management-and-business-ethics/executive-committee.html",
+     "title": "Executive Committee — Integrated Annual Report 2025"
+    }
+   ],
+   "listItemId": 10,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 24.634
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 1,
+   "entityVersion": 2
+  },
+  "t": 24.634
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 9
+  },
+  "t": 24.634
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_9602140a82994488b470d814893c9867",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "As of 20 December 2026, dsm-firmenich’s Executive Committee comprised these nine members. The roles use the wording on the company’s current Executive Committee page.",
+    "grounding": [
+     {
+      "field": "structured.members[0]",
+      "citations": [
+       {
+        "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+        "title": "Executive Committee"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[1]",
+      "citations": [
+       {
+        "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+        "title": "Executive Committee"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[2]",
+      "citations": [
+       {
+        "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+        "title": "Executive Committee"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[3]",
+      "citations": [
+       {
+        "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+        "title": "Executive Committee"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[4]",
+      "citations": [
+       {
+        "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+        "title": "Executive Committee"
+       },
+       {
+        "url": "https://our-company.dsm-firmenich.com/en/our-company/news/press-releases/2026/dsm-firmenich-appoints-nikeisha-van-sleeuwen-as-chief-human-resources-officer.html",
+        "title": "dsm-firmenich appoints Nikeisha van Sleeuwen as Chief Human Resources Officer"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[5]",
+      "citations": [
+       {
+        "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+        "title": "Executive Committee"
+       },
+       {
+        "url": "https://annualreport.dsm-firmenich.com/2025/governance-risk-management-and-business-ethics/executive-committee.html",
+        "title": "Executive Committee — Integrated Annual Report 2025"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[6]",
+      "citations": [
+       {
+        "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+        "title": "Executive Committee"
+       },
+       {
+        "url": "https://annualreport.dsm-firmenich.com/2025/governance-risk-management-and-business-ethics/executive-committee.html",
+        "title": "Executive Committee — Integrated Annual Report 2025"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[7]",
+      "citations": [
+       {
+        "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+        "title": "Executive Committee"
+       },
+       {
+        "url": "https://annualreport.dsm-firmenich.com/2025/governance-risk-management-and-business-ethics/executive-committee.html",
+        "title": "Executive Committee — Integrated Annual Report 2025"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.members[8]",
+      "citations": [
+       {
+        "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+        "title": "Executive Committee"
+       },
+       {
+        "url": "https://annualreport.dsm-firmenich.com/2025/governance-risk-management-and-business-ethics/executive-committee.html",
+        "title": "Executive Committee — Integrated Annual Report 2025"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "members": [
+      {
+       "name": "Dimitri de Vreeze",
+       "role": "Chief Executive Officer"
+      },
+      {
+       "name": "Ralf Schmeitz",
+       "role": "Chief Financial Officer"
+      },
+      {
+       "name": "Emmanuel Butstraen",
+       "role": "BU President Perfumery & Beauty Chief Operating Officer"
+      },
+      {
+       "name": "Laetitia Pictet",
+       "role": "Chief Legal, Risk and Compliance Officer"
+      },
+      {
+       "name": "Nikeisha van Sleeuwen",
+       "role": "Chief HR Officer"
+      },
+      {
+       "name": "Philip Eykerman",
+       "role": "Chief Strategy, M&A and Transformation Officer"
+      },
+      {
+       "name": "Alessandre Keller",
+       "role": "BU President Health, Nutrition & Care"
+      },
+      {
+       "name": "Maurizio Clementi",
+       "role": "BU President Taste, Texture & Health"
+      },
+      {
+       "name": "Dr. Sarah Reisinger",
+       "role": "Chief Science & Research Officer"
+      }
+     ]
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "Who are the current members of the Executive Committee of dsm-firmenich as of 20 December 2026? Give every member and their role.",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "members"
+     ],
+     "properties": {
+      "members": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "name",
+         "role"
+        ],
+        "properties": {
+         "name": {
+          "type": "string"
+         },
+         "role": {
+          "type": [
+           "string",
+           "null"
+          ],
+          "description": "The member's role as dsm-firmenich states it"
+         }
+        }
+       },
+       "maxItems": 12
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:12:18.325Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:12:42.752Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 25.2
+ }
+]

@@ -1,0 +1,53 @@
+{
+ "system": "exa",
+ "effort": "medium",
+ "task_id": "h-filings-05",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 127577000000,
+  "net_income_usd": 26468000000,
+  "fiscal_quarter_end": "2026-09-30"
+ },
+ "text": "Alphabet’s most recent fiscal quarter reported by November 30, 2026 was the quarter ended September 30, 2026. The Form 10-Q reports revenue of $127,577 million and GAAP net income of $26,468 million.",
+ "fields": {
+  "revenue_usd": {
+   "value": 127577000000,
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 26468000000,
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-09-30",
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.1,
+ "seconds": 16.366985416971147,
+ "raw_path": "results/exa/medium/h-filings-05.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_220d6b10ff974d6399ca8d37c0359ee8",
+  "usage": {
+   "emails": 0,
+   "searches": 12,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.4
+  },
+  "events_path": "results/exa/medium/h-filings-05.events.json"
+ }
+}

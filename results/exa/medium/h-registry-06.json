@@ -1,0 +1,56 @@
+{
+ "system": "exa",
+ "effort": "medium",
+ "task_id": "h-registry-06",
+ "status": "completed",
+ "structured": {
+  "seat_city": "Bonn",
+  "register_court": "Amtsgericht Bonn",
+  "register_number": "HRB 6794"
+ },
+ "text": "Deutsche Telekom AG’s commercial register entry is kept by Amtsgericht Bonn under HRB 6794; its registered seat is Bonn.",
+ "fields": {
+  "seat_city": {
+   "value": "Bonn",
+   "confidence": "high",
+   "citations": [
+    "https://www.telekom.com/de/allgemein/impressum",
+    "https://bericht.telekom.com/geschaeftsbericht-2025/anhang/grundlagen-und-methoden/allgemeine-angaben.html"
+   ],
+   "granularity": "field"
+  },
+  "register_court": {
+   "value": "Amtsgericht Bonn",
+   "confidence": "high",
+   "citations": [
+    "https://www.telekom.com/de/allgemein/impressum",
+    "https://bericht.telekom.com/geschaeftsbericht-2025/anhang/grundlagen-und-methoden/allgemeine-angaben.html"
+   ],
+   "granularity": "field"
+  },
+  "register_number": {
+   "value": "HRB 6794",
+   "confidence": "high",
+   "citations": [
+    "https://www.telekom.com/de/allgemein/impressum",
+    "https://bericht.telekom.com/geschaeftsbericht-2025/anhang/grundlagen-und-methoden/allgemeine-angaben.html"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.1,
+ "seconds": 12.187224249821156,
+ "raw_path": "results/exa/medium/h-registry-06.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_e9ed24672c524014826a51e55afebfdc",
+  "usage": {
+   "emails": 0,
+   "searches": 12,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.4
+  },
+  "events_path": "results/exa/medium/h-registry-06.events.json"
+ }
+}

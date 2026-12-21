@@ -1,0 +1,296 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_07ef9842aefd4e7a9062450bf1847d22",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:07:57.960Z"
+  },
+  "t": 0.243
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_07ef9842aefd4e7a9062450bf1847d22",
+   "status": "running"
+  },
+  "t": 0.243
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_07ef9842aefd4e7a9062450bf1847d22_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "836f6531-54a2-4d82-b5d9-32d4ce45abaa",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_07ef9842aefd4e7a9062450bf1847d22",
+   "output_index": 0
+  },
+  "t": 3.287
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_07ef9842aefd4e7a9062450bf1847d22_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_07ef9842aefd4e7a9062450bf1847d22",
+   "output_index": 0
+  },
+  "t": 3.287
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.hensoldt.net/legal-notice",
+    "title": "Legal Notice | HENSOLDT",
+    "callId": "836f6531-54a2-4d82-b5d9-32d4ce45abaa"
+   }
+  },
+  "t": 3.287
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://lei.bloomberg.com/leis/view/894500686FYLLZD3M624",
+    "title": "HENSOLDT AG - LEI: 894500686FYLLZD3M624",
+    "callId": "836f6531-54a2-4d82-b5d9-32d4ce45abaa"
+   }
+  },
+  "t": 3.287
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://handelsregister-online.de/firma/hensoldt-ag-muenchen-hrb-258711",
+    "title": "HENSOLDT AG – Handelsregisterauszug HRB 258711 München",
+    "callId": "836f6531-54a2-4d82-b5d9-32d4ce45abaa"
+   }
+  },
+  "t": 3.287
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.online-handelsregister.de/handelsregisterauszug/by/Muenchen/HRB/252143/HENSOLDT-GmbH",
+    "title": "Handelsregisterauszug von HENSOLDT GmbH aus Taufkirchen (HRB 252143)",
+    "callId": "836f6531-54a2-4d82-b5d9-32d4ce45abaa"
+   }
+  },
+  "t": 3.287
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annualreport2021.hensoldt.net/resource/de/downloads/HENSOLDT_GB_Finance_D_2021.pdf",
+    "title": "Geschäftsbericht Zusammengefasster Lagebericht und IFRS Konzernabschluss 2021",
+    "callId": "836f6531-54a2-4d82-b5d9-32d4ce45abaa"
+   }
+  },
+  "t": 3.287
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.registercheck.de/companies/hensoldt-ag",
+    "title": "HENSOLDT AG, Taufkirchen, Landkreis München | Registercheck",
+    "callId": "836f6531-54a2-4d82-b5d9-32d4ce45abaa"
+   }
+  },
+  "t": 3.287
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annualreport2022.hensoldt.net/resource/PDF/HENSOLDT_GB_Finance_E_2022.pdf",
+    "title": "Annual Report Combined Management Report and Consolidated Financial Statements 2022",
+    "callId": "836f6531-54a2-4d82-b5d9-32d4ce45abaa"
+   }
+  },
+  "t": 3.287
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://firmendata.com/de/unternehmen/muenchen/HRB258711/hensoldt-ag",
+    "title": "HENSOLDT AG, Taufkirchen: Handelsregister & Bilanz | FirmenData",
+    "callId": "836f6531-54a2-4d82-b5d9-32d4ce45abaa"
+   }
+  },
+  "t": 3.287
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://opencorpdata.com/lei/894500686FYLLZD3M624",
+    "title": "HENSOLDT AG · HENSOLDT GmbH · Willy-Messerschmitt-Str. 3, Taufkirchen, DE-BY, 82024, DE",
+    "callId": "836f6531-54a2-4d82-b5d9-32d4ce45abaa"
+   }
+  },
+  "t": 3.287
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.lei-lookup.com/record/894500686FYLLZD3M624/",
+    "title": "HENSOLDT AG - LEI: 894500686FYLLZD3M624 | LEI Lookup",
+    "callId": "836f6531-54a2-4d82-b5d9-32d4ce45abaa"
+   }
+  },
+  "t": 3.287
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "836f6531-54a2-4d82-b5d9-32d4ce45abaa"
+  },
+  "t": 3.287
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Hensoldt’s German registration details",
+   "tool": "search",
+   "callId": "836f6531-54a2-4d82-b5d9-32d4ce45abaa"
+  },
+  "t": 3.287
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_07ef9842aefd4e7a9062450bf1847d22",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Hensoldt AG's commercial register entry is kept by the District Court of Munich (Amtsgericht München) under register number HRB 258711, with its registered seat in Taufkirchen, Germany.",
+    "grounding": [
+     {
+      "field": "structured.register_court",
+      "citations": [
+       {
+        "url": "https://www.hensoldt.net/legal-notice",
+        "title": "Legal Notice | HENSOLDT"
+       },
+       {
+        "url": "https://handelsregister-online.de/firma/hensoldt-ag-muenchen-hrb-258711",
+        "title": "HENSOLDT AG – Handelsregisterauszug HRB 258711 München"
+       },
+       {
+        "url": "https://opencorpdata.com/lei/894500686FYLLZD3M624",
+        "title": "HENSOLDT AG · HENSOLDT GmbH · Willy-Messerschmitt-Str. 3, Taufkirchen, DE-BY, 82024, DE"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.register_number",
+      "citations": [
+       {
+        "url": "https://www.hensoldt.net/legal-notice",
+        "title": "Legal Notice | HENSOLDT"
+       },
+       {
+        "url": "https://handelsregister-online.de/firma/hensoldt-ag-muenchen-hrb-258711",
+        "title": "HENSOLDT AG – Handelsregisterauszug HRB 258711 München"
+       },
+       {
+        "url": "https://opencorpdata.com/lei/894500686FYLLZD3M624",
+        "title": "HENSOLDT AG · HENSOLDT GmbH · Willy-Messerschmitt-Str. 3, Taufkirchen, DE-BY, 82024, DE"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.seat_city",
+      "citations": [
+       {
+        "url": "https://www.hensoldt.net/legal-notice",
+        "title": "Legal Notice | HENSOLDT"
+       },
+       {
+        "url": "https://handelsregister-online.de/firma/hensoldt-ag-muenchen-hrb-258711",
+        "title": "HENSOLDT AG – Handelsregisterauszug HRB 258711 München"
+       },
+       {
+        "url": "https://opencorpdata.com/lei/894500686FYLLZD3M624",
+        "title": "HENSOLDT AG · HENSOLDT GmbH · Willy-Messerschmitt-Str. 3, Taufkirchen, DE-BY, 82024, DE"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "seat_city": "Taufkirchen",
+     "register_court": "Amtsgericht München",
+     "register_number": "HRB 258711"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "For the German company Hensoldt: which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "register_court",
+      "register_number",
+      "seat_city"
+     ],
+     "properties": {
+      "seat_city": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "register_court": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "register_number": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "for example HRB 12345"
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:07:57.960Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:08:00.961Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 3.415
+ }
+]

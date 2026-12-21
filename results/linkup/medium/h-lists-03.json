@@ -1,0 +1,161 @@
+{
+ "system": "linkup",
+ "effort": "medium",
+ "task_id": "h-lists-03",
+ "status": "completed",
+ "structured": {
+  "releases": [
+   {
+    "version": "go1.27.1",
+    "release_date": "2026-09-01"
+   },
+   {
+    "version": "go1.27.2",
+    "release_date": "2026-10-08"
+   },
+   {
+    "version": "go1.27.3",
+    "release_date": "2026-10-19"
+   },
+   {
+    "version": "go1.27.4",
+    "release_date": "2026-11-10"
+   },
+   {
+    "version": "go1.27.5",
+    "release_date": "2026-12-08"
+   },
+   {
+    "version": "go1.27.0",
+    "release_date": "2026-08-19"
+   }
+  ]
+ },
+ "text": "Confirmed releases of Go 1.27 up to 20 December 2026: go1.27.1 (2026-09-01), go1.27.2 (2026-10-08), go1.27.3 (2026-10-19), and go1.27.4 (2026-11-10). The go1.27.0 release, dated 2026-08-19 and reported by one unofficial source, and go1.27.5, dated 2026-12-08 and also reported by one unofficial source, are unconfirmed. Their version strings and dates have only medium confidence and were not verified against official Go sources, so they should be treated as uncertain.",
+ "fields": {
+  "releases[0].version": {
+   "value": "go1.27.1",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[0].release_date": {
+   "value": "2026-09-01",
+   "confidence": "high",
+   "citations": [
+    "https://go.dev/doc/devel/release",
+    "https://www.reddit.com/r/golang/comments/1w4rneq/go_1271_is_released/"
+   ],
+   "granularity": "field"
+  },
+  "releases[1].version": {
+   "value": "go1.27.2",
+   "confidence": "medium",
+   "citations": [
+    "https://iotdigitaltwinplm.com/go-1-27-release-guide-new-features-performance-changes-and-how-to-upgrade-production-services-2026/"
+   ],
+   "granularity": "field"
+  },
+  "releases[1].release_date": {
+   "value": "2026-10-08",
+   "confidence": "high",
+   "citations": [
+    "https://safeguard.sh/resources/blog/which-go-versions-still-get-security-fixes-the-two-release-rule",
+    "https://secalerts.co/vulnerability/SUSE-SU-2026%3A4625-1",
+    "https://github.com/forgekeep/nebula-mesh/issues/388"
+   ],
+   "granularity": "field"
+  },
+  "releases[2].version": {
+   "value": "go1.27.3",
+   "confidence": "medium",
+   "citations": [
+    "https://iotdigitaltwinplm.com/go-1-27-release-guide-new-features-performance-changes-and-how-to-upgrade-production-services-2026/"
+   ],
+   "granularity": "field"
+  },
+  "releases[2].release_date": {
+   "value": "2026-10-19",
+   "confidence": "high",
+   "citations": [
+    "https://vulnpocalypse.dev/advisories/go-1-27-3-security-releases/",
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[3].version": {
+   "value": "go1.27.4",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[3].release_date": {
+   "value": "2026-11-10",
+   "confidence": "high",
+   "citations": [
+    "https://daily.steinslab.io/en/lang/2026-12-07-go-weekly-2026-w50/",
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[4].version": {
+   "value": "go1.27.5",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[4].release_date": {
+   "value": "2026-12-08",
+   "confidence": "medium",
+   "citations": [
+    "https://logue.is/~golang-releases/3n46xca7kk325"
+   ],
+   "granularity": "field"
+  },
+  "releases[5].version": {
+   "value": "go1.27.0",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[5].release_date": {
+   "value": "2026-08-19",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.092236,
+ "seconds": 61.62,
+ "raw_path": "results/linkup/medium/h-lists-03.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup/medium/traces/20261220-191416-43c98c",
+  "schema_valid": true,
+  "usage": {
+   "searches": 8,
+   "fetches": 6,
+   "rounds": 4,
+   "modelCalls": 20,
+   "inputTokens": 117993,
+   "outputTokens": 12083
+  },
+  "cost_split": {
+   "total": 0.092236,
+   "linkup": 0.045,
+   "model": 0.047236
+  },
+  "agent_status": "completed"
+ }
+}

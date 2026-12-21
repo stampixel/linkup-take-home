@@ -1,0 +1,53 @@
+{
+ "system": "exa",
+ "effort": "high",
+ "task_id": "h-filings-02",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 8893000000,
+  "net_income_usd": 2717000000,
+  "fiscal_quarter_end": "2026-09-30"
+ },
+ "text": "",
+ "fields": {
+  "revenue_usd": {
+   "value": 8893000000,
+   "confidence": "high",
+   "citations": [
+    "https://www.bookingholdings.com/wp-content/uploads/2026/11/Q3-26-BKNG-Earnings-Release-Final.pdf"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 2717000000,
+   "confidence": "high",
+   "citations": [
+    "https://www.bookingholdings.com/wp-content/uploads/2026/11/Q3-26-BKNG-Earnings-Release-Final.pdf"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-09-30",
+   "confidence": "high",
+   "citations": [
+    "https://www.bookingholdings.com/wp-content/uploads/2026/11/Q3-26-BKNG-Earnings-Release-Final.pdf"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.5,
+ "seconds": 7.373672500019893,
+ "raw_path": "results/exa/high/h-filings-02.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_2587d8c8534d464aa27d4c8145c78a5b",
+  "usage": {
+   "emails": 0,
+   "searches": 60,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 2
+  },
+  "events_path": "results/exa/high/h-filings-02.events.json"
+ }
+}

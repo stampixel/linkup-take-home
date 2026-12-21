@@ -1,0 +1,190 @@
+{
+ "system": "exa",
+ "effort": "high",
+ "task_id": "h-enrich-06",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "MTU Aero Engines",
+    "chief_executive": "Johannes Bussmann",
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Symrise",
+    "chief_executive": "Jean-Yves Parisot",
+    "head_office_city": "Holzminden"
+   },
+   {
+    "company": "RWE",
+    "chief_executive": "Markus Krebber",
+    "head_office_city": "Essen"
+   },
+   {
+    "company": "Fresenius",
+    "chief_executive": "Michael Sen",
+    "head_office_city": "Bad Homburg vor der Höhe"
+   },
+   {
+    "company": "Siemens",
+    "chief_executive": "Roland Busch",
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Airbus",
+    "chief_executive": "Guillaume Faury",
+    "head_office_city": "Blagnac"
+   }
+  ]
+ },
+ "text": "",
+ "fields": {
+  "rows[0].company": {
+   "value": "MTU Aero Engines",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Johannes Bussmann",
+   "confidence": "high",
+   "citations": [
+    "https://www.mtu.de/about-us/corporate-governance/executive-board/"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Munich",
+   "confidence": "high",
+   "citations": [
+    "http://www.mtu.de/?fc=1"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Symrise",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Jean-Yves Parisot",
+   "confidence": "high",
+   "citations": [
+    "https://www.symrise.com/our-company/management-and-supervisory-board/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Holzminden",
+   "confidence": "high",
+   "citations": [
+    "http://symrise.com"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "RWE",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Markus Krebber",
+   "confidence": "high",
+   "citations": [
+    "https://www.rwe.com/en/investor-relations/corporate-governance/management-board-and-supervisory-board/dr-markus-krebber/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Essen",
+   "confidence": "high",
+   "citations": [
+    "https://www.rwe.com/en/rwe-careers-portal/why-work-here/global-presence/rwe-campus-essen/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "Fresenius",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Michael Sen",
+   "confidence": "high",
+   "citations": [
+    "https://www.fresenius.com/management-board"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Bad Homburg vor der Höhe",
+   "confidence": "high",
+   "citations": [
+    "http://fresenius.com"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Siemens",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Roland Busch",
+   "confidence": "high",
+   "citations": [
+    "https://www.siemens.com/en-us/company/leadership/management/"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "Munich",
+   "confidence": "high",
+   "citations": [
+    "https://www.siemens.com/en-us/company/global-locations/germany/munich-corporate-headquarters/"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Airbus",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Guillaume Faury",
+   "confidence": "high",
+   "citations": [
+    "https://www.airbus.com/en/about-us/our-governance/guillaume-faury"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Blagnac",
+   "confidence": "high",
+   "citations": [
+    "https://www.airbus.com/en/airbus-contact-us"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.5,
+ "seconds": 29.559653833974153,
+ "raw_path": "results/exa/high/h-enrich-06.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_d82ef5440eac436099730a9b962dd5ef",
+  "usage": {
+   "emails": 0,
+   "searches": 60,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 2
+  },
+  "events_path": "results/exa/high/h-enrich-06.events.json"
+ }
+}

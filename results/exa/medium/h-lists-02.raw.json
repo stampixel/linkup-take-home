@@ -1,0 +1,212 @@
+{
+ "id": "agent_run_9602140a82994488b470d814893c9867",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "As of 20 December 2026, dsm-firmenich’s Executive Committee comprised these nine members. The roles use the wording on the company’s current Executive Committee page.",
+  "grounding": [
+   {
+    "field": "structured.members[0]",
+    "citations": [
+     {
+      "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+      "title": "Executive Committee"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.members[1]",
+    "citations": [
+     {
+      "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+      "title": "Executive Committee"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.members[2]",
+    "citations": [
+     {
+      "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+      "title": "Executive Committee"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.members[3]",
+    "citations": [
+     {
+      "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+      "title": "Executive Committee"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.members[4]",
+    "citations": [
+     {
+      "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+      "title": "Executive Committee"
+     },
+     {
+      "url": "https://our-company.dsm-firmenich.com/en/our-company/news/press-releases/2026/dsm-firmenich-appoints-nikeisha-van-sleeuwen-as-chief-human-resources-officer.html",
+      "title": "dsm-firmenich appoints Nikeisha van Sleeuwen as Chief Human Resources Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.members[5]",
+    "citations": [
+     {
+      "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+      "title": "Executive Committee"
+     },
+     {
+      "url": "https://annualreport.dsm-firmenich.com/2025/governance-risk-management-and-business-ethics/executive-committee.html",
+      "title": "Executive Committee — Integrated Annual Report 2025"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.members[6]",
+    "citations": [
+     {
+      "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+      "title": "Executive Committee"
+     },
+     {
+      "url": "https://annualreport.dsm-firmenich.com/2025/governance-risk-management-and-business-ethics/executive-committee.html",
+      "title": "Executive Committee — Integrated Annual Report 2025"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.members[7]",
+    "citations": [
+     {
+      "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+      "title": "Executive Committee"
+     },
+     {
+      "url": "https://annualreport.dsm-firmenich.com/2025/governance-risk-management-and-business-ethics/executive-committee.html",
+      "title": "Executive Committee — Integrated Annual Report 2025"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.members[8]",
+    "citations": [
+     {
+      "url": "https://our-company.dsm-firmenich.com/en/our-company/leadership/executive-committee.html",
+      "title": "Executive Committee"
+     },
+     {
+      "url": "https://annualreport.dsm-firmenich.com/2025/governance-risk-management-and-business-ethics/executive-committee.html",
+      "title": "Executive Committee — Integrated Annual Report 2025"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "members": [
+    {
+     "name": "Dimitri de Vreeze",
+     "role": "Chief Executive Officer"
+    },
+    {
+     "name": "Ralf Schmeitz",
+     "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Emmanuel Butstraen",
+     "role": "BU President Perfumery & Beauty Chief Operating Officer"
+    },
+    {
+     "name": "Laetitia Pictet",
+     "role": "Chief Legal, Risk and Compliance Officer"
+    },
+    {
+     "name": "Nikeisha van Sleeuwen",
+     "role": "Chief HR Officer"
+    },
+    {
+     "name": "Philip Eykerman",
+     "role": "Chief Strategy, M&A and Transformation Officer"
+    },
+    {
+     "name": "Alessandre Keller",
+     "role": "BU President Health, Nutrition & Care"
+    },
+    {
+     "name": "Maurizio Clementi",
+     "role": "BU President Taste, Texture & Health"
+    },
+    {
+     "name": "Dr. Sarah Reisinger",
+     "role": "Chief Science & Research Officer"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Who are the current members of the Executive Committee of dsm-firmenich as of 20 December 2026? Give every member and their role.",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "members"
+   ],
+   "properties": {
+    "members": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "name",
+       "role"
+      ],
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "role": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "The member's role as dsm-firmenich states it"
+       }
+      }
+     },
+     "maxItems": 12
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:12:18.325Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:12:42.752Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

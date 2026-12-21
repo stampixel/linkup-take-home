@@ -1,0 +1,47 @@
+{
+ "id": "agent_run_7f5c6844cf8a4de88d83385f96e3b820",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Solstice Advanced Materials did not complete the acquisition. The proposed merger with Element Solutions was mutually terminated on August 27, 2026, so there is no completion date.",
+  "grounding": [],
+  "structured": {
+   "completion_date": null
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "On what date did Solstice Advanced Materials complete its acquisition of Element Solutions?",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "completion_date"
+   ],
+   "properties": {
+    "completion_date": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:15:30.281Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:15:43.373Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

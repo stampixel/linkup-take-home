@@ -1,0 +1,2036 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_5132c635c3404bdcab6d092e3cbc983e",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:14:03.796Z"
+  },
+  "t": 0.29
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_5132c635c3404bdcab6d092e3cbc983e",
+   "status": "running"
+  },
+  "t": 0.29
+ },
+ {
+  "event": "agent_run.list_items.schema",
+  "data": {
+   "schema": {
+    "type": "object",
+    "required": [
+     "company"
+    ],
+    "properties": {
+     "company": {
+      "type": "string"
+     },
+     "chief_executive": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "head_office_city": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    },
+    "additionalProperties": false
+   },
+   "arrayPath": [
+    "rows"
+   ],
+   "schemaVersion": 1
+  },
+  "t": 3.694
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_5132c635c3404bdcab6d092e3cbc983e_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "f66fc340-8321-45f2-bc0e-1edf2a89c978",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_5132c635c3404bdcab6d092e3cbc983e",
+   "output_index": 0
+  },
+  "t": 7.094
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_5132c635c3404bdcab6d092e3cbc983e_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_5132c635c3404bdcab6d092e3cbc983e",
+   "output_index": 0
+  },
+  "t": 7.094
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_5132c635c3404bdcab6d092e3cbc983e_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "171f51ae-9f1d-4ae5-88b9-eb2a92f2364d",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_5132c635c3404bdcab6d092e3cbc983e",
+   "output_index": 1
+  },
+  "t": 7.094
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_5132c635c3404bdcab6d092e3cbc983e_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_5132c635c3404bdcab6d092e3cbc983e",
+   "output_index": 1
+  },
+  "t": 7.094
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://mtu.de/",
+    "title": "MTU Aero Engines",
+    "callId": "f66fc340-8321-45f2-bc0e-1edf2a89c978"
+   }
+  },
+  "t": 7.094
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/mtu-aero-engines-holding-ag",
+    "title": "MTU AERO ENGINES HOLDING AG",
+    "callId": "f66fc340-8321-45f2-bc0e-1edf2a89c978"
+   }
+  },
+  "t": 7.094
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://mtuusa.com/",
+    "title": "MTU Aero Engines North America",
+    "callId": "f66fc340-8321-45f2-bc0e-1edf2a89c978"
+   }
+  },
+  "t": 7.094
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://mtu.de/about-us/mtu-worldwide/mtu-aero-engines-polska",
+    "title": "MTU Aero Engines Polska",
+    "callId": "f66fc340-8321-45f2-bc0e-1edf2a89c978"
+   }
+  },
+  "t": 7.094
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/glydkht5qgv",
+    "title": "MTU Aero Engines",
+    "callId": "f66fc340-8321-45f2-bc0e-1edf2a89c978"
+   }
+  },
+  "t": 7.094
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://symrise.com/",
+    "title": "Symrise AG",
+    "callId": "f66fc340-8321-45f2-bc0e-1edf2a89c978"
+   }
+  },
+  "t": 7.094
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://deutsche-boerse.com/",
+    "title": "Deutsche Börse Group",
+    "callId": "f66fc340-8321-45f2-bc0e-1edf2a89c978"
+   }
+  },
+  "t": 7.094
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/4lmndzln6nj",
+    "title": "Symrise Ag",
+    "callId": "f66fc340-8321-45f2-bc0e-1edf2a89c978"
+   }
+  },
+  "t": 7.095
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/symrise-limited",
+    "title": "SYMRISE LIMITED",
+    "callId": "f66fc340-8321-45f2-bc0e-1edf2a89c978"
+   }
+  },
+  "t": 7.095
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/symrise-s.r.l.",
+    "title": "SYMRISE S.R.L.",
+    "callId": "f66fc340-8321-45f2-bc0e-1edf2a89c978"
+   }
+  },
+  "t": 7.095
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "f66fc340-8321-45f2-bc0e-1edf2a89c978"
+  },
+  "t": 7.095
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.mtu.de/about-us/corporate-governance/executive-board/",
+    "title": "Executive Board - MTU Aero Engines",
+    "callId": "171f51ae-9f1d-4ae5-88b9-eb2a92f2364d"
+   }
+  },
+  "t": 7.095
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.mtu.de/investors/",
+    "title": "Investors - MTU Aero Engines",
+    "callId": "171f51ae-9f1d-4ae5-88b9-eb2a92f2364d"
+   }
+  },
+  "t": 7.095
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.mtu.de/imprint/",
+    "title": "Imprint - MTU Aero Engines",
+    "callId": "171f51ae-9f1d-4ae5-88b9-eb2a92f2364d"
+   }
+  },
+  "t": 7.095
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.mtu.de/about-us/mtu-worldwide/mtu-aero-engines/",
+    "title": "MTU Aero Engines - MTU Aero Engines",
+    "callId": "171f51ae-9f1d-4ae5-88b9-eb2a92f2364d"
+   }
+  },
+  "t": 7.095
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.mtu.de/newsroom/press/latest-press-releases/press-release-detail/johannes-bussmann-to-become-ceo-of-mtu-aero-engines-ag-on-september-1-2025/",
+    "title": "Johannes Bussmann to become CEO of MTU Aero Engines AG on September 1, 2025 - MTU Aero Engines",
+    "callId": "171f51ae-9f1d-4ae5-88b9-eb2a92f2364d"
+   }
+  },
+  "t": 7.095
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.symrise.com/our-company/management-and-supervisory-board/",
+    "title": "Management and Supervisory Board - Symrise",
+    "callId": "171f51ae-9f1d-4ae5-88b9-eb2a92f2364d"
+   }
+  },
+  "t": 7.095
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.symrise.com/imprint/",
+    "title": "Imprint and contact - Symrise",
+    "callId": "171f51ae-9f1d-4ae5-88b9-eb2a92f2364d"
+   }
+  },
+  "t": 7.095
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.symrise.com/fileadmin/symrise/Corporate/Newsroom/Media_assets/Publications/Symrise-Press-Information-Kit-2026.pdf",
+    "title": "Press Kit",
+    "callId": "171f51ae-9f1d-4ae5-88b9-eb2a92f2364d"
+   }
+  },
+  "t": 7.095
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.symrise.com/fileadmin/symrise/Corporate/Newsroom/Media_assets/Publications/251201-Symrise-Zahlen-Daten-Fakten-EN.pdf",
+    "title": "Facts and Figures –",
+    "callId": "171f51ae-9f1d-4ae5-88b9-eb2a92f2364d"
+   }
+  },
+  "t": 7.095
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.symrise.com/our-company/global-locations/",
+    "title": "Global locations - Across the globe - Symrise",
+    "callId": "171f51ae-9f1d-4ae5-88b9-eb2a92f2364d"
+   }
+  },
+  "t": 7.095
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for German companies’ CEOs and headquarters",
+   "tool": "search",
+   "callId": "f66fc340-8321-45f2-bc0e-1edf2a89c978"
+  },
+  "t": 7.095
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:mtu aero engines",
+   "item": {
+    "company": "MTU Aero Engines",
+    "chief_executive": "Johannes Bußmann",
+    "head_office_city": "Munich"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "MTU Aero Engines",
+     "workforce": {
+      "total": 5145
+     },
+     "financials": {
+      "fundingLatestRound": {
+       "date": "2026-01-01",
+       "name": "POST_IPO_DEBT"
+      }
+     },
+     "webTraffic": {
+      "countryRank": 19173,
+      "visitsMonthly": 130251
+     },
+     "description": "MTU Aero Engines is Germany’s leading engine manufacturer and an established global player in the industry. We engage in the design, development, manufacture, marketing and support of commercial and military aircraft engines in all thrust and power categories and stationary gas turbines. Operating affiliates all over the world, MTU has a local presence in all major regions and markets. The company has consolidated annual sales of 3.9 billion euros and a workforce of about 10,000 employees at company locations all over the world. In the commercial engine business, we have content in all thrust and power categories, from propulsion systems for business jets to the world's most powerful commercial engines. For these power plants, we develop and manufacture major components and subsystems. The company cooperates with other engine manufacturers to develop and build novel propulsion systems, partnering with the big players in the industry: General Electric, Pratt & Whitney and Rolls-Royce. In the military area, MTU is Germany's industrial lead company for practically all engines flown by the country's military. We deliver the enabling technologies, develop and manufacture engines, engine components and the required tooling, and provide logistics support. \n\nFor any company to be in a position to provide innovative technologies, it needs highly qualified employees. MTU has attractive job openings for graduates and professionals from a high variety of disciplines. We also invest in the personal and professional development of our employees, thus equipping them with the skills and capabilities they require for their specific careers. Flexible working models and a comprehensive health management service, come as part and parcel of our employee benefit package, which also includes a modern pension scheme and solutions to help encourage a healthy work-life balance.",
+     "foundedYear": 1969,
+     "headquarters": {
+      "city": "Munich",
+      "country": "Germany"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://mtu.de/",
+     "title": "MTU Aero Engines"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 7.1
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 1
+  },
+  "t": 7.1
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:mtu aero engines north america",
+   "item": {
+    "company": "MTU Aero Engines North America",
+    "chief_executive": "Jonathan Leach",
+    "head_office_city": "Rocky Hill"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "MTU Aero Engines North America",
+     "workforce": {
+      "total": 228
+     },
+     "financials": {
+      "revenueAnnual": 21237892
+     },
+     "webTraffic": {
+      "countryRank": 1313044,
+      "visitsMonthly": 3529
+     },
+     "description": "Complete engineering services (design, analysis, project management, and aftermarket engineering) for the gas turbine industry.\n\nMTU Aero Engines North America provides a full range of engineering services to customers in the aerospace and power generation industries. Innovation, backed by precision engineering stands behind our reputation for elegant solutions tailored to each customer’s individual needs. \n \nOpened in 2000 to support new engine development programs between German-based MTU Aero Engines AG and U.S.-based Pratt & Whitney, we offer years of successful experience with complete project integration leadership with support in the key engineering disciplines of design, analysis, supplier management, validation & testing, and aftermarket services. As a U.S. company, we provide services for both commercial and military applications.\n\nWe execute conceptual, preliminary and detail design engineering. We also perform structural, thermal and secondary air system analyses using finite element analysis and other analytical tools. For aftermarket support, we can provide custom MROe evaluations and solutions, conduct on-site regulatory approvals, provide substantiation supported by analysis, and review and disposition hardware. We enrich all of these tasks with our strong project-management skills. Our project engineering and management professionals perform root cause analysis for service problems, handle industrial management tasks or fill gaps in your project teams. \n\nAs a program-minded organization, we not only understand the science of engineering, but also the reality of other challenges - time crunches, cost sensitivities, export control requirements and quality imperatives.",
+     "foundedYear": 2000,
+     "headquarters": {
+      "city": "Rocky Hill",
+      "country": "United States"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://mtuusa.com/",
+     "title": "MTU Aero Engines North America"
+    }
+   ],
+   "listItemId": 2,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 7.1
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 2
+  },
+  "t": 7.1
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:mtu aero engines polska",
+   "item": {
+    "company": "MTU Aero Engines Polska",
+    "chief_executive": null,
+    "head_office_city": "Jasionka"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "MTU Aero Engines Polska",
+     "workforce": {
+      "total": 288
+     },
+     "description": "MTU Aero Engines Polska, będąca częścią grupy MTU Aero Engines AG, jest wiodącą firmą branży lotniczej specjalizującą się w produkcji podzespołów do silników lotniczych. W skład portfolio produkcyjnego wchodzą części typu: łopatki rotujące i kierujące, uszczelnienia, dyski do samolotów Airbus A220 / A320 / A380, Cessna i Gulfstream oraz do turbiny gazowej serii LM6000, a także obudowy montowane w silnikach Boeing 787 Dreamliner/777X. \n\nZakład w Tajęcinie k/Rzeszowa, uruchomiony w 2009 roku, zajmuje się także montażem zespołów typu Turbine Center Frame oraz turbin niskiego ciśnienia do wyżej wymienionych aplikacji.\nMTU Aero Engines Polska specjalizuje się także w naprawach części silników lotniczych. Zajmuje się również zarządzaniem częściami do silnika V2500 (zakup i certyfikacja jakościowa części, prace konstrukcyjne oraz obsługa logistyczna). MTU AE Polska współpracuje z wybranymi uczelniami wyższymi, szkołami średnimi, aktywnie wspiera projekty na rzecz społeczności lokalnej. \n\nMTU AE Polska jest częścią międzynarodowej grupy MTU Aero Engines, wiodącego niemieckiego producenta silników lotniczych z silną pozycją na globalnym rynku. Zakłady Grupy zajmują się projektowaniem, rozwojem, produkcją, marketingiem i szeroko rozumianym wsparciem serwisowym i logistycznym silników do samolotów komercyjnych i wojskowych we wszystkich kategoriach ciągu i mocy oraz stacjonarnych turbin gazowych. MTU posiada oddziały na całym świecie, w których zatrudnia ok 10 tys. pracowników. Firma współpracuje z innymi producentami silników w celu opracowania i konstruowania nowatorskich układów napędowych m.in. z: General Electric, Pratt & Whitney i Rolls-Royce.\n\nMTU AE ma atrakcyjne oferty pracy dla absolwentów i specjalistów z wielu różnych dziedzin. Inwestuje w pracowników, rozwijając ich umiejętności i zdolności, dzięki którym budują swoją pozycję zawodową i osobistą. Elastyczne modele pracy i kompleksowa opieka zdrowotna są częścią pakietu świadczeń pracowniczych.",
+     "foundedYear": 2009,
+     "headquarters": {
+      "city": "jasionka",
+      "country": "Poland"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://mtu.de/about-us/mtu-worldwide/mtu-aero-engines-polska",
+     "title": "MTU Aero Engines Polska"
+    }
+   ],
+   "listItemId": 3,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 7.101
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 3
+  },
+  "t": 7.101
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:symrise ag",
+   "item": {
+    "company": "Symrise AG",
+    "chief_executive": "Jean-Yves Parisot",
+    "head_office_city": "Holzminden"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "Symrise AG",
+     "workforce": {
+      "total": 7317
+     },
+     "financials": {
+      "fundingTotal": 1817935375,
+      "fundingLatestRound": {
+       "date": "2026-06-01",
+       "name": "POST_IPO_DEBT",
+       "amount": 869335400
+      }
+     },
+     "webTraffic": {
+      "countryRank": 144305,
+      "visitsMonthly": 94562
+     },
+     "description": "Symrise develops, produces and sells fragrance, flavoring and food ingredients, cosmetic active ingredients and raw materials as well as functional ingredients and solutions that enhance the sensory properties and nutrition of various products. With a market share of 11 % (2025), Symrise is one of the world's top suppliers in the F&F market.\n\nThe company’s approximately 35,000 products are mainly produced on the basis of natural raw materials like vanilla, citrus fruits, onions, fish, meat, blossoms and plant materials. Its flavors, substances, perfume oils and sensory solutions are often central functional components for its customers’ end products. These customers include manufacturers of perfumes, cosmetics and foods, the pharmaceutical industry and producers of nutritional supplements, pet food and baby food.\n\nThe company has two segments: Taste, Nutrition & Health and Scent & Care.\n\nThe Taste, Nutrition & Health segment is built around Food & Beverage, Pet Food and Aqua Feed. The Taste, Nutrition & Health segment uses its combined expertise as well as scientific research to offer customers and partners unique, natural ingredient-based and sustainable solutions in the areas of taste, nutrition and health.\n\nThe Scent & Care segment breaks down into the Fragrance, Cosmetic Ingredients and Aroma Molecules divisions. They produce and sell fragrances, cosmetic ingredients, aroma molecules and mint aromas. The segment has sites in more than 30 countries and markets over 16,000 products in more than 100 countries. \n\nThe combination of the segments Taste, Nutrition & Health and Scent & Care sets us apart from the competition. Through it, we offer our customers a unique portfolio, work in innovative segments and tap new markets.",
+     "foundedYear": 2003,
+     "headquarters": {
+      "city": "Holzminden",
+      "country": "Germany"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://symrise.com/",
+     "title": "Symrise AG"
+    }
+   ],
+   "listItemId": 4,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 7.101
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 4
+  },
+  "t": 7.101
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:rwe",
+   "item": {
+    "company": "RWE",
+    "chief_executive": "Markus Krebber",
+    "head_office_city": "Essen"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "RWE",
+     "workforce": {
+      "total": 15038
+     },
+     "financials": {
+      "fundingLatestRound": {
+       "date": "2026-06-01",
+       "name": "POST_IPO_DEBT"
+      }
+     },
+     "webTraffic": {
+      "countryRank": 15989,
+      "visitsMonthly": 260055
+     },
+     "description": "RWE is leading the way to a modern energy world. With its investment and growth strategy, RWE is contributing significantly to the success of the energy transition and the decarbonisation of the energy system. Around 20,000 employees work for the company in over 20 countries worldwide. RWE is one of the leading companies in the field of renewable energy. RWE is investing billions of euros in expanding its generation portfolio, in particular in offshore and onshore wind, solar energy and batteries. It is perfectly complemented by its global energy trading business. Thanks to its integrated portfolio of renewables, battery storage and flexible generation, as well as its broad project pipeline of possible new builds, RWE is well positioned to address the growing global demand for electricity, particularly driven by further electrification and artificial intelligence. RWE is decarbonising its business in line with the 1.5-degree reduction pathway and will phase out coal by 2030. RWE will be net zero by 2040. Fully in line with the company’s purpose - Our energy for a sustainable life.",
+     "foundedYear": 1898,
+     "headquarters": {
+      "city": "Essen",
+      "country": "Germany"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://group.rwe/",
+     "title": "RWE"
+    }
+   ],
+   "listItemId": 5,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 7.101
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 5
+  },
+  "t": 7.101
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_5132c635c3404bdcab6d092e3cbc983e_2",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "120bb604-35fa-4ab8-807f-22a3530710d3",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_5132c635c3404bdcab6d092e3cbc983e",
+   "output_index": 2
+  },
+  "t": 9.503
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_5132c635c3404bdcab6d092e3cbc983e_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_5132c635c3404bdcab6d092e3cbc983e",
+   "output_index": 2
+  },
+  "t": 9.503
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "http://group.rwe/en/press/statements-and-positions/why-resilience-is-the-decades-defining-challenge/",
+    "title": "Why Resilience Is the Decade’s Defining Challenge",
+    "callId": "120bb604-35fa-4ab8-807f-22a3530710d3"
+   }
+  },
+  "t": 9.503
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.group.rwe/en/investor-relations/dates-and-events/2020-H1",
+    "title": "Results for the first half of 2020",
+    "callId": "120bb604-35fa-4ab8-807f-22a3530710d3"
+   }
+  },
+  "t": 9.503
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://view.group.rwe/en/imprint/",
+    "title": "Imprint | VIEW",
+    "callId": "120bb604-35fa-4ab8-807f-22a3530710d3"
+   }
+  },
+  "t": 9.503
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://view.group.rwe/en/data-protection/",
+    "title": "Privacy Policy",
+    "callId": "120bb604-35fa-4ab8-807f-22a3530710d3"
+   }
+  },
+  "t": 9.503
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.group.rwe/en/investor-relations/dates-and-events/2016-Q3",
+    "title": "Results for the first three quarters of 2016",
+    "callId": "120bb604-35fa-4ab8-807f-22a3530710d3"
+   }
+  },
+  "t": 9.503
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.fresenius.com/management-board",
+    "title": "Management Board | FSE",
+    "callId": "120bb604-35fa-4ab8-807f-22a3530710d3"
+   }
+  },
+  "t": 9.503
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.fresenius.com/de/node/7306",
+    "title": "Michael Sen | FSE",
+    "callId": "120bb604-35fa-4ab8-807f-22a3530710d3"
+   }
+  },
+  "t": 9.504
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.fresenius.com/Imprint",
+    "title": "Imprint | FSE",
+    "callId": "120bb604-35fa-4ab8-807f-22a3530710d3"
+   }
+  },
+  "t": 9.504
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.fresenius.com/group-overview",
+    "title": "Group Overview | FSE",
+    "callId": "120bb604-35fa-4ab8-807f-22a3530710d3"
+   }
+  },
+  "t": 9.504
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.fresenius.com/worldwide",
+    "title": "Worldwide | FSE",
+    "callId": "120bb604-35fa-4ab8-807f-22a3530710d3"
+   }
+  },
+  "t": 9.504
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "120bb604-35fa-4ab8-807f-22a3530710d3"
+  },
+  "t": 9.504
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_5132c635c3404bdcab6d092e3cbc983e_3",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "ad600d92-6db3-44c5-af71-b79290dfbf7e",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_5132c635c3404bdcab6d092e3cbc983e",
+   "output_index": 3
+  },
+  "t": 13.903
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_5132c635c3404bdcab6d092e3cbc983e_3",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_5132c635c3404bdcab6d092e3cbc983e",
+   "output_index": 3
+  },
+  "t": 13.903
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_5132c635c3404bdcab6d092e3cbc983e_4",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "6cec15bf-bd3e-4905-8345-176ebaac1e38",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_5132c635c3404bdcab6d092e3cbc983e",
+   "output_index": 4
+  },
+  "t": 13.903
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_5132c635c3404bdcab6d092e3cbc983e_4",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_5132c635c3404bdcab6d092e3cbc983e",
+   "output_index": 4
+  },
+  "t": 13.903
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_5132c635c3404bdcab6d092e3cbc983e_5",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "a1053576-7e98-4449-a9f0-c19cda837592",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_5132c635c3404bdcab6d092e3cbc983e",
+   "output_index": 5
+  },
+  "t": 13.905
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_5132c635c3404bdcab6d092e3cbc983e_5",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_5132c635c3404bdcab6d092e3cbc983e",
+   "output_index": 5
+  },
+  "t": 13.905
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.airbus.com/en/airbus-contact-us",
+    "title": "Contact us | Airbus",
+    "callId": "a1053576-7e98-4449-a9f0-c19cda837592"
+   }
+  },
+  "t": 13.905
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://mediaassets.airbus.com/pm_38_937_937269-0jjx26umr0.pdf?fileName=airbus-report-of-the-board-of-directors-2025.pdf",
+    "title": "Airbus SE Report of Board of Directors FY 2025",
+    "callId": "a1053576-7e98-4449-a9f0-c19cda837592"
+   }
+  },
+  "t": 13.905
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://stockanalysis.com/quote/epa/AIR/company/",
+    "title": "Airbus SE (EPA:AIR) Company Profile & Description",
+    "callId": "a1053576-7e98-4449-a9f0-c19cda837592"
+   }
+  },
+  "t": 13.905
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.fidelity.co.uk/factsheet-data/factsheet/NL0000235190-airbus-se/profile",
+    "title": "Company Profile | AIR | NL0000235190 | Fidelity",
+    "callId": "a1053576-7e98-4449-a9f0-c19cda837592"
+   }
+  },
+  "t": 13.905
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ammc.ma/sites/default/files/Prospectus_Airbus_004_2020.pdf",
+    "title": "PROSPECTUS",
+    "callId": "a1053576-7e98-4449-a9f0-c19cda837592"
+   }
+  },
+  "t": 13.905
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.airbus.com/en/airbus-contact-us/contact-our-AD-marketing-team",
+    "title": "Contact our AD Marketing team | Airbus",
+    "callId": "a1053576-7e98-4449-a9f0-c19cda837592"
+   }
+  },
+  "t": 13.905
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.siemens.com/en-us/company/global-locations/germany/munich-corporate-headquarters/",
+    "title": "Munich Corporate Headquarters | Siemens",
+    "callId": "6cec15bf-bd3e-4905-8345-176ebaac1e38"
+   }
+  },
+  "t": 13.905
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.siemens.com/en-us/company/leadership/management/",
+    "title": "Management | Siemens",
+    "callId": "6cec15bf-bd3e-4905-8345-176ebaac1e38"
+   }
+  },
+  "t": 13.905
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.siemens.com/en-us/company/region-legal-info/",
+    "title": "Siemens legal information by region | Siemens",
+    "callId": "6cec15bf-bd3e-4905-8345-176ebaac1e38"
+   }
+  },
+  "t": 13.905
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:0f013267-e6fb-4d0a-ae4b-985c772f3adb/HQCOPR202404086902EN.pdf",
+    "title": "Press release: Supervisory Board endorses strategic direction and leadership team of Siemens AG and extends the contract of Roland Busch, President and CEO",
+    "callId": "6cec15bf-bd3e-4905-8345-176ebaac1e38"
+   }
+  },
+  "t": 13.906
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.siemens.com/applications/b09c49eb-3a14-73b3-9f71-e30e3c2dfdbd/assets/pdfs/en/Siemens_Report_FY2025.pdf",
+    "title": "Siemens Report 2025",
+    "callId": "6cec15bf-bd3e-4905-8345-176ebaac1e38"
+   }
+  },
+  "t": 13.906
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:1749a06b-0d6b-4009-a467-6d4c2d24e968/BiographyRolandBuschEN.pdf",
+    "title": "Roland Busch, Dr. rer. nat.",
+    "callId": "6cec15bf-bd3e-4905-8345-176ebaac1e38"
+   }
+  },
+  "t": 13.906
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:1749a06b-0d6b-4009-a467-6d4c2d24e968/BiographyRolandBuschEN_original.pdf",
+    "title": "Roland Busch, Dr. rer. nat.",
+    "callId": "6cec15bf-bd3e-4905-8345-176ebaac1e38"
+   }
+  },
+  "t": 13.906
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://press.siemens.com/global/en/pressrelease/supervisory-board-endorses-strategic-direction-and-leadership-team-siemens-ag-and",
+    "title": "Supervisory Board endorses strategic direction and leadership team of Siemens AG and extends the contract of Roland Busch, President and CEO | Press | Company | Siemens",
+    "callId": "6cec15bf-bd3e-4905-8345-176ebaac1e38"
+   }
+  },
+  "t": 13.907
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:3426920c-476e-4a2f-bcbe-9c168ec835a2/210226-CV-BuschRoland-E.pdf",
+    "title": "Roland Busch, Dr. rer. nat.",
+    "callId": "6cec15bf-bd3e-4905-8345-176ebaac1e38"
+   }
+  },
+  "t": 13.907
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.rwe.com/en/investor-relations/corporate-governance/management-board-and-supervisory-board/dr-markus-krebber/",
+    "title": "Dr Markus Krebber | RWE AG",
+    "callId": "ad600d92-6db3-44c5-af71-b79290dfbf7e"
+   }
+  },
+  "t": 13.907
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.rwe.com/en/investor-relations/corporate-governance/management-board-and-supervisory-board/",
+    "title": "Management Board and Supervisory Board",
+    "callId": "ad600d92-6db3-44c5-af71-b79290dfbf7e"
+   }
+  },
+  "t": 13.907
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.rwe.com/en/press/rwe-ag/2025-07-09-rwe-extends-contract-with-ceo-markus-krebber-until-2031/",
+    "title": "RWE extends contract with CEO Markus Krebber until 2031",
+    "callId": "ad600d92-6db3-44c5-af71-b79290dfbf7e"
+   }
+  },
+  "t": 13.907
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.rwe.com/-/media/RWE/documents/05-investor-relations/finanzkalendar-und-veroeffentlichungen/veroeffentlichungen-und-praesentationen/2026-rwe-corporate-governance-presentation.pdf",
+    "title": "RWE Corporate Governance presentation 2026",
+    "callId": "ad600d92-6db3-44c5-af71-b79290dfbf7e"
+   }
+  },
+  "t": 13.907
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.rwe.com/-/media/RWE/documents/01-der-konzern/purpose-und-strategie/rwe-corporate-presentation.pdf",
+    "title": "RWE Corporate Presentation",
+    "callId": "ad600d92-6db3-44c5-af71-b79290dfbf7e"
+   }
+  },
+  "t": 13.907
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for RWE leadership and headquarters facts",
+   "tool": "search",
+   "callId": "ad600d92-6db3-44c5-af71-b79290dfbf7e"
+  },
+  "t": 13.907
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_5132c635c3404bdcab6d092e3cbc983e_6",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "13b4dd1b-817c-4b6f-9f2e-48f9a29b2acb",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_5132c635c3404bdcab6d092e3cbc983e",
+   "output_index": 6
+  },
+  "t": 19.611
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_5132c635c3404bdcab6d092e3cbc983e_6",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_5132c635c3404bdcab6d092e3cbc983e",
+   "output_index": 6
+  },
+  "t": 19.611
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting contents on RWE, Fresenius, Siemens, and Airbus leadership locations",
+   "tool": "contents",
+   "callId": "13b4dd1b-817c-4b6f-9f2e-48f9a29b2acb"
+  },
+  "t": 19.611
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:mtu aero engines ag",
+   "item": {
+    "company": "MTU Aero Engines AG",
+    "chief_executive": "Johannes Bussmann",
+    "head_office_city": "Munich"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.mtu.de/about-us/corporate-governance/executive-board/",
+     "title": "Executive Board - MTU Aero Engines"
+    },
+    {
+     "url": "https://www.mtu.de/about-us/mtu-worldwide/mtu-aero-engines/",
+     "title": "MTU Aero Engines - MTU Aero Engines"
+    }
+   ],
+   "listItemId": 6,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 22.308
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 6
+  },
+  "t": 22.308
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:symrise ag",
+   "item": {
+    "company": "Symrise AG",
+    "chief_executive": "Jean-Yves Parisot",
+    "head_office_city": "Holzminden"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.symrise.com/our-company/management-and-supervisory-board/",
+     "title": "Management and Supervisory Board - Symrise"
+    },
+    {
+     "url": "https://www.symrise.com/imprint/",
+     "title": "Imprint and contact - Symrise"
+    }
+   ],
+   "listItemId": 4,
+   "provisional": true,
+   "entityVersion": 2
+  },
+  "t": 22.308
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:symrise limited",
+   "item": {
+    "company": "Symrise Limited",
+    "chief_executive": null,
+    "head_office_city": "Marlow"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "SYMRISE LIMITED",
+     "workforce": {
+      "total": 27
+     },
+     "headquarters": {
+      "city": "Marlow",
+      "country": "United Kingdom"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://linkedin.com/company/symrise-limited",
+     "title": "SYMRISE LIMITED"
+    }
+   ],
+   "listItemId": 7,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 22.309
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 7
+  },
+  "t": 22.309
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:symrise s r l",
+   "item": {
+    "company": "Symrise S.R.L.",
+    "chief_executive": null,
+    "head_office_city": "Milan"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "SYMRISE S.R.L.",
+     "workforce": {
+      "total": 15
+     },
+     "description": "LA SOCIETA SVOLGE L ATTIVITA DI PRODUZIONE E COMMERCIO DI ESSENZE NATURALI E S INTETICHE PER PROFUMERIA E COSMETICI DI ESSENZE E DI AROMI PER LIQUORI, SCIROPP I, ACQUE GASSATE, CARAMELLE, PRODOTTI FARMACEUTICI E INDUSTRIA ALIMENTARE IN GEN ERE, DI AROMI PER MANGIMI E TABACCHI, DI DEODORANTI E DISINFETTANTI PER TUTT",
+     "headquarters": {
+      "city": "Milan",
+      "country": "Italy"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://linkedin.com/company/symrise-s.r.l.",
+     "title": "SYMRISE S.R.L."
+    }
+   ],
+   "listItemId": 8,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 22.309
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 8
+  },
+  "t": 22.309
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:rwe ag",
+   "item": {
+    "company": "RWE AG",
+    "chief_executive": "Markus Krebber",
+    "head_office_city": "Essen"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.rwe.com/en/investor-relations/corporate-governance/management-board-and-supervisory-board/dr-markus-krebber/",
+     "title": "Dr Markus Krebber | RWE AG"
+    },
+    {
+     "url": "https://www.rwe.com/en/press/rwe-ag/2025-07-09-rwe-extends-contract-with-ceo-markus-krebber-until-2031/",
+     "title": "RWE extends contract with CEO Markus Krebber until 2031"
+    }
+   ],
+   "listItemId": 9,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 22.309
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 9
+  },
+  "t": 22.309
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:fresenius se co kgaa",
+   "item": {
+    "company": "Fresenius SE & Co. KGaA",
+    "chief_executive": "Michael Sen",
+    "head_office_city": "Bad Homburg"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.fresenius.com/management-board",
+     "title": "Management Board | FSE"
+    },
+    {
+     "url": "https://www.fresenius.com/group-overview",
+     "title": "Group Overview | FSE"
+    }
+   ],
+   "listItemId": 10,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 22.309
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 10
+  },
+  "t": 22.309
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:siemens ag",
+   "item": {
+    "company": "Siemens AG",
+    "chief_executive": "Roland Busch",
+    "head_office_city": "Munich"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.siemens.com/en-us/company/leadership/management/",
+     "title": "Management | Siemens"
+    },
+    {
+     "url": "https://www.siemens.com/en-us/company/global-locations/germany/munich-corporate-headquarters/",
+     "title": "Munich Corporate Headquarters | Siemens"
+    }
+   ],
+   "listItemId": 11,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 22.31
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 11
+  },
+  "t": 22.311
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:airbus se",
+   "item": {
+    "company": "Airbus SE",
+    "chief_executive": "Guillaume Faury",
+    "head_office_city": "Leiden"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://mediaassets.airbus.com/pm_38_937_937269-0jjx26umr0.pdf?fileName=airbus-report-of-the-board-of-directors-2025.pdf",
+     "title": "Airbus SE Report of Board of Directors FY 2025"
+    },
+    {
+     "url": "https://www.airbus.com/en/airbus-contact-us",
+     "title": "Contact us | Airbus"
+    }
+   ],
+   "listItemId": 12,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 22.311
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 12
+  },
+  "t": 22.311
+ },
+ {
+  "event": "agent_run.tool.code_started",
+  "data": {
+   "callId": "a2f834cc-9948-4634-9220-4697c6a4b662"
+  },
+  "t": 22.311
+ },
+ {
+  "event": "agent_run.tool.code_finished",
+  "data": {
+   "callId": "a2f834cc-9948-4634-9220-4697c6a4b662",
+   "status": "ok",
+   "fetches": 0,
+   "searches": 0,
+   "durationMs": 8,
+   "stdoutBytes": 5045
+  },
+  "t": 22.311
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Cross-checking German company leadership and headquarters",
+   "tool": "code",
+   "callId": "a2f834cc-9948-4634-9220-4697c6a4b662"
+  },
+  "t": 22.311
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_5132c635c3404bdcab6d092e3cbc983e_7",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "8133168c-017c-42b8-81e5-5734694ccd72",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_5132c635c3404bdcab6d092e3cbc983e",
+   "output_index": 7
+  },
+  "t": 25.009
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_5132c635c3404bdcab6d092e3cbc983e_7",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_5132c635c3404bdcab6d092e3cbc983e",
+   "output_index": 7
+  },
+  "t": 25.009
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_5132c635c3404bdcab6d092e3cbc983e_8",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "3e11398d-2a9e-4576-a34b-9e105a12982a",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_5132c635c3404bdcab6d092e3cbc983e",
+   "output_index": 8
+  },
+  "t": 25.009
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_5132c635c3404bdcab6d092e3cbc983e_8",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_5132c635c3404bdcab6d092e3cbc983e",
+   "output_index": 8
+  },
+  "t": 25.009
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting MTU and Symrise leadership and headquarters details",
+   "tool": "contents",
+   "callId": "8133168c-017c-42b8-81e5-5734694ccd72"
+  },
+  "t": 25.009
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:mtu aero engines",
+   "item": {
+    "company": "MTU Aero Engines",
+    "chief_executive": "Dr. Johannes Bussmann",
+    "head_office_city": "Munich"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.mtu.de/about-us/corporate-governance/executive-board/",
+     "title": "Executive Board - MTU Aero Engines"
+    },
+    {
+     "url": "https://www.mtu.de/about-us/mtu-worldwide/mtu-aero-engines/",
+     "title": "MTU Aero Engines - MTU Aero Engines"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 29.91
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:symrise",
+   "item": {
+    "company": "Symrise",
+    "chief_executive": "Dr. Jean-Yves Parisot",
+    "head_office_city": "Holzminden"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.symrise.com/our-company/management-and-supervisory-board/",
+     "title": "Management and Supervisory Board - Symrise"
+    },
+    {
+     "url": "https://www.symrise.com/our-company/global-locations/",
+     "title": "Global locations - Across the globe - Symrise"
+    }
+   ],
+   "listItemId": 13,
+   "provisional": false,
+   "entityVersion": 1
+  },
+  "t": 29.91
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 13
+  },
+  "t": 29.91
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:rwe",
+   "item": {
+    "company": "RWE",
+    "chief_executive": "Dr. Markus Krebber",
+    "head_office_city": "Essen"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.rwe.com/en/investor-relations/corporate-governance/management-board-and-supervisory-board/dr-markus-krebber/",
+     "title": "Dr Markus Krebber | RWE AG"
+    },
+    {
+     "url": "https://www.rwe.com/en/the-group/rwe-ag/",
+     "title": "RWE AG"
+    }
+   ],
+   "listItemId": 5,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 29.911
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:fresenius",
+   "item": {
+    "company": "Fresenius",
+    "chief_executive": "Michael Sen",
+    "head_office_city": "Bad Homburg vor der Höhe"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.fresenius.com/management-board",
+     "title": "Management Board | FSE"
+    }
+   ],
+   "listItemId": 14,
+   "provisional": false,
+   "entityVersion": 1
+  },
+  "t": 29.911
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 14
+  },
+  "t": 29.911
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:siemens",
+   "item": {
+    "company": "Siemens",
+    "chief_executive": "Roland Busch",
+    "head_office_city": "Munich"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.siemens.com/en-us/company/leadership/management/",
+     "title": "Management | Siemens"
+    },
+    {
+     "url": "https://www.siemens.com/en-us/company/global-locations/germany/munich-corporate-headquarters/",
+     "title": "Munich Corporate Headquarters | Siemens"
+    }
+   ],
+   "listItemId": 15,
+   "provisional": false,
+   "entityVersion": 1
+  },
+  "t": 29.911
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 15
+  },
+  "t": 29.911
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:airbus",
+   "item": {
+    "company": "Airbus",
+    "chief_executive": "Guillaume Faury",
+    "head_office_city": "Leiden"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.airbus.com/en/about-us/our-governance/guillaume-faury",
+     "title": "Guillaume Faury | Airbus"
+    },
+    {
+     "url": "https://www.airbus.com/en/airbus-contact-us",
+     "title": "Contact us | Airbus"
+    }
+   ],
+   "listItemId": 16,
+   "provisional": false,
+   "entityVersion": 1
+  },
+  "t": 29.911
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 16
+  },
+  "t": 29.911
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 2,
+   "entityVersion": 2
+  },
+  "t": 29.911
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 15
+  },
+  "t": 29.911
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 3,
+   "entityVersion": 2
+  },
+  "t": 29.911
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 14
+  },
+  "t": 29.911
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 4,
+   "entityVersion": 3
+  },
+  "t": 29.911
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 13
+  },
+  "t": 29.911
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 6,
+   "entityVersion": 2
+  },
+  "t": 29.911
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 12
+  },
+  "t": 29.911
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 7,
+   "entityVersion": 2
+  },
+  "t": 29.911
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 11
+  },
+  "t": 29.911
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 8,
+   "entityVersion": 2
+  },
+  "t": 29.911
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 10
+  },
+  "t": 29.911
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 9,
+   "entityVersion": 2
+  },
+  "t": 29.911
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 9
+  },
+  "t": 29.911
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 10,
+   "entityVersion": 2
+  },
+  "t": 29.911
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 8
+  },
+  "t": 29.911
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 11,
+   "entityVersion": 2
+  },
+  "t": 29.911
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 7
+  },
+  "t": 29.911
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 12,
+   "entityVersion": 2
+  },
+  "t": 29.911
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 6
+  },
+  "t": 29.911
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_5132c635c3404bdcab6d092e3cbc983e",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "",
+    "grounding": [
+     {
+      "field": "structured.rows[0]",
+      "citations": [
+       {
+        "url": "https://www.mtu.de/about-us/corporate-governance/executive-board/",
+        "title": "Executive Board - MTU Aero Engines"
+       },
+       {
+        "url": "https://www.mtu.de/about-us/mtu-worldwide/mtu-aero-engines/",
+        "title": "MTU Aero Engines - MTU Aero Engines"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[1]",
+      "citations": [
+       {
+        "url": "https://www.symrise.com/our-company/management-and-supervisory-board/",
+        "title": "Management and Supervisory Board - Symrise"
+       },
+       {
+        "url": "https://www.symrise.com/our-company/global-locations/",
+        "title": "Global locations - Across the globe - Symrise"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[2]",
+      "citations": [
+       {
+        "url": "https://www.rwe.com/en/investor-relations/corporate-governance/management-board-and-supervisory-board/dr-markus-krebber/",
+        "title": "Dr Markus Krebber | RWE AG"
+       },
+       {
+        "url": "https://www.rwe.com/en/the-group/rwe-ag/",
+        "title": "RWE AG"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[3]",
+      "citations": [
+       {
+        "url": "https://www.fresenius.com/management-board",
+        "title": "Management Board | FSE"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[4]",
+      "citations": [
+       {
+        "url": "https://www.siemens.com/en-us/company/leadership/management/",
+        "title": "Management | Siemens"
+       },
+       {
+        "url": "https://www.siemens.com/en-us/company/global-locations/germany/munich-corporate-headquarters/",
+        "title": "Munich Corporate Headquarters | Siemens"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[5]",
+      "citations": [
+       {
+        "url": "https://www.airbus.com/en/about-us/our-governance/guillaume-faury",
+        "title": "Guillaume Faury | Airbus"
+       },
+       {
+        "url": "https://www.airbus.com/en/airbus-contact-us",
+        "title": "Contact us | Airbus"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "rows": [
+      {
+       "company": "MTU Aero Engines",
+       "chief_executive": "Dr. Johannes Bussmann",
+       "head_office_city": "Munich"
+      },
+      {
+       "company": "Symrise",
+       "chief_executive": "Dr. Jean-Yves Parisot",
+       "head_office_city": "Holzminden"
+      },
+      {
+       "company": "RWE",
+       "chief_executive": "Dr. Markus Krebber",
+       "head_office_city": "Essen"
+      },
+      {
+       "company": "Fresenius",
+       "chief_executive": "Michael Sen",
+       "head_office_city": "Bad Homburg vor der Höhe"
+      },
+      {
+       "company": "Siemens",
+       "chief_executive": "Roland Busch",
+       "head_office_city": "Munich"
+      },
+      {
+       "company": "Airbus",
+       "chief_executive": "Guillaume Faury",
+       "head_office_city": "Leiden"
+      }
+     ]
+    }
+   },
+   "status": "completed",
+   "request": {
+    "input": {
+     "data": [
+      {
+       "company": "MTU Aero Engines"
+      },
+      {
+       "company": "Symrise"
+      },
+      {
+       "company": "RWE"
+      },
+      {
+       "company": "Fresenius"
+      },
+      {
+       "company": "Siemens"
+      },
+      {
+       "company": "Airbus"
+      }
+     ]
+    },
+    "query": "For each company, find the name of its chief executive and the city of its head office.",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "rows"
+     ],
+     "properties": {
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "company",
+         "chief_executive",
+         "head_office_city"
+        ],
+        "properties": {
+         "company": {
+          "type": "string"
+         },
+         "chief_executive": {
+          "type": [
+           "string",
+           "null"
+          ]
+         },
+         "head_office_city": {
+          "type": [
+           "string",
+           "null"
+          ]
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:14:03.796Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:14:33.135Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 29.912
+ }
+]

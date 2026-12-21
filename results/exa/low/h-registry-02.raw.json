@@ -1,0 +1,108 @@
+{
+ "id": "agent_run_1e5e7cfe034b4e65848a76ba210d5820",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Chapsvision's registered details are: SIREN 851035329, registered office postal code 92150 (Suresnes), and creation date 2019-05-16.",
+  "grounding": [
+   {
+    "field": "structured.siren",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/851035329",
+      "title": "CHAPSVISION"
+     },
+     {
+      "url": "https://exa.ai/library/organization/0zrccm953rf",
+      "title": "ChapsVision"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.registered_office_postal_code",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/etablissement/85103532900024",
+      "title": "Siège social - CHAPSVISION à 92150 SURESNES - SIRET 851 035 329 00024 | L’Annuaire des Entreprises"
+     },
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/851035329",
+      "title": "CHAPSVISION"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.creation_date",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/851035329",
+      "title": "CHAPSVISION"
+     },
+     {
+      "url": "https://exa.ai/library/organization/0zrccm953rf",
+      "title": "ChapsVision"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "siren": "851035329",
+   "creation_date": "2019-05-16",
+   "registered_office_postal_code": "92150"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company Chapsvision?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "siren",
+    "registered_office_postal_code",
+    "creation_date"
+   ],
+   "properties": {
+    "siren": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "9 digits"
+    },
+    "creation_date": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "YYYY-MM-DD"
+    },
+    "registered_office_postal_code": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:07:50.612Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:07:57.643Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

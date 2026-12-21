@@ -1,0 +1,198 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "h-enrich-08",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "TotalEnergies",
+    "chief_executive": "Patrick Pouyanné",
+    "head_office_city": "Paris La Défense"
+   },
+   {
+    "company": "Safran",
+    "chief_executive": "Olivier Andries",
+    "head_office_city": "Paris"
+   },
+   {
+    "company": "Société Générale",
+    "chief_executive": null,
+    "head_office_city": "Nanterre"
+   },
+   {
+    "company": "Air Liquide",
+    "chief_executive": "François Jackow",
+    "head_office_city": "Paris"
+   },
+   {
+    "company": "Airbus",
+    "chief_executive": "Lars Wagner",
+    "head_office_city": "Toulouse"
+   },
+   {
+    "company": "Bureau Veritas",
+    "chief_executive": "Hinda Gharbi",
+    "head_office_city": "Neuilly-sur-Seine"
+   }
+  ]
+ },
+ "text": "TotalEnergies: CEO Patrick Pouyanné, head office in Paris La Défense. Air Liquide: CEO François Jackow, head office in Paris. Airbus: head office in Toulouse (confirmed); CEO Lars Wagner is unconfirmed, as support is undated or older than 12 months. Bureau Veritas: head office in Neuilly-sur-Seine (confirmed); CEO Hinda Gharbi is unconfirmed, as support is undated or older than 12 months. Safran: CEO Olivier Andries and head office in Paris are unconfirmed, resting on one unofficial source each (medium confidence). Société Générale: no page supported a CEO, so that question has no answer; its head office city Nanterre is unconfirmed, as sources disagree and neither date nor officialness settles it (low confidence).",
+ "fields": {
+  "rows[0].company": {
+   "value": "TotalEnergies",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Patrick Pouyanné",
+   "confidence": "high",
+   "citations": [
+    "https://totalenergies.com/newsroom/brazil-totalenergies-increases-its-stake-from-34-to-49-in-casa-dos-ventos-brazils-no1-wind-power-company/?lang=eng"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Paris La Défense",
+   "confidence": "high",
+   "citations": [
+    "https://fondation.totalenergies.com/en/legal"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Safran",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Olivier Andries",
+   "confidence": "medium",
+   "citations": [
+    "https://www.webdisclosure.com/press-release/safran-epa-saf-safran-governance-board-of-directors-decisions-concerning-the-chairman-and-chief-executive-officer-tjzalenjOqe"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Paris",
+   "confidence": "medium",
+   "citations": [
+    "https://graphiq.ai/dossier/safran"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Société Générale",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].head_office_city": {
+   "value": "Nanterre",
+   "confidence": "low",
+   "citations": [
+    "https://newikis.com/en/Soci%C3%A9t%C3%A9_G%C3%A9n%C3%A9rale"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "Air Liquide",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "François Jackow",
+   "confidence": "high",
+   "citations": [
+    "https://www.airliquide.com/group/press-releases-news/2026-07-28/h1-2026-results-acceleration-second-quarter-air-liquide-combines-growth-continuous-performance",
+    "https://factrail.ai/organizations/air-liquide"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Paris",
+   "confidence": "high",
+   "citations": [
+    "https://www.airliquide.com/about-air-liquide"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Airbus",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Lars Wagner",
+   "confidence": "medium",
+   "citations": [
+    "https://www.airdatanews.com/airbus-announces-new-ceo-of-commercial-aircraft/"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "Toulouse",
+   "confidence": "high",
+   "citations": [
+    "https://www.airbus.com/en/about-us/our-worldwide-presence/airbus-in-europe/airbus-in-france"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Bureau Veritas",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Hinda Gharbi",
+   "confidence": "medium",
+   "citations": [
+    "https://group.bureauveritas.com/newsroom/changes-bureau-veritas-corporate-governance"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Neuilly-sur-Seine",
+   "confidence": "high",
+   "citations": [
+    "https://lydiaa.bnb.dweb3.wtf/wiki/Bureau_Veritas.html",
+    "https://www.cbinsights.com/company/bureau-veritas"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.020248,
+ "seconds": 21.01,
+ "raw_path": "results/linkup/low/h-enrich-08.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-191041-080888",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 27030,
+   "outputTokens": 5090
+  },
+  "cost_split": {
+   "total": 0.020248,
+   "linkup": 0.015,
+   "model": 0.005248
+  },
+  "agent_status": "completed"
+ }
+}

@@ -1,0 +1,446 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_7aec837a79da40f3ae4b782424eb1ea9",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:15:43.733Z"
+  },
+  "t": 0.228
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_7aec837a79da40f3ae4b782424eb1ea9",
+   "status": "running"
+  },
+  "t": 0.228
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_7aec837a79da40f3ae4b782424eb1ea9_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "f2993c5e-67c8-4c00-90e2-d48bf7bce238",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_7aec837a79da40f3ae4b782424eb1ea9",
+   "output_index": 0
+  },
+  "t": 4.501
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_7aec837a79da40f3ae4b782424eb1ea9_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_7aec837a79da40f3ae4b782424eb1ea9",
+   "output_index": 0
+  },
+  "t": 4.501
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_7aec837a79da40f3ae4b782424eb1ea9_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "78d867e6-aede-4071-9c39-77a204c6b859",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_7aec837a79da40f3ae4b782424eb1ea9",
+   "output_index": 1
+  },
+  "t": 4.501
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_7aec837a79da40f3ae4b782424eb1ea9_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_7aec837a79da40f3ae4b782424eb1ea9",
+   "output_index": 1
+  },
+  "t": 4.501
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://avanade.com/",
+    "title": "Avanade",
+    "callId": "78d867e6-aede-4071-9c39-77a204c6b859"
+   }
+  },
+  "t": 4.502
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/altius-data",
+    "title": "Altius (now Avanade)",
+    "callId": "78d867e6-aede-4071-9c39-77a204c6b859"
+   }
+  },
+  "t": 4.502
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/elogic",
+    "title": "eLogic (now Avanade)",
+    "callId": "78d867e6-aede-4071-9c39-77a204c6b859"
+   }
+  },
+  "t": 4.502
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/infusion-development",
+    "title": "Infusion (now Avanade)",
+    "callId": "78d867e6-aede-4071-9c39-77a204c6b859"
+   }
+  },
+  "t": 4.502
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/alnamic-ag",
+    "title": "alnamic AG (now Avanade)",
+    "callId": "78d867e6-aede-4071-9c39-77a204c6b859"
+   }
+  },
+  "t": 4.502
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://robiquity.com/",
+    "title": "Robiquity",
+    "callId": "78d867e6-aede-4071-9c39-77a204c6b859"
+   }
+  },
+  "t": 4.502
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/nv39l309n8g",
+    "title": "Avanade",
+    "callId": "78d867e6-aede-4071-9c39-77a204c6b859"
+   }
+  },
+  "t": 4.502
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://quantiq.com/",
+    "title": "QUANTIQ (now Avanade)",
+    "callId": "78d867e6-aede-4071-9c39-77a204c6b859"
+   }
+  },
+  "t": 4.502
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.avanade.com/en/newsroom/avanade-to-acquire-robiquity",
+    "title": "Avanade acquires Robiquity | Avanade",
+    "callId": "f2993c5e-67c8-4c00-90e2-d48bf7bce238"
+   }
+  },
+  "t": 4.502
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.avanade.com/en-gb/newsroom/avanade-to-acquire-robiquity",
+    "title": "Avanade acquires Robiquity | Avanade United Kingdom",
+    "callId": "f2993c5e-67c8-4c00-90e2-d48bf7bce238"
+   }
+  },
+  "t": 4.502
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.thecaptable.co.uk/article/avanade-agrees-to-buy-manchester-s-robiquity-four-years-after-growth-capital-partners-backed-the-automation-firm",
+    "title": "Avanade agrees to buy Manchester's Robiquity four years after Growth Capital Partners backed the automation firm | The Cap Table",
+    "callId": "f2993c5e-67c8-4c00-90e2-d48bf7bce238"
+   }
+  },
+  "t": 4.502
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.robiquity.com/news/avanade-to-acquire-robiquity",
+    "title": "Avanade Acquires Robiquity, Bringing AI-First Automation to More UK Businesses at Speed and Scale — Robiquity",
+    "callId": "f2993c5e-67c8-4c00-90e2-d48bf7bce238"
+   }
+  },
+  "t": 4.502
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.prolificnorth.co.uk/news/microsoft-founded-london-tech-firm-acquires-manchester-ai-specialist/",
+    "title": "Microsoft-founded London tech firm acquires Manchester AI specialist - Prolific North",
+    "callId": "f2993c5e-67c8-4c00-90e2-d48bf7bce238"
+   }
+  },
+  "t": 4.502
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.squirepattonboggs.com/news/squire-patton-boggs-advises-shareholders-of-robiquity-on-sale-to-avanade/",
+    "title": "Squire Patton Boggs Advises Shareholders of Robiquity on Sale to Avanade | News | Squire Patton Boggs",
+    "callId": "f2993c5e-67c8-4c00-90e2-d48bf7bce238"
+   }
+  },
+  "t": 4.502
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.growthcapital.co.uk/portfolio-news/gcp-signs-agreement-to-realise-its-investment-in-robiquity-to-avanade/",
+    "title": "GCP signs agreement to realise its investment in Robiquity to Avanade - GCP",
+    "callId": "f2993c5e-67c8-4c00-90e2-d48bf7bce238"
+   }
+  },
+  "t": 4.502
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.itpro.com/business/acquisition/avanade-to-expand-ai-and-automation-capabilities-with-robiquity-acquisition",
+    "title": "Avanade to expand AI and automation capabilities with Robiquity acquisition | ChannelPro",
+    "callId": "f2993c5e-67c8-4c00-90e2-d48bf7bce238"
+   }
+  },
+  "t": 4.502
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.enterprisetimes.co.uk/2026/11/11/avanade-targets-uk-ai-automation-with-robiquity-deal/",
+    "title": "Avanade Targets UK AI Automation with Robiquity Deal -",
+    "callId": "f2993c5e-67c8-4c00-90e2-d48bf7bce238"
+   }
+  },
+  "t": 4.502
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Avanade’s Robiquity acquisition price",
+   "tool": "search",
+   "callId": "f2993c5e-67c8-4c00-90e2-d48bf7bce238"
+  },
+  "t": 4.502
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_7aec837a79da40f3ae4b782424eb1ea9_2",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "c29db105-15e8-421e-9469-483b3e3ac742",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_7aec837a79da40f3ae4b782424eb1ea9",
+   "output_index": 2
+  },
+  "t": 7.923
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_7aec837a79da40f3ae4b782424eb1ea9_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_7aec837a79da40f3ae4b782424eb1ea9",
+   "output_index": 2
+  },
+  "t": 7.923
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_7aec837a79da40f3ae4b782424eb1ea9_3",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "9266b279-bdbc-4383-9d98-5de0d4d4e916",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_7aec837a79da40f3ae4b782424eb1ea9",
+   "output_index": 3
+  },
+  "t": 7.923
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_7aec837a79da40f3ae4b782424eb1ea9_3",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_7aec837a79da40f3ae4b782424eb1ea9",
+   "output_index": 3
+  },
+  "t": 7.923
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.avanade.com/en/newsroom/avanade-to-acquire-robiquity",
+    "title": "Avanade acquires Robiquity | Avanade",
+    "callId": "c29db105-15e8-421e-9469-483b3e3ac742"
+   }
+  },
+  "t": 7.923
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.thecaptable.co.uk/article/avanade-agrees-to-buy-manchester-s-robiquity-four-years-after-growth-capital-partners-backed-the-automation-firm",
+    "title": "Avanade agrees to buy Manchester's Robiquity four years after Growth Capital Partners backed the automation firm | The Cap Table",
+    "callId": "c29db105-15e8-421e-9469-483b3e3ac742"
+   }
+  },
+  "t": 7.923
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.privateequityinternational.com/growth-capital-partners-backed-automation-firm-robiquity-agrees-sale-to-avanade/",
+    "title": "Growth Capital Partners-backed automation firm Robiquity agrees sale to Avanade",
+    "callId": "9266b279-bdbc-4383-9d98-5de0d4d4e916"
+   }
+  },
+  "t": 7.923
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.growthcapital.co.uk/portfolio-news/gcp-signs-agreement-to-realise-its-investment-in-robiquity-to-avanade/",
+    "title": "GCP signs agreement to realise its investment in Robiquity to Avanade - GCP",
+    "callId": "9266b279-bdbc-4383-9d98-5de0d4d4e916"
+   }
+  },
+  "t": 7.923
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting contents on Avanade’s Robiquity acquisition terms",
+   "tool": "contents",
+   "callId": "c29db105-15e8-421e-9469-483b3e3ac742"
+  },
+  "t": 7.923
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_7aec837a79da40f3ae4b782424eb1ea9",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Avanade and independent reporting stated that the financial terms of the Robiquity acquisition were not disclosed, so no purchase price is publicly available.",
+    "grounding": [
+     {
+      "field": "structured.purchase_price",
+      "citations": [
+       {
+        "url": "https://www.avanade.com/en/newsroom/avanade-to-acquire-robiquity",
+        "title": "Avanade acquires Robiquity | Avanade"
+       },
+       {
+        "url": "https://www.thecaptable.co.uk/article/avanade-agrees-to-buy-manchester-s-robiquity-four-years-after-growth-capital-partners-backed-the-automation-firm",
+        "title": "Avanade agrees to buy Manchester's Robiquity four years after Growth Capital Partners backed the automation firm"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "purchase_price": "Undisclosed"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "How much did Avanade pay to acquire Robiquity?",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "purchase_price"
+     ],
+     "properties": {
+      "purchase_price": {
+       "type": [
+        "string",
+        "null"
+       ]
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:15:43.733Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:15:53.012Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 9.633
+ }
+]

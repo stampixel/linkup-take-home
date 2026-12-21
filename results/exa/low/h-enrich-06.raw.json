@@ -1,0 +1,199 @@
+{
+ "id": "agent_run_b28dcc08659a4bf295f027851c2a4374",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "For the six requested companies, the chief executive and head-office city are: MTU Aero Engines — Johannes Bußmann, Munich; Symrise — Jean-Yves Parisot, Holzminden; RWE — Markus Krebber, Essen; Fresenius — Michael Sen, Bad Homburg vor der Höhe; Siemens — Roland Busch, Munich; Airbus — Guillaume Faury, Leiden (legal headquarters; operational headquarters is in Blagnac).",
+  "grounding": [
+   {
+    "field": "structured.rows[0]",
+    "citations": [
+     {
+      "url": "https://mtu.de/",
+      "title": "MTU Aero Engines"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1]",
+    "citations": [
+     {
+      "url": "https://symrise.com/",
+      "title": "Symrise AG"
+     },
+     {
+      "url": "https://www.symrise.com/our-company/management-and-supervisory-board/",
+      "title": "Management and Supervisory Board - Symrise"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2]",
+    "citations": [
+     {
+      "url": "https://group.rwe/",
+      "title": "RWE"
+     },
+     {
+      "url": "https://www.rwe.com/en/press/rwe-ag/2025-07-09-rwe-extends-contract-with-ceo-markus-krebber-until-2031/",
+      "title": "RWE extends contract with CEO Markus Krebber until 2031"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3]",
+    "citations": [
+     {
+      "url": "https://fresenius.com/",
+      "title": "Fresenius Group"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[4]",
+    "citations": [
+     {
+      "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:d1612b6e-ad6f-4d5c-b047-0799da13cd05/siemens-annual-report-2026.pdf",
+      "title": "Siemens Report 2026"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Siemens",
+      "title": "Siemens"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[5]",
+    "citations": [
+     {
+      "url": "https://en.wikipedia.org/wiki/Airbus",
+      "title": "Airbus"
+     },
+     {
+      "url": "https://www.airbus.com/en/about-us/our-governance/guillaume-faury",
+      "title": "Guillaume Faury | Airbus"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "company": "MTU Aero Engines",
+     "chief_executive": "Johannes Bußmann",
+     "head_office_city": "Munich"
+    },
+    {
+     "company": "Symrise",
+     "chief_executive": "Jean-Yves Parisot",
+     "head_office_city": "Holzminden"
+    },
+    {
+     "company": "RWE",
+     "chief_executive": "Markus Krebber",
+     "head_office_city": "Essen"
+    },
+    {
+     "company": "Fresenius",
+     "chief_executive": "Michael Sen",
+     "head_office_city": "Bad Homburg vor der Höhe"
+    },
+    {
+     "company": "Siemens",
+     "chief_executive": "Roland Busch",
+     "head_office_city": "Munich"
+    },
+    {
+     "company": "Airbus",
+     "chief_executive": "Guillaume Faury",
+     "head_office_city": "Leiden"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "company": "MTU Aero Engines"
+    },
+    {
+     "company": "Symrise"
+    },
+    {
+     "company": "RWE"
+    },
+    {
+     "company": "Fresenius"
+    },
+    {
+     "company": "Siemens"
+    },
+    {
+     "company": "Airbus"
+    }
+   ]
+  },
+  "query": "For each company, find the name of its chief executive and the city of its head office.",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "rows"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "company",
+       "chief_executive",
+       "head_office_city"
+      ],
+      "properties": {
+       "company": {
+        "type": "string"
+       },
+       "chief_executive": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "head_office_city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:08:42.613Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:08:55.399Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

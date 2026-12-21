@@ -1,0 +1,144 @@
+{
+ "id": "agent_run_450d44a2a7bd40bd9d244329c8f36998",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 60,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 2
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "",
+  "grounding": [
+   {
+    "field": "structured.members[0]",
+    "citations": [
+     {
+      "url": "https://www.bundesbank.de/resource/blob/618334/ba851d6be77b31b957b8919cfa085b77/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.members[1]",
+    "citations": [
+     {
+      "url": "https://www.bundesbank.de/resource/blob/618334/ba851d6be77b31b957b8919cfa085b77/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.members[2]",
+    "citations": [
+     {
+      "url": "https://www.bundesbank.de/resource/blob/618334/ba851d6be77b31b957b8919cfa085b77/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.members[3]",
+    "citations": [
+     {
+      "url": "https://www.bundesbank.de/resource/blob/618334/ba851d6be77b31b957b8919cfa085b77/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.members[4]",
+    "citations": [
+     {
+      "url": "https://www.bundesbank.de/resource/blob/618334/ba851d6be77b31b957b8919cfa085b77/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.members[5]",
+    "citations": [
+     {
+      "url": "https://www.bundesbank.de/resource/blob/618334/ba851d6be77b31b957b8919cfa085b77/472B63F073F071307366337C94F8C870/organisationsplan-der-zentrale-data.pdf"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "members": [
+    {
+     "name": "Joachim Nagel",
+     "role": "President"
+    },
+    {
+     "name": "Sabine Mauderer",
+     "role": "First Deputy Governor"
+    },
+    {
+     "name": "Lutz Lienenkämper",
+     "role": "Member"
+    },
+    {
+     "name": "Michael Theurer",
+     "role": "Member"
+    },
+    {
+     "name": "Fritzi Köhler-Geib",
+     "role": "Member"
+    },
+    {
+     "name": "Philipp Nimmermann",
+     "role": "Member"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Who are the current members of the Executive Board of the Deutsche Bundesbank as of 20 December 2026? Give each member and their role on the board (President, First Deputy Governor, or Member).",
+  "effort": "high",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "members"
+   ],
+   "properties": {
+    "members": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "name",
+       "role"
+      ],
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "role": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "President, First Deputy Governor, or Member"
+       }
+      }
+     },
+     "maxItems": 12
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:16:30.951Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:16:43.657Z",
+ "costDollars": {
+  "total": 0.5,
+  "emails": 0,
+  "search": 0.3,
+  "agentCompute": 0.2,
+  "phoneNumbers": 0
+ }
+}

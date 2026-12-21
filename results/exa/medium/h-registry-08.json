@@ -1,0 +1,53 @@
+{
+ "system": "exa",
+ "effort": "medium",
+ "task_id": "h-registry-08",
+ "status": "completed",
+ "structured": {
+  "seat_city": "München",
+  "register_court": "Amtsgericht München",
+  "register_number": "HRB 293304"
+ },
+ "text": "ATOSS Software SE is registered with the Amtsgericht München under HRB 293304, and its registered seat is München.",
+ "fields": {
+  "seat_city": {
+   "value": "München",
+   "confidence": "high",
+   "citations": [
+    "https://www.atoss.com/de/impressum"
+   ],
+   "granularity": "field"
+  },
+  "register_court": {
+   "value": "Amtsgericht München",
+   "confidence": "high",
+   "citations": [
+    "https://www.atoss.com/de/impressum"
+   ],
+   "granularity": "field"
+  },
+  "register_number": {
+   "value": "HRB 293304",
+   "confidence": "high",
+   "citations": [
+    "https://www.atoss.com/de/impressum"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.1,
+ "seconds": 8.536340916063637,
+ "raw_path": "results/exa/medium/h-registry-08.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_285aee9cc639495eb44d670d6808e620",
+  "usage": {
+   "emails": 0,
+   "searches": 12,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.4
+  },
+  "events_path": "results/exa/medium/h-registry-08.events.json"
+ }
+}

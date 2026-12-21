@@ -1,0 +1,222 @@
+{
+ "id": "20261220-191151-b63ec6",
+ "query": "For each person, find where they work now and their current job title.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Patrick O'Kain (formerly at Borderless Capital) now works at SVRN, Inc. as Chief Operating Officer. Allan Camhi (formerly at Tanium) now works at iboss as Vice President, Americas Sales. David Cooperman (formerly at Hunter Douglas) now works at Bazooka Brands as Chief Financial Officer. Alexander Barnett (formerly at Core Education Services) now works at the National Association for Healthcare Quality (NAHQ) as Chief Financial Officer.",
+  "structured": {
+   "rows": [
+    {
+     "person": "Patrick O'Kain",
+     "previously_at": "Borderless Capital",
+     "current_employer": "SVRN, Inc.",
+     "current_title": "Chief Operating Officer"
+    },
+    {
+     "person": "Allan Camhi",
+     "previously_at": "Tanium",
+     "current_employer": "iboss",
+     "current_title": "Vice President, Americas Sales"
+    },
+    {
+     "person": "David Cooperman",
+     "previously_at": "Hunter Douglas",
+     "current_employer": "Bazooka Brands",
+     "current_title": "Chief Financial Officer"
+    },
+    {
+     "person": "Alexander Barnett",
+     "previously_at": "Core Education Services",
+     "current_employer": "National Association for Healthcare Quality (NAHQ)",
+     "current_title": "Chief Financial Officer"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://br.advfn.com/noticias/EDGAR2/2026/artigo/99634786",
+      "title": "Form 6-K - Report of foreign issuer [Rules 13a-16 and 15d-16]",
+      "published": "2026-11-04",
+      "quote": "SVRN, Inc. (NASDAQ: SVRN) today announced the appointment of Patrick O’Kain as Chief Operating Officer, effective November 3, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://br.advfn.com/noticias/EDGAR2/2026/artigo/99634786",
+      "title": "Form 6-K - Report of foreign issuer [Rules 13a-16 and 15d-16]",
+      "published": "2026-11-04",
+      "quote": "SVRN, Inc. (NASDAQ: SVRN) today announced the appointment of Patrick O’Kain as Chief Operating Officer, effective November 3, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/iboss-appoints-allan-camhi-as-vice-president-americas-sales-302958238.html",
+      "title": "iboss Appoints Allan Camhi as Vice President, Americas Sales",
+      "published": "2026-12-04",
+      "quote": "He joins iboss from Tanium, where he was Vice President of Sales, Strategic and Enterprise."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/iboss-appoints-allan-camhi-as-vice-president-americas-sales-302958238.html",
+      "title": "iboss Appoints Allan Camhi as Vice President, Americas Sales",
+      "published": "2026-12-04",
+      "quote": "iboss today announced the appointment of Allan Camhi as Vice President, Americas Sales."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/bazooka-brands-appoints-david-cooperman-as-chief-financial-officer-302959798.html",
+      "title": "Bazooka Brands Appoints David Cooperman as Chief Financial Officer",
+      "published": "2026-12-08",
+      "quote": "NEW YORK, Dec. 8, 2026 /PRNewswire/ -- Bazooka Brands, the iconic confectionery company behind some of America's most beloved candy and gum brands, today announced the appointment of David Cooperman as Chief Financial Officer, effective November 10, 2026."
+     },
+     {
+      "url": "https://fairsonline.org/bazooka-brands-names-david-cooperman-cfo-hunter-douglas",
+      "title": "Bazooka Brands names David Cooperman CFO from Hunter Douglas | FairsOnline",
+      "published": "2026-12-08",
+      "quote": "Bazooka Brands has appointed David Cooperman as Chief Financial Officer, effective November 10, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/bazooka-brands-appoints-david-cooperman-as-chief-financial-officer-302959798.html",
+      "title": "Bazooka Brands Appoints David Cooperman as Chief Financial Officer",
+      "published": "2026-12-08",
+      "quote": "today announced the appointment of David Cooperman as Chief Financial Officer, effective November 10, 2026."
+     },
+     {
+      "url": "https://fairsonline.org/bazooka-brands-names-david-cooperman-cfo-hunter-douglas",
+      "title": "Bazooka Brands names David Cooperman CFO from Hunter Douglas | FairsOnline",
+      "published": "2026-12-08",
+      "quote": "Bazooka Brands has appointed David Cooperman as Chief Financial Officer, effective November 10, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/nahq-welcomes-alexander-barnett-as-chief-financial-officer-302967000.html",
+      "title": "NAHQ Welcomes Alexander Barnett as Chief Financial Officer",
+      "published": "2026-12-14",
+      "quote": "CHICAGO, Dec. 14, 2026 /PRNewswire/ -- The National Association for Healthcare Quality® (NAHQ®), the organization dedicated to advancing healthcare quality and patient safety, today announced that Alexander Barnett will join the organization as Chief Financial Officer, effective December 14, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://signalnewsbinghamton.com/press-releases/168010/nahq-welcomes-alexander-barnett-as-chief-financial-officer/",
+      "title": "NAHQ Welcomes Alexander Barnett as Chief Financial Officer - SignalNews Binghamton",
+      "published": "2026-12-14",
+      "quote": "today announced that Alexander Barnett will join the organization as Chief Financial Officer, effective December 14, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.034835,
+  "linkup": 0.012,
+  "model": 0.022835
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 2,
+  "rounds": 2,
+  "modelCalls": 7,
+  "inputTokens": 37192,
+  "outputTokens": 2827
+ },
+ "seconds": 14.36,
+ "trace": "results/linkup/medium/traces/20261220-191151-b63ec6",
+ "error": null
+}

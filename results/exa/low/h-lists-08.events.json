@@ -1,0 +1,277 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_b8806a7c392b4825ba5292bc15a804a5",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:08:30.142Z"
+  },
+  "t": 0.234
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_b8806a7c392b4825ba5292bc15a804a5",
+   "status": "running"
+  },
+  "t": 0.234
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_b8806a7c392b4825ba5292bc15a804a5_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "4d560b5d-70c8-492a-86eb-8610c9baecfc",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_b8806a7c392b4825ba5292bc15a804a5",
+   "output_index": 0
+  },
+  "t": 3.546
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_b8806a7c392b4825ba5292bc15a804a5_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_b8806a7c392b4825ba5292bc15a804a5",
+   "output_index": 0
+  },
+  "t": 3.546
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.kyotoprize.org/en/260619",
+    "title": "The 2026 Kyoto Prize Laureates Announced!  |  Kyoto Prize",
+    "callId": "4d560b5d-70c8-492a-86eb-8610c9baecfc"
+   }
+  },
+  "t": 3.546
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.kyotoprize.org/en/laureates/",
+    "title": "Laureates  |  Kyoto Prize",
+    "callId": "4d560b5d-70c8-492a-86eb-8610c9baecfc"
+   }
+  },
+  "t": 3.546
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.kyotoprize.org/en/",
+    "title": "Kyoto Prize",
+    "callId": "4d560b5d-70c8-492a-86eb-8610c9baecfc"
+   }
+  },
+  "t": 3.546
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.kyotoprize.org/en/261110",
+    "title": "The 2026 Kyoto Prize Presentation Ceremony Held  |  Kyoto Prize",
+    "callId": "4d560b5d-70c8-492a-86eb-8610c9baecfc"
+   }
+  },
+  "t": 3.546
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.kyotoprize.ox.ac.uk/",
+    "title": "Homepage | Kyoto Prize at Oxford",
+    "callId": "4d560b5d-70c8-492a-86eb-8610c9baecfc"
+   }
+  },
+  "t": 3.546
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://fpcj.jp/en/prlisting/2026-kyoto-prize-laureates/",
+    "title": "The 2026 Kyoto Prize Laureates Announced | 公益財団法人フォーリン・プレスセンター（FPCJ）",
+    "callId": "4d560b5d-70c8-492a-86eb-8610c9baecfc"
+   }
+  },
+  "t": 3.546
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.kyotoprize.org/en/261111",
+    "title": "The 2026 Kyoto Prize Commemorative Lectures Held  |  Kyoto Prize",
+    "callId": "4d560b5d-70c8-492a-86eb-8610c9baecfc"
+   }
+  },
+  "t": 3.546
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.kyotoprize.org/260619-j",
+    "title": "第41回(2026)京都賞の受賞者が決まりました！  |  京都賞",
+    "callId": "4d560b5d-70c8-492a-86eb-8610c9baecfc"
+   }
+  },
+  "t": 3.546
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.atpress.ne.jp/news/605539",
+    "title": "第41回(2026)京都賞受賞者決定 | 公益財団法人稲盛財団",
+    "callId": "4d560b5d-70c8-492a-86eb-8610c9baecfc"
+   }
+  },
+  "t": 3.546
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://aidb.si/d/kyoto-prize-laureates",
+    "title": "Kyoto Prize laureates — free dataset · AIDb",
+    "callId": "4d560b5d-70c8-492a-86eb-8610c9baecfc"
+   }
+  },
+  "t": 3.546
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "4d560b5d-70c8-492a-86eb-8610c9baecfc"
+  },
+  "t": 3.546
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for 2026 Kyoto Prize laureates",
+   "tool": "search",
+   "callId": "4d560b5d-70c8-492a-86eb-8610c9baecfc"
+  },
+  "t": 3.546
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_b8806a7c392b4825ba5292bc15a804a5",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "The 2026 Kyoto Prize was awarded to three laureates: Tsutomu Miyasaka in Electronics (Advanced Technology), Farooq Azam in Biological Sciences (Basic Sciences), and Laurie Anderson in Music (Arts and Philosophy).",
+    "grounding": [
+     {
+      "field": "structured.laureates",
+      "citations": [
+       {
+        "url": "https://www.kyotoprize.org/en/260619",
+        "title": "The 2026 Kyoto Prize Laureates Announced!  |  Kyoto Prize"
+       },
+       {
+        "url": "https://www.kyotoprize.org/en/",
+        "title": "Kyoto Prize"
+       },
+       {
+        "url": "https://fpcj.jp/en/prlisting/2026-kyoto-prize-laureates/",
+        "title": "The 2026 Kyoto Prize Laureates Announced | 公益財団法人フォーリン・プレスセンター（FPCJ）"
+       },
+       {
+        "url": "https://aidb.si/d/kyoto-prize-laureates",
+        "title": "Kyoto Prize laureates — free dataset · AIDb"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "laureates": [
+      {
+       "name": "Tsutomu Miyasaka",
+       "field": "Electronics"
+      },
+      {
+       "name": "Farooq Azam",
+       "field": "Biological Sciences (Evolution, Behavior, Ecology, Environment)"
+      },
+      {
+       "name": "Laurie Anderson",
+       "field": "Music"
+      }
+     ]
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "List every laureate of the 2026 Kyoto Prize, with the field in which each was awarded (for example 'Electronics' within Advanced Technology).",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "laureates"
+     ],
+     "properties": {
+      "laureates": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "name",
+         "field"
+        ],
+        "properties": {
+         "name": {
+          "type": "string"
+         },
+         "field": {
+          "type": [
+           "string",
+           "null"
+          ],
+          "description": "The prize field (sub-category) of the award"
+         }
+        }
+       },
+       "maxItems": 12
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:08:30.142Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:08:34.056Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 4.405
+ }
+]

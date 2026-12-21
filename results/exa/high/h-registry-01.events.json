@@ -1,0 +1,254 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_933479230afe4bcf99eee02b61e416a8",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:16:10.717Z"
+  },
+  "t": 0.269
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_933479230afe4bcf99eee02b61e416a8",
+   "status": "running"
+  },
+  "t": 0.269
+ },
+ {
+  "event": "agent_run.tool.code_started",
+  "data": {
+   "callId": "26c3c210-0b91-43e0-a384-feeb06e0c709"
+  },
+  "t": 4.834
+ },
+ {
+  "event": "agent_run.tool.code_finished",
+  "data": {
+   "callId": "26c3c210-0b91-43e0-a384-feeb06e0c709",
+   "status": "ok",
+   "fetches": 0,
+   "searches": 0,
+   "durationMs": 304,
+   "stdoutBytes": 118
+  },
+  "t": 4.834
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Identifying GitGuardian's company profile",
+   "tool": "code",
+   "callId": "26c3c210-0b91-43e0-a384-feeb06e0c709"
+  },
+  "t": 4.834
+ },
+ {
+  "event": "agent_run.tool.code_started",
+  "data": {
+   "callId": "845b5c47-f11e-4ca9-a227-cf3ba061e69b"
+  },
+  "t": 6.706
+ },
+ {
+  "event": "agent_run.tool.code_finished",
+  "data": {
+   "callId": "845b5c47-f11e-4ca9-a227-cf3ba061e69b",
+   "status": "ok",
+   "fetches": 0,
+   "searches": 0,
+   "durationMs": 4,
+   "stdoutBytes": 9448
+  },
+  "t": 6.706
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_933479230afe4bcf99eee02b61e416a8_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "fdf34e57-7459-42a8-bed3-ac61fa69c2a1",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_933479230afe4bcf99eee02b61e416a8",
+   "output_index": 0
+  },
+  "t": 6.706
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_933479230afe4bcf99eee02b61e416a8_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_933479230afe4bcf99eee02b61e416a8",
+   "output_index": 0
+  },
+  "t": 6.706
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.pappers.fr/entreprise/gitguardian-833611742",
+    "title": "Société GITGUARDIAN : Chiffre d'affaires, statuts, extrait d'immatriculation",
+    "callId": "fdf34e57-7459-42a8-bed3-ac61fa69c2a1"
+   }
+  },
+  "t": 6.706
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/gitguardian-gitguardian-833611742",
+    "title": "Société GITGUARDIAN (GITGUARDIAN) à 75006 PARIS - SIREN 833 611 742 | L’Annuaire des Entreprises",
+    "callId": "fdf34e57-7459-42a8-bed3-ac61fa69c2a1"
+   }
+  },
+  "t": 6.706
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://entreprises.lefigaro.fr/gitguardian-75/entreprise-833611742",
+    "title": "GITGUARDIAN (75006) : siret, siren, TVA, adresse...",
+    "callId": "fdf34e57-7459-42a8-bed3-ac61fa69c2a1"
+   }
+  },
+  "t": 6.706
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.pagesjaunes.fr/pros/65189265",
+    "title": "GITGUARDIAN à Paris - Maintenance et services informatique (adresse, horaires)",
+    "callId": "fdf34e57-7459-42a8-bed3-ac61fa69c2a1"
+   }
+  },
+  "t": 6.706
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.pappers.fr/entreprise/gitguardian-833611742/documents/GITGUARDIAN%20-%20Statuts%20mis%20%C3%A0%20jour%2021-03-2023.pdf",
+    "callId": "fdf34e57-7459-42a8-bed3-ac61fa69c2a1"
+   }
+  },
+  "t": 6.706
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for GitGuardian’s French company registration વિગતો",
+   "tool": "search",
+   "callId": "fdf34e57-7459-42a8-bed3-ac61fa69c2a1"
+  },
+  "t": 6.706
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_933479230afe4bcf99eee02b61e416a8",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 60,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 2
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "",
+    "grounding": [
+     {
+      "field": "structured.siren",
+      "citations": [
+       {
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/gitguardian-gitguardian-833611742"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.registered_office_postal_code",
+      "citations": [
+       {
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/gitguardian-gitguardian-833611742"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.creation_date",
+      "citations": [
+       {
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/gitguardian-gitguardian-833611742"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "siren": "833611742",
+     "creation_date": "2017-11-20",
+     "registered_office_postal_code": "75006"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company GitGuardian?",
+    "effort": "high",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "siren",
+      "registered_office_postal_code",
+      "creation_date"
+     ],
+     "properties": {
+      "siren": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "9 digits"
+      },
+      "creation_date": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "YYYY-MM-DD"
+      },
+      "registered_office_postal_code": {
+       "type": [
+        "string",
+        "null"
+       ]
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:16:10.717Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:16:18.285Z",
+   "costDollars": {
+    "total": 0.5,
+    "emails": 0,
+    "search": 0.3,
+    "agentCompute": 0.2,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 7.989
+ }
+]

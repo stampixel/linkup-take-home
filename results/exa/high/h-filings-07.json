@@ -1,0 +1,53 @@
+{
+ "system": "exa",
+ "effort": "high",
+ "task_id": "h-filings-07",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 12874176000,
+  "net_income_usd": 3663927000,
+  "fiscal_quarter_end": "2026-09-30"
+ },
+ "text": "",
+ "fields": {
+  "revenue_usd": {
+   "value": 12874176000,
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 3663927000,
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-09-30",
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.5,
+ "seconds": 6.683346834033728,
+ "raw_path": "results/exa/high/h-filings-07.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_bf274409db7242b2a5c63d2cd070fc7a",
+  "usage": {
+   "emails": 0,
+   "searches": 60,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 2
+  },
+  "events_path": "results/exa/high/h-filings-07.events.json"
+ }
+}

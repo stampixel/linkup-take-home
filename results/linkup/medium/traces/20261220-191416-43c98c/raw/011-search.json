@@ -1,0 +1,84 @@
+{
+ "results": [
+  {
+   "name": "Go Security Update Fixes 15 Flaws in Servers and Toolchains",
+   "url": "https://linuxsecurity.com/news/server-security/go-security-update-15-flaws",
+   "content": "Go 1.27.2 and 1.26.9 arrived on Oct 8, 2026 with corrections for 15 security flaws.  \nThe Go team's release covers both the tools developers use to build programs and libraries those programs depend on. Among the problems addressed by this Go security update are server crashes, excessive resource consumption, and a connection-handling error that could mix up responses between callers.\nThe [Go release history](https://go.dev/doc/devel/release#go1.27.2) confirms security fixes in networking, encrypted connections, web-page templates, text-header parsing, filesystem operations, and the go command. The detailed [Go security release announcement](https://seclists.org/oss-sec/2026/q4/101) describes the individual flaws and their conditions.\nThe updated client no longer offers a CONNECT connection for reuse. Go also changed its ReverseProxy component to refuse incoming CONNECT requests, returning status 405, or 'method not allowed.' If an application depended on that component accepting CONNECT, its owner needs to account for the change when testing the update.\nThe proxy could switch to tunnel traffic while Go was still looking for ordinary web requests. The [server-side fix](https://github.com/golang/go/issues/81744) stops further use of that connection unless the application handler has taken ownership of it.  \nTwo [checksum-verification flaws](https://github.com/golang/go/issues/81834) require both a malicious project and a specially configured malicious module proxy, a server used to download Go components. A checksum is used to check downloaded content against an expected value. Under those conditions, checks on cryptographic modules or parts of the toolchain, the tools used to build software, could be bypassed. These flaws are separate from the attacks delivered through web requests.  \nThe release also fixes memory exhaustion during Transport Layer Security (TLS) parsing, JavaScript handling in web templates, and malformed headers passed between HTTP/2 and HTTP/1 systems. A filesystem fix applies specifically to Windows directory junctions, rather than Linux.\nThe guidance recommends govulncheck for examining source code or compiled programs for known vulnerabilities. Use the findings to decide which services need attention, then check the relevant advisory before making the change.",
+   "favicon": "https://favicons.linkup.so?domain=linuxsecurity.com",
+   "publishedAt": "2026-10-09",
+   "type": "text"
+  },
+  {
+   "name": "Bump Go toolchain to 1.27.2: govulncheck reports 12 stdlib vulnerabilities on 1.27.0 · Issue #388 · forgekeep/nebula-mesh · GitHub",
+   "url": "https://github.com/forgekeep/nebula-mesh/issues/388",
+   "content": "Go 1.27.2 was released on 2026-10-08 with security fixes to the go command and to crypto/tls, html/template, net/http, net/textproto and…\nGo 1.27.2 was released on 2026-10-08 with security fixes to the go command and to crypto/tls, html/template, net/http, net/textproto and os (release history). The build is pinned to Go 1.27.0. Impact make govulncheck on Go 1.27.0 exits w...\nNo reference to Go 1.27.0 remains in the build configuration. make ci passes, including govulncheck with no reachable standard library findings. A patch release follows, because published binaries and images are built with 1.27.0.\nEvery one of them is fixed in 1.27.2. ... The html/template findings are reached through internal/web/web.go (renderWithStatus). The net/http findings are reached from the server, the CLI client and the rate limiter. The govulncheck step in ci.yml uses the same pinned 1.27.0, so it is expected to fail on every pull request until the toolchain is bumped. ... Dependabot does not cover this: dependabot.yml tracks only the gomod and github-actions ecosystems.",
+   "favicon": "https://favicons.linkup.so?domain=github.com",
+   "publishedAt": "2026-10-09",
+   "type": "text"
+  },
+  {
+   "name": "Go 1.27.2 and 1.26.9 due Thursday with 10 private CVEs · freenode",
+   "url": "https://freenode.net/article/go-1-27-2-and-1-26-9-due-thursday-with-10-private-cves",
+   "content": "The Go team plans to issue Go 1.27.2 and Go 1.26.9 during US business hours on Thursday, October 8, carrying private security fixes in…\nMinor releases will ship standard-library security fixes under the project's usual pre-announcement policy. The Go team plans to issue Go 1.27.2 and Go 1.26.9 during US business hours on Thursday, October 8, carrying private security fixes in the standard library.\nThe releases address ten CVE-listed flaws: CVE-2026-97032, CVE-2026-78659, CVE-2026-97031, CVE-2026-94440, CVE-2026-56866, CVE-2026-94439, CVE-2026-78669, CVE-2026-56857, CVE-2026-78667, and CVE-2026-78663. Details remain private ahead of the builds, consistent with Go's security policy of pre-announcing minor releases that contain undisclosed fixes. Anyone running Go 1.27 or 1.26 should plan to upgrade once the binaries are published.",
+   "favicon": "https://favicons.linkup.so?domain=freenode.net",
+   "publishedAt": "2026-10-05",
+   "type": "text"
+  },
+  {
+   "name": "Go 1.27.3 and 1.26.10 Security Releases Explained",
+   "url": "https://www.salamunteknologi.com/en/blog/go-security-release-october-2026",
+   "content": "The Go team shipped two security releases in October 2026. Go 1.27.2 and 1.26.9 arrived on 8 October with fifteen fixes, most of them in net/http and its HTTP/2 implementation. Go 1.27.3 and 1.26.10 followed on 19 October with a single change to crypto/x509, a response to the eMudhra certificate compromise. None of the flaws is known to be exploited, but several let an unauthenticated client crash or slow down a Go HTTP server.\n| Release line | Released | Fixed version |\n| Go 1.27 | August 2026 | 1.27.3 (covers both October releases) |\n| Go 1.26 | February 2026 | 1.26.10 (covers both October releases) |\n| Go 1.25 and older | August 2025 or earlier | No longer supported, no fix |\nSince Go 1.27 came out in August, Go 1.25 no longer receives security fixes. Services still built with it should move to 1.26 or 1.27, which for most code is a toolchain change rather than a rewrite.\n2Run go version or govulncheck -mode=binary against each one to see which toolchain built it and which vulnerabilities are reachable.",
+   "favicon": "https://favicons.linkup.so?domain=www.salamunteknologi.com",
+   "publishedAt": "2026-10-27",
+   "type": "text"
+  },
+  {
+   "name": "SUSE-SU-2026:4625-1 - Security update for go1.27 - SecAlerts",
+   "url": "https://secalerts.co/vulnerability/SUSE-SU-2026%3A4625-1",
+   "content": "# SUSE-SU-2026:4625-1: Security update for go1.27\nUpdate to go1.27.2 (bsc#1272545):\n\\- go1.27.2 (released 2026-10-08) includes security fixes to the go command, and the crypto/tls, html/template, net/http, net/textproto, and os packages, as well as bug fixes to the compiler, the linker, the runtime, the cover tool, the go fix command, vet, and the compress/flate, crypto/mlkem, encoding/json, encoding/json/v2, net/http, and os packages. go#81084 encoding/json: Unmarshal leaves +/-Inf in the destination on float overflow in Go 1.27 go#81145 runtime: mutex profiling can deadlock Windows asynchronous preemption during GC go#81226 runtime: netpoll: eventfd ready for something unexpected go#81229 encoding/json: json.UnsupportedValueError returns an Invalid Value instead of a Float value go#81233 compress/flate: Writer with a preset dictionary emits the dictionary into the output stream go#81252 lib/fips140: fix ML-KEM CAST and re-seal v1.26.0 go#81296 cmd/compile: internal compiler error: MoveLoop too small go#81306 cmd/compile: go1.27.0 unified export data loses method order, breaking objectpath, crashing staticcheck go#81324 plugin: loading multiple plugins corrupts stdlib types in Go 1.27 go#81353 runtime: Go 1.27.0: SIGSEGV crash with generic function + pointer type parameter + embedded interface go#81362 encoding/json: Marshal now honors MarshalText for string-kind map keys go#81374 os,internal/poll: NewFile on an inherited overlapped stdout pipe hangs a sibling's WriteFile (Windows) go#81389 cmd/fix, x/tools/go/analysis/passes/modernize: errorsastype\nECH outer extension references (bsc#1284779). CVE-2026-97032: net/http: HTTP/2 server crash due to HPACK encoder race (bsc#1284780).",
+   "favicon": "https://favicons.linkup.so?domain=secalerts.co",
+   "publishedAt": "2026-10-12",
+   "type": "text"
+  },
+  {
+   "name": "Record in Golang: all releases - Logue",
+   "url": "https://logue.is/~golang-releases/3mxgpwsdkyc2y",
+   "content": "go1.27.2 (released 2026-10-08) includes security fixes to the `go` command, and the `crypto/tls`, `html/template`, `net/http`, `net/textproto`, and `os` packages, as well as bug fixes to the compiler, the linker, the runtime, the `cover` tool, the `go fix` command, vet, and the `compress/flate`, `crypto/mlkem`, `encoding/json`, `encoding/json/v2`, `net/http`, and `os` packages. See the Go 1.27.2 milestone on our issue tracker for details.",
+   "favicon": "https://favicons.linkup.so?domain=logue.is",
+   "publishedAt": "2026-10-09",
+   "type": "text"
+  },
+  {
+   "name": "Go 1.27.2: 15 CVEs, Two HTTP/2 Crash Vectors — Patch Now | byteiota",
+   "url": "https://byteiota.com/go-1-27-2-15-cves-two-http-2-crash-vectors-patch-now/",
+   "content": "Go 1.27.2 and its 1.26 counterpart, Go 1.26.9, landed on October 8 with fixes for 15 security vulnerabilities — the most CVEs in a single Go patch release in recent memory. Seven of those live in `net/http`. If you’re running an HTTP/2 server written in Go and haven’t updated, you have at least two remotely exploitable crash vectors sitting open right now.\n- **crypto/tls (**Multiple ECH outer extension references trigger memory exhaustion on TLS servers accepting Encrypted Client Hello. The fix rejects malformed references per RFC 9849.[CVE-2026-97031](https://pkg.go.dev/vuln/GO-2026-6617)):\n- **html/template (CVE-2026-94448, 97030):**JavaScript template literals with consecutive expressions break context tracking. Subsequent regex literals and the`yield`keyword escape incorrectly — a potential XSS path in server-rendered templates.\n- **mime/multipart (CVE-2026-94440):**Memory limit enforcement fails when the remaining allowed limit drops below 400 bytes during multipart form parsing. Arbitrary lines get read into memory unchecked.\n- **os/Windows (CVE-2026-56857):**`Root.Mkdir(All)`follows junctions outside the root directory. Windows-only, but relevant for any Go code doing containerized filesystem operations.\n- **cmd/go (CVE-2026-94444, 94447):**Two checksum verification bypasses for FIPS and toolchain module downloads. Relevant to projects with strict supply chain controls.\nThat said: patch now. The [official announcement](https://groups.google.com/g/golang-announce/c/U2fTuyDJznI) is up, the fix is straightforward, and the HPACK crash (CVE-2026-97032) is simple enough to trigger that waiting is not a reasonable posture. Check whether you also use `golang.org/x/net/http2` directly — if so, `v0.60.0` patches those separately from the stdlib update.",
+   "favicon": "https://favicons.linkup.so?domain=byteiota.com",
+   "publishedAt": "2026-10-10",
+   "type": "text"
+  },
+  {
+   "name": "Go 1.27.3 and 1.26.10 security releases: rebuild | Vulnpocalypse",
+   "url": "https://vulnpocalypse.dev/advisories/go-1-27-3-security-releases/",
+   "content": "# Go 1.27.2 and 1.27.3: 15 security fixes including HTTP/2 server crashes, then a crypto/x509 distrust of the eMudhra intermediates  \nTwo Go point releases fix HTTP/2 crash and exhaustion bugs, a toolchain checksum bypass and the eMudhra CA keys. Rebuild with Go 1.27.3 or 1.26.10.\nFixed in  \nGo 1.27.3 and 1.26.10 (include the 1.27.2 and 1.26.9 fixes); golang.org/x/net 0.60.0 for direct x/net/http2 users\nGo shipped two rounds of security fixes in October 2026.  \n**Go 1.27.2 and 1.26.9 (8 October)** fixed 15 security issues in the `go` command and the `crypto/tls`, `html/template`, `net/http`, `net/textproto` and `os` packages ([Go release history](https://go.dev/doc/devel/release); [golang-announce](https://groups.google.com/g/golang-announce/c/U2fTuyDJznI)).\n- **CVE-2026-97032, HTTP/2 server crash.**The server changes its HPACK encoder from two goroutines without locking. A client that keeps sending requests while changing the header table size can crash the server ([CVE record](https://www.cve.org/CVERecord?id=CVE-2026-97032)).\n- **CVE-2026-78659, HTTP/2 memory exhaustion.**A client can declare a huge number of fields in a`Trailer`header and make the server allocate memory past the`MaxHeaderBytes`limit. HTTP/1 servers are not affected ([CVE record](https://www.cve.org/CVERecord?id=CVE-2026-78659)).\n- **CVE-2026-78669, HTTP/2 CPU exhaustion.**A peer opens many streams, then sends many small SETTINGS frames that change the initial window size. It affects clients and servers ([CVE record](https://www.cve.org/CVERecord?id=CVE-2026-78669)).\n- **CVE-2026-78667, Range header CPU exhaustion**in`FileServer`,`ServeContent`and`ServeFile`([CVE record](https://www.cve.org/CVERecord?id=CVE-2026-78667)).\n- [golang-announce: Go 1.27.2 and 1.26.9 security fixes](https://groups.google.com/g/golang-announce/c/U2fTuyDJznI)",
+   "favicon": "https://favicons.linkup.so?domain=vulnpocalypse.dev",
+   "publishedAt": "2026-10-19",
+   "type": "text"
+  },
+  {
+   "name": "Go 1.27.2 point release · Go · Radar, week 41, 2026 · InOrbit",
+   "url": "https://inorbit.hr/radar/2026-w41/go-go-1-27-2-point-release/",
+   "content": "What changed  \nThe Go team released go1.27.2 on 2026‑10‑08.\nRun `go version`on a production host to verify the new version is installed.  \nSource  \n[github.com/golang/go/releases/tag/go1.27.2](https://github.com/golang/go/releases/tag/go1.27.2)\nGo 1.27.2 was released on 8 Oct 2026 as a point‑release for the Go 1.27 series. A point‑release contains only bug fixes and small adjustments; the language and standard library stay the same as in Go 1.27.1. Because the change list does not describe any new feature, the way you write Go code does not need to change. If you are using Go 1.27.1, you can upgrade to 1.27.2 to get the same language experience with the latest fixes.",
+   "favicon": "https://favicons.linkup.so?domain=inorbit.hr",
+   "publishedAt": "2026-10-18",
+   "type": "text"
+  },
+  {
+   "name": "Which Go versions still get security fixes? The two release",
+   "url": "https://safeguard.sh/resources/blog/which-go-versions-still-get-security-fixes-the-two-release-rule",
+   "content": "Go supports each major release until there are two newer major releases. During that time the project fixes critical problems, including critical security problems, in minor revisions such as 1.27.2.\nGo 1.27.2, released 8 October 2026, was described as including security fixes to the go command and to several standard library packages, as well as bug fixes.\n**Where do I see which minor revisions have security fixes?**  \nOn the Go release history page, which describes each revision.",
+   "favicon": "https://favicons.linkup.so?domain=safeguard.sh",
+   "publishedAt": "2026-10-19",
+   "type": "text"
+  }
+ ]
+}

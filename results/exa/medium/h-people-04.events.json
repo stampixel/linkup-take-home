@@ -1,0 +1,1240 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_515a8bc91e124c128a53043419f92ff9",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:09:45.763Z"
+  },
+  "t": 0.24
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_515a8bc91e124c128a53043419f92ff9",
+   "status": "running"
+  },
+  "t": 0.24
+ },
+ {
+  "event": "agent_run.list_items.schema",
+  "data": {
+   "schema": {
+    "type": "object",
+    "required": [
+     "person"
+    ],
+    "properties": {
+     "person": {
+      "type": "string"
+     },
+     "current_title": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "previously_at": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "current_employer": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    },
+    "additionalProperties": false
+   },
+   "arrayPath": [
+    "rows"
+   ],
+   "schemaVersion": 1
+  },
+  "t": 2.739
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_515a8bc91e124c128a53043419f92ff9_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "ce3a9069-c245-45b7-8e71-125439a46cd7",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_515a8bc91e124c128a53043419f92ff9",
+   "output_index": 0
+  },
+  "t": 7.372
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_515a8bc91e124c128a53043419f92ff9_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_515a8bc91e124c128a53043419f92ff9",
+   "output_index": 0
+  },
+  "t": 7.372
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_515a8bc91e124c128a53043419f92ff9_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "9cf0d389-cf65-4b5c-89eb-4abd50ea9ff2",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_515a8bc91e124c128a53043419f92ff9",
+   "output_index": 1
+  },
+  "t": 7.372
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_515a8bc91e124c128a53043419f92ff9_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_515a8bc91e124c128a53043419f92ff9",
+   "output_index": 1
+  },
+  "t": 7.372
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_515a8bc91e124c128a53043419f92ff9_2",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "c6290fae-f84b-4b62-b125-9d329fa0ae47",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_515a8bc91e124c128a53043419f92ff9",
+   "output_index": 2
+  },
+  "t": 7.373
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_515a8bc91e124c128a53043419f92ff9_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_515a8bc91e124c128a53043419f92ff9",
+   "output_index": 2
+  },
+  "t": 7.373
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/patrick-okain",
+    "title": "Patrick O'Kain",
+    "callId": "ce3a9069-c245-45b7-8e71-125439a46cd7"
+   }
+  },
+  "t": 7.373
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/robertperri",
+    "title": "Robert Perri",
+    "callId": "ce3a9069-c245-45b7-8e71-125439a46cd7"
+   }
+  },
+  "t": 7.373
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/brianwli",
+    "title": "Brian Li",
+    "callId": "ce3a9069-c245-45b7-8e71-125439a46cd7"
+   }
+  },
+  "t": 7.373
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/lucas-miller-330341",
+    "title": "Lucas Miller",
+    "callId": "ce3a9069-c245-45b7-8e71-125439a46cd7"
+   }
+  },
+  "t": 7.373
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/michael-o-connor-0446596",
+    "title": "Michael O'Connor",
+    "callId": "ce3a9069-c245-45b7-8e71-125439a46cd7"
+   }
+  },
+  "t": 7.375
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/biacarminati",
+    "title": "Bia Carminati",
+    "callId": "ce3a9069-c245-45b7-8e71-125439a46cd7"
+   }
+  },
+  "t": 7.375
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/hank-thomas-34a968",
+    "title": "Hank Thomas",
+    "callId": "ce3a9069-c245-45b7-8e71-125439a46cd7"
+   }
+  },
+  "t": 7.375
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/allancamhi",
+    "title": "Allan Camhi",
+    "callId": "ce3a9069-c245-45b7-8e71-125439a46cd7"
+   }
+  },
+  "t": 7.375
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/david-courson-9abb74",
+    "title": "David Courson",
+    "callId": "ce3a9069-c245-45b7-8e71-125439a46cd7"
+   }
+  },
+  "t": 7.375
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/eileen-heller-35a9b85",
+    "title": "Eileen Heller",
+    "callId": "ce3a9069-c245-45b7-8e71-125439a46cd7"
+   }
+  },
+  "t": 7.375
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "ce3a9069-c245-45b7-8e71-125439a46cd7"
+  },
+  "t": 7.375
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/patrick-okain",
+    "title": "Patrick O'Kain",
+    "callId": "c6290fae-f84b-4b62-b125-9d329fa0ae47"
+   }
+  },
+  "t": 7.375
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/patrick-okain_ive-joined-svrn-as-chief-operating-officer-activity-7524466934378053633-8532",
+    "title": "I’ve joined SVRN as Chief Operating Officer. | Patrick O'Kain",
+    "callId": "c6290fae-f84b-4b62-b125-9d329fa0ae47"
+   }
+  },
+  "t": 7.375
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/patrick-okain_the-financial-system-is-moving-onto-blockchain-activity-7495464868075048960-WLYc",
+    "title": "The financial system is moving onto blockchain rails; and increasingly, AI agents will be the ones transacting across them. | Patrick O'Kain",
+    "callId": "c6290fae-f84b-4b62-b125-9d329fa0ae47"
+   }
+  },
+  "t": 7.375
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/patrick-okain_venture-stablecoins-tokenization-activity-7422643203826384896-jByD",
+    "title": "Appreciate you writing this up Eric Zimmerman 🐟 and grateful to Andy Youssef for the intro. | Patrick O'Kain",
+    "callId": "c6290fae-f84b-4b62-b125-9d329fa0ae47"
+   }
+  },
+  "t": 7.375
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/patrick-okain_consensus2026-activity-7457764723779088385-BQ8P",
+    "title": "I'm excited to be a CoinDesk PitchFest Judge at Consensus. Join me in Miami to get a first look at early-stage companies building Web3's next big thing. CoinDesk | Patrick O'Kain",
+    "callId": "c6290fae-f84b-4b62-b125-9d329fa0ae47"
+   }
+  },
+  "t": 7.375
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/allancamhi",
+    "title": "Allan Camhi",
+    "callId": "c6290fae-f84b-4b62-b125-9d329fa0ae47"
+   }
+  },
+  "t": 7.375
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/allancamhi_i-spent-two-and-a-half-years-at-tanium-and-activity-7530607404812587008-ntIU",
+    "title": "I spent two and a half years at Tanium and the best part was the people. I worked with a great team, helped a lot of customers protect themselves from bad actors, … | Allan Camhi",
+    "callId": "c6290fae-f84b-4b62-b125-9d329fa0ae47"
+   }
+  },
+  "t": 7.375
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/david-courson-9abb74",
+    "title": "David Courson",
+    "callId": "c6290fae-f84b-4b62-b125-9d329fa0ae47"
+   }
+  },
+  "t": 7.375
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/allancamhi_linkedinrewind-2024wrapped-activity-7279986601080799232-r8Kf",
+    "title": "Thanks Coauthor.studio for assisting me with my 2024 LinkedIn Rewind! | Allan Camhi",
+    "callId": "c6290fae-f84b-4b62-b125-9d329fa0ae47"
+   }
+  },
+  "t": 7.375
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://people.equilar.com/bio/person/allan-camhi-iboss-inc/88141270",
+    "title": "Allan Camhi - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+    "callId": "c6290fae-f84b-4b62-b125-9d329fa0ae47"
+   }
+  },
+  "t": 7.376
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "c6290fae-f84b-4b62-b125-9d329fa0ae47"
+  },
+  "t": 7.376
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/davidcooperman1",
+    "title": "David Cooperman",
+    "callId": "9cf0d389-cf65-4b5c-89eb-4abd50ea9ff2"
+   }
+  },
+  "t": 7.376
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/courtney-juralewicz-108236127",
+    "title": "Courtney Juralewicz",
+    "callId": "9cf0d389-cf65-4b5c-89eb-4abd50ea9ff2"
+   }
+  },
+  "t": 7.376
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/kyle-sheahan-35067614",
+    "title": "Kyle Sheahan",
+    "callId": "9cf0d389-cf65-4b5c-89eb-4abd50ea9ff2"
+   }
+  },
+  "t": 7.376
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/sloanekolt",
+    "title": "Sloane Kolt",
+    "callId": "9cf0d389-cf65-4b5c-89eb-4abd50ea9ff2"
+   }
+  },
+  "t": 7.376
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/andredebarros",
+    "title": "Andre DeBarros",
+    "callId": "9cf0d389-cf65-4b5c-89eb-4abd50ea9ff2"
+   }
+  },
+  "t": 7.376
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/michael-brandstaedter",
+    "title": "Michael Brandstaedter",
+    "callId": "9cf0d389-cf65-4b5c-89eb-4abd50ea9ff2"
+   }
+  },
+  "t": 7.376
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/tony-jacobs-82a2102",
+    "title": "Tony Jacobs",
+    "callId": "9cf0d389-cf65-4b5c-89eb-4abd50ea9ff2"
+   }
+  },
+  "t": 7.376
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/david-cooperman-1bb880a",
+    "title": "David Cooperman",
+    "callId": "9cf0d389-cf65-4b5c-89eb-4abd50ea9ff2"
+   }
+  },
+  "t": 7.376
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/david-cooperman-90936916",
+    "title": "David Cooperman",
+    "callId": "9cf0d389-cf65-4b5c-89eb-4abd50ea9ff2"
+   }
+  },
+  "t": 7.376
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/alex-barnett-bb831418",
+    "title": "Alex Barnett",
+    "callId": "9cf0d389-cf65-4b5c-89eb-4abd50ea9ff2"
+   }
+  },
+  "t": 7.376
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "9cf0d389-cf65-4b5c-89eb-4abd50ea9ff2"
+  },
+  "t": 7.376
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching Patrick O'Kain and Allan Camhi's current roles",
+   "tool": "search",
+   "callId": "ce3a9069-c245-45b7-8e71-125439a46cd7"
+  },
+  "t": 7.376
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:patrick o kain",
+   "item": {
+    "person": "Patrick O'Kain",
+    "current_title": "Chief Operating Officer",
+    "previously_at": "Borderless",
+    "current_employer": "SVRN"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "person",
+    "properties": {
+     "name": "Patrick O'Kain",
+     "location": "United States",
+     "education": [
+      {
+       "degree": "Master of Business Administration - MBA Finance",
+       "institution": "Columbia Business School"
+      },
+      {
+       "degree": "Bachelor of Arts (B.A.) Intelligence Studies and Russian Studies",
+       "institution": "Mercyhurst University"
+      }
+     ],
+     "workHistory": [
+      {
+       "from": "2026-11-01",
+       "title": "Chief Operating Officer",
+       "company": "SVRN"
+      },
+      {
+       "from": "2025-07-01",
+       "title": "Member Board of Directors",
+       "company": "Cloudburst Technologies"
+      },
+      {
+       "from": "2024-06-01",
+       "title": "Advisor",
+       "company": "Gray Wolf Analytics"
+      },
+      {
+       "to": "2026-10-01",
+       "from": "2024-07-01",
+       "title": "General Partner",
+       "company": "Borderless"
+      },
+      {
+       "to": "2024-02-01",
+       "from": "2021-11-01",
+       "title": "General Partner",
+       "company": "Raptor Digital"
+      }
+     ]
+    }
+   },
+   "sources": [
+    {
+     "url": "https://linkedin.com/in/patrick-okain",
+     "title": "Patrick O'Kain"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 7.376
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 1
+  },
+  "t": 7.376
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_515a8bc91e124c128a53043419f92ff9_3",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "2ca4a16a-0990-4fd9-8ea4-6b36e63b79dd",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_515a8bc91e124c128a53043419f92ff9",
+   "output_index": 3
+  },
+  "t": 10.019
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_515a8bc91e124c128a53043419f92ff9_3",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_515a8bc91e124c128a53043419f92ff9",
+   "output_index": 3
+  },
+  "t": 10.019
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://svrn.net/news/patrick-okain-svrn-chief-operating-officer",
+    "title": "SVRN welcomes Patrick O’Kain as Chief Operating Officer",
+    "callId": "2ca4a16a-0990-4fd9-8ea4-6b36e63b79dd"
+   }
+  },
+  "t": 10.019
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.prnewswire.com/news-releases/svrn-appoints-patrick-okain-as-chief-operating-officer-302929743.html",
+    "title": "SVRN Appoints Patrick O'Kain as Chief Operating Officer",
+    "callId": "2ca4a16a-0990-4fd9-8ea4-6b36e63b79dd"
+   }
+  },
+  "t": 10.019
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1869467/000091957426007420/p15148256_6-k.htm",
+    "title": "SVRN, Inc. Form 6-K filed November 4, 2026",
+    "callId": "2ca4a16a-0990-4fd9-8ea4-6b36e63b79dd"
+   }
+  },
+  "t": 10.02
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.nasdaq.com/press-release/c-o-r-r-e-c-t-i-o-n-svrn-inc-2026-11-04",
+    "title": "/C O R R E C T I O N - SVRN, Inc./ | Nasdaq",
+    "callId": "2ca4a16a-0990-4fd9-8ea4-6b36e63b79dd"
+   }
+  },
+  "t": 10.02
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/svrnai_svrn-welcomes-patrick-okain-as-chief-operating-activity-7524109495766200320-24ZV",
+    "title": "Patrick O'Kain has joined SVRN as Chief Operating Officer, leading operations, product strategy and corporate development. | SVRN",
+    "callId": "2ca4a16a-0990-4fd9-8ea4-6b36e63b79dd"
+   }
+  },
+  "t": 10.02
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://svrn.ai/about",
+    "title": "About SVRN | The Private Network for Family Offices, Angels, and VCs",
+    "callId": "2ca4a16a-0990-4fd9-8ea4-6b36e63b79dd"
+   }
+  },
+  "t": 10.02
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://svrn.ai/milken2026",
+    "title": "Milken Soirée 2026 Partnerships | SVRN x IMAGINE",
+    "callId": "2ca4a16a-0990-4fd9-8ea4-6b36e63b79dd"
+   }
+  },
+  "t": 10.02
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://svrn.ai/privacy",
+    "title": "SVRN Privacy Policy",
+    "callId": "2ca4a16a-0990-4fd9-8ea4-6b36e63b79dd"
+   }
+  },
+  "t": 10.02
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://svrn.ai/terms",
+    "title": "SVRN Terms of Service",
+    "callId": "2ca4a16a-0990-4fd9-8ea4-6b36e63b79dd"
+   }
+  },
+  "t": 10.02
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://svrn.ai/membership",
+    "title": "Build co-investor relationships.",
+    "callId": "2ca4a16a-0990-4fd9-8ea4-6b36e63b79dd"
+   }
+  },
+  "t": 10.02
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "2ca4a16a-0990-4fd9-8ea4-6b36e63b79dd"
+  },
+  "t": 10.02
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for current executive roles across four companies",
+   "tool": "search",
+   "callId": "2ca4a16a-0990-4fd9-8ea4-6b36e63b79dd"
+  },
+  "t": 10.02
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_515a8bc91e124c128a53043419f92ff9_4",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "27fa82a3-848a-4943-9713-79d9b9ac907e",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_515a8bc91e124c128a53043419f92ff9",
+   "output_index": 4
+  },
+  "t": 15.315
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_515a8bc91e124c128a53043419f92ff9_4",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_515a8bc91e124c128a53043419f92ff9",
+   "output_index": 4
+  },
+  "t": 15.315
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://svrn.net/news/patrick-okain-svrn-chief-operating-officer",
+    "title": "SVRN welcomes Patrick O’Kain as Chief Operating Officer",
+    "callId": "27fa82a3-848a-4943-9713-79d9b9ac907e"
+   }
+  },
+  "t": 15.315
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.iboss.com/news/allan-camhi-vp-americas-sales",
+    "title": "iboss Appoints Allan Camhi as Vice President, Americas Sales | iboss News",
+    "callId": "27fa82a3-848a-4943-9713-79d9b9ac907e"
+   }
+  },
+  "t": 15.315
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.prnewswire.com/news-releases/bazooka-brands-appoints-david-cooperman-as-chief-financial-officer-302959798.html",
+    "title": "Bazooka Brands Appoints David Cooperman as Chief Financial Officer",
+    "callId": "27fa82a3-848a-4943-9713-79d9b9ac907e"
+   }
+  },
+  "t": 15.315
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://core.edu/leadership-alex-barnett/",
+    "title": "Leadership Alex Barnett - Core Education PBC",
+    "callId": "27fa82a3-848a-4943-9713-79d9b9ac907e"
+   }
+  },
+  "t": 15.315
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bazookacandybrands.com/about-us/",
+    "title": "About Us - Bazooka Candy Brands",
+    "callId": "27fa82a3-848a-4943-9713-79d9b9ac907e"
+   }
+  },
+  "t": 15.315
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting contents on executive appointments and current roles",
+   "tool": "contents",
+   "callId": "27fa82a3-848a-4943-9713-79d9b9ac907e"
+  },
+  "t": 15.315
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:patrick o kain",
+   "item": {
+    "person": "Patrick O'Kain",
+    "current_title": "Chief Operating Officer",
+    "previously_at": "Borderless Capital",
+    "current_employer": "SVRN"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://svrn.net/news/patrick-okain-svrn-chief-operating-officer",
+     "title": "SVRN welcomes Patrick O’Kain as Chief Operating Officer"
+    },
+    {
+     "url": "https://www.prnewswire.com/news-releases/svrn-appoints-patrick-okain-as-chief-operating-officer-302929743.html",
+     "title": "SVRN Appoints Patrick O'Kain as Chief Operating Officer"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": true,
+   "entityVersion": 2
+  },
+  "t": 19.113
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:david cooperman",
+   "item": {
+    "person": "David Cooperman",
+    "current_title": "Chief Financial Officer",
+    "previously_at": "Hunter Douglas, Inc.",
+    "current_employer": "Bazooka Candy Brands"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "person",
+    "properties": {
+     "name": "David Cooperman",
+     "location": "New York City Metropolitan Area",
+     "education": [
+      {
+       "to": "1999",
+       "degree": "Bachelor of Science (BS) Applied Economics & Management (Finance)",
+       "institution": "Cornell University"
+      },
+      {
+       "degree": "Certificate Executive Leadership",
+       "institution": "Cornell University"
+      }
+     ],
+     "workHistory": [
+      {
+       "from": "2026-11-01",
+       "title": "Chief Financial Officer",
+       "company": "Bazooka Candy Brands"
+      },
+      {
+       "to": "2026-05-01",
+       "from": "2022-05-01",
+       "title": "Chief Financial Officer, Americas & Asia Pacific",
+       "company": "Hunter Douglas, Inc."
+      },
+      {
+       "to": "2022-05-01",
+       "from": "2018-10-01",
+       "title": "Vice President Finance, North America",
+       "company": "Hunter Douglas, Inc."
+      },
+      {
+       "to": "2018-10-01",
+       "from": "2015-08-01",
+       "title": "Senior Director, Corporate Finance & Development",
+       "company": "Hunter Douglas, Inc."
+      },
+      {
+       "to": "2015-08-01",
+       "from": "2006-11-01",
+       "title": "Director, Portfolio Strategy & Development",
+       "company": "Nestlé"
+      }
+     ]
+    }
+   },
+   "sources": [
+    {
+     "url": "https://linkedin.com/in/davidcooperman1",
+     "title": "David Cooperman"
+    }
+   ],
+   "listItemId": 2,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 19.114
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 2
+  },
+  "t": 19.114
+ },
+ {
+  "event": "agent_run.tool.code_started",
+  "data": {
+   "callId": "01750f6f-b2e0-4ec7-b5c9-7bfca4496686"
+  },
+  "t": 27.316
+ },
+ {
+  "event": "agent_run.tool.code_finished",
+  "data": {
+   "callId": "01750f6f-b2e0-4ec7-b5c9-7bfca4496686",
+   "status": "ok",
+   "fetches": 0,
+   "searches": 0,
+   "durationMs": 22,
+   "stdoutBytes": 3
+  },
+  "t": 27.316
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Summarizing current roles for four executives",
+   "tool": "code",
+   "callId": "01750f6f-b2e0-4ec7-b5c9-7bfca4496686"
+  },
+  "t": 27.316
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:patrick o kain",
+   "item": {
+    "person": "Patrick O'Kain",
+    "current_title": "Chief Operating Officer",
+    "previously_at": "Borderless Capital",
+    "current_employer": "SVRN"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://svrn.net/news/patrick-okain-svrn-chief-operating-officer",
+     "title": "SVRN welcomes Patrick O’Kain as Chief Operating Officer"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": false,
+   "entityVersion": 3
+  },
+  "t": 27.316
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:allan camhi",
+   "item": {
+    "person": "Allan Camhi",
+    "current_title": "Vice President, Americas Sales",
+    "previously_at": "Tanium",
+    "current_employer": "iboss"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.iboss.com/news/allan-camhi-vp-americas-sales",
+     "title": "iboss Appoints Allan Camhi as Vice President, Americas Sales"
+    }
+   ],
+   "listItemId": 3,
+   "provisional": false,
+   "entityVersion": 1
+  },
+  "t": 27.316
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 3
+  },
+  "t": 27.316
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:david cooperman",
+   "item": {
+    "person": "David Cooperman",
+    "current_title": "Chief Financial Officer",
+    "previously_at": "Hunter Douglas",
+    "current_employer": "Bazooka Brands"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/bazooka-brands-appoints-david-cooperman-as-chief-financial-officer-302959798.html",
+     "title": "Bazooka Brands Appoints David Cooperman as Chief Financial Officer"
+    }
+   ],
+   "listItemId": 2,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 27.316
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:alexander barnett",
+   "item": {
+    "person": "Alexander Barnett",
+    "current_title": "Executive Vice President, Finance & Administration",
+    "previously_at": "Core Education Services",
+    "current_employer": "Core Education"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://core.edu/leadership-alex-barnett/",
+     "title": "Leadership Alex Barnett - Core Education PBC"
+    }
+   ],
+   "listItemId": 4,
+   "provisional": false,
+   "entityVersion": 1
+  },
+  "t": 27.316
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 4
+  },
+  "t": 27.316
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_515a8bc91e124c128a53043419f92ff9",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Current employer and job title for each person, verified against current employer announcements or leadership pages.",
+    "grounding": [
+     {
+      "field": "structured.rows[0]",
+      "citations": [
+       {
+        "url": "https://svrn.net/news/patrick-okain-svrn-chief-operating-officer",
+        "title": "SVRN welcomes Patrick O’Kain as Chief Operating Officer"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[1]",
+      "citations": [
+       {
+        "url": "https://www.iboss.com/news/allan-camhi-vp-americas-sales",
+        "title": "iboss Appoints Allan Camhi as Vice President, Americas Sales"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[2]",
+      "citations": [
+       {
+        "url": "https://www.prnewswire.com/news-releases/bazooka-brands-appoints-david-cooperman-as-chief-financial-officer-302959798.html",
+        "title": "Bazooka Brands Appoints David Cooperman as Chief Financial Officer"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[3]",
+      "citations": [
+       {
+        "url": "https://core.edu/leadership-alex-barnett/",
+        "title": "Leadership Alex Barnett - Core Education PBC"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "rows": [
+      {
+       "person": "Patrick O'Kain",
+       "current_title": "Chief Operating Officer",
+       "previously_at": "Borderless Capital",
+       "current_employer": "SVRN"
+      },
+      {
+       "person": "Allan Camhi",
+       "current_title": "Vice President, Americas Sales",
+       "previously_at": "Tanium",
+       "current_employer": "iboss"
+      },
+      {
+       "person": "David Cooperman",
+       "current_title": "Chief Financial Officer",
+       "previously_at": "Hunter Douglas",
+       "current_employer": "Bazooka Brands"
+      },
+      {
+       "person": "Alexander Barnett",
+       "current_title": "Executive Vice President, Finance & Administration",
+       "previously_at": "Core Education Services",
+       "current_employer": "Core Education"
+      }
+     ]
+    }
+   },
+   "status": "completed",
+   "request": {
+    "input": {
+     "data": [
+      {
+       "person": "Patrick O'Kain",
+       "previously_at": "Borderless Capital"
+      },
+      {
+       "person": "Allan Camhi",
+       "previously_at": "Tanium"
+      },
+      {
+       "person": "David Cooperman",
+       "previously_at": "Hunter Douglas"
+      },
+      {
+       "person": "Alexander Barnett",
+       "previously_at": "Core Education Services"
+      }
+     ]
+    },
+    "query": "For each person, find where they work now and their current job title.",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "rows"
+     ],
+     "properties": {
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "person",
+         "previously_at",
+         "current_employer",
+         "current_title"
+        ],
+        "properties": {
+         "person": {
+          "type": "string"
+         },
+         "current_title": {
+          "type": [
+           "string",
+           "null"
+          ]
+         },
+         "previously_at": {
+          "type": "string"
+         },
+         "current_employer": {
+          "type": [
+           "string",
+           "null"
+          ]
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:09:45.763Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:10:12.737Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 27.881
+ }
+]

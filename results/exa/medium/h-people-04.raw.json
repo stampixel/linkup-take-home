@@ -1,0 +1,159 @@
+{
+ "id": "agent_run_515a8bc91e124c128a53043419f92ff9",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Current employer and job title for each person, verified against current employer announcements or leadership pages.",
+  "grounding": [
+   {
+    "field": "structured.rows[0]",
+    "citations": [
+     {
+      "url": "https://svrn.net/news/patrick-okain-svrn-chief-operating-officer",
+      "title": "SVRN welcomes Patrick O’Kain as Chief Operating Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1]",
+    "citations": [
+     {
+      "url": "https://www.iboss.com/news/allan-camhi-vp-americas-sales",
+      "title": "iboss Appoints Allan Camhi as Vice President, Americas Sales"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2]",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/bazooka-brands-appoints-david-cooperman-as-chief-financial-officer-302959798.html",
+      "title": "Bazooka Brands Appoints David Cooperman as Chief Financial Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3]",
+    "citations": [
+     {
+      "url": "https://core.edu/leadership-alex-barnett/",
+      "title": "Leadership Alex Barnett - Core Education PBC"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "person": "Patrick O'Kain",
+     "current_title": "Chief Operating Officer",
+     "previously_at": "Borderless Capital",
+     "current_employer": "SVRN"
+    },
+    {
+     "person": "Allan Camhi",
+     "current_title": "Vice President, Americas Sales",
+     "previously_at": "Tanium",
+     "current_employer": "iboss"
+    },
+    {
+     "person": "David Cooperman",
+     "current_title": "Chief Financial Officer",
+     "previously_at": "Hunter Douglas",
+     "current_employer": "Bazooka Brands"
+    },
+    {
+     "person": "Alexander Barnett",
+     "current_title": "Executive Vice President, Finance & Administration",
+     "previously_at": "Core Education Services",
+     "current_employer": "Core Education"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "person": "Patrick O'Kain",
+     "previously_at": "Borderless Capital"
+    },
+    {
+     "person": "Allan Camhi",
+     "previously_at": "Tanium"
+    },
+    {
+     "person": "David Cooperman",
+     "previously_at": "Hunter Douglas"
+    },
+    {
+     "person": "Alexander Barnett",
+     "previously_at": "Core Education Services"
+    }
+   ]
+  },
+  "query": "For each person, find where they work now and their current job title.",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "rows"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "person",
+       "previously_at",
+       "current_employer",
+       "current_title"
+      ],
+      "properties": {
+       "person": {
+        "type": "string"
+       },
+       "current_title": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "previously_at": {
+        "type": "string"
+       },
+       "current_employer": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:09:45.763Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:10:12.737Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

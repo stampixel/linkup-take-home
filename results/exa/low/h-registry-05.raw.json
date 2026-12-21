@@ -1,0 +1,119 @@
+{
+ "id": "agent_run_07ef9842aefd4e7a9062450bf1847d22",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Hensoldt AG's commercial register entry is kept by the District Court of Munich (Amtsgericht München) under register number HRB 258711, with its registered seat in Taufkirchen, Germany.",
+  "grounding": [
+   {
+    "field": "structured.register_court",
+    "citations": [
+     {
+      "url": "https://www.hensoldt.net/legal-notice",
+      "title": "Legal Notice | HENSOLDT"
+     },
+     {
+      "url": "https://handelsregister-online.de/firma/hensoldt-ag-muenchen-hrb-258711",
+      "title": "HENSOLDT AG – Handelsregisterauszug HRB 258711 München"
+     },
+     {
+      "url": "https://opencorpdata.com/lei/894500686FYLLZD3M624",
+      "title": "HENSOLDT AG · HENSOLDT GmbH · Willy-Messerschmitt-Str. 3, Taufkirchen, DE-BY, 82024, DE"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.register_number",
+    "citations": [
+     {
+      "url": "https://www.hensoldt.net/legal-notice",
+      "title": "Legal Notice | HENSOLDT"
+     },
+     {
+      "url": "https://handelsregister-online.de/firma/hensoldt-ag-muenchen-hrb-258711",
+      "title": "HENSOLDT AG – Handelsregisterauszug HRB 258711 München"
+     },
+     {
+      "url": "https://opencorpdata.com/lei/894500686FYLLZD3M624",
+      "title": "HENSOLDT AG · HENSOLDT GmbH · Willy-Messerschmitt-Str. 3, Taufkirchen, DE-BY, 82024, DE"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.seat_city",
+    "citations": [
+     {
+      "url": "https://www.hensoldt.net/legal-notice",
+      "title": "Legal Notice | HENSOLDT"
+     },
+     {
+      "url": "https://handelsregister-online.de/firma/hensoldt-ag-muenchen-hrb-258711",
+      "title": "HENSOLDT AG – Handelsregisterauszug HRB 258711 München"
+     },
+     {
+      "url": "https://opencorpdata.com/lei/894500686FYLLZD3M624",
+      "title": "HENSOLDT AG · HENSOLDT GmbH · Willy-Messerschmitt-Str. 3, Taufkirchen, DE-BY, 82024, DE"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "seat_city": "Taufkirchen",
+   "register_court": "Amtsgericht München",
+   "register_number": "HRB 258711"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "For the German company Hensoldt: which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "register_court",
+    "register_number",
+    "seat_city"
+   ],
+   "properties": {
+    "seat_city": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "register_court": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "register_number": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "for example HRB 12345"
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:07:57.960Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:08:00.961Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

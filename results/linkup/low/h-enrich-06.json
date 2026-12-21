@@ -1,0 +1,195 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "h-enrich-06",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "MTU Aero Engines",
+    "chief_executive": "Johannes Bußmann",
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Symrise",
+    "chief_executive": "Dr. Jean-Yves Parisot",
+    "head_office_city": "Holzminden"
+   },
+   {
+    "company": "RWE",
+    "chief_executive": null,
+    "head_office_city": null
+   },
+   {
+    "company": "Fresenius",
+    "chief_executive": "Michael Sen",
+    "head_office_city": "Bad Homburg vor der Höhe"
+   },
+   {
+    "company": "Siemens",
+    "chief_executive": null,
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Airbus",
+    "chief_executive": "Guillaume Faury",
+    "head_office_city": null
+   }
+  ]
+ },
+ "text": "Confirmed: MTU Aero Engines AG is headquartered in Munich; Symrise AG in Holzminden; Fresenius SE & Co. KGaA in Bad Homburg vor der Höhe; and the CEO of Airbus SE is Guillaume Faury. Unconfirmed: Johannes Bußmann is named as MTU Aero Engines' CEO, Dr. Jean-Yves Parisot as Symrise's CEO, and Michael Sen as Fresenius' CEO, each with medium confidence because the support is undated or older than 12 months. For Siemens AG, Munich is given as its head office city with low confidence because sources disagree. No answer was found for the CEO of RWE AG, the head office city of RWE AG, the CEO of Siemens AG, or the head office city of Airbus SE, because no page supported a value for these.",
+ "fields": {
+  "rows[0].company": {
+   "value": "MTU Aero Engines",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Johannes Bußmann",
+   "confidence": "medium",
+   "citations": [
+    "https://www.mtu.de/imprint/"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Munich",
+   "confidence": "high",
+   "citations": [
+    "https://stockanalysis.com/quote/etr/MTX/company/",
+    "https://en.wikipedia.org/wiki/MTU_Aero_Engines"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Symrise",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Dr. Jean-Yves Parisot",
+   "confidence": "medium",
+   "citations": [
+    "https://www.symrise.com/investors/corporate-governance/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Holzminden",
+   "confidence": "high",
+   "citations": [
+    "https://de.everybodywiki.com/Jean-Yves_Parisot",
+    "https://profiles.crustdata.com/company/symrise-ag"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "RWE",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].head_office_city": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].company": {
+   "value": "Fresenius",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Michael Sen",
+   "confidence": "medium",
+   "citations": [
+    "https://newikis.com/en/Fresenius_(company)",
+    "https://www.forbes.com/companies/fresenius/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Bad Homburg vor der Höhe",
+   "confidence": "high",
+   "citations": [
+    "https://newikis.com/en/Fresenius_(company)",
+    "https://www.forbes.com/companies/fresenius/"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Siemens",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].head_office_city": {
+   "value": "Munich",
+   "confidence": "low",
+   "citations": [
+    "https://www.businessinsider.com/day-in-the-life-roland-busch-ceo-siemens-germany-2026-8"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Airbus",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Guillaume Faury",
+   "confidence": "high",
+   "citations": [
+    "https://www.unifygtm.com/insights/executives/airbus-ceo",
+    "https://www.globaldata.com/company-profile/airbus-se/executives/"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  }
+ },
+ "cost": 0.020244,
+ "seconds": 19.74,
+ "raw_path": "results/linkup/low/h-enrich-06.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-191028-dafaf6",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 28328,
+   "outputTokens": 4823
+  },
+  "cost_split": {
+   "total": 0.020244,
+   "linkup": 0.015,
+   "model": 0.005244
+  },
+  "agent_status": "completed"
+ }
+}

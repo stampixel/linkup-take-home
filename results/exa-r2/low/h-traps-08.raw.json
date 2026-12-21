@@ -1,0 +1,47 @@
+{
+ "id": "agent_run_9cc94ddac9a2434c9627c3388e65c5c5",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Avanade’s purchase price for Robiquity was not disclosed. Official announcements and post-completion reporting state that the financial terms remained undisclosed.",
+  "grounding": [],
+  "structured": {
+   "purchase_price": null
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "How much did Avanade pay to acquire Robiquity?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "purchase_price"
+   ],
+   "properties": {
+    "purchase_price": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:17:23.453Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:17:26.060Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

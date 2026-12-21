@@ -1,0 +1,61 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "h-registry-03",
+ "status": "completed",
+ "structured": {
+  "siren": "438791899",
+  "registered_office_postal_code": "75009",
+  "creation_date": "2021-02-22"
+ },
+ "text": "The postal code of ITEN's registered office is confirmed as 75009. The SIREN number 438791899 was found in one unofficial source only, so it is uncertain and should be verified against an official register such as INPI or Infogreffe. The creation date 2021-02-22 likewise comes from one unofficial source with medium confidence and is uncertain for the same reason.",
+ "fields": {
+  "siren": {
+   "value": "438791899",
+   "confidence": "medium",
+   "citations": [
+    "https://www.pappers.fr/entreprise/iten-438791899"
+   ],
+   "granularity": "field"
+  },
+  "registered_office_postal_code": {
+   "value": "75009",
+   "confidence": "high",
+   "citations": [
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/iten-438791899"
+   ],
+   "granularity": "field"
+  },
+  "creation_date": {
+   "value": "2021-02-22",
+   "confidence": "medium",
+   "citations": [
+    "https://www.pappers.fr/entreprise/iten-894440445"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.014727,
+ "seconds": 18.79,
+ "raw_path": "results/linkup/low/h-registry-03.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-190808-323ac5",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 20669,
+   "outputTokens": 3320
+  },
+  "cost_split": {
+   "total": 0.014727,
+   "linkup": 0.011,
+   "model": 0.003727
+  },
+  "agent_status": "completed"
+ }
+}

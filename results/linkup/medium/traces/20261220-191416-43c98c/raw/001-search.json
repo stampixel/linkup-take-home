@@ -1,0 +1,75 @@
+{
+ "results": [
+  {
+   "name": "Go 1.27 Release Notes - The Go Programming Language",
+   "url": "https://go.dev/doc/go1.27",
+   "content": "The latest Go release, version 1.27, arrives in [August 2026](https://go.dev/doc/devel/release#go1.27.0), six months after [Go 1.26](https://go.dev/doc/go1.26). Most of its changes are in the implementation of the toolchain, runtime, and libraries. As always, the release maintains the Go 1 [promise of compatibility](https://go.dev/doc/go1compat). We expect almost all Go programs to continue to compile and run as before.\nThe `tlskyber` `GODEBUG` setting (added in [Go 1.23](https://go.dev/doc/godebug#go-123)) was removed in [Go 1.24](https://go.dev/doc/godebug#go-124) but the removal was not documented in the [release notes for Go 1.24](https://go.dev/doc/go1.24.md) at that time; it is documented now.\nAs [announced](https://go.dev/doc/go1.27/go1.26#darwin) in the Go 1.26 release notes, Go 1.27 requires macOS 13 Ventura or later; support for previous versions has been discontinued.",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "The Go Blog - The Go Programming Language",
+   "url": "https://go.dev/blog/",
+   "content": "[A new Go API for JSON](https://go.dev/blog/jsonv2), 4 November 2026  \nGo 1.27 introduces new encoding/json/v2 and encoding/json/jsontext packages.\n[Better HTTP/1 connection reuse](https://go.dev/blog/http-connection-reuse), 14 October 2026  \nGo 1.27 includes a change to the HTTP client that can make programs sending many sequential HTTP/1 requests significantly faster.  \n[Arch-specific SIMD in Go](https://go.dev/blog/archsimd), 2 October 2026  \nGo 1.27 introduces experimental arch-specific SIMD vector APIs  \n[Platform-independent SIMD in Go](https://go.dev/blog/simd-experiment), 24 September 2026  \nGo 1.27 adds an experimental platform-agnostic SIMD API\nGo 1.27 adds an experimental platform-agnostic SIMD API  \n[Size-Specialized Memory Allocation](https://go.dev/blog/size-specialized-allocations), 16 September 2026  \nGo 1.27 improves performance of small allocations using size-specialized allocation functions.  \n[Goroutine Leak Profiles](https://go.dev/blog/goroutine-leak-profiles), 2 September 2026  \nGo 1.27 includes new goroutine leak profiles.",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "Go Turns 17 - The Go Programming Language",
+   "url": "https://go.dev/blog/17years",
+   "content": "Today, November 10th, we celebrate the 17th anniversary of Go’s [open source release](https://opensource.googleblog.com/2009/11/hey-ho-lets-go.html)!  \nOver the past year, we released [Go 1.26 in February](https://go.dev/blog/go1.26) and [Go 1.27 in August](https://go.dev/blog/go1.27), alongside a steady stream of releases across our `golang.org/x` libraries and developer tools.\nIn the language itself, Go 1.26 and 1.27 addressed several long-standing restrictions in generics and everyday Go syntax, guided by years of real-world experience.\nGo 1.27 introduced [generic methods](https://go.dev/blog/generic-methods) on non-interface types (such as the new `Rand.N` method in `math/rand/v2`), allowing APIs to stay naturally organized on types and enabling readable method chaining. Together with support for self-referential type constraints in Go 1.26 and broader type inference for generic function values in Go 1.27, generics in Go feel more complete and natural than ever.\nAnd in Go 1.27, struct literal keys can [refer directly to fields of embedded or nested structs](https://go.dev/doc/go1.27#language), reducing boilerplate in composite literals.",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "Go Reproducible Build Report - The Go Programming Language",
+   "url": "https://go.dev/rebuild",
+   "content": "## Releases  \n**✅ go1.27.4Log**  \n```\n00:33:27 downloading refs/tags/go1.27.4 from https://go.googlesource.com/go\n```  \n**Bootstrap go1.17**  \n```\n00:18:19 downloading refs/heads/release-branch.go1.17 from https://go.googlesource.com/go\n```  \n**Bootstrap go1.4**  \n```\n00:23:29 downloading refs/heads/release-branch.go1.4 from https://go.googlesource.com/go",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "Go 1.27 Release Guide: Features, Performance, Upgrades",
+   "url": "https://iotdigitaltwinplm.com/go-1-27-release-guide-new-features-performance-changes-and-how-to-upgrade-production-services-2026/",
+   "content": "The official [release history](https://go.dev/doc/devel/release) lists go1.27.0 on 2026-08-19, followed by go1.27.1 (1 September), go1.27.2 (8 October, with security fixes to the `go` command, `crypto/tls`, `html/template`, `net/http`, `net/textproto` and `os`), go1.27.3 (19 October, a `crypto/x509` security fix) and go1.27.4 (10 November, security fixes touching cgo, the `go` command, the compiler, the linker and `net/http`). The [go.dev VERSION endpoint](https://go.dev/VERSION?m=text) reports go1.27.4 as the latest stable release at the time of writing.\nGo 1.27.0 was released on 19 August 2026, six months after Go 1.26, and announced on the official Go blog by Nicholas Husin on behalf of the Go team. As of 17 November 2026 the latest patch release is go1.27.4, published on 10 November 2026 with security fixes to cgo, the go command, the compiler, the linker and net/http. Always check the go.dev release history page before pinning a version, because patch releases arrive roughly monthly and frequently include security fixes.\n01. Go Team, [Go 1.27 Release Notes](https://go.dev/doc/go1.27), go.dev.\n02. Nicholas Husin, [Go 1.27 is released](https://go.dev/blog/go1.27), The Go Blog, 19 August 2026.",
+   "favicon": "https://favicons.linkup.so?domain=iotdigitaltwinplm.com",
+   "publishedAt": "2026-11-17",
+   "type": "text"
+  },
+  {
+   "name": "Go 1.27: Release Date, EOL &amp; Support Status - ReleaseRun",
+   "url": "https://releaserun.com/versions/go/1.27/",
+   "content": "# Go 1.27  \nCurrent patch release: **1.27.0**  \nActive  \nReleased  \nAugust 19, 2026  \nActive Support  \nOngoing  \nEnd of Life  \nNot announced  \nLatest Patch  \n1.27.0 (August 19, 2026)\nGo 1.27 is currently under active support, released on August 19, 2026. It receives regular bug fixes, security patches, and may still get minor feature additions. The latest patch release is 1.27.0 (August 19, 2026).\nGo 1.27 was released on August 19, 2026.\nThe latest patch release is 1.27.0, released on August 19, 2026.",
+   "favicon": "https://favicons.linkup.so?domain=releaserun.com",
+   "type": "text"
+  },
+  {
+   "name": "go1.27.0 (released 2026-08-19) — Go lang - Product release notes &amp; changelog tool",
+   "url": "https://updatify.io/releases/golang/3b16221f-a063-4ecb-9e8e-7286e49303f1",
+   "content": "## go1.27.0 (released 2026-08-19)\n## Introduction to Go 1.27  \nThe latest Go release, version 1.27, arrives in [August 2026](https://go.dev/doc/devel/release#go1.27.0), six months after [Go 1.26](https://go.dev/doc/go1.26). Most of its changes are in the implementation of the toolchain, runtime, and libraries. As always, the release maintains the Go 1 [promise of compatibility](https://go.dev/doc/go1compat). We expect almost all Go programs to continue to compile and run as before.\n### Darwin  \nAs [announced](https://go.dev/go1.26#darwin) in the Go 1.26 release notes, Go 1.27 requires macOS 13 Ventura or later; support for previous versions has been discontinued.",
+   "favicon": "https://favicons.linkup.so?domain=updatify.io",
+   "type": "text"
+  },
+  {
+   "name": "Release History - The Go Programming Language",
+   "url": "https://go.dev/doc/devel/release",
+   "content": "go1.27.1 (released 2026-09-01) includes fixes to cgo, the compiler, the runtime, the go fix command, and the database/sql, debug/elf, encoding/json…\nWe fix critical problems, including critical security problems, in supported releases as needed by issuing minor revisions (for example, Go 1.6.1, Go 1.6.2, and so on). Go 1.27.0 is a major release of Go. Read the Go 1.27 Release Notes for more information. go1.27.1 (released 2026-09-01) includes fixes to cgo, the compiler, the runtime, the go fix command, and the database/sql, debug/elf, encoding/json, net/http, os, simd, and simd/archsimd packages.\nThe go1 release corresponds to weekly.2012-03-27. go1.0.1 (released 2012-04-25) was issued to fix an escape analysis bug that can lead to memory corruption. It also includes several minor code and documentation fixes.\nSee the Go 1.27.3 milestone on our issue tracker for details. go1.27.4 (released 2026-11-10) includes security fixes to cgo, the go command, the compiler, the linker, and the net/http package, as well as bug fixes to the assembler, the compiler, the runtime, toolchain bootstrapping, and the crypto/fips140, crypto/hkdf, crypto/rsa, crypto/tls, and net packages.\nSee the Go 1.27.4 milestone on our issue tracker for details. go1.27.5 (released 2026-12-08) includes security fixes to the encoding/json, encoding/json/v2, mime, mime/multipart, and net/http packages, as well as bug fixes to cgo, the go command, the compiler, the runtime, and the crypto/fips140, crypto/tls, encoding/json, net, net/http, and time packages.",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "golang's notes",
+   "url": "https://hackers.pub/@golang@hachyderm.io/notes",
+   "content": "🔏 Security: Includes 1 security fixes to the standard library.  \n📣 Announcement: [https://groups.google.com/g/golang-announce/c/66pojueaQek/m/tmWX2Pq9AgAJ](https://groups.google.com/g/golang-announce/c/66pojueaQek/m/tmWX2Pq9AgAJ)  \n📦 Download: [https://go.dev/dl/#go1.27.3](https://go.dev/dl/#go1.27.3)\n🥳 Go 1.27.2 and 1.26.9 are released!  \n🔐 Security: Includes 15 security fixes to the standard library and the toolchain.  \n📣 Announcement: [https://groups.google.com/g/golang-announce/c/U2fTuyDJznI/m/bAPU-QKAAQAJ](https://groups.google.com/g/golang-announce/c/U2fTuyDJznI/m/bAPU-QKAAQAJ)  \n📦 Download: [https://go.dev/dl/#go1.27.2](https://go.dev/dl/#go1.27.2)\n🎉 Go 1.27.1 and 1.26.8 are released!  \n📡 Announcement: [https://groups.google.com/g/golang-announce/c/QiTRm-HGGtI/m/cpfkLlpMAQAJ](https://groups.google.com/g/golang-announce/c/QiTRm-HGGtI/m/cpfkLlpMAQAJ)\n⬇️ Download: [https://go.dev/dl/#go1.27.1](https://go.dev/dl/#go1.27.1)\n🥳 Go 1.27 Release Candidate 3 is released!  \n🔐 Security: Includes 10 security fixes to the standard library and the toolchain.\n⬇️ Download: [https://go.dev/dl/#go1.27rc3](https://go.dev/dl/#go1.27rc3)",
+   "favicon": "https://favicons.linkup.so?domain=hackers.pub",
+   "type": "text"
+  },
+  {
+   "name": "oss-sec: Go 1.27.3 and Go 1.26.10 are released for CA certificate removal",
+   "url": "https://seclists.org/oss-sec/2026/q4/261",
+   "content": "# Go 1.27.3 and Go 1.26.10 are released for CA certificate removal\nWe have just released Go versions 1.27.3 and 1.26.10, minor point releases.\n`These releases include 1 security fix following the security policy`\n*\n\ncrypto/x509: mitigation for security concerns with a specific Certificate\nAuthority\n\nWe're blocking trust in a small set of intermediate certificates due to\nspecific security concerns around their operation.\n\nVerify will now filter out chains which contain these intermediates,\npreventing them from being returned to the caller.\n\nWe highly recommend immediately upgrading to this release.\n\nThis is CVE-2026-111943 and Go issue https://go.dev/issue/82345\nView the release notes for more information:\n```  \n[https://go.dev/doc/devel/release#go1.27.3](https://go.dev/doc/devel/release#go1.27.3)\nYou can download binary and source distributions from the Go website:\nhttps://go.dev/dl/ <https://go.dev/dl/>\nTo compile from source using a Git clone, update to the release with\n|git checkout go1.27.3| and build as usual.",
+   "favicon": "https://favicons.linkup.so?domain=seclists.org",
+   "type": "text"
+  }
+ ]
+}

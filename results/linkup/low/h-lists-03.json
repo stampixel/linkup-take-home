@@ -1,0 +1,156 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "h-lists-03",
+ "status": "completed",
+ "structured": {
+  "releases": [
+   {
+    "version": "go1.27.0",
+    "release_date": "2026-08-19"
+   },
+   {
+    "version": "go1.27.1",
+    "release_date": "2026-09-01"
+   },
+   {
+    "version": "go1.27.2",
+    "release_date": "2026-10-08"
+   },
+   {
+    "version": "go1.27.3",
+    "release_date": "2026-10-19"
+   },
+   {
+    "version": "go1.27.4",
+    "release_date": "2026-11-10"
+   },
+   {
+    "version": "go1.27.5",
+    "release_date": "2026-12-08"
+   }
+  ]
+ },
+ "text": "None of the Go 1.27 releases could be confirmed; each entry rests on one unofficial source at medium confidence. That source gives go1.27.0 as 2026-08-19, go1.27.1 as 2026-09-01, go1.27.2 as 2026-10-08, go1.27.3 as 2026-10-19, go1.27.4 as 2026-11-10, and go1.27.5 as 2026-12-08, and all six are marked as meeting the task's conditions. Because no official Go release source was checked, these dates and version numbers remain unverified, and the list may be incomplete or inaccurate.",
+ "fields": {
+  "releases[0].version": {
+   "value": "go1.27.0",
+   "confidence": "medium",
+   "citations": [
+    "https://hidekazu-konishi.com/entry/go_release_and_support_timeline.html"
+   ],
+   "granularity": "field"
+  },
+  "releases[0].release_date": {
+   "value": "2026-08-19",
+   "confidence": "medium",
+   "citations": [
+    "https://iotdigitaltwinplm.com/go-1-27-release-guide-new-features-performance-changes-and-how-to-upgrade-production-services-2026/"
+   ],
+   "granularity": "field"
+  },
+  "releases[1].version": {
+   "value": "go1.27.1",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[1].release_date": {
+   "value": "2026-09-01",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[2].version": {
+   "value": "go1.27.2",
+   "confidence": "medium",
+   "citations": [
+    "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI/m/bAPU-QKAAQAJ"
+   ],
+   "granularity": "field"
+  },
+  "releases[2].release_date": {
+   "value": "2026-10-08",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[3].version": {
+   "value": "go1.27.3",
+   "confidence": "medium",
+   "citations": [
+    "https://iotdigitaltwinplm.com/go-1-27-release-guide-new-features-performance-changes-and-how-to-upgrade-production-services-2026/"
+   ],
+   "granularity": "field"
+  },
+  "releases[3].release_date": {
+   "value": "2026-10-19",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[4].version": {
+   "value": "go1.27.4",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[4].release_date": {
+   "value": "2026-11-10",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[5].version": {
+   "value": "go1.27.5",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[5].release_date": {
+   "value": "2026-12-08",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.017466,
+ "seconds": 30.84,
+ "raw_path": "results/linkup/low/h-lists-03.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-190906-1b96c4",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 7,
+   "inputTokens": 31388,
+   "outputTokens": 6654
+  },
+  "cost_split": {
+   "total": 0.017466,
+   "linkup": 0.011,
+   "model": 0.006466
+  },
+  "agent_status": "completed"
+ }
+}

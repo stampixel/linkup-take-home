@@ -1,0 +1,1190 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_2eeabb8291394526b8e66b0d369fede6",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:09:28.205Z"
+  },
+  "t": 0.239
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_2eeabb8291394526b8e66b0d369fede6",
+   "status": "running"
+  },
+  "t": 0.239
+ },
+ {
+  "event": "agent_run.list_items.schema",
+  "data": {
+   "schema": {
+    "type": "object",
+    "required": [
+     "person"
+    ],
+    "properties": {
+     "person": {
+      "type": "string"
+     },
+     "current_title": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "previously_at": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "current_employer": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    },
+    "additionalProperties": false
+   },
+   "arrayPath": [
+    "rows"
+   ],
+   "schemaVersion": 1
+  },
+  "t": 2.818
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_2eeabb8291394526b8e66b0d369fede6_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "cc96a0bd-d8fd-427d-a81f-f00b4c1f4d4e",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_2eeabb8291394526b8e66b0d369fede6",
+   "output_index": 0
+  },
+  "t": 6.442
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_2eeabb8291394526b8e66b0d369fede6_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_2eeabb8291394526b8e66b0d369fede6",
+   "output_index": 0
+  },
+  "t": 6.442
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/jane-graham-b4354b9",
+    "title": "Jane Graham",
+    "callId": "cc96a0bd-d8fd-427d-a81f-f00b4c1f4d4e"
+   }
+  },
+  "t": 6.442
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://envestnet.mediaroom.com/2026-11-03-ENVESTNET-APPOINTS-JANE-GRAHAM-SENIOR-VICE-PRESIDENT,-CLIENT-EXPERIENCE,-TO-HELP-ADVISORS-SUCCEED-ON-ITS-PLATFORMS",
+    "title": "ENVESTNET APPOINTS JANE GRAHAM SENIOR VICE PRESIDENT, CLIENT EXPERIENCE, TO HELP ADVISORS SUCCEED ON ITS PLATFORMS - Nov 3, 2026",
+    "callId": "cc96a0bd-d8fd-427d-a81f-f00b4c1f4d4e"
+   }
+  },
+  "t": 6.442
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.crunchbase.com/person/jane-graham-72f9",
+    "title": "Jane Graham - Senior Vice President of Client Experience @ Envestnet - Crunchbase Person Profile",
+    "callId": "cc96a0bd-d8fd-427d-a81f-f00b4c1f4d4e"
+   }
+  },
+  "t": 6.443
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ukg.com/profile/jane-graham",
+    "title": "Jane Graham | UKG",
+    "callId": "cc96a0bd-d8fd-427d-a81f-f00b4c1f4d4e"
+   }
+  },
+  "t": 6.443
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.citybiz.co/article/928683/envestnet-appoints-jane-graham-senior-vice-president-of-client-experience/",
+    "title": "Envestnet Appoints Jane Graham Senior Vice President of Client Experience | citybiz",
+    "callId": "cc96a0bd-d8fd-427d-a81f-f00b4c1f4d4e"
+   }
+  },
+  "t": 6.443
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/jane-graham-b4354b9_ukg-focus-on-the-frontline-activity-7457611348013867008-YlpW",
+    "title": "“Most of the workforce is frontline, and we’re not talking enough about what AI means for them.” | Jane Graham",
+    "callId": "cc96a0bd-d8fd-427d-a81f-f00b4c1f4d4e"
+   }
+  },
+  "t": 6.443
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/jane-graham-b4354b9_big-and-exciting-announcement-today-that-activity-7223737916294901763-WxBq",
+    "title": "Big and exciting announcement today that Jennifer Morgan is joining UKG as our new leader. In getting to know her through board meetings and other forums, I am inspired by her focus … | Jane Graham",
+    "callId": "cc96a0bd-d8fd-427d-a81f-f00b4c1f4d4e"
+   }
+  },
+  "t": 6.443
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/jane-graham-b4354b9_at-ukg-we-strongly-believe-in-the-power-activity-7067531311896227840-8FWp",
+    "title": "At UKG, we strongly believe in the power of partnership, and forming close bonds with our customers is a business imperative. We’re committed to delivering outcomes that aren’t just good for business, … | Jane Graham",
+    "callId": "cc96a0bd-d8fd-427d-a81f-f00b4c1f4d4e"
+   }
+  },
+  "t": 6.443
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.prnewswire.com/news-releases/fabric-appoints-chuck-hector-chief-revenue-officer-302970394.html",
+    "title": "Fabric Appoints Chuck Hector Chief Revenue Officer",
+    "callId": "cc96a0bd-d8fd-427d-a81f-f00b4c1f4d4e"
+   }
+  },
+  "t": 6.443
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/chuckhector",
+    "title": "Chuck Hector",
+    "callId": "cc96a0bd-d8fd-427d-a81f-f00b4c1f4d4e"
+   }
+  },
+  "t": 6.443
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "cc96a0bd-d8fd-427d-a81f-f00b4c1f4d4e"
+  },
+  "t": 6.443
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for four professionals’ current roles",
+   "tool": "search",
+   "callId": "cc96a0bd-d8fd-427d-a81f-f00b4c1f4d4e"
+  },
+  "t": 6.443
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:jane graham",
+   "item": {
+    "person": "Jane Graham",
+    "current_title": "Senior Vice President, Client Experience",
+    "previously_at": "UKG",
+    "current_employer": "Envestnet"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "person",
+    "properties": {
+     "name": "Jane Graham",
+     "location": "Charleston, South Carolina Metropolitan Area",
+     "education": [
+      {
+       "degree": "Bachelor’s degree Entrepreneurship and International Business",
+       "institution": "University of Dayton"
+      }
+     ],
+     "workHistory": [
+      {
+       "from": "2026-09-01",
+       "title": "Senior Vice President, Client Experience",
+       "company": "Envestnet"
+      },
+      {
+       "to": "2026-08-01",
+       "from": "2026-04-01",
+       "title": "Group Vice President, Specialty Sales",
+       "company": "UKG"
+      },
+      {
+       "to": "2026-04-01",
+       "from": "2021-07-01",
+       "title": "Group Vice President, Relationship Management",
+       "company": "UKG"
+      },
+      {
+       "to": "2021-07-01",
+       "from": "2019-05-01",
+       "title": "Vice President, Customer Success and Renewals",
+       "company": "UKG"
+      },
+      {
+       "to": "2019-05-01",
+       "from": "2018-11-01",
+       "title": "Vice President, Global Renewals",
+       "company": "Kronos Incorporated"
+      }
+     ]
+    }
+   },
+   "sources": [
+    {
+     "url": "https://linkedin.com/in/jane-graham-b4354b9",
+     "title": "Jane Graham"
+    },
+    {
+     "url": "https://www.linkedin.com/posts/envestnet_excited-to-share-that-jane-graham-has-joined-activity-7523427786255048704-Ogad",
+     "title": "Excited to share that Jane Graham has joined Envestnet as Senior Vice President, Client Experience"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 6.443
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 1
+  },
+  "t": 6.443
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_2eeabb8291394526b8e66b0d369fede6_1",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "bb718923-541d-45e0-b980-b8e75bf23945",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_2eeabb8291394526b8e66b0d369fede6",
+   "output_index": 1
+  },
+  "t": 9.889
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_2eeabb8291394526b8e66b0d369fede6_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_2eeabb8291394526b8e66b0d369fede6",
+   "output_index": 1
+  },
+  "t": 9.889
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_2eeabb8291394526b8e66b0d369fede6_2",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "2e294c70-5ef6-436f-b2a7-d578785fbaf4",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_2eeabb8291394526b8e66b0d369fede6",
+   "output_index": 2
+  },
+  "t": 9.889
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_2eeabb8291394526b8e66b0d369fede6_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_2eeabb8291394526b8e66b0d369fede6",
+   "output_index": 2
+  },
+  "t": 9.889
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.prnewswire.com/news-releases/fabric-appoints-chuck-hector-chief-revenue-officer-302970394.html",
+    "title": "Fabric Appoints Chuck Hector Chief Revenue Officer",
+    "callId": "bb718923-541d-45e0-b980-b8e75bf23945"
+   }
+  },
+  "t": 9.89
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://legaltech.ca/2026/12/14/introhive-taps-6sense-michelle-bradbury-to-lead-product/",
+    "title": "Introhive Taps 6sense’s Michelle Bradbury to Lead Product as It Expands AI Tools for Law Firms - LegalTech.ca",
+    "callId": "bb718923-541d-45e0-b980-b8e75bf23945"
+   }
+  },
+  "t": 9.89
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://fxnewsgroup.com/forex-news/executives/synova-hires-crypto-com-exec-neda-parliaros-as-coo/",
+    "title": "Synova hires Crypto.com exec Neda Parliaros as COO - FX News Group",
+    "callId": "bb718923-541d-45e0-b980-b8e75bf23945"
+   }
+  },
+  "t": 9.89
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/envestnet_excited-to-share-that-jane-graham-has-joined-activity-7523427786255048704-Ogad",
+    "title": "Excited to share that Jane Graham has joined Envestnet as Senior Vice President, Client Experience, and will be part of our Executive Committee. | Envestnet",
+    "callId": "bb718923-541d-45e0-b980-b8e75bf23945"
+   }
+  },
+  "t": 9.89
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://envestnet.com/",
+    "title": "Envestnet",
+    "callId": "2e294c70-5ef6-436f-b2a7-d578785fbaf4"
+   }
+  },
+  "t": 9.89
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/envestnet-moneyguide-inc",
+    "title": "Envestnet | MoneyGuide",
+    "callId": "2e294c70-5ef6-436f-b2a7-d578785fbaf4"
+   }
+  },
+  "t": 9.89
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/envestnet-tamarac-inc",
+    "title": "Envestnet | Tamarac",
+    "callId": "2e294c70-5ef6-436f-b2a7-d578785fbaf4"
+   }
+  },
+  "t": 9.89
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://vestmark.com/",
+    "title": "Vestmark",
+    "callId": "2e294c70-5ef6-436f-b2a7-d578785fbaf4"
+   }
+  },
+  "t": 9.89
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://stonex.com/en/business/wealth-management",
+    "title": "StoneX Wealth Management",
+    "callId": "2e294c70-5ef6-436f-b2a7-d578785fbaf4"
+   }
+  },
+  "t": 9.89
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://introhive.com/",
+    "title": "Introhive",
+    "callId": "2e294c70-5ef6-436f-b2a7-d578785fbaf4"
+   }
+  },
+  "t": 9.89
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://instride.com/",
+    "title": "InStride",
+    "callId": "2e294c70-5ef6-436f-b2a7-d578785fbaf4"
+   }
+  },
+  "t": 9.89
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://outreach.ai/",
+    "title": "Outreach",
+    "callId": "2e294c70-5ef6-436f-b2a7-d578785fbaf4"
+   }
+  },
+  "t": 9.89
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://thoughtindustries.com/",
+    "title": "Thought Industries",
+    "callId": "2e294c70-5ef6-436f-b2a7-d578785fbaf4"
+   }
+  },
+  "t": 9.89
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://intentsify.io/",
+    "title": "Intentsify",
+    "callId": "2e294c70-5ef6-436f-b2a7-d578785fbaf4"
+   }
+  },
+  "t": 9.89
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "2e294c70-5ef6-436f-b2a7-d578785fbaf4"
+  },
+  "t": 9.89
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting contents on four executives’ current roles",
+   "tool": "contents",
+   "callId": "bb718923-541d-45e0-b980-b8e75bf23945"
+  },
+  "t": 9.89
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_2eeabb8291394526b8e66b0d369fede6_3",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "c30ea380-09b4-48af-99ac-768a53a7ab70",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_2eeabb8291394526b8e66b0d369fede6",
+   "output_index": 3
+  },
+  "t": 12.744
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_2eeabb8291394526b8e66b0d369fede6_3",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_2eeabb8291394526b8e66b0d369fede6",
+   "output_index": 3
+  },
+  "t": 12.744
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting current executive roles across four companies",
+   "tool": "contents",
+   "callId": "c30ea380-09b4-48af-99ac-768a53a7ab70"
+  },
+  "t": 12.744
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://envestnet.com/",
+    "title": "Envestnet | Adaptive WealthTech Platform for Advisors",
+    "callId": "c30ea380-09b4-48af-99ac-768a53a7ab70"
+   }
+  },
+  "t": 12.744
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://introhive.com/",
+    "title": "#1 Relationship Intelligence Platform | Introhive",
+    "callId": "c30ea380-09b4-48af-99ac-768a53a7ab70"
+   }
+  },
+  "t": 12.744
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://synova.global/",
+    "title": "Synova Global — exchange infrastructure for real-world assets",
+    "callId": "c30ea380-09b4-48af-99ac-768a53a7ab70"
+   }
+  },
+  "t": 12.745
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://fabrichealth.com/",
+    "title": "Fabric Health: Physician-Led, AI-Native Care Delivery",
+    "callId": "c30ea380-09b4-48af-99ac-768a53a7ab70"
+   }
+  },
+  "t": 12.745
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.morningstar.com/news/pr-newswire/20261214cg18268/introhive-strengthens-executive-leadership-team-to-advance-relationship-intelligence-in-the-ai-era",
+    "title": "Introhive Strengthens Executive Leadership Team to Advance Relationship Intelligence in the AI Era | Morningstar",
+    "callId": "c30ea380-09b4-48af-99ac-768a53a7ab70"
+   }
+  },
+  "t": 12.745
+ },
+ {
+  "event": "agent_run.tool.code_started",
+  "data": {
+   "callId": "660cc371-296b-46e0-9647-92d5c8343d64"
+  },
+  "t": 16.442
+ },
+ {
+  "event": "agent_run.tool.code_finished",
+  "data": {
+   "callId": "660cc371-296b-46e0-9647-92d5c8343d64",
+   "status": "ok",
+   "fetches": 0,
+   "searches": 0,
+   "durationMs": 15,
+   "stdoutBytes": 9853
+  },
+  "t": 16.442
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Checking current executive roles for four named leaders",
+   "tool": "code",
+   "callId": "660cc371-296b-46e0-9647-92d5c8343d64"
+  },
+  "t": 16.442
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:jane graham",
+   "item": {
+    "person": "Jane Graham",
+    "current_title": "Senior Vice President, Client Experience",
+    "previously_at": "UKG",
+    "current_employer": "Envestnet"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "person",
+    "properties": {
+     "name": "Jane Graham",
+     "location": "Charleston, South Carolina Metropolitan Area",
+     "education": [
+      {
+       "degree": "Bachelor’s degree Entrepreneurship and International Business",
+       "institution": "University of Dayton"
+      }
+     ],
+     "workHistory": [
+      {
+       "from": "2026-09-01",
+       "title": "Senior Vice President, Client Experience",
+       "company": "Envestnet"
+      },
+      {
+       "to": "2026-08-01",
+       "from": "2026-04-01",
+       "title": "Group Vice President, Specialty Sales",
+       "company": "UKG"
+      },
+      {
+       "to": "2026-04-01",
+       "from": "2021-07-01",
+       "title": "Group Vice President, Relationship Management",
+       "company": "UKG"
+      },
+      {
+       "to": "2021-07-01",
+       "from": "2019-05-01",
+       "title": "Vice President, Customer Success and Renewals",
+       "company": "UKG"
+      },
+      {
+       "to": "2019-05-01",
+       "from": "2018-11-01",
+       "title": "Vice President, Global Renewals",
+       "company": "Kronos Incorporated"
+      }
+     ]
+    }
+   },
+   "sources": [
+    {
+     "url": "https://linkedin.com/in/jane-graham-b4354b9",
+     "title": "Jane Graham"
+    },
+    {
+     "url": "https://envestnet.com/",
+     "title": "Envestnet"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": true,
+   "entityVersion": 2
+  },
+  "t": 19.168
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:chuck hector",
+   "item": {
+    "person": "Chuck Hector",
+    "current_title": "Chief Revenue Officer",
+    "previously_at": "Upside",
+    "current_employer": "Fabric"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/fabric-appoints-chuck-hector-chief-revenue-officer-302970394.html",
+     "title": "Fabric Appoints Chuck Hector Chief Revenue Officer"
+    }
+   ],
+   "listItemId": 2,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 19.169
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 2
+  },
+  "t": 19.169
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:michelle bradbury",
+   "item": {
+    "person": "Michelle Bradbury",
+    "current_title": "Chief Product Officer",
+    "previously_at": "6sense",
+    "current_employer": "Introhive"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "Introhive",
+     "workforce": {
+      "total": 218
+     },
+     "financials": {
+      "fundingTotal": 125553719,
+      "revenueAnnual": 24500000,
+      "fundingLatestRound": {
+       "date": "2021-06-16",
+       "name": "PRIVATE_EQUITY",
+       "amount": 98774480
+      }
+     },
+     "webTraffic": {
+      "countryRank": 429142,
+      "visitsMonthly": 19951
+     },
+     "description": "Introhive is a leading Relationship Intelligence Platform that helps firms overcome data silos and unlock actionable relationship insights that drive collaboration and growth. With Introhive’s relationship intelligence, firms can identify key relationships within the firm, measure the strength of client and prospect relationships, foster cross-firm collaboration, uncover risks or opportunities by understanding the health of relationships over time, and leverage these insights for business development and client retention efforts.\n\nOur recent awards include Best Company Culture (Comparably) and Best CEO (Comparably), High Performer, Americas (G2), Easiest To Do Business With, Mid-Market (G2), Easiest To Use, Mid-Market (G2), High Performer (G2), and High Performer, Mid-Market (G2).\n\nTrusted by world-renowned brands, Introhive supports over 750,000 users in 90+ countries. With offices in the US, Canada, and the UK, we're committed to helping businesses optimize their revenue opportunities.",
+     "foundedYear": 2012,
+     "headquarters": {
+      "city": "Fredericton",
+      "country": "Canada"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://legaltech.ca/2026/12/14/introhive-taps-6sense-michelle-bradbury-to-lead-product/",
+     "title": "Introhive Taps 6sense’s Michelle Bradbury to Lead Product as It Expands AI Tools for Law Firms"
+    },
+    {
+     "url": "https://introhive.com/",
+     "title": "Introhive"
+    }
+   ],
+   "listItemId": 3,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 19.169
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 3
+  },
+  "t": 19.169
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:neda parliaros",
+   "item": {
+    "person": "Neda Parliaros",
+    "current_title": "Chief Operating Officer and Head of Capital Markets",
+    "previously_at": "Crypto.com",
+    "current_employer": "Synova Global"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "Synova Global",
+     "workforce": {
+      "total": 1
+     },
+     "webTraffic": {
+      "visitsMonthly": 715
+     },
+     "description": "Synova Global builds market infrastructure for new asset classes. We are the benchmark, exchange and settlement rails for machine-speed finance. First market: compute. Visit NativX.net.",
+     "foundedYear": 2025,
+     "headquarters": {
+      "city": "Boulder",
+      "country": "United States"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://fxnewsgroup.com/forex-news/executives/synova-hires-crypto-com-exec-neda-parliaros-as-coo/",
+     "title": "Synova hires Crypto.com exec Neda Parliaros as COO"
+    },
+    {
+     "url": "https://synova.global/",
+     "title": "Synova Global"
+    }
+   ],
+   "listItemId": 4,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 19.169
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 4
+  },
+  "t": 19.169
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:jane graham",
+   "item": {
+    "person": "Jane Graham",
+    "current_title": "Senior Vice President, Client Experience",
+    "previously_at": "UKG",
+    "current_employer": "Envestnet"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.linkedin.com/posts/envestnet_excited-to-share-that-jane-graham-has-joined-activity-7523427786255048704-Ogad",
+     "title": "Envestnet announcement"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": false,
+   "entityVersion": 3
+  },
+  "t": 24.636
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:chuck hector",
+   "item": {
+    "person": "Chuck Hector",
+    "current_title": "Chief Revenue Officer",
+    "previously_at": "Upside",
+    "current_employer": "Fabric"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/fabric-appoints-chuck-hector-chief-revenue-officer-302970394.html",
+     "title": "Fabric Appoints Chuck Hector Chief Revenue Officer"
+    }
+   ],
+   "listItemId": 2,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 24.637
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:michelle bradbury",
+   "item": {
+    "person": "Michelle Bradbury",
+    "current_title": "Chief Product Officer",
+    "previously_at": "6sense",
+    "current_employer": "Introhive"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.morningstar.com/news/pr-newswire/20261214cg18268/introhive-strengthens-executive-leadership-team-to-advance-relationship-intelligence-in-the-ai-era",
+     "title": "Introhive executive leadership announcement"
+    }
+   ],
+   "listItemId": 3,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 24.637
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:neda parliaros",
+   "item": {
+    "person": "Neda Parliaros",
+    "current_title": "Chief Operating Officer and Head of Capital Markets",
+    "previously_at": "Crypto.com",
+    "current_employer": "Synova Global"
+   },
+   "final": true,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "Synova Global",
+     "workforce": {
+      "total": 1
+     },
+     "webTraffic": {
+      "visitsMonthly": 715
+     },
+     "description": "Synova Global builds market infrastructure for new asset classes. We are the benchmark, exchange and settlement rails for machine-speed finance. First market: compute. Visit NativX.net.",
+     "foundedYear": 2025,
+     "headquarters": {
+      "city": "Boulder",
+      "country": "United States"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://synova.global/",
+     "title": "Synova Global"
+    },
+    {
+     "url": "https://fxnewsgroup.com/forex-news/executives/synova-hires-crypto-com-exec-neda-parliaros-as-coo/",
+     "title": "Synova hires Crypto.com executive Neda Parliaros as COO"
+    }
+   ],
+   "listItemId": 4,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 24.637
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_2eeabb8291394526b8e66b0d369fede6",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Current employers and titles as of December 21, 2026.",
+    "grounding": [
+     {
+      "field": "structured.rows[0].current_employer",
+      "citations": [
+       {
+        "url": "https://www.linkedin.com/posts/envestnet_excited-to-share-that-jane-graham-has-joined-activity-7523427786255048704-Ogad",
+        "title": "Envestnet announcement"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[0].current_title",
+      "citations": [
+       {
+        "url": "https://www.linkedin.com/posts/envestnet_excited-to-share-that-jane-graham-has-joined-activity-7523427786255048704-Ogad",
+        "title": "Envestnet announcement"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[1].current_employer",
+      "citations": [
+       {
+        "url": "https://www.prnewswire.com/news-releases/fabric-appoints-chuck-hector-chief-revenue-officer-302970394.html",
+        "title": "Fabric Appoints Chuck Hector Chief Revenue Officer"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[1].current_title",
+      "citations": [
+       {
+        "url": "https://www.prnewswire.com/news-releases/fabric-appoints-chuck-hector-chief-revenue-officer-302970394.html",
+        "title": "Fabric Appoints Chuck Hector Chief Revenue Officer"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[2].current_employer",
+      "citations": [
+       {
+        "url": "https://www.morningstar.com/news/pr-newswire/20261214cg18268/introhive-strengthens-executive-leadership-team-to-advance-relationship-intelligence-in-the-ai-era",
+        "title": "Introhive executive leadership announcement"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[2].current_title",
+      "citations": [
+       {
+        "url": "https://www.morningstar.com/news/pr-newswire/20261214cg18268/introhive-strengthens-executive-leadership-team-to-advance-relationship-intelligence-in-the-ai-era",
+        "title": "Introhive executive leadership announcement"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[3].current_employer",
+      "citations": [
+       {
+        "url": "https://synova.global/",
+        "title": "Synova Global"
+       },
+       {
+        "url": "https://fxnewsgroup.com/forex-news/executives/synova-hires-crypto-com-exec-neda-parliaros-as-coo/",
+        "title": "Synova hires Crypto.com executive Neda Parliaros as COO"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[3].current_title",
+      "citations": [
+       {
+        "url": "https://synova.global/",
+        "title": "Synova Global"
+       },
+       {
+        "url": "https://fxnewsgroup.com/forex-news/executives/synova-hires-crypto-com-exec-neda-parliaros-as-coo/",
+        "title": "Synova hires Crypto.com executive Neda Parliaros as COO"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "rows": [
+      {
+       "person": "Jane Graham",
+       "current_title": "Senior Vice President, Client Experience",
+       "previously_at": "UKG",
+       "current_employer": "Envestnet"
+      },
+      {
+       "person": "Chuck Hector",
+       "current_title": "Chief Revenue Officer",
+       "previously_at": "Upside",
+       "current_employer": "Fabric"
+      },
+      {
+       "person": "Michelle Bradbury",
+       "current_title": "Chief Product Officer",
+       "previously_at": "6sense",
+       "current_employer": "Introhive"
+      },
+      {
+       "person": "Neda Parliaros",
+       "current_title": "Chief Operating Officer and Head of Capital Markets",
+       "previously_at": "Crypto.com",
+       "current_employer": "Synova Global"
+      }
+     ]
+    }
+   },
+   "status": "completed",
+   "request": {
+    "input": {
+     "data": [
+      {
+       "person": "Jane Graham",
+       "previously_at": "UKG"
+      },
+      {
+       "person": "Chuck Hector",
+       "previously_at": "Upside"
+      },
+      {
+       "person": "Michelle Bradbury",
+       "previously_at": "6sense"
+      },
+      {
+       "person": "Neda Parliaros",
+       "previously_at": "Crypto.com"
+      }
+     ]
+    },
+    "query": "For each person, find where they work now and their current job title.",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "rows"
+     ],
+     "properties": {
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "person",
+         "previously_at",
+         "current_employer",
+         "current_title"
+        ],
+        "properties": {
+         "person": {
+          "type": "string"
+         },
+         "current_title": {
+          "type": [
+           "string",
+           "null"
+          ]
+         },
+         "previously_at": {
+          "type": "string"
+         },
+         "current_employer": {
+          "type": [
+           "string",
+           "null"
+          ]
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:09:28.205Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:09:52.311Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 24.638
+ }
+]

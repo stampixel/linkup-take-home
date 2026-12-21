@@ -1,0 +1,154 @@
+{
+ "id": "20261220-190858-3e05f8",
+ "query": "Who are the current members of the Executive Committee of Vodafone Group Plc as of 20 December 2026? Give every member and their job title.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The facts checked for this task are mostly unconfirmed: each name and job title comes from one unofficial source at medium confidence, so none is verified as of 20 December 2026. Guillaume Boutin (Chief Products & Platforms Officer) and Margherita Della Valle (Vodafone Group CEO) were marked as meeting the task conditions, but that is also from one unofficial source and is uncertain. Marcel de Groot (CEO Germany), Max Taylor (CEO VodafoneThree in the UK), Engin Aksoy (CEO Europe Cluster and Türkiye), Ahmed Essam, Marika Auramo, Joakim Reiter, Sateesh Kamath (Deputy Group Chief Financial Officer & Non Executive Director) and Gary Adey (Chief Executive Officer, Vodafone Shared Operations) were each reported as not meeting the conditions or lacking support, so they are not confirmed as current members. No page supported job titles for Ahmed Essam, Marika Auramo or Joakim Reiter, so their roles have no answer, and no source confirmed whether Joakim Reiter, Sateesh Kamath or Gary Adey meet the conditions.",
+  "structured": {
+   "members": [
+    {
+     "name": "Guillaume Boutin",
+     "title": "Chief Products & Platforms Officer"
+    },
+    {
+     "name": "Margherita Della Valle",
+     "title": "Vodafone Group CEO"
+    },
+    {
+     "name": "Sateesh Kamath",
+     "title": "Deputy Group Chief Financial Officer & Non Executive Director"
+    },
+    {
+     "name": "Gary Adey",
+     "title": "Chief Executive Officer, Vodafone Shared Operations"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "members[0].name",
+    "citations": [
+     {
+      "url": "https://investing.thisismoney.co.uk/rns/news/36392465",
+      "title": "This is Money",
+      "published": "2026-12-03",
+      "quote": "Guillaume Boutin (CEO Vodafone Investments & Strategy) will take on a new position as Chief Products & Platforms Officer."
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "members[0].title",
+    "citations": [
+     {
+      "url": "https://investing.thisismoney.co.uk/rns/news/36392465",
+      "title": "This is Money",
+      "published": "2026-12-03",
+      "quote": "Guillaume Boutin (CEO Vodafone Investments & Strategy) will take on a new position as Chief Products & Platforms Officer."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "members[1].name",
+    "citations": [
+     {
+      "url": "https://voip.review/2026/12/07/vodafone-reshuffles-leadership-sharpen-european-strategy/",
+      "title": "Vodafone Reshuffles Leadership to Sharpen European Strategy | VoIP Review",
+      "published": "2026-12-07",
+      "quote": "Vodafone Group CEO, Margherita Della Valle, said: “I want to thank Ahmed and Marika for their significant dedication and contribution.”"
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "members[1].title",
+    "citations": [
+     {
+      "url": "https://voip.review/2026/12/07/vodafone-reshuffles-leadership-sharpen-european-strategy/",
+      "title": "Vodafone Reshuffles Leadership to Sharpen European Strategy | VoIP Review",
+      "published": "2026-12-07",
+      "quote": "Vodafone Group CEO, Margherita Della Valle, said: “I want to thank Ahmed and Marika for their significant dedication and contribution.”"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "members[2].name",
+    "citations": [
+     {
+      "url": "https://adviseiq.ai/company/vodafone-group",
+      "title": "Vodafone Group (LON: VOD): UEI &amp; Funding | AdviseIQ",
+      "published": "2026-10-28",
+      "quote": "Sateesh Kamath | Deputy Group Chief Financial Officer & Non Executive Director |"
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: unchecked"
+   },
+   {
+    "field": "members[2].title",
+    "citations": [
+     {
+      "url": "https://adviseiq.ai/company/vodafone-group",
+      "title": "Vodafone Group (LON: VOD): UEI &amp; Funding | AdviseIQ",
+      "published": "2026-10-28",
+      "quote": "Sateesh Kamath | Deputy Group Chief Financial Officer & Non Executive Director | •••••@••••• [Locked]"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "members[3].name",
+    "citations": [
+     {
+      "url": "https://adviseiq.ai/company/vodafone-group",
+      "title": "Vodafone Group (LON: VOD): UEI &amp; Funding | AdviseIQ",
+      "published": "2026-10-28",
+      "quote": "Gary Adey | Chief Executive Officer, Vodafone Shared Operations |"
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: unchecked"
+   },
+   {
+    "field": "members[3].title",
+    "citations": [
+     {
+      "url": "https://adviseiq.ai/company/vodafone-group",
+      "title": "Vodafone Group (LON: VOD): UEI &amp; Funding | AdviseIQ",
+      "published": "2026-10-28",
+      "quote": "Gary Adey | Chief Executive Officer, Vodafone Shared Operations | •••••@vodafone.com [Locked]"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.014541,
+  "linkup": 0.01,
+  "model": 0.004541
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 28792,
+  "outputTokens": 3323
+ },
+ "seconds": 17.55,
+ "trace": "results/linkup/low/traces/20261220-190858-3e05f8",
+ "error": null
+}

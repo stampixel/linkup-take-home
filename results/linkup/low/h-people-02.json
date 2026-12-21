@@ -1,0 +1,165 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "h-people-02",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "person": "Anand Iqbal Gulati",
+    "previously_at": "Rheinmetall",
+    "current_employer": "GomSpace",
+    "current_title": "Vice President Sales, APAC"
+   },
+   {
+    "person": "Michael Bettini",
+    "previously_at": "RedSail Technologies",
+    "current_employer": "Aventria Health Group",
+    "current_title": "Chief Commercial Officer"
+   },
+   {
+    "person": "Carnell Elliott",
+    "previously_at": "Henry Schein One",
+    "current_employer": null,
+    "current_title": null
+   },
+   {
+    "person": "David Vanuch",
+    "previously_at": "C3.ai",
+    "current_employer": null,
+    "current_title": null
+   }
+  ]
+ },
+ "text": "Anand Iqbal Gulati's current job title is Vice President Sales, APAC (confirmed). His current employer is unconfirmed: GomSpace was found on one unofficial source, so medium confidence only. Michael Bettini's current employer (Aventria Health Group) and job title (Chief Commercial Officer) were each found on one unofficial source, so both are medium confidence only. No answer was found for Carnell Elliott's employer or job title, and no page supported a value for either. No answer was found for David Vanuch's employer or job title either, as no page supported a value.",
+ "fields": {
+  "rows[0].person": {
+   "value": "Anand Iqbal Gulati",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].previously_at": {
+   "value": "Rheinmetall",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].current_employer": {
+   "value": "GomSpace",
+   "confidence": "medium",
+   "citations": [
+    "https://gomspace.com/gomspace-strengthens-global-commercial-organization-with-appointment-of-new-vice/"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].current_title": {
+   "value": "Vice President Sales, APAC",
+   "confidence": "high",
+   "citations": [
+    "https://www.exterrajsc.com/p/regional-sales-chiefs-named-by-gomspace",
+    "https://news.cision.com/gomspace-a-s/r/gomspace-strengthens-global-commercial-organization-with-appointment-of-new-vice-presidents-of-sales,c4419755"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].person": {
+   "value": "Michael Bettini",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].previously_at": {
+   "value": "RedSail Technologies",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].current_employer": {
+   "value": "Aventria Health Group",
+   "confidence": "medium",
+   "citations": [
+    "https://fairsonline.org/aventria-health-group-names-michael-bettini-chief-commercial-officer"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].current_title": {
+   "value": "Chief Commercial Officer",
+   "confidence": "medium",
+   "citations": [
+    "https://fairsonline.org/aventria-health-group-names-michael-bettini-chief-commercial-officer"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].person": {
+   "value": "Carnell Elliott",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].previously_at": {
+   "value": "Henry Schein One",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].current_employer": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].current_title": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].person": {
+   "value": "David Vanuch",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].previously_at": {
+   "value": "C3.ai",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].current_employer": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].current_title": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  }
+ },
+ "cost": 0.019021,
+ "seconds": 17.03,
+ "raw_path": "results/linkup/low/h-people-02.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-190725-5c81aa",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 24993,
+   "outputTokens": 3044
+  },
+  "cost_split": {
+   "total": 0.019021,
+   "linkup": 0.015,
+   "model": 0.004021
+  },
+  "agent_status": "completed"
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "id": "20261220-191311-4127f2",
+ "query": "For the German company Hensoldt: which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Hensoldt AG's commercial register entry is kept by the Amtsgericht (district court) of Munich, under register number HRB 258711. Its registered seat is in Taufkirchen.",
+  "structured": {
+   "register_court": "District court of Munich",
+   "register_number": "HRB 258711",
+   "seat_city": "Taufkirchen"
+  },
+  "grounding": [
+   {
+    "field": "register_court",
+    "citations": [
+     {
+      "url": "https://investors.hensoldt.net/legal-notice",
+      "title": "Legal Notice | HENSOLDT AG",
+      "published": null,
+      "quote": "Registration Court: District court of Munich, HRB 258711 VAT identification number: DE 332 900 063 State of registration: Germany"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Amtsgericht München"
+   },
+   {
+    "field": "register_number",
+    "citations": [
+     {
+      "url": "https://de.advfn.com/borse/TG/HAG/nachrichten/98242603/hensoldt-ag-bekanntmachung-der-einberufung-zur-ha",
+      "title": "HENSOLDT AG: Bekanntmachung der Einberufung zur Hauptversammlung am 22.05.2026 in hensoldt.net/hv mit dem Ziel der europaweiten Verbreitung gemäß §121 AktG",
+      "published": "2026-04-08",
+      "quote": "Registergericht: Amtsgericht München, HRB 258711"
+     },
+     {
+      "url": "https://www.start-it.de/author/hensoldt/",
+      "title": "HENSOLDT, Author at STARTit",
+      "published": null,
+      "quote": "**Registergericht:**Amtsgericht München, HRB 258711"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "seat_city",
+    "citations": [
+     {
+      "url": "https://de.advfn.com/borse/TG/HAG/nachrichten/98242603/hensoldt-ag-bekanntmachung-der-einberufung-zur-ha",
+      "title": "HENSOLDT AG: Bekanntmachung der Einberufung zur Hauptversammlung am 22.05.2026 in hensoldt.net/hv mit dem Ziel der europaweiten Verbreitung gemäß §121 AktG",
+      "published": "2026-04-08",
+      "quote": "Sitz der Gesellschaft: Taufkirchen"
+     },
+     {
+      "url": "https://resolvio.com/unternehmen/hensoldt-ag-hrb-258711-muenchen/aufsichtsrat",
+      "title": "Aufsichtsrat der HENSOLDT AG · HRB 258711 München",
+      "published": null,
+      "quote": "Registergericht · München · Sitz · Taufkirchen · Adresse · Willy-Messerschmitt-Straße 3, 82024 Taufkirchen"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.012222,
+  "linkup": 0.005,
+  "model": 0.007222
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 9065,
+  "outputTokens": 958
+ },
+ "seconds": 7.16,
+ "trace": "results/linkup/medium/traces/20261220-191311-4127f2",
+ "error": null
+}

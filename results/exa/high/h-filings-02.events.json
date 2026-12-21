@@ -1,0 +1,276 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_2587d8c8534d464aa27d4c8145c78a5b",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:16:27.524Z"
+  },
+  "t": 0.246
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_2587d8c8534d464aa27d4c8145c78a5b",
+   "status": "running"
+  },
+  "t": 0.246
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_2587d8c8534d464aa27d4c8145c78a5b_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "d75c50b8-8de5-4cad-ade2-64f5476f93a8",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_2587d8c8534d464aa27d4c8145c78a5b",
+   "output_index": 0
+  },
+  "t": 3.95
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_2587d8c8534d464aa27d4c8145c78a5b_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_2587d8c8534d464aa27d4c8145c78a5b",
+   "output_index": 0
+  },
+  "t": 3.95
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bookingholdings.com/wp-content/uploads/2026/11/Q3-26-BKNG-Earnings-Release-Final.pdf",
+    "title": "Q3-26 BKNG Earnings Release",
+    "callId": "d75c50b8-8de5-4cad-ade2-64f5476f93a8"
+   }
+  },
+  "t": 3.95
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.morningstar.com/stocks/xswx/bkng/earnings",
+    "title": "BKNG - Booking Holdings Inc Earnings Reports, Summaries & Call Transcripts | Morningstar",
+    "callId": "d75c50b8-8de5-4cad-ade2-64f5476f93a8"
+   }
+  },
+  "t": 3.95
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm",
+    "title": "Booking Holdings Inc. Form 10-Q for the period ended September 30, 2026",
+    "callId": "d75c50b8-8de5-4cad-ade2-64f5476f93a8"
+   }
+  },
+  "t": 3.95
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://fortune.com/company-assets/777/quartr/slides-f891d51f6070a463004bf9a65db29727-2026-11-03-22-35-12.pdf",
+    "title": "BKNG Quarterly Earnings Presentation (Q3 2026)",
+    "callId": "d75c50b8-8de5-4cad-ade2-64f5476f93a8"
+   }
+  },
+  "t": 3.95
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/176c7k1x5z5/financials?year=2026",
+    "title": "Booking Holdings (NASDAQ: BKNG) (BKNG) — Financials, fiscal year 2026",
+    "callId": "d75c50b8-8de5-4cad-ade2-64f5476f93a8"
+   }
+  },
+  "t": 3.95
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Booking Holdings' third-quarter 2026 results",
+   "tool": "search",
+   "callId": "d75c50b8-8de5-4cad-ade2-64f5476f93a8"
+  },
+  "t": 3.95
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_2587d8c8534d464aa27d4c8145c78a5b_1",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "6f620884-ea69-42cd-b6c2-46af9fa703cb",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_2587d8c8534d464aa27d4c8145c78a5b",
+   "output_index": 1
+  },
+  "t": 3.95
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_2587d8c8534d464aa27d4c8145c78a5b_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_2587d8c8534d464aa27d4c8145c78a5b",
+   "output_index": 1
+  },
+  "t": 3.951
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bookingholdings.com/wp-content/uploads/2026/11/Q3-26-BKNG-Earnings-Release-Final.pdf",
+    "title": "Q3-26 BKNG Earnings Release",
+    "callId": "6f620884-ea69-42cd-b6c2-46af9fa703cb"
+   }
+  },
+  "t": 3.951
+ },
+ {
+  "event": "agent_run.tool.code_started",
+  "data": {
+   "callId": "1ed6c97f-cfe2-4e91-bf5b-04f44934e1db"
+  },
+  "t": 7.233
+ },
+ {
+  "event": "agent_run.tool.code_finished",
+  "data": {
+   "callId": "1ed6c97f-cfe2-4e91-bf5b-04f44934e1db",
+   "status": "ok",
+   "fetches": 0,
+   "searches": 0,
+   "durationMs": 7,
+   "stdoutBytes": 3759
+  },
+  "t": 7.236
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Extracting Booking Holdings’ Q3 2026 financial results",
+   "tool": "code",
+   "callId": "1ed6c97f-cfe2-4e91-bf5b-04f44934e1db"
+  },
+  "t": 7.236
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_2587d8c8534d464aa27d4c8145c78a5b",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 60,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 2
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "",
+    "grounding": [
+     {
+      "field": "structured.revenue_usd",
+      "citations": [
+       {
+        "url": "https://www.bookingholdings.com/wp-content/uploads/2026/11/Q3-26-BKNG-Earnings-Release-Final.pdf"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.net_income_usd",
+      "citations": [
+       {
+        "url": "https://www.bookingholdings.com/wp-content/uploads/2026/11/Q3-26-BKNG-Earnings-Release-Final.pdf"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.fiscal_quarter_end",
+      "citations": [
+       {
+        "url": "https://www.bookingholdings.com/wp-content/uploads/2026/11/Q3-26-BKNG-Earnings-Release-Final.pdf"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "revenue_usd": 8893000000,
+     "net_income_usd": 2717000000,
+     "fiscal_quarter_end": "2026-09-30"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "What were Booking Holdings's total revenue and GAAP net income for its most recent fiscal quarter reported on or before 30 November 2026? Answer in US dollars.",
+    "effort": "high",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "revenue_usd",
+      "net_income_usd",
+      "fiscal_quarter_end"
+     ],
+     "properties": {
+      "revenue_usd": {
+       "type": [
+        "number",
+        "null"
+       ],
+       "description": "total revenue for the quarter, in US dollars"
+      },
+      "net_income_usd": {
+       "type": [
+        "number",
+        "null"
+       ],
+       "description": "GAAP net income for the quarter, in US dollars; negative for a loss"
+      },
+      "fiscal_quarter_end": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "YYYY-MM-DD"
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:16:27.524Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:16:34.498Z",
+   "costDollars": {
+    "total": 0.5,
+    "emails": 0,
+    "search": 0.3,
+    "agentCompute": 0.2,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 7.373
+ }
+]

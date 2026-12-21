@@ -1,0 +1,205 @@
+{
+ "system": "linkup",
+ "effort": "medium",
+ "task_id": "h-enrich-05",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Heidelberg Materials",
+    "chief_executive": "Dr Dominik von Achten",
+    "head_office_city": "Heidelberg"
+   },
+   {
+    "company": "Continental",
+    "chief_executive": "Christian Kötz",
+    "head_office_city": "Hanover"
+   },
+   {
+    "company": "BASF",
+    "chief_executive": "Markus Kamieth",
+    "head_office_city": "Ludwigshafen am Rhein"
+   },
+   {
+    "company": "BMW",
+    "chief_executive": "Milan Nedeljković",
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Siemens Energy",
+    "chief_executive": "Christian Bruch",
+    "head_office_city": "Berlin"
+   },
+   {
+    "company": "Beiersdorf",
+    "chief_executive": null,
+    "head_office_city": "Hamburg"
+   }
+  ]
+ },
+ "text": "Heidelberg Materials: CEO Dr Dominik von Achten, head office in Heidelberg. Continental AG: CEO Christian Kötz, head office in Hanover. BASF: head office in Ludwigshafen am Rhein; its CEO is given as Markus Kamieth, but this is unconfirmed because the support is undated or older than 12 months, so it may be out of date. BMW: CEO Milan Nedeljković, head office in Munich. Siemens Energy: CEO Christian Bruch, head office in Berlin. Beiersdorf: head office in Hamburg, but no answer was found for its CEO because no page supported a value.",
+ "fields": {
+  "rows[0].company": {
+   "value": "Heidelberg Materials",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Dr Dominik von Achten",
+   "confidence": "high",
+   "citations": [
+    "https://www.heidelbergmaterials.com/de/pi-2026-05-13",
+    "https://koalagains.com/stocks/XETRA/HEI/management-team",
+    "https://www.boerse-global.de/heidelberg-materials-aktie-ceo-setzt-auf-ki-boom/814670"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Heidelberg",
+   "confidence": "high",
+   "citations": [
+    "https://www.heidelbergmaterials.com/en/imprint",
+    "https://en.wikipedia.org/wiki/Heidelberg_Materials"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Continental",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Christian Kötz",
+   "confidence": "high",
+   "citations": [
+    "https://www.continental.com/en/press/press-releases/20260430-annual-shareholders-meeting/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Hanover",
+   "confidence": "high",
+   "citations": [
+    "https://www.continental.com/en/general/site-notice/",
+    "https://www.wikiwand.com/en/Continental_AG"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "BASF",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Markus Kamieth",
+   "confidence": "medium",
+   "citations": [
+    "https://www.basf.com/global/en/media/news-releases/2025/10/p-25-218"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Ludwigshafen am Rhein",
+   "confidence": "high",
+   "citations": [
+    "https://www.basf.com/gb/en/careers/why-join-basf/basf-at-a-glance/basf-headquarters",
+    "https://www.zoominfo.com/hq/basf-se-office-address/5670215"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "BMW",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Milan Nedeljković",
+   "confidence": "high",
+   "citations": [
+    "https://zvelta.com/blog/bmw-ceo-change-oliver-zipse-milan-nedeljkovic",
+    "https://www.boerse-global.de/bmw-aktie-nedeljkovic-uebernimmt-am-14-mai/788788",
+    "https://www.ceo-ranking.com/ceo/m-nedeljkovic-bmw"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Munich",
+   "confidence": "high",
+   "citations": [
+    "https://unanswered.io/guide/bmw-headquarters-located",
+    "https://vianostalgia.com/place/munchen/bmw-vierzylinder"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Siemens Energy",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Christian Bruch",
+   "confidence": "high",
+   "citations": [
+    "https://www.siemens-energy.com/global/en/home/press-releases/siemens-energy-reports-record-year-and-sets-ambitious-targets-fo.html",
+    "https://www.4investors.de/nachrichten/boerse.php?ID=179267&sektion=stock"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "Berlin",
+   "confidence": "high",
+   "citations": [
+    "https://www.siemens-energy.com/us/en/home/press-releases/state-berlin-and-siemens-energy-sign-memorandum-understanding-joint-location-and-structural-concept.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Beiersdorf",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].head_office_city": {
+   "value": "Hamburg",
+   "confidence": "high",
+   "citations": [
+    "https://www.beiersdorf.com/about-us/our-history/local-heritage"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.086671,
+ "seconds": 23.98,
+ "raw_path": "results/linkup/medium/h-enrich-05.raw.json",
+ "error": null,
+ "stop_reason": "budget",
+ "extra": {
+  "trace": "results/linkup/medium/traces/20261220-191628-957af0",
+  "schema_valid": true,
+  "usage": {
+   "searches": 10,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 14,
+   "inputTokens": 70255,
+   "outputTokens": 9127
+  },
+  "cost_split": {
+   "total": 0.086671,
+   "linkup": 0.051,
+   "model": 0.035672
+  },
+  "agent_status": "completed"
+ }
+}

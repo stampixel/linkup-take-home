@@ -1,0 +1,66 @@
+{
+ "id": "agent_run_f20ed76f6d0f4cc58e7e64bf7727a630",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Avanade did not publicly disclose how much it paid to acquire Robiquity. The deal was announced in November 2026, with completion subject to customary closing conditions and regulatory approvals.",
+  "grounding": [
+   {
+    "field": "structured.purchase_price",
+    "citations": [
+     {
+      "url": "https://www.avanade.com/en/newsroom/avanade-to-acquire-robiquity",
+      "title": "Avanade acquires Robiquity | Avanade"
+     },
+     {
+      "url": "https://www.thecaptable.co.uk/article/avanade-agrees-to-buy-manchester-s-robiquity-four-years-after-growth-capital-partners-backed-the-automation-firm",
+      "title": "Avanade agrees to buy Manchester's Robiquity four years after Growth Capital Partners backed the automation firm | The Cap Table"
+     },
+     {
+      "url": "https://www.itpro.com/business/acquisition/avanade-to-expand-ai-and-automation-capabilities-with-robiquity-acquisition",
+      "title": "Avanade to expand AI and automation capabilities with Robiquity acquisition | ChannelPro"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "purchase_price": "Undisclosed; Avanade announced the acquisition of Robiquity but did not disclose the financial terms."
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "How much did Avanade pay to acquire Robiquity?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "purchase_price"
+   ],
+   "properties": {
+    "purchase_price": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:17:34.802Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:17:36.731Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

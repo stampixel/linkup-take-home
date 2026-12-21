@@ -1,0 +1,261 @@
+{
+ "id": "20261220-190743-fab96a",
+ "query": "For each person, find where they work now and their current job title.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Andrew Schneider works at TruGreen as chief marketing officer (confirmed). Lauren Boyman is reported to work at Broadridge as Chief Marketing Officer, but this is uncertain: the workplace rests on one unofficial source with medium confidence, and the title's support is undated or older than 12 months. Adam Drapczuk is reported to work at Salaera as Chief Financial Officer, but this is uncertain: both points rest on one unofficial source each, with medium confidence. No answer could be found for Mario Sawaya's current employer or job title, because no page supported a value.",
+  "structured": {
+   "rows": [
+    {
+     "person": "Andrew Schneider",
+     "previously_at": "Stanley Steemer International",
+     "current_employer": "TruGreen",
+     "current_title": "chief marketing officer"
+    },
+    {
+     "person": "Lauren Boyman",
+     "previously_at": "KPMG",
+     "current_employer": "Broadridge",
+     "current_title": "Chief Marketing Officer"
+    },
+    {
+     "person": "Mario Sawaya",
+     "previously_at": "AECOM",
+     "current_employer": null,
+     "current_title": null
+    },
+    {
+     "person": "Adam Drapczuk",
+     "previously_at": "NEXGEL",
+     "current_employer": "Salaera",
+     "current_title": "Chief Financial Officer"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://app.dealroom.co/news/feed/trugreen-appoints-former-stanley-steemer-marketing-chief-andrew-schneider-as-chief-marketing-officer",
+      "title": "TruGreen appoints former Stanley Steemer marketing chief Andrew Schneider as chief marketing officer | Dealroom.co",
+      "published": "2026-12-03",
+      "quote": "TruGreen has appointed Andrew Schneider as chief marketing officer, effective immediately."
+     },
+     {
+      "url": "https://wildrootdigital.com/press-releases/trugreen-announces-andrew-schneider-as-new-chief-marketing-officer",
+      "title": "TruGreen Announces Andrew Schneider as New Chief Marketing Officer",
+      "published": "2026-12-03",
+      "quote": "TruGreen, America's No. 1 lawn care company, today publicly announced the appointment of Andrew Schneider as Chief Marketing Officer (CMO), effective immediately."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://app.dealroom.co/news/feed/trugreen-appoints-former-stanley-steemer-marketing-chief-andrew-schneider-as-chief-marketing-officer",
+      "title": "TruGreen appoints former Stanley Steemer marketing chief Andrew Schneider as chief marketing officer | Dealroom.co",
+      "published": "2026-12-03",
+      "quote": "TruGreen has appointed Andrew Schneider as chief marketing officer, effective immediately."
+     },
+     {
+      "url": "https://wildrootdigital.com/press-releases/trugreen-announces-andrew-schneider-as-new-chief-marketing-officer",
+      "title": "TruGreen Announces Andrew Schneider as New Chief Marketing Officer",
+      "published": "2026-12-03",
+      "quote": "TruGreen, America's No. 1 lawn care company, today publicly announced the appointment of Andrew Schneider as Chief Marketing Officer (CMO), effective immediately."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://www.bitget.com/news/detail/12560606195950",
+      "title": "Broadridge Names Lauren Boyman Chief Marketing and Communications Officer | Bitget News",
+      "published": "2026-11-18",
+      "quote": "Broadridge named Lauren Boyman chief marketing and communications officer, effective Nov. 23, 2026."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source; other values seen: KPMG US"
+   },
+   {
+    "field": "rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://kpmg.com/us/en/how-we-work/people/b/boyman-lauren.html",
+      "title": "Lauren Boyman",
+      "published": "2022-12-16",
+      "quote": "Lauren is Chief Marketing Officer for KPMG US, a Big Four professional services firm providing audit, tax, and advisory services to large multinational companies."
+     },
+     {
+      "url": "https://www.brxnd.ai/people/lauren-boyman",
+      "title": "Lauren Boyman | Chief Marketing Officer, Americas | BRXND",
+      "published": null,
+      "quote": "Lauren is Chief Marketing Officer for KPMG Americas, leading the marketing transformation across brand and demand generation including new marketing technologies."
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months"
+   },
+   {
+    "field": "rows[2].current_employer",
+    "citations": [],
+    "confidence": null,
+    "note": "no page supported a value",
+    "checked": [
+     "https://app.dealroom.co/news/feed/trugreen-appoints-former-stanley-steemer-marketing-chief-andrew-schneider-as-chief-marketing-officer",
+     "https://wildrootdigital.com/press-releases/trugreen-announces-andrew-schneider-as-new-chief-marketing-officer",
+     "https://lifestyle.floredechampagne.com/story/972670/trugreen-announces-andrew-schneider-as-new-chief-marketing-officer/",
+     "https://hironews.com/moves/andrew-schneider",
+     "https://lifestyle.chroniccities.us/story/1022112/trugreen-announces-andrew-schneider-as-new-chief-marketing-officer/",
+     "https://kpmg.com/us/en/how-we-work/people/b/boyman-lauren.html",
+     "https://www.conference-board.org/bio/lauren-boyman",
+     "https://www.brxnd.ai/people/lauren-boyman",
+     "https://www.zoominfo.com/p/Lauren-Boyman/1504274328",
+     "https://rocketreach.co/lauren-boyman-email_730910",
+     "https://insights.aecom.com/insights/author/mariosawaya",
+     "https://www.linkedin.com/in/laurencollins2",
+     "https://www.infrastructure-now.co.uk/article/508230/movers-and-shakers-biggest-construction-and-engineering-appointments-november-2026",
+     "https://www.citybiz.co/article/936767/mace-consult-appoints-former-aecom-executive-mario-sawaya-as-president-of-americas/",
+     "https://www.industrialbriefs.com/mace-consult-americas-expansion/",
+     "https://www.stocktitan.net/news/NXGL/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-7w0kk4pw6ykn.html",
+     "https://www.quantisnow.com/company/NXGL",
+     "https://pittsburgh.newsnetmedia.com/story/636407/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-of-the-board-of-directors/",
+     "https://www.prnewswire.com/news-releases/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-of-the-board-of-directors-302967909.html",
+     "https://meddeviceguide.com/press-releases/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-of-the-board-of-directors-20261215la20405"
+    ]
+   },
+   {
+    "field": "rows[2].current_title",
+    "citations": [],
+    "confidence": null,
+    "note": "no page supported a value; other values seen: President of the Americas",
+    "checked": [
+     "https://app.dealroom.co/news/feed/trugreen-appoints-former-stanley-steemer-marketing-chief-andrew-schneider-as-chief-marketing-officer",
+     "https://wildrootdigital.com/press-releases/trugreen-announces-andrew-schneider-as-new-chief-marketing-officer",
+     "https://lifestyle.floredechampagne.com/story/972670/trugreen-announces-andrew-schneider-as-new-chief-marketing-officer/",
+     "https://hironews.com/moves/andrew-schneider",
+     "https://lifestyle.chroniccities.us/story/1022112/trugreen-announces-andrew-schneider-as-new-chief-marketing-officer/",
+     "https://kpmg.com/us/en/how-we-work/people/b/boyman-lauren.html",
+     "https://www.conference-board.org/bio/lauren-boyman",
+     "https://www.brxnd.ai/people/lauren-boyman",
+     "https://www.zoominfo.com/p/Lauren-Boyman/1504274328",
+     "https://rocketreach.co/lauren-boyman-email_730910",
+     "https://insights.aecom.com/insights/author/mariosawaya",
+     "https://www.linkedin.com/in/laurencollins2",
+     "https://www.infrastructure-now.co.uk/article/508230/movers-and-shakers-biggest-construction-and-engineering-appointments-november-2026",
+     "https://www.citybiz.co/article/936767/mace-consult-appoints-former-aecom-executive-mario-sawaya-as-president-of-americas/",
+     "https://www.industrialbriefs.com/mace-consult-americas-expansion/",
+     "https://www.stocktitan.net/news/NXGL/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-7w0kk4pw6ykn.html",
+     "https://www.quantisnow.com/company/NXGL",
+     "https://pittsburgh.newsnetmedia.com/story/636407/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-of-the-board-of-directors/",
+     "https://www.prnewswire.com/news-releases/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-of-the-board-of-directors-302967909.html",
+     "https://meddeviceguide.com/press-releases/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-of-the-board-of-directors-20261215la20405"
+    ]
+   },
+   {
+    "field": "rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://www.stocktitan.net/news/NXGL/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-7w0kk4pw6ykn.html",
+      "title": "Salaera Names Adam Drapczuk CFO and Board Member | NXGL Stock News",
+      "published": "2026-12-15",
+      "quote": "Salaera (NXGL) appointed Adam Drapczuk as chief financial officer and a member of its board of directors, effective December 7, 2026."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://www.stocktitan.net/news/NXGL/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-7w0kk4pw6ykn.html",
+      "title": "Salaera Names Adam Drapczuk CFO and Board Member | NXGL Stock News",
+      "published": "2026-12-15",
+      "quote": "Salaera (NXGL) appointed Adam Drapczuk as chief financial officer and a member of its board of directors, effective December 7, 2026."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   }
+  ],
+  "unfilled": [
+   "rows[2].current_employer",
+   "rows[2].current_title"
+  ]
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.018896,
+  "linkup": 0.015,
+  "model": 0.003896
+ },
+ "usage": {
+  "searches": 3,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 22584,
+  "outputTokens": 3275
+ },
+ "seconds": 17.55,
+ "trace": "results/linkup/low/traces/20261220-190743-fab96a",
+ "error": null
+}

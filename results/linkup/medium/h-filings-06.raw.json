@@ -1,0 +1,80 @@
+{
+ "id": "20261220-191352-434dec",
+ "query": "What were Analog Devices's total revenue and GAAP net income for its most recent fiscal quarter reported on or before 30 November 2026? Answer in US dollars.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Analog Devices' most recent fiscal quarter reported on or before 30 November 2026 ended 2026-10-31. Its total revenue for that quarter was $4.37 billion, and its GAAP net income was $1.65 billion.",
+  "structured": {
+   "revenue_usd": 4370000000.0,
+   "net_income_usd": 1650000000.0,
+   "fiscal_quarter_end": "2026-10-31"
+  },
+  "grounding": [
+   {
+    "field": "revenue_usd",
+    "citations": [
+     {
+      "url": "https://www.analog.com/en/newsroom/press-releases/2026/11-24-26-adi-reports-record-4th-qtr-and-fiscal-2026-financial-results.html",
+      "title": "Analog Devices Reports Record Fourth Quarter and Fiscal 2026 Financial Results | アナログ・デバイセズ",
+      "published": "2026-11-24",
+      "quote": "Fourth quarter revenue of $4.37 billion, with year-over-year growth led by Data Center and Industrial"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "net_income_usd",
+    "citations": [
+     {
+      "url": "https://www.securities.io/analog-devices-q4-revenue-rises-42-to-record-4-37-billion/",
+      "title": "Analog Devices Q4 Revenue Rises 42% to Record $4.37 Billion &#8211; Securities.io",
+      "published": "2026-11-24",
+      "quote": "Net income rose to $1.65 billion from $787.7 million, while diluted earnings per share more than doubled to $3.40 from $1.60."
+     },
+     {
+      "url": "https://blacklitt.com/insights/analog-devices-q4-fy2026-results",
+      "title": "Analog Devices Q4 FY2026 Results: Net Income $1.65 Billion on Revenue of $4.37 Billion",
+      "published": "2026-11-24",
+      "quote": "Analog Devices (Nasdaq: ADI) reported record revenue of $4.37 billion and GAAP net income of $1.65 billion for its fiscal 2026 fourth quarter, the three months ended 31 Oct 2026, and it said on 24 Nov 2026 that results were up sharply on a year earlier."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "fiscal_quarter_end",
+    "citations": [
+     {
+      "url": "https://www.analog.com/en/newsroom/press-releases/2026/11-24-26-adi-reports-record-4th-qtr-and-fiscal-2026-financial-results.html",
+      "title": "Analog Devices Reports Record Fourth Quarter and Fiscal 2026 Financial Results | アナログ・デバイセズ",
+      "published": "2026-11-24",
+      "quote": "today announced financial results for its fiscal fourth quarter and fiscal year 2026, which ended October 31, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.013784,
+  "linkup": 0.005,
+  "model": 0.008784
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 15754,
+  "outputTokens": 1014
+ },
+ "seconds": 8.97,
+ "trace": "results/linkup/medium/traces/20261220-191352-434dec",
+ "error": null
+}

@@ -1,0 +1,171 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "h-people-05",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "person": "Andrew Schneider",
+    "previously_at": "Stanley Steemer International",
+    "current_employer": "TruGreen",
+    "current_title": "chief marketing officer"
+   },
+   {
+    "person": "Lauren Boyman",
+    "previously_at": "KPMG",
+    "current_employer": "Broadridge",
+    "current_title": "Chief Marketing Officer"
+   },
+   {
+    "person": "Mario Sawaya",
+    "previously_at": "AECOM",
+    "current_employer": null,
+    "current_title": null
+   },
+   {
+    "person": "Adam Drapczuk",
+    "previously_at": "NEXGEL",
+    "current_employer": "Salaera",
+    "current_title": "Chief Financial Officer"
+   }
+  ]
+ },
+ "text": "Andrew Schneider works at TruGreen as chief marketing officer (confirmed). Lauren Boyman is reported to work at Broadridge as Chief Marketing Officer, but this is uncertain: the workplace rests on one unofficial source with medium confidence, and the title's support is undated or older than 12 months. Adam Drapczuk is reported to work at Salaera as Chief Financial Officer, but this is uncertain: both points rest on one unofficial source each, with medium confidence. No answer could be found for Mario Sawaya's current employer or job title, because no page supported a value.",
+ "fields": {
+  "rows[0].person": {
+   "value": "Andrew Schneider",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].previously_at": {
+   "value": "Stanley Steemer International",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].current_employer": {
+   "value": "TruGreen",
+   "confidence": "high",
+   "citations": [
+    "https://app.dealroom.co/news/feed/trugreen-appoints-former-stanley-steemer-marketing-chief-andrew-schneider-as-chief-marketing-officer",
+    "https://wildrootdigital.com/press-releases/trugreen-announces-andrew-schneider-as-new-chief-marketing-officer"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].current_title": {
+   "value": "chief marketing officer",
+   "confidence": "high",
+   "citations": [
+    "https://app.dealroom.co/news/feed/trugreen-appoints-former-stanley-steemer-marketing-chief-andrew-schneider-as-chief-marketing-officer",
+    "https://wildrootdigital.com/press-releases/trugreen-announces-andrew-schneider-as-new-chief-marketing-officer"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].person": {
+   "value": "Lauren Boyman",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].previously_at": {
+   "value": "KPMG",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].current_employer": {
+   "value": "Broadridge",
+   "confidence": "medium",
+   "citations": [
+    "https://www.bitget.com/news/detail/12560606195950"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].current_title": {
+   "value": "Chief Marketing Officer",
+   "confidence": "medium",
+   "citations": [
+    "https://kpmg.com/us/en/how-we-work/people/b/boyman-lauren.html",
+    "https://www.brxnd.ai/people/lauren-boyman"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].person": {
+   "value": "Mario Sawaya",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].previously_at": {
+   "value": "AECOM",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].current_employer": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].current_title": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].person": {
+   "value": "Adam Drapczuk",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].previously_at": {
+   "value": "NEXGEL",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].current_employer": {
+   "value": "Salaera",
+   "confidence": "medium",
+   "citations": [
+    "https://www.stocktitan.net/news/NXGL/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-7w0kk4pw6ykn.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].current_title": {
+   "value": "Chief Financial Officer",
+   "confidence": "medium",
+   "citations": [
+    "https://www.stocktitan.net/news/NXGL/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-7w0kk4pw6ykn.html"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.018896,
+ "seconds": 17.55,
+ "raw_path": "results/linkup/low/h-people-05.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-190743-fab96a",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 22584,
+   "outputTokens": 3275
+  },
+  "cost_split": {
+   "total": 0.018896,
+   "linkup": 0.015,
+   "model": 0.003896
+  },
+  "agent_status": "completed"
+ }
+}

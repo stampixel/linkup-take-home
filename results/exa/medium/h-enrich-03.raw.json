@@ -1,0 +1,291 @@
+{
+ "id": "agent_run_179ffd6ed23a4d3aba7f1e9db459e976",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Current chief executives and head-office cities for the six requested companies, based on company leadership and office information available through 21 December 2026.",
+  "grounding": [
+   {
+    "field": "structured.rows[0].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.hsbc.com/who-we-are/our-people/board-of-directors/georges-elhedery",
+      "title": "HSBC leadership"
+     },
+     {
+      "url": "https://www.hsbc.com/contact-us",
+      "title": "HSBC contact"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[0].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.hsbc.com/who-we-are/our-people/board-of-directors/georges-elhedery",
+      "title": "HSBC leadership"
+     },
+     {
+      "url": "https://www.hsbc.com/contact-us",
+      "title": "HSBC contact"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.bat.com/cmd2026",
+      "title": "BAT Capital Markets Day 2026"
+     },
+     {
+      "url": "https://www.bat.com/contactus",
+      "title": "BAT contact"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.bat.com/cmd2026",
+      "title": "BAT Capital Markets Day 2026"
+     },
+     {
+      "url": "https://www.bat.com/contactus",
+      "title": "BAT contact"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.informa.com/about-us/executivemanagement/",
+      "title": "Informa executive management"
+     },
+     {
+      "url": "https://www.informa.com/globalassets/documents/investor-relations/general-meeting/2026/informa-notice-of-agm-2026.pdf",
+      "title": "Informa AGM notice"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.informa.com/about-us/executivemanagement/",
+      "title": "Informa executive management"
+     },
+     {
+      "url": "https://www.informa.com/globalassets/documents/investor-relations/general-meeting/2026/informa-notice-of-agm-2026.pdf",
+      "title": "Informa AGM notice"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.segro.com/about/leadership/the-board",
+      "title": "SEGRO board"
+     },
+     {
+      "url": "https://www.segro.com/en/contact",
+      "title": "SEGRO contact"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.segro.com/about/leadership/the-board",
+      "title": "SEGRO board"
+     },
+     {
+      "url": "https://www.segro.com/en/contact",
+      "title": "SEGRO contact"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[4].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.angloamerican.com/about-us/leadership-team",
+      "title": "Anglo American leadership"
+     },
+     {
+      "url": "https://www.angloamerican.com/~/media/Files/A/Anglo-American-Group-v9/PLC/investors/annual-reporting/2026/notice-of-2026-annual-general-meeting.pdf",
+      "title": "Anglo American AGM notice"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[4].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.angloamerican.com/about-us/leadership-team",
+      "title": "Anglo American leadership"
+     },
+     {
+      "url": "https://www.angloamerican.com/~/media/Files/A/Anglo-American-Group-v9/PLC/investors/annual-reporting/2026/notice-of-2026-annual-general-meeting.pdf",
+      "title": "Anglo American AGM notice"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[5].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.nationalgrid.com/about-us/our-leadership-team/the-executive-committee/zoe-yujnovich",
+      "title": "National Grid leadership"
+     },
+     {
+      "url": "https://www.nationalgrid.com/contact-us",
+      "title": "National Grid contact"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[5].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.nationalgrid.com/about-us/our-leadership-team/the-executive-committee/zoe-yujnovich",
+      "title": "National Grid leadership"
+     },
+     {
+      "url": "https://www.nationalgrid.com/contact-us",
+      "title": "National Grid contact"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "company": "HSBC",
+     "chief_executive": "Georges Elhedery",
+     "head_office_city": "London"
+    },
+    {
+     "company": "British American Tobacco",
+     "chief_executive": "Tadeu Marroco",
+     "head_office_city": "London"
+    },
+    {
+     "company": "Informa",
+     "chief_executive": "Stephen A. Carter",
+     "head_office_city": "London"
+    },
+    {
+     "company": "Segro",
+     "chief_executive": "David Sleath",
+     "head_office_city": "London"
+    },
+    {
+     "company": "Anglo American",
+     "chief_executive": "Duncan Wanblad",
+     "head_office_city": "London"
+    },
+    {
+     "company": "National Grid",
+     "chief_executive": "Zoë Yujnovich",
+     "head_office_city": "London"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "company": "HSBC"
+    },
+    {
+     "company": "British American Tobacco"
+    },
+    {
+     "company": "Informa"
+    },
+    {
+     "company": "Segro"
+    },
+    {
+     "company": "Anglo American"
+    },
+    {
+     "company": "National Grid"
+    }
+   ]
+  },
+  "query": "For each company, find the name of its chief executive and the city of its head office.",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "rows"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "company",
+       "chief_executive",
+       "head_office_city"
+      ],
+      "properties": {
+       "company": {
+        "type": "string"
+       },
+       "chief_executive": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "head_office_city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:13:18.634Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:14:02.694Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

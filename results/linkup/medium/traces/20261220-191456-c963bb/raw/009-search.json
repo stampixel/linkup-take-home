@@ -1,0 +1,164 @@
+{
+ "results": [
+  {
+   "name": "curl 8.24.0 Patches Heap Use-After-Free in libcurl Write Callbacks",
+   "url": "https://tldrdailynews.com/news/technology/technology/curl-8240-patches-heap-use-after-free-in-libcurl-write-callbacks-uibzawohvh",
+   "content": "Key points: Patches are available for curl 8.24.0, 8.14.4, 8.16.3, and 8.20.3, with the advisory published on December 9, 2026.\nThe curl project released version 8.24.0 on December 9, 2026, to fix CVE-2026-111480, a low-severity heap use-after-free vulnerability in the libcurl library…\nIt does not impact the curl command-line tool but affects applications using the library. Patches are also available for the 8.14.X, 8.16.X, and 8.20.X branches. CVE-2026-111480 is a heap use-after-free vulnerability in libcurl, fixed in curl 8.24.0 released on December 9, 2026.\nUsers should upgrade to curl 8.24.0 or apply the patch locally to address CVE-2026-111480. Applications using libcurl should avoid calling curl_easy_pause() within write callbacks as a mitigation. No further action is required for the curl command-line tool, as it is unaffected by this vulnerability. ...",
+   "favicon": "https://favicons.linkup.so?domain=tldrdailynews.com",
+   "publishedAt": "2026-12-19",
+   "type": "text"
+  },
+  {
+   "name": "curl 8.24.0 Patched Low-Severity File Truncation Flaw in -J Option",
+   "url": "https://tldrdailynews.com/news/security/security/curl-8240-patched-low-severity-file-truncation-flaw-in-j-option-wr71rkqszl",
+   "content": "curl 8.24.0 was released on December 9, 2026, to fix the vulnerability, along with patches for 8.14.4, 8.16.3, and 8.20.3.\ncurl released version 8.24.0 on December 9, 2026, to fix a low-severity vulnerability (CVE-2026-111951) affecting the command-line tool's handling of the -J…\nUsers are advised to upgrade curl to version 8.24.0 or apply the patch to their local version. Alternatively, they can avoid using the -J option entirely. The curl project continues to monitor for similar issues and may release further updates as needed. ...\ncurl released version 8.24.0 on December 9, 2026, to fix a low-severity vulnerability (CVE-2026-111951) affecting the command-line tool's handling of the -J option. The flaw, reported by Mattéo Bezet-Torres in October 2026, allowed existing files to be truncated if a Content-Disposition header lacked a usable filename, violating curl's no-overwrite behavior.",
+   "favicon": "https://favicons.linkup.so?domain=tldrdailynews.com",
+   "publishedAt": "2026-12-19",
+   "type": "text"
+  },
+  {
+   "name": "curl licensing | LICENSEWARE Wiki",
+   "url": "https://wiki.licenseware.io/wiki/curl-licensing/",
+   "content": "**curl** is a command-line tool for transferring data with URLs, and libcurl is the library behind it.\nThe current release in the project’s release table is 8.23.0, dated 2026-10-14.[\\[7\\]](https://curl.se/docs/releases.html)\nThe release table lists each release with its date and the number of published vulnerabilities. The recent entries are 8.23.0 (2026-10-14), 8.22.0 (2026-09-02), 8.21.0 (2026-06-24) and 8.20.0 (2026-04-29). It states that the next release is planned for 2026-12-09.[\\[7\\]](https://curl.se/docs/releases.html)",
+   "favicon": "https://favicons.linkup.so?domain=wiki.licenseware.io",
+   "publishedAt": "2026-11-17",
+   "type": "text"
+  },
+  {
+   "name": "What is cURL? The curl command and its options | HProxy",
+   "url": "https://hproxy.com/blog/what-is-curl",
+   "content": "curl --version        # Linux and macOS\n`Release-Date` is when this version came out.\nRelease-Date: 2023-12-06, security patched: 8.5.0-2ubuntu10.15\n| Where | curl version | Released | What stood out |\n|---|---|---|---|\n| Ubuntu 24.04, our server | 8.5.0 | December 6, 2023, with security patches | `HTTP2` present, 25 protocols |\n| Windows 11 build 26300, our workstation | 8.21.0 | June 24, 2026 | No `HTTP2`, no SCP or SFTP |\n| The curl project, latest release | 8.22.0 | September 2, 2026 | As listed on curl.se on October 10, 2026 |\n| The online manual | 8.23.0 | Not released on October 10, 2026 | Describes options your build may not have |\ncurl normally releases every eight weeks, so the copy on your computer is usually older than the manual online.",
+   "favicon": "https://favicons.linkup.so?domain=hproxy.com",
+   "publishedAt": "2026-10-10",
+   "type": "text"
+  },
+  {
+   "name": "curl Takes LOW and MEDIUM Vulnerabilities Public From 26 October | Safeguard Blog",
+   "url": "https://safeguard.sh/resources/blog/curl-minor-vulnerabilities-public-github-october-26",
+   "content": "| Date and time | Event | Source |\n| 29 Apr 2026 | curl 8.20.0 released; 8 CVEs published | curl release table, vuln.json |\n| 14 Oct 2026, 08:00 UTC | curl 8.23.0 released with 24 CVEs (23 Low, 1 High) | curl vuln.json, CVE-2026-92392 advisory |\n### Where curl publishes machine-readable data  \n| What | Where | Format |\n| Release table | `https://curl.se/docs/releases.html` | Release dates and per-release counts |\n**Releases.** curl's website advertises a releases feed from GitHub. Subscribe to `https://github.com/curl/curl/releases.atom` so a new release is a ticket, not a surprise.",
+   "favicon": "https://favicons.linkup.so?domain=safeguard.sh",
+   "publishedAt": "2026-10-24",
+   "type": "text"
+  },
+  {
+   "name": "curl: latest version &amp; changelog — patchletter",
+   "url": "https://patchletter.com/en/software/curl",
+   "content": "curl is the ubiquitous command-line tool and library (libcurl) for transferring data over many protocols — on virtually every server and inside countless applications.\n## Version history & changelog · as detected by patchletter  \n| Version | Channel | Date | Notes |\n| 8.24.0 | STABLE | 13/12/2026 | – |\n| 8.23.0 | STABLE | 15/10/2026 | – |\n| 8.22.0 | STABLE | 03/09/2026 | – |\n| 8.21.0 | STABLE | 08/07/2026 | – |  \nNo release date is known for the 4 versions listed; the table shows the day patchletter recorded them. patchletter reads the curl versions through a public JSON interface.\ncurl 8.24.0, released 13/12/2026. patchletter checks the official source daily and emails you new releases.\nThe curl version history above carries a link per version where the source provides one.",
+   "favicon": "https://favicons.linkup.so?domain=patchletter.com",
+   "publishedAt": "2026-11-20",
+   "type": "text"
+  },
+  {
+   "name": "curl patches HTTP/2 upload flaw after PoC demonstrates client-side code execution | LavX News",
+   "url": "https://news.lavx.hu/article/curl-patches-http-2-upload-flaw-after-poc-demonstrates-client-side-code-execution",
+   "content": "The curl project fixed it Oct. 14 in curl 8.23.0.\nThe flaw, a use-after-free tracked as CVE-2026-92392, affects curl and libcurl 8.12.0 through 8.22.0, both the command-line tool and the library that many other programs use for transfers. curl rates it High on its own four-level scale, its first High-severity flaw since the SOCKS5 heap overflow of October 2023.\n- 8.20.x branch: 8.20.2",
+   "favicon": "https://favicons.linkup.so?domain=news.lavx.hu",
+   "publishedAt": "2026-10-15",
+   "type": "text"
+  },
+  {
+   "name": "CVE-2026-92392: curl HTTP/2 upload bug, upgrade to 8.23.0 | HOL Blog",
+   "url": "https://hol.org/blog/cve-2026-92392-curl-http2-upload-use-after-free",
+   "content": "curl also lists fixed points on older branches: 8.14.3 for the 8.14.x line, 8.16.2 for 8.16.x and 8.20.2 for 8.20.x.\ncurl 8.23.0, released October 14, 2026. curl also lists 8.14.3, 8.16.2 and 8.20.2 as fixed on those branches.",
+   "favicon": "https://favicons.linkup.so?domain=hol.org",
+   "publishedAt": "2026-10-14",
+   "type": "text"
+  },
+  {
+   "name": "curl Release History: httpget to curl 8, TLS Backends and Security | Safeguard Blog",
+   "url": "https://safeguard.sh/resources/blog/curl-release-history-from-httpget-to-curl-8-protocols-tls-backends-and-the-security-process",
+   "content": "| Date | Release or event | What changed |\n### What is the latest version of curl?  \nAs of 25 October 2026, curl 8.23.0, released on 14 October 2026. The next release is planned for 9 December 2026.\n- [curl: Release table](https://curl.se/docs/releases.html)",
+   "favicon": "https://favicons.linkup.so?domain=safeguard.sh",
+   "publishedAt": "2026-10-25",
+   "type": "text"
+  },
+  {
+   "name": "curl 8.23.0 Security Fixes: Check HTTP/2 Maintenance Branches - PuppyIP Resource Center",
+   "url": "https://puppyip.com/en/resources/curl-8230-oct14-security-release-plan-guide",
+   "content": "Check the curl tool and application copies of libcurl separately. Upgrades also remove SMB(S) support and change the filenames produced by --no-clobber. The official CVE-2026-92392 advisory lists three exceptions: 8.20.2 and later within the 8.20.X branch; 8.16.2 and later within 8.16.X; and 8.14.3 and later within 8.14.X.\ncurl advisory: CVE-2026-107929 local interface connection reuse mixup · Daniel Stenberg: original 22-vulnerability release plan (October 7) ... The CVE-2026-92392 advisory lists 8.20.2 and later within 8.20.X as unaffected. It also lists 8.16.2 and later within 8.16.X, and 8.14.3 and later within 8.14.X.\nThe reverse shortcut is wrong too: the advisory does not say that every version numbered 8.14.3 or higher is safe. These exceptions concern this HTTP/2 upload issue only. Check other branches and CVEs separately. Released on October 14, curl 8.23.0 fixes 24 vulnerabilities: CVE-2026-92392 is rated HIGH and the other 23 LOW.\nA version below 8.23.0 is not enough to decide whether the HTTP/2 upload flaw applies. The curl advisory also lists fixed versions in three maintenance branches, each with its own threshold. Those exceptions cover CVE-2026-92392, not all 24 issues in the release.",
+   "favicon": "https://favicons.linkup.so?domain=puppyip.com",
+   "publishedAt": "2026-10-14",
+   "type": "text"
+  },
+  {
+   "name": "curl&#x27;s High flaw sat in 13 releases; curl lists eight conditions | P.K. Sharma",
+   "url": "https://www.pk-sharma.com/briefing/curl-8-23-0-cve-2026-92392-first-high-in-1099-days-in-13-releases-eight-conditions-for-code-execution",
+   "content": "curl's [release table](https://curl.se/docs/releases.html) puts the first affected release, 8.12.0, on 5 February 2025 and the fix, 8.23.0, on 14 October 2026.\ncurl's [release procedure](https://curl.se/dev/release-procedure.html) says it normally releases every 8 weeks, 56 days. A [capture of that page dated 6 October 2026](https://web.archive.org/web/20261006231507/https://curl.se/dev/release-procedure.html) listed 28 October as the next date, 56 days after 8.22.0. 8.23.0 shipped on 14 October, 42 days after 8.22.0, 14 days early (derived). The live page now lists 14 October and then 9 December, 56 days later.",
+   "favicon": "https://favicons.linkup.so?domain=www.pk-sharma.com",
+   "publishedAt": "2026-10-14",
+   "type": "text"
+  },
+  {
+   "name": "curl Patches HTTP/2 Upload Flaw After PoC Demonstrates …",
+   "url": "https://gtcode.com/news/ai-security/curl-patches-http-2-upload-flaw-after-poc-demonstrates-client-side-code-execution/",
+   "content": "The curl project fixed it on October 14 in [curl 8.23.0](https://daniel.haxx.se/blog/2026/10/14/curl-8-23-0/) .\nUpgrade to 8.23.0 or apply the [fix commit](https://github.com/curl/curl/commit/8b0744af5b1b631da5b938ca31c3f9895ad5a321) to a local build. curl’s [machine-readable advisory](https://curl.se/docs/CVE-2026-92392.json) also lists fixed versions on three older branches, and the project said it would ship updated [Rock-solid curl](https://rock-solid.curl.dev/) releases, its long-term-support line for customers with support contracts, in step with 8.23.0:  \n- curl and libcurl 8.12.0 through 8.22.0: upgrade to 8.23.0\n- 8.14.x branch: 8.14.3\n- 8.16.x branch: 8.16.2\n- 8.20.x branch: 8.20.2",
+   "favicon": "https://favicons.linkup.so?domain=gtcode.com",
+   "publishedAt": "2026-10-15",
+   "type": "text"
+  },
+  {
+   "name": "curl 8.23.0 แก้ช่องโหว่ HTTP/2 upload | Enersys Insights",
+   "url": "https://enersys.co.th/th/insights/curl-http2-upload-security-business-2026",
+   "content": "ช่วงรุ่นที่ประกาศระบุว่าได้รับผลกระทบคือ 8.12.0 ถึง 8.22.0 โดยมีข้อยกเว้นสำหรับสาขาที่แก้แล้ว ได้แก่ 8.14.X ตั้งแต่ 8.14.3, 8.16.X ตั้งแต่ 8.16.2 และ 8.20.X ตั้งแต่ 8.20.2 ส่วนรุ่นก่อน 8.12.0 และตั้งแต่ 8.23.0 ไม่ได้รับผลกระทบจาก CVE นี้ การอยู่นอกขอบเขต CVE นี้ไม่ได้ยืนยันว่าปลอดจากช่องโหว่อื่น ตรวจเทียบได้กับ [ตารางความปลอดภัยของ curl](https://curl.se/docs/security.html)",
+   "favicon": "https://favicons.linkup.so?domain=enersys.co.th",
+   "publishedAt": "2026-10-15",
+   "type": "text"
+  },
+  {
+   "name": "curl Patches HTTP/2 Upload Flaw After PoC Demonstrates Client-Side Code Execution",
+   "url": "https://thehackernews.com/2026/10/curl-patches-http2-upload-flaw-after.html",
+   "content": "The curl project fixed it on October 14 in [curl 8.23.0](https://daniel.haxx.se/blog/2026/10/14/curl-8-23-0/).\n- curl and libcurl 8.12.0 through 8.22.0: upgrade to 8.23.0\n- 8.20.x branch: 8.20.2",
+   "favicon": "https://favicons.linkup.so?domain=thehackernews.com",
+   "publishedAt": "2026-10-14",
+   "type": "text"
+  },
+  {
+   "name": "curl 8.23.0 HTTP/2 upload fix for business | Enersys Insights",
+   "url": "https://enersys.co.th/en/insights/curl-http2-upload-security-business-2026",
+   "content": "On 14 October 2026, the curl project released 8.23.0 alongside a High-severity advisory for CVE-2026-92392.\nThe affected range is 8.12.0 through 8.22.0, with fixed branch exceptions: 8.14.X from 8.14.3, 8.16.X from 8.16.2, and 8.20.X from 8.20.2. Versions before 8.12.0 and from 8.23.0 are outside this CVE's affected range.",
+   "favicon": "https://favicons.linkup.so?domain=enersys.co.th",
+   "publishedAt": "2026-10-15",
+   "type": "text"
+  },
+  {
+   "name": "HTTP/2 Vulnerability Fixed in curl That Could Allow Remote Execution - Modernizing Tech",
+   "url": "https://modernizingtech.com/news/http-2-vulnerability-fixed-in-curl-that-could-allow-remote-execution/",
+   "content": "It affects curl versions 8.12.0 through 8.22.0 and was patched with the release of curl 8.23.0 on October 14, 2026.\nThe vulnerability affects curl and libcurl versions 8.12.0 through 8.22.0, released between February 2025 and October 2026. Systems using versions earlier than 8.12.0 are not affected by this particular issue.  \nThe curl project recommends upgrading to version 8.23.0, which includes the security correction. Fixes are also available for several maintained branches, including versions 8.14.3, 8.16.2, and 8.20.2.",
+   "favicon": "https://favicons.linkup.so?domain=modernizingtech.com",
+   "publishedAt": "2026-10-16",
+   "type": "text"
+  },
+  {
+   "name": "curl fixes first high-severity flaw since 2023 in 24-CVE release - SECNEWS.co.uk",
+   "url": "https://secnews.co.uk/2026/10/curl-8-23-0-cve-2026-92392-http2-use-after-free/",
+   "content": "**The curl project has released version 8.23.0, closing 24 security holes in a single release, among them CVE-2026-92392, the first flaw it has graded High since October 2023.\nOn 14 October 2026 the curl project shipped curl 8.23.0. The headline item is CVE-2026-92392, “HTTP/2 upload Use-After-Free”, which affects the curl command line tool and the libcurl library from 8.12.0 (February 2025) up to and including 8.22.0.\nBackported fixes exist for the 8.14.x (8.14.3), 8.16.x (8.16.2) and 8.20.x (8.20.2) branches.",
+   "favicon": "https://favicons.linkup.so?domain=secnews.co.uk",
+   "publishedAt": "2026-10-14",
+   "type": "text"
+  },
+  {
+   "name": "curl 8.23.0 Fixes 24 CVEs. AI-Assisted Research Found 20, Including the High One - DEV Community",
+   "url": "https://yo+challenge@dev.to/gabrielanhaia/curl-8230-fixes-24-cves-ai-assisted-research-found-20-including-the-high-one-5bp5",
+   "content": "AI generated or not.\"](https://www.theregister.com/2026/01/21/curl_ends_bug_bounty/) Nine months later, on October 14, [curl 8.23.0](https://daniel.haxx.se/blog/2026/10/14/curl-8-23-0/) shipped with 24 security fixes.\nStenberg's [release post](https://daniel.haxx.se/blog/2026/10/14/curl-8-23-0/) lists 24 security fixes, 281 bugfixes and 476 commits, 42 days after [curl 8.22.0](https://curl.se/changes.html) on September 2.\nThe advisory's first recommendation is to upgrade to 8.23.0. It also lists fixed point releases if you are pinned to an older branch: 8.20.2, 8.16.2 and 8.14.3 ([CVE-2026-92392](https://curl.se/docs/CVE-2026-92392.html)).",
+   "favicon": "https://favicons.linkup.so?domain=dev.to",
+   "publishedAt": "2026-10-14",
+   "type": "text"
+  },
+  {
+   "name": "Malicious HTTP/2 servers can crash curl during uploads (CVE-2026-92392) | HOL Guard Threat Campaign",
+   "url": "https://hol.org/guard/security/campaigns/cve-2026-92392-curl-http2-upload-use-after-free",
+   "content": "On 2026-10-14 the curl project published CVE-2026-92392 as High: during an HTTP/2 upload, mishandling RST\\_STREAM with reason HTTP\\_1\\_1\\_REQUIRED or REFUSED\\_STREAM can use-after-free a struct Curl\\_easy.\nAffects curl and libcurl 8.12.0 through 8.22.0. Fixed in 8.23.0 (also advisory branch floors 8.14.3, 8.16.2, 8.20.2).",
+   "favicon": "https://favicons.linkup.so?domain=hol.org",
+   "publishedAt": "2026-10-14",
+   "type": "text"
+  },
+  {
+   "name": "Fixing HTTP/2 Use-After-Free CVE-2026-92392 in curl 8.23.0 | lilting channel",
+   "url": "https://lilting.ch/en/articles/curl-cve-2026-92392-http2-uaf",
+   "content": "On October 14, 2026, the curl project released version 8.23.0.\nThe team accelerated its usual eight-week release cycle by two weeks specifically to address CVE-2026-92392, a serious flaw in its HTTP/2 upload implementation.\nCVE-2026-92392 impacts curl and libcurl versions 8.12.0 through 8.22.0.\nReleases prior to 8.12.0 and the newly published 8.23.0 release are unaffected.\nMaintained long-term support branches have received corresponding patch releases, including 8.20.2, 8.16.2, and 8.14.3.  \nThe recommended fix is upgrading to curl 8.23.0 or installing security backports from your Linux distribution.",
+   "favicon": "https://favicons.linkup.so?domain=lilting.ch",
+   "publishedAt": "2026-10-16",
+   "type": "text"
+  }
+ ]
+}

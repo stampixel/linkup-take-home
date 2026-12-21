@@ -1,0 +1,96 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "h-lists-08",
+ "status": "completed",
+ "structured": {
+  "laureates": [
+   {
+    "name": "Tsutomu Miyasaka",
+    "field": "Electronics"
+   },
+   {
+    "name": "Farooq Azam",
+    "field": "Basic Sciences"
+   },
+   {
+    "name": "Laurie Anderson",
+    "field": "Arts and Philosophy"
+   }
+  ]
+ },
+ "text": "The facts provided suggest three 2026 Kyoto Prize laureates, but each comes from a single unofficial source with medium confidence, so none is confirmed: Tsutomu Miyasaka (Electronics, Advanced Technology), Farooq Azam (Basic Sciences), and Laurie Anderson (Arts and Philosophy). Whether this list is complete could not be verified from the provided material, so it is uncertain and may be incomplete.",
+ "fields": {
+  "laureates[0].name": {
+   "value": "Tsutomu Miyasaka",
+   "confidence": "medium",
+   "citations": [
+    "https://www.kyotoprize.ox.ac.uk/news/2026-kyoto-prize-laureates-announced-innovators-global-energy-marine-ecology-art-and-music"
+   ],
+   "granularity": "field"
+  },
+  "laureates[0].field": {
+   "value": "Electronics",
+   "confidence": "medium",
+   "citations": [
+    "https://www.kyotoprize.org/en/laureates/"
+   ],
+   "granularity": "field"
+  },
+  "laureates[1].name": {
+   "value": "Farooq Azam",
+   "confidence": "medium",
+   "citations": [
+    "https://www.kyotoprize.org/en/260619"
+   ],
+   "granularity": "field"
+  },
+  "laureates[1].field": {
+   "value": "Basic Sciences",
+   "confidence": "medium",
+   "citations": [
+    "https://www.kyotoprize.ox.ac.uk/"
+   ],
+   "granularity": "field"
+  },
+  "laureates[2].name": {
+   "value": "Laurie Anderson",
+   "confidence": "medium",
+   "citations": [
+    "https://www.kyotoprize.org/en/260619"
+   ],
+   "granularity": "field"
+  },
+  "laureates[2].field": {
+   "value": "Arts and Philosophy",
+   "confidence": "medium",
+   "citations": [
+    "https://www.kyotoprize.ox.ac.uk/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.012823,
+ "seconds": 11.29,
+ "raw_path": "results/linkup/low/h-lists-08.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup/low/traces/20261220-190947-bf12fe",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 5,
+   "inputTokens": 21138,
+   "outputTokens": 1419
+  },
+  "cost_split": {
+   "total": 0.012823,
+   "linkup": 0.01,
+   "model": 0.002823
+  },
+  "agent_status": "completed"
+ }
+}

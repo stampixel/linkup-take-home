@@ -1,0 +1,74 @@
+{
+ "results": [
+  {
+   "name": "Release History - The Go Programming Language",
+   "url": "https://go.dev/doc/devel/release",
+   "content": "## go1.27.0 (released 2026-08-19)  \nGo 1.27.0 is a major release of Go. Read the [Go 1.27 Release Notes](https://go.dev/doc/go1.27) for more information.\n### Minor revisions  \ngo1.3.1 (released 2014-08-13) includes bug fixes to the compiler and the `runtime`, `net`, and `crypto/rsa` packages. See the [change history](https://github.com/golang/go/commits/go1.3.1) for details.  \ngo1.3.2 (released 2014-09-25) includes security fixes to the `crypto/tls` package and bug fixes to cgo. See the [change history](https://github.com/golang/go/commits/go1.3.2) for details.  \ngo1.3.3 (released 2014-09-30) includes further bug fixes to cgo, the runtime package, and the nacl port. See the [change history](https://github.com/golang/go/commits/go1.3.3) for details.\n## go1 (released 2012-03-28)",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "Go 1.27 Release Notes - The Go Programming Language",
+   "url": "https://go.dev/doc/go1.27",
+   "content": "The latest Go release, version 1.27, arrives in [August 2026](https://go.dev/doc/devel/release#go1.27.0), six months after [Go 1.26](https://go.dev/doc/go1.26). Most of its changes are in the implementation of the toolchain, runtime, and libraries. As always, the release maintains the Go 1 [promise of compatibility](https://go.dev/doc/go1compat). We expect almost all Go programs to continue to compile and run as before.\nThe `tlskyber` `GODEBUG` setting (added in [Go 1.23](https://go.dev/doc/godebug#go-123)) was removed in [Go 1.24](https://go.dev/doc/godebug#go-124) but the removal was not documented in the [release notes for Go 1.24](https://go.dev/doc/go1.24.md) at that time; it is documented now.\nAs [announced](https://go.dev/doc/go1.27/go1.26#darwin) in the Go 1.26 release notes, Go 1.27 requires macOS 13 Ventura or later; support for previous versions has been discontinued.",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "All releases - The Go Programming Language",
+   "url": "https://go.dev/dl/",
+   "content": "### go1.27.2\n| File name | Kind | OS | Arch | Size | SHA256 Checksum |\n| [go1.27.2.src.tar.gz](/dl/go1.27.2.src.tar.gz) | Source |  |  | 34MB | `03495da2ba64894d40f5c4992e49454fa78b50690604ff92b6afff5081b76e62` |\n| [go1.27.2.aix-ppc64.tar.gz](/dl/go1.27.2.aix-ppc64.tar.gz) | Archive | aix | ppc64 | 66MB | `8b3032f55f4deee212dd5c4b8fcb605c47d60f57d4d2218670dd1372c2a66edc` |\n| [go1.27.2.darwin-amd64.tar.gz](/dl/go1.27.2.darwin-amd64.tar.gz) | Archive | macOS | x86-64 | 68MB | `587b59182488b23aa6e5fc25110405a3e0e5b38ed2f5b2f46ed13c32aee356fe` |\n| [go1.27.2.darwin-amd64.pkg](/dl/go1.27.2.darwin-amd64.pkg) | Installer | macOS | x86-64 | 70MB | `fdad40988c4968c6987b1ce6f7e706ab55f1401df6566f790615c969c89951b8` |\n| [go1.27.2.darwin-arm64.tar.gz](/dl/go1.27.2.darwin-arm64.tar.gz) | Archive | macOS | ARM64 | 65MB | `76812b213b1b2302c978d28fa52fa92d541704b9e7d9d5db8002c50e4018c4c5` |\n| [go1.27.2.darwin-arm64.pkg](/dl/go1.27.2.darwin-arm64.pkg) | Installer | macOS | ARM64 | 66MB | `18dd55bd3469a206b8d0ef736d172c1521d4ca6fabb48a7e30d50b5b7ad49d63` |\n| [go1.27.2.dragonfly-amd64.tar.gz](/dl/go1.27.2.dragonfly-amd64.tar.gz) | Archive | dragonfly | x86-64 | 67MB | `c9827ed9d91477541c18de54bc0ad3776d4a506aac629d3878113316da5bca4e` |\n| [go1.27.2.freebsd-386.tar.gz](/dl/go1.27.2.freebsd-386.tar.gz) | Archive | FreeBSD | x86 | 65MB | `ebbee6bf21224ca07bcb0309e81fe24bb4464a1a12b944bbe2c7b6daf0f2bd13` |\n### go1.27.1  \n### go1.27.1  \n| File name | Kind | OS | Arch | Size | SHA256 Checksum |\n|---|---|---|---|---|---|\n| [go1.27.1.src.tar.gz](/dl/go1.27.1.src.tar.gz) | Source |  |  | 33MB | `4e408abae126d916b6164627193f2c54f0e3ca1312d693b86db45f862ab238b1` |\n| [go1.27.1.aix-ppc64.tar.gz](/dl/go1.27.1.aix-ppc64.tar.gz) | Archive | aix | ppc64 | 66MB | `43b4827f082b94b7b6de28a49dd80df268e06935fd82a1b57aab3a772343bf6c` |\n| [go1.27.1.darwin-amd64.tar.gz](/dl/go1.27.1.darwin-amd64.tar.gz) | Archive | macOS | x86-64 | 68MB | `8f8f52c6649542cf027bbc9b9c68d1ec042f9f34808a40413f0b8b3f66f3caa4` |\n| [go1.27.1.darwin-amd64.pkg](/dl/go1.27.1.darwin-amd64.pkg) | Installer | macOS | x86-64 | 70MB | `c0b5baf81da6ebc851c6e0bef9df1a13b5507cb7c560ee34ba637a88e216cced` |\n| [go1.27.1.darwin-arm64.tar.gz](/dl/go1.27.1.darwin-arm64.tar.gz) | Archive | macOS | ARM64 | 65MB | `ee215d57e0ec269c60cc9ceca68e6bda321ba9ee5afe24f4b0988703c2d87d12` |\n| [go1.27.1.darwin-arm64.pkg](/dl/go1.27.1.darwin-arm64.pkg) | Installer | macOS | ARM64 | 66MB | `81aee79ea3bd85f00624c216e9105674fa72626dd0479fc85a632939d6c5986b` |\n| [go1.27.1.dragonfly-amd64.tar.gz](/dl/go1.27.1.dragonfly-amd64.tar.gz) | Archive | dragonfly | x86-64 | 67MB | `bda1f327b9a792be80da856a3ea8f92cbfd138a3991e0a97049ee4d4904196a2` |\n| [go1.27.1.freebsd-386.tar.gz](/dl/go1.27.1.freebsd-386.tar.gz) | Archive | FreeBSD | x86 | 65MB | `a01f190a079150ada777fcd1a7fb27ab1a98caf9f09b2411b2ffb7e9486e0030` |\n### go1.27.0  \n### go1.27.0  \n| File name | Kind | OS | Arch | Size | SHA256 Checksum |\n|---|---|---|---|---|---|\n| [go1.27.0.src.tar.gz](/dl/go1.27.0.src.tar.gz) | Source |  |  | 33MB | `7002403d7cc44529ef6d26f69a44818263395ead7c16c05a5808ae047ebeb0e5` |\n| [go1.27.0.aix-ppc64.tar.gz](/dl/go1.27.0.aix-ppc64.tar.gz) | Archive | aix | ppc64 | 66MB | `5066984959bdbec093042582c72c62ebf8f788e6ecc90a55483698b1c87e84a0` |\n| [go1.27.0.darwin-amd64.tar.gz](/dl/go1.27.0.darwin-amd64.tar.gz) | Archive | macOS | x86-64 | 68MB | `d3314e25496e4381d71a5c51d2907e7af655d199f6780b549f015bd85fef4986` |\n| [go1.27.0.darwin-amd64.pkg](/dl/go1.27.0.darwin-amd64.pkg) | Installer | macOS | x86-64 | 70MB | `19520f0a374f1a4090866b636cf40428c28f760d20b623d4ad71ecb36157a57f` |\n| [go1.27.0.darwin-arm64.tar.gz](/dl/go1.27.0.darwin-arm64.tar.gz) | Archive | macOS | ARM64 | 65MB | `90493b3bbd5e10f91d12153198bf1994fd756399b4fec93b49b0c6e2acdeeb3e` |\n| [go1.27.0.darwin-arm64.pkg](/dl/go1.27.0.darwin-arm64.pkg) | Installer | macOS | ARM64 | 66MB | `59dba31a035ddd56268904b353177053dbf5c64e893b15902733e5128ad46cbd` |\n| [go1.27.0.dragonfly-amd64.tar.gz](/dl/go1.27.0.dragonfly-amd64.tar.gz) | Archive | dragonfly | x86-64 | 67MB | `9a6a8b541d8e1295a037e6992bc4a730bf1ffc761763b30afa9e1f3b7a0836f5` |\n| [go1.27.0.freebsd-386.tar.gz](/dl/go1.27.0.freebsd-386.tar.gz) | Archive | FreeBSD | x86 | 65MB | `db350b8961e4b01e0d0f3d4e4f98d6218bdab84ca112dedb27f1463c887d437f` |",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "Go Turns 17 - The Go Programming Language",
+   "url": "https://go.dev/blog/17years",
+   "content": "Over the past year, we released [Go 1.26 in February](https://go.dev/blog/go1.26) and [Go 1.27 in August](https://go.dev/blog/go1.27), alongside a steady stream of releases across our `golang.org/x` libraries and developer tools.\nGo 1.27 introduced [generic methods](https://go.dev/blog/generic-methods) on non-interface types (such as the new `Rand.N` method in `math/rand/v2`), allowing APIs to stay naturally organized on types and enabling readable method chaining.\nAnd in Go 1.27, struct literal keys can [refer directly to fields of embedded or nested structs](https://go.dev/doc/go1.27#language), reducing boilerplate in composite literals.\nWithin seven and a half hours of initial notification, the Go Security team shipped a targeted block in our first-ever [URGENT track](https://go.dev/doc/security/policy#urgent) security release (Go 1.27.3 and Go 1.26.10) alongside an updated Go vulnerability database entry so `govulncheck` could flag affected binaries, giving Go users everything they needed to protect their deployments before the weak keys were publicly disclosed the next morning.",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "- The Go Programming Language",
+   "url": "https://go.dev/VERSION",
+   "content": "1 go1.27.5 2 time 2026-12-04T21:51:27Z 3 · View as plain text · go.dev uses cookies from Google to deliver and enhance the quality of its…",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "The Go Blog - The Go Programming Language",
+   "url": "https://go.dev/blog/",
+   "content": "[A new Go API for JSON](https://go.dev/blog/jsonv2), 4 November 2026  \nGo 1.27 introduces new encoding/json/v2 and encoding/json/jsontext packages.\n[Better HTTP/1 connection reuse](https://go.dev/blog/http-connection-reuse), 14 October 2026  \nGo 1.27 includes a change to the HTTP client that can make programs sending many sequential HTTP/1 requests significantly faster.  \n[Arch-specific SIMD in Go](https://go.dev/blog/archsimd), 2 October 2026  \nGo 1.27 introduces experimental arch-specific SIMD vector APIs  \n[Platform-independent SIMD in Go](https://go.dev/blog/simd-experiment), 24 September 2026  \nGo 1.27 adds an experimental platform-agnostic SIMD API\nGo 1.27 adds an experimental platform-agnostic SIMD API  \n[Size-Specialized Memory Allocation](https://go.dev/blog/size-specialized-allocations), 16 September 2026  \nGo 1.27 improves performance of small allocations using size-specialized allocation functions.  \n[Goroutine Leak Profiles](https://go.dev/blog/goroutine-leak-profiles), 2 September 2026  \nGo 1.27 includes new goroutine leak profiles.",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "go1.27.3 command - golang.org/dl/go1.27.3 - Go Packages",
+   "url": "https://pkg.go.dev/golang.org/dl/go1.27.3",
+   "content": "Go to latest Published: Nov 10, 2026 License: BSD-3-Clause Opens a new window with license information.\nThe Go module system was introduced in Go 1.11 and is the official dependency management solution for Go. ...\nWhen a project reaches major version v1 it is considered stable. ... The go1.27.3 command runs the go command from Go 1.27.3.",
+   "favicon": "https://favicons.linkup.so?domain=pkg.go.dev",
+   "type": "text"
+  },
+  {
+   "name": "go1.27.2 command - golang.org/dl/go1.27.2 - Go Packages",
+   "url": "https://pkg.go.dev/golang.org/dl/go1.27.2",
+   "content": "Go to latest Published: Oct 8, 2026 License: BSD-3-Clause Opens a new window with license information.\nThe Go module system was introduced in Go 1.11 and is the official dependency management solution for Go. ...\nWhen a project reaches major version v1 it is considered stable. ... The go1.27.2 command runs the go command from Go 1.27.2.",
+   "favicon": "https://favicons.linkup.so?domain=pkg.go.dev",
+   "type": "text"
+  },
+  {
+   "name": "Go Reproducible Build Report - The Go Programming Language",
+   "url": "https://go.dev/rebuild",
+   "content": "✓ go1.27.4 · Gorebuild version golang.org/x/build@v0.0.0-20261111024049-8b7fbba04bbc. Built with Go version go1.26.8, linux-amd64.\nGorebuild version golang.org/x/build@v0.0.0-20261111024049-8b7fbba04bbc. Built with Go version go1.26.8, linux-amd64. Rebuild started at 2026-11-12 00:03:01 UTC. Rebuild finished at 2026-11-12 02:03:08 UTC. Elapsed time: 2h0m7s. ... 00:34:03 downloading refs/tags/go1.27.4 from https://go.googlesource.com/go 00:34:04 non-200 OK status code: 429 Too Many Requests body: \"<!\nPackaging archives for aix/ppc64. distpack: 73cfb8571aec0c01 go1.27.4.src.tar.gz distpack: 338a4830bfb09dcf go1.27.4.aix-ppc64.tar.gz distpack: 69a871b3b68fe2ef v0.0.1-go1.27.4.aix-ppc64.zip distpack: 58528cce1848ddf4 v0.0.1-go1.27.4.aix-ppc64.mod distpack: d5b31bb4a512beb0 v0.0.1-go1.27.4.aix-ppc64.info --- Installed Go for aix/ppc64 in /tmp/gorebuild-3575297704/repro-go1.27.4-aix-ppc64 Installed commands in /tmp/gorebuild-3575297704/repro-go1.27.4-aix-ppc64/bin 00:44:09 downloaded https://go.dev/dl/go1.27.4.aix-ppc64.tar.gz 00:44:09 PASS: rebuilt with [\"GOOS=aix\" \"GOARCH=ppc64\"]\nPackaging archives for darwin/amd64. distpack: 73cfb8571aec0c01 go1.27.4.src.tar.gz distpack: a5b49f6cc69ab3ef go1.27.4.darwin-amd64.tar.gz distpack: 53a9c8c567217eeb v0.0.1-go1.27.4.darwin-amd64.zip distpack: 58528cce1848ddf4 v0.0.1-go1.27.4.darwin-amd64.mod distpack: ac58a46ae683d44d v0.0.1-go1.27.4.darwin-amd64.info --- Installed Go for darwin/amd64 in /tmp/gorebuild-3575297704/repro-go1.27.4-darwin-amd64 Installed commands in /tmp/gorebuild-3575297704/repro-go1.27.4-darwin-amd64/bin 00:44:09 downloaded https://go.dev/dl/go1.27.4.darwin-amd64.tar.gz 00:44:12 verified match after stripping signatures from executables 00:44:12 PASS: rebuilt with [\"GOOS=darwin\" \"GOARCH=amd64\"]\n<a href=\\\"//support.google.com/websearch/answer/86640\\\">Learn more</a><br><br>Sometimes you may be asked to solve the CAPTCHA if you are using advanced terms that robots are known to use, or sending requests very quickly.\\n</div>\\n<br><div style=\\\"font-size:13px; line-break: anywhere;\\\">\\nIP address: 136.109.93.40<br>Time: 2026-11-12T00:34:04Z<br>URL: https://go.googlesource.com/go/+archive/refs/tags/go1.27.4.tar.gz<br>\\n</div>\\n</div>\\n</div>\\n</body>\\n</html>\\n\" 00:34:04 waiting 5m0s 00:39:04 retrying via git clone 02:03:08 PASS",
+   "favicon": "https://favicons.linkup.so?domain=go.dev",
+   "type": "text"
+  },
+  {
+   "name": "go1.27.1 command - golang.org/dl/go1.27.1 - Go Packages",
+   "url": "https://pkg.go.dev/golang.org/dl/go1.27.1",
+   "content": "Go to latest Published: Sep 1, 2026 License: BSD-3-Clause Opens a new window with license information.\nThe Go module system was introduced in Go 1.11 and is the official dependency management solution for Go. ...\nWhen a project reaches major version v1 it is considered stable. ... The go1.27.1 command runs the go command from Go 1.27.1.\nAnd then use the go1.27.1 command as if it were your normal go command.\nSee the release notes at https://go.dev/doc/devel/release#go1.27.1.",
+   "favicon": "https://favicons.linkup.so?domain=pkg.go.dev",
+   "type": "text"
+  }
+ ]
+}

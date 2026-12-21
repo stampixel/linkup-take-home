@@ -1,0 +1,80 @@
+{
+ "id": "20261220-191401-fede0e",
+ "query": "What were Apple's total revenue and GAAP net income for its most recent fiscal quarter reported on or before 30 November 2026? Answer in US dollars.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Apple's most recent fiscal quarter reported on or before 30 November 2026 ended on 2026-09-26 (fiscal Q4 2026). Its total net revenue was $114.5 billion and its GAAP net income was $30.7 billion.",
+  "structured": {
+   "revenue_usd": 114500000000.0,
+   "net_income_usd": 30700000000.0,
+   "fiscal_quarter_end": "2026-09-26"
+  },
+  "grounding": [
+   {
+    "field": "revenue_usd",
+    "citations": [
+     {
+      "url": "https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/",
+      "title": "Apple reports fourth quarter results - Apple",
+      "published": "2026-11-02",
+      "quote": "The Company posted quarterly revenue of $114.5 billion, up 12 percent year over year."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "net_income_usd",
+    "citations": [
+     {
+      "url": "https://tickersage.com/stocks/aapl/earnings/q4-fy2026/",
+      "title": "Apple (AAPL) Q4 fiscal 2026 earnings: revenue, EPS | Ticker Sage",
+      "published": "2026-11-02",
+      "quote": "Net income was $30.7B, compared with $27.5B (+11.8%), and diluted earnings per share were $2.10, compared with $1.85."
+     },
+     {
+      "url": "https://www.ticker-terminal.com/earnings/report-card?ticker=AAPL",
+      "title": "AAPL Earnings Report Card: Q4 FY2026 Revenue &amp; Grade",
+      "published": "2026-09-26",
+      "quote": "Net income $30.71B"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "fiscal_quarter_end",
+    "citations": [
+     {
+      "url": "https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/",
+      "title": "Apple reports fourth quarter results - Apple",
+      "published": "2026-11-02",
+      "quote": "Apple today announced financial results for its fiscal 2026 fourth quarter ended September 26, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.013715,
+  "linkup": 0.005,
+  "model": 0.008715
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 13312,
+  "outputTokens": 1110
+ },
+ "seconds": 10.21,
+ "trace": "results/linkup/medium/traces/20261220-191401-fede0e",
+ "error": null
+}

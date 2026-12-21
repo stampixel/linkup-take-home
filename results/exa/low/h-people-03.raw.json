@@ -1,0 +1,199 @@
+{
+ "id": "agent_run_d5a1fb5504de4800819846341878d0ee",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Current employer and title information for all four people, as of December 21, 2026.",
+  "grounding": [
+   {
+    "field": "structured.rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://envestnet.mediaroom.com/2026-11-03-ENVESTNET-APPOINTS-JANE-GRAHAM-SENIOR-VICE-PRESIDENT,-CLIENT-EXPERIENCE,-TO-HELP-ADVISORS-SUCCEED-ON-ITS-PLATFORMS",
+      "title": "Envestnet appoints Jane Graham Senior Vice President, Client Experience"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://envestnet.mediaroom.com/2026-11-03-ENVESTNET-APPOINTS-JANE-GRAHAM-SENIOR-VICE-PRESIDENT,-CLIENT-EXPERIENCE,-TO-HELP-ADVISORS-SUCCEED-ON-ITS-PLATFORMS",
+      "title": "Envestnet appoints Jane Graham Senior Vice President, Client Experience"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/fabric-appoints-chuck-hector-chief-revenue-officer-302970394.html",
+      "title": "Fabric Appoints Chuck Hector Chief Revenue Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/fabric-appoints-chuck-hector-chief-revenue-officer-302970394.html",
+      "title": "Fabric Appoints Chuck Hector Chief Revenue Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/introhive-strengthens-executive-leadership-team-to-advance-relationship-intelligence-in-the-ai-era-302966145.html",
+      "title": "Introhive Strengthens Executive Leadership Team to Advance Relationship Intelligence in the AI Era"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/introhive-strengthens-executive-leadership-team-to-advance-relationship-intelligence-in-the-ai-era-302966145.html",
+      "title": "Introhive Strengthens Executive Leadership Team to Advance Relationship Intelligence in the AI Era"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/synova-global-appoints-neda-parliaros-as-chief-operating-officer-and-head-of-capital-markets-302965986.html",
+      "title": "Synova Global appoints Neda Parliaros as Chief Operating Officer and Head of Capital Markets"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/synova-global-appoints-neda-parliaros-as-chief-operating-officer-and-head-of-capital-markets-302965986.html",
+      "title": "Synova Global appoints Neda Parliaros as Chief Operating Officer and Head of Capital Markets"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "person": "Jane Graham",
+     "current_title": "Senior Vice President, Client Experience",
+     "previously_at": "UKG",
+     "current_employer": "Envestnet"
+    },
+    {
+     "person": "Chuck Hector",
+     "current_title": "Chief Revenue Officer",
+     "previously_at": "Upside",
+     "current_employer": "Fabric"
+    },
+    {
+     "person": "Michelle Bradbury",
+     "current_title": "Chief Product Officer",
+     "previously_at": "6sense",
+     "current_employer": "Introhive"
+    },
+    {
+     "person": "Neda Parliaros",
+     "current_title": "Chief Operating Officer and Head of Capital Markets",
+     "previously_at": "Crypto.com",
+     "current_employer": "Synova Global"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "person": "Jane Graham",
+     "previously_at": "UKG"
+    },
+    {
+     "person": "Chuck Hector",
+     "previously_at": "Upside"
+    },
+    {
+     "person": "Michelle Bradbury",
+     "previously_at": "6sense"
+    },
+    {
+     "person": "Neda Parliaros",
+     "previously_at": "Crypto.com"
+    }
+   ]
+  },
+  "query": "For each person, find where they work now and their current job title.",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "rows"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "person",
+       "previously_at",
+       "current_employer",
+       "current_title"
+      ],
+      "properties": {
+       "person": {
+        "type": "string"
+       },
+       "current_title": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "previously_at": {
+        "type": "string"
+       },
+       "current_employer": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T00:07:24.732Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T00:07:34.349Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

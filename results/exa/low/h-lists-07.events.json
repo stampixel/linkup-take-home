@@ -1,0 +1,348 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_6f58f65695634da08a55e7229fdc1509",
+   "status": "queued",
+   "createdAt": "2026-12-21T00:08:30.077Z"
+  },
+  "t": 0.244
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_6f58f65695634da08a55e7229fdc1509",
+   "status": "running"
+  },
+  "t": 0.244
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_6f58f65695634da08a55e7229fdc1509_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "1d0ce476-ee88-49b8-899c-d87bdf77c51e",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_6f58f65695634da08a55e7229fdc1509",
+   "output_index": 0
+  },
+  "t": 4.013
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_6f58f65695634da08a55e7229fdc1509_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_6f58f65695634da08a55e7229fdc1509",
+   "output_index": 0
+  },
+  "t": 4.013
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_6f58f65695634da08a55e7229fdc1509_1",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "c30e1607-7d3b-47d9-bb8c-c1b61a85138f",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_6f58f65695634da08a55e7229fdc1509",
+   "output_index": 1
+  },
+  "t": 4.013
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_6f58f65695634da08a55e7229fdc1509_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_6f58f65695634da08a55e7229fdc1509",
+   "output_index": 1
+  },
+  "t": 4.013
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.nobelprize.org/all-nobel-prizes-2026/",
+    "title": "All Nobel Prizes 2026 - NobelPrize.org",
+    "callId": "1d0ce476-ee88-49b8-899c-d87bdf77c51e"
+   }
+  },
+  "t": 4.013
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.nobelprize.org/prizes/info/all-nobel-prizes/",
+    "title": "All Nobel Prizes - NobelPrize.org",
+    "callId": "1d0ce476-ee88-49b8-899c-d87bdf77c51e"
+   }
+  },
+  "t": 4.013
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://en.wikipedia.org/wiki/2026_Nobel_Prizes",
+    "title": "2026 Nobel Prizes",
+    "callId": "1d0ce476-ee88-49b8-899c-d87bdf77c51e"
+   }
+  },
+  "t": 4.013
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://apnews.com/article/nobel-prizes-2026-winners-99918d839a742def7ae4b135fc88b5e6",
+    "title": "A list of the 2026 Nobel Prize winners | AP News",
+    "callId": "1d0ce476-ee88-49b8-899c-d87bdf77c51e"
+   }
+  },
+  "t": 4.013
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.dw.com/en/2026-nobel-prize-winners/a-79568630",
+    "title": "List of 2026 Nobel Prize winners",
+    "callId": "1d0ce476-ee88-49b8-899c-d87bdf77c51e"
+   }
+  },
+  "t": 4.013
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.thehindu.com/infographics/2026-10-06/nobel-prize-2026-winners-full-list/index.html",
+    "title": "Nobel Prize 2026 Winners | Full List",
+    "callId": "1d0ce476-ee88-49b8-899c-d87bdf77c51e"
+   }
+  },
+  "t": 4.013
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.nobelists.org/en/all-2026/",
+    "title": "Nobel Prize 2026: all laureates and key discoveries",
+    "callId": "1d0ce476-ee88-49b8-899c-d87bdf77c51e"
+   }
+  },
+  "t": 4.013
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://punchng.com/full-list-meet-the-2026-nobel-prize-winners/",
+    "title": "FULL LIST: Meet the 2026 Nobel Prize winners",
+    "callId": "1d0ce476-ee88-49b8-899c-d87bdf77c51e"
+   }
+  },
+  "t": 4.013
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.news18.com/photogallery/world/nobel-laureates-2026-check-the-complete-list-of-winners-ws-kl-10379176.html",
+    "title": "Nobel Laureates 2026: Check The Complete List Of Winners",
+    "callId": "1d0ce476-ee88-49b8-899c-d87bdf77c51e"
+   }
+  },
+  "t": 4.013
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.nobelprize.org/uploads/2026/11/Slideshow_All_NobelPrizes_2026_NobelPrizeLessons.pdf",
+    "title": "Slideshow All Nobel Prizes 2026 - Nobel Prize lessons",
+    "callId": "1d0ce476-ee88-49b8-899c-d87bdf77c51e"
+   }
+  },
+  "t": 4.013
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "1d0ce476-ee88-49b8-899c-d87bdf77c51e"
+  },
+  "t": 4.013
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for 2026 Nobel Prize laureates",
+   "tool": "search",
+   "callId": "1d0ce476-ee88-49b8-899c-d87bdf77c51e"
+  },
+  "t": 4.013
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.nobelprize.org/prizes/2026/",
+    "title": "NobelPrize.org",
+    "callId": "c30e1607-7d3b-47d9-bb8c-c1b61a85138f"
+   }
+  },
+  "t": 4.013
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_6f58f65695634da08a55e7229fdc1509",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "The 2026 Nobel Prizes were awarded to 10 laureates across all six prizes: Francis Halzen in Physics; Henri B. Kagan and Kenso Soai in Chemistry; Karl Deisseroth, Peter Hegemann, and Georg Nagel in Physiology or Medicine; Anne Carson in Literature; Navanethem “Navi” Pillay in Peace; and Robert E. Hall and Michael Woodford in the Sveriges Riksbank Prize in Economic Sciences.",
+    "grounding": [
+     {
+      "field": "structured.laureates",
+      "citations": [
+       {
+        "url": "https://www.nobelprize.org/all-nobel-prizes-2026/",
+        "title": "All Nobel Prizes 2026 - NobelPrize.org"
+       },
+       {
+        "url": "https://www.nobelprize.org/prizes/info/all-nobel-prizes/",
+        "title": "All Nobel Prizes - NobelPrize.org"
+       },
+       {
+        "url": "https://www.nobelprize.org/nobel-week-2026-detailed-information-for-the-media/",
+        "title": "Nobel Week 2026: Detailed information for the media - NobelPrize.org"
+       },
+       {
+        "url": "https://www.kva.se/en/news/the-prize-in-economic-sciences-2026/",
+        "title": "The Prize in Economic Sciences 2026"
+       },
+       {
+        "url": "https://www.nobelprize.org/prizes/economic-sciences/2026/press-release/",
+        "title": "Prize in Economic Sciences 2026 - Press release - NobelPrize.org"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "laureates": [
+      {
+       "name": "Francis Halzen",
+       "category": "Physics"
+      },
+      {
+       "name": "Henri B. Kagan",
+       "category": "Chemistry"
+      },
+      {
+       "name": "Kenso Soai",
+       "category": "Chemistry"
+      },
+      {
+       "name": "Karl Deisseroth",
+       "category": "Physiology or Medicine"
+      },
+      {
+       "name": "Peter Hegemann",
+       "category": "Physiology or Medicine"
+      },
+      {
+       "name": "Georg Nagel",
+       "category": "Physiology or Medicine"
+      },
+      {
+       "name": "Anne Carson",
+       "category": "Literature"
+      },
+      {
+       "name": "Navanethem “Navi” Pillay",
+       "category": "Peace"
+      },
+      {
+       "name": "Robert E. Hall",
+       "category": "Economic Sciences"
+      },
+      {
+       "name": "Michael Woodford",
+       "category": "Economic Sciences"
+      }
+     ]
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "List every laureate of the 2026 Nobel Prizes (all six prizes, including the Sveriges Riksbank Prize in Economic Sciences), with the prize category of each.",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "laureates"
+     ],
+     "properties": {
+      "laureates": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "name",
+         "category"
+        ],
+        "properties": {
+         "name": {
+          "type": "string"
+         },
+         "category": {
+          "type": [
+           "string",
+           "null"
+          ],
+          "description": "Prize category, e.g. Physics, Chemistry, Physiology or Medicine, Literature, Peace, Economic Sciences"
+         }
+        }
+       },
+       "maxItems": 12
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T00:08:30.077Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T00:08:34.071Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 4.447
+ }
+]
