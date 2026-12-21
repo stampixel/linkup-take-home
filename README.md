@@ -14,6 +14,9 @@ The score is the average share of a task's answers that were right. Low and medi
 them. The gap at low and medium is 0.11, which is unlikely to be luck. The gap at high could be. With no search at all, the
 model scores 0.31.
 
+These are the results for the first version of our agent. We then fixed what went wrong and [tested again](#version-2-did-fixing-these-things-help).
+Version 2 did better on the same 48 tasks but not on 12 new ones, and Exa Agent stayed ahead on both.
+
 <details>
 <summary>The same results as a table</summary>
 
@@ -118,16 +121,33 @@ Linkup's `fast` mode took about 1.2 seconds in our earlier tests.
 
 ### The change to the agent that would help most
 
-When the evidence supports an answer, the agent should give it and mark it low confidence. Today it often leaves a blank.
+Reading a whole list from its official page, instead of collecting names from search results. When we built it, the score on
+lists rose from 0.67 to 0.89 at low effort and from 0.82 to 0.90 at medium.
 
-We tested this by re-scoring the evidence saved from our runs, with no new searches. Together with a small wording fix, it
-lifts medium effort from 0.84 to 0.87 with no more wrong answers than before. That closes about a quarter of the gap. At low
-effort the gain is only 0.01. These are the same tasks that showed us the problem, so expect less on new ones.
-
-Reading a whole list from its official page might help more, by up to 0.06 at low effort. We haven't tested that.
+Fixing how the agent reads news about job changes came second. It had taken old articles saying someone "will become" chief
+executive as a sign that they hadn't started yet, and left the answer blank.
 
 We built the agent around three features: checks for outdated facts, a preference for official sources, and asking several
 questions in one search. Switching each one off made no measurable difference to the score.
+
+### Version 2: did fixing these things help?
+
+We made both changes, plus a rule to give a best guess instead of a blank, and tested again. All the results above are for
+version 1. The agent in this repo is version 2.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="results/charts/version-2-dark.svg">
+  <img alt="Score for our version 1, our version 2 and Exa Agent. The same 48 tasks: low 0.81, 0.85 and 0.91, medium 0.84, 0.87 and 0.95. 12 new tasks: low 0.93, 0.92 and 1.00, medium 0.99, 0.96 and 1.00." src="results/charts/version-2-light.svg">
+</picture>
+
+On the same 48 tasks, version 2 did better and cost the same, but Exa Agent stayed ahead. These tasks showed us what to fix,
+so they flatter version 2.
+
+On 12 new tasks that neither version had seen, version 2 did no better than version 1. Version 1 already scored 0.93 and
+0.99 there, which left little room to improve, and with 12 tasks a difference this small could be luck. So we can't claim that
+version 2 is better in general.
+
+The best-guess rule was never needed in 120 runs. Before testing, we had expected it to help most.
 
 ### What Linkup should build next
 
@@ -160,7 +180,8 @@ It is slower, though, and it leaves some answers blank where Exa always gives on
 - After the runs we found ten problems in our answer key. The scores above use the original key. With the fixes, Exa's lead
   grows at low effort (0.98 to 0.84) and medium (0.99 to 0.87), and stays about the same at high (0.99 to 0.92).
 - Luck plays a part. When we ran ten tasks three times, our score changed on five of them and Exa's on three.
-- The agent in this repo has two bug fixes made after the scored runs. The version we scored is tagged `benchmarked-agent`.
+- We set the rules for testing version 2 before building it, and wrote the new tasks before running them. Version 1 is tagged
+  `benchmarked-agent` and version 2 `v2-agent`.
 
 The full tables, every correction and each place we departed from our own rules are in
 [docs/benchmark-details.md](docs/benchmark-details.md).
@@ -173,7 +194,7 @@ You can re-score the saved runs without any search keys.
 uv run bench score --tasks tasks/headline.jsonl               # the scores above
 uv run bench score --tasks tasks/headline.jsonl --corrected   # with the answer-key fixes
 uv run bench gold  --tasks tasks/headline.jsonl               # re-check every answer against its source
-uv run python -m bench.replay                                 # the change that would help most
+uv run python -m bench.v2_report                              # version 1, version 2 and Exa Agent
 uv run python -m bench.readme_numbers                         # the other figures above
 uv run python -m bench.charts                                 # redraw the charts
 uv run pytest -q
@@ -185,7 +206,7 @@ To run the agent on the tasks again:
 uv run bench run --system linkup --effort low --tasks tasks/headline.jsonl --results my-results
 ```
 
-Running Exa Agent also needs `EXA_API_KEY` and a file that tracks spending. Our Exa runs cost about $17 in total.
+Running Exa Agent also needs `EXA_API_KEY` and a file that tracks spending. Our Exa runs cost about $19 in total.
 
 | Folder | What is in it |
 | - | - |

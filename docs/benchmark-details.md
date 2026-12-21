@@ -90,9 +90,9 @@ change we could measure. We re-scored the saved evidence with this rule, with no
 
 Together they close about a quarter of the gap at medium, with no net increase in wrong answers, and about a tenth at low.
 The wording fix does more than half of that at medium. These are the tasks that revealed the problem, so expect less on
-new ones. The "never blank" rule is not in the shipped agent yet.
+new ones. Both rules are now in version 2. See [Version 2](#version-2) for how they did in live runs.
 
-One idea may be worth more, but we have not tested it: read a list whole from its one official page. We build lists
+One idea looked worth more, and version 2 now does it: read a list whole from its one official page. We build lists
 name by name from snippets, even when that page is open. If that matched Exa's 1.00 on lists, it would add up to 0.06 at
 low and 0.03 at medium.
 
@@ -112,6 +112,41 @@ the best change from these runs. None stood out, so we picked it from the saved 
 
 High effort did not beat medium either: 0.83 against 0.86 on the same 12 tasks, for about twice the money. Exa Agent's
 high effort did not help it much on those tasks either (0.90 at both).
+
+## Version 2
+
+The rules are in [bench/PROTOCOL-V2.md](../bench/PROTOCOL-V2.md), written before version 2 was built. Every other section on this page is about version 1. Differences are shown with their 95% interval.
+
+The same 48 tasks, original key:
+
+| Effort | Version 1 | Version 2 | Exa Agent | Version 2 minus version 1 | Version 2 minus Exa |
+| - | - | - | - | - | - |
+| Low | 0.81 | 0.85 | 0.91 | +0.04 (−0.06 to +0.15) | −0.06 (−0.16 to +0.03) |
+| Medium | 0.84 | 0.87 | 0.95 | +0.03 (−0.03 to +0.08) | −0.08 (−0.16 to −0.02) |
+
+The same 48 tasks, corrected key:
+
+| Effort | Version 1 | Version 2 | Exa Agent | Version 2 minus version 1 | Version 2 minus Exa |
+| - | - | - | - | - | - |
+| Low | 0.84 | 0.88 | 0.98 | +0.04 (−0.05 to +0.14) | −0.10 (−0.18 to −0.02) |
+| Medium | 0.87 | 0.92 | 0.99 | +0.05 (+0.02 to +0.09) | −0.07 (−0.14 to −0.01) |
+
+12 new tasks:
+
+| Effort | Version 1 | Version 2 | Exa Agent | Version 2 minus version 1 | Version 2 minus Exa |
+| - | - | - | - | - | - |
+| Low | 0.93 | 0.92 | 1.00 | −0.01 (−0.12 to +0.06) | −0.08 (−0.18 to −0.01) |
+| Medium | 0.99 | 0.96 | 1.00 | −0.03 (−0.12 to +0.02) | −0.04 (−0.12 to +0.00) |
+
+- Version 2 cost the same as version 1: about $0.014 a task at low and $0.05 at medium.
+- What improved on the 48 tasks: lists (0.67 to 0.89 at low, 0.82 to 0.90 at medium) and filling in company rows at medium
+  (0.83 to 0.98).
+- What got worse: trap questions (0.88 to 0.62 at low, 0.62 to 0.50 at medium, original key). One lost mark was an answer
+  that said the deal was terminated. Our rules count any text as wrong where the right answer is "there isn't one".
+- On the new tasks, version 2's one wrong answer was Intuit's revenue rounded to $4.4 billion ($4.354 billion is right). That
+  is just outside our 1% limit, and it cost 0.04 of the medium score.
+- The best-guess rule never fired in 120 runs. The fix to how the agent reads job news had already removed the blanks.
+- We took the new job-change tasks from PR Newswire's newest releases first, not in search order as our rules say.
 
 ## Other common measures
 

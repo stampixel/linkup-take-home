@@ -8,8 +8,8 @@ from __future__ import annotations
 import pathlib
 from html import escape
 
-LIGHT = {"ink": "#191919", "ink2": "#59636e", "axis": "#c2c2c2", "linkup": "#257de0", "exa": "#f47230"}
-DARK = {"ink": "#efefef", "ink2": "#9198a1", "axis": "#474747", "linkup": "#338ced", "exa": "#e76624"}
+LIGHT = {"ink": "#191919", "ink2": "#59636e", "axis": "#c2c2c2", "linkup": "#257de0", "exa": "#f47230", "v1": "#84b9f3"}
+DARK = {"ink": "#efefef", "ink2": "#9198a1", "axis": "#474747", "linkup": "#338ced", "exa": "#e76624", "v1": "#1757ac"}
 EFFORTS = ("Low", "Medium", "High")
 W = 800
 
@@ -62,6 +62,19 @@ class Chart:
             self.text(cx, base + 20, effort, muted=True, anchor="middle")
         self.line(x, base, x + w, base)
 
+    def triples(self, x, y, w, title, rows, height=150) -> None:
+        """Three columns per effort level: version 1, version 2, Exa Agent."""
+        self.text(x, y, title, bold=True, size=15)
+        base, band = y + 34 + height, w / len(rows)
+        for i, (name, values) in enumerate(rows):
+            cx = x + band * (i + 0.5)
+            for j, key in enumerate(("v1", "linkup", "exa")):
+                left, h = cx - 58 + j * 40, height * values[j]
+                self.out.append(f'<path d="M{left:.1f},{base}V{base - h + 4:.1f}q0,-4 4,-4h28q4,0 4,4V{base}Z" fill="{self.c[key]}"/>')
+                self.text(left + 18, base - h - 6, two(values[j]), bold=True, anchor="middle")
+            self.text(cx, base + 20, name, muted=True, anchor="middle")
+        self.line(x, base, x + w, base)
+
     def bars(self, x, y, w, title, names, series, fmt, label=150, top=1.0) -> None:
         if title:
             self.text(x, y, title, bold=True, size=15)
@@ -112,11 +125,20 @@ def charts(data: dict, colors: dict) -> dict[str, str]:
         lost.bars(x, 20, 380, f"{effort.capitalize()} effort", ["Search never found it", "A page had it, we missed it", "We had it, didn't use it"],
                   [("linkup", [data["loss"][effort].get(c, 0.0) for c in causes])], pct, label=196)
 
+    v2 = Chart(256, colors, "Version 1, version 2 and Exa Agent")
+    x = 0
+    for key, name in (("v1", "Our version 1"), ("linkup", "Our version 2"), ("exa", "Exa Agent")):
+        v2.out.append(f'<rect x="{x}" y="3" width="12" height="12" rx="3" fill="{colors[key]}"/>')
+        v2.text(x + 19, 14, name)
+        x += 19 + 7.6 * len(name) + 24
+    for left, test, title in ((0, "same_48_original_key", "The same 48 tasks"), (420, "new_12", "12 new tasks")):
+        v2.triples(left, 46, 380, title, [(e.capitalize(), [data["v2"][test][e][s]["score"] for s in ("v1", "v2", "exa")]) for e in ("low", "medium")])
+
     trust = Chart(256, colors, "Citations that hold up, and time per task")
     trust.legend()
     trust.columns(0, 46, 380, "Cited page states the answer", ours["cited"], exa["cited"], 1.0, pct)
     trust.columns(420, 46, 380, "Time per task (median)", data["seconds"]["linkup"], data["seconds"]["exa"], 50, sec)
-    return {"score-and-cost": score.svg(), "task-types": types.svg(), "search": search.svg(), "why-we-lost": lost.svg(), "citations-and-time": trust.svg()}
+    return {"score-and-cost": score.svg(), "task-types": types.svg(), "search": search.svg(), "why-we-lost": lost.svg(), "citations-and-time": trust.svg(), "version-2": v2.svg()}
 
 
 def write(data: dict, folder: pathlib.Path) -> list[str]:

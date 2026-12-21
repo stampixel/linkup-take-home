@@ -77,6 +77,7 @@ def collect() -> dict:
                   **{e: [found(e, g) for _, g in rows] + [(pages[e], n_pages)] for e in ("linkup", "exa")},
                   "seconds": {e: st.median(i[e]["seconds"] for i in index.values()) for e in ("linkup", "exa")}},
         "loss": loss_by_cause(),
+        "v2": json.loads((R / "v2.json").read_text()),
         "replay": {"as_run": replay["as run"]["score"], "both": replay["both"]["score"]},
     }
 

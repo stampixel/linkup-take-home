@@ -260,6 +260,16 @@ function draw() {
   rows(plot(c), {names: near.map(n => n[0]), max: 1, fmt: f2, label: 190, series: [{values: near.map(n => n[1]), colors: near.map(n => n[2])}]});
   table(c, ["Version", "Score"], near.map(n => [n[0], f2(n[1])]));
 
+  c = card("After our fixes: version 2", "We fixed the problems and measured again. Pale or dark blue is version 1, which every other chart on this page shows, and bright blue is version 2. The 48 tasks showed us the problems, so they favour version 2. Neither version had seen the 12 new ones.", true);
+  const vp = html("div", "pair", c), vt = [["The same 48 tasks", D.v2[key === "frozen" ? "same_48_original_key" : "same_48_corrected_key"]], ["12 new tasks", D.v2.new_12]], vb = [];
+  vt.forEach(([title, r]) => {
+    const h = html("div", "", vp), list = ["low", "medium"].flatMap(e => [["Version 1, " + e, r[e].v1.score, "var(--ours-2)"], ["Version 2, " + e, r[e].v2.score, "var(--ours)"], ["Exa Agent, " + e, r[e].exa.score, "var(--exa)"]]);
+    html("h3", "", h, title);
+    rows(plot(h), {names: list.map(n => n[0]), max: 1, fmt: f2, label: 150, series: [{values: list.map(n => n[1]), colors: list.map(n => n[2])}]});
+    list.forEach(n => vb.push([title + ": " + n[0], f2(n[1])]));
+  });
+  table(c, ["Version", "Score"], vb);
+
   document.querySelectorAll("details").forEach((d, i) => d.open = !!open[i]);
 }
 document.querySelectorAll("input[name=key]").forEach(r => r.addEventListener("change", () => { key = r.value; draw(); }));

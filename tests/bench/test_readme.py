@@ -35,7 +35,12 @@ def test_table_and_chart_descriptions_match_the_results():
             assert pct(share) in alt("why-we-lost")
     for (a, n), (b, m) in zip(d["index"]["linkup"], d["index"]["exa"]):
         assert f"{pct(a / n)} and {pct(b / m)}" in alt("search")
-    assert f"from {two(d['replay']['as_run'])} to {two(d['replay']['both'])}" in README
+    same, new = d["v2"]["same_48_original_key"], d["v2"]["new_12"]
+    for test in (same, new):
+        for e in ("low", "medium"):
+            assert f"{e} {two(test[e]['v1']['score'])}, {two(test[e]['v2']['score'])} and {two(test[e]['exa']['score'])}" in alt("version-2")
+    for e in ("low", "medium"):
+        assert f"from {two(same[e]['v1']['groups']['lists'])} to {two(same[e]['v2']['groups']['lists'])}" in README
     assert f"from {two(k['linkup']['score'][0])} to {two(k['swap'])}" in README and f"scores {two(k['no_search'])}" in README
 
 
