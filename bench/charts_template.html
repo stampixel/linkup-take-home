@@ -240,9 +240,9 @@ function draw() {
   columns(plot(c), {values: pick("blank"), max: .16, ticks: [0, .08, .16], fmt: pct});
   table(c, ["Blank", ...E], byEffort(pick("blank"), pct));
 
-  c = card("Citations that hold up", "Share of answers where the cited page really states the value. Pages that would not open are left out.");
+  c = card("Citations that hold up", "Share of answers that the cited page backs, for the right company, person and measure. A blind check by a model. Pages that would not open are left out.");
   columns(plot(c), {values: pick("cited"), max: 1, ticks: [0, .25, .5, .75, 1], fmt: pct});
-  table(c, ["Cited page states the value", ...E], byEffort(pick("cited"), pct));
+  table(c, ["Cited page backs the answer", ...E], byEffort(pick("cited"), pct));
 
   c = card("Why we lost points to Exa", "Share of our lost score by cause, on the corrected key. At high effort (12 tasks) it was all “read, not used”.");
   const q = c, causes = ["retrieval", "reading", "reasoning"], cn = ["Never found", "Found, not read", "Read, not used"];

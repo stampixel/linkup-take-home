@@ -240,18 +240,16 @@ def main(argv: list[str] | None = None) -> int:
         scores.setdefault((r.system, r.effort), []).append(score_task(by_task[r.task_id], r, judge))
     stem = pathlib.Path(args.tasks).stem + ("-corrected" if args.corrected else "")  # one set of outputs per task file: report-headline.md, report-samples.md, ...
     (store.root / f"scores-{stem}.json").write_text(json.dumps({f"{k[0]}|{k[1]}": [s.__dict__ for s in v] for k, v in scores.items()}, indent=1))
-    citations = {}
-    if not args.no_citations:
-        cache = store.root / "citations.json"
-        citations = json.loads(cache.read_text()) if cache.exists() else {}
-        from .citations import citation_key
-        wanted = {citation_key(r, p): r for r in records for p in by_task[r.task_id].paths()
-                  if r.fields.get(p) and r.fields[p].value is not None and r.fields[p].citations}
-        todo = list({id(r): r for k, r in wanted.items() if k not in citations}.values())
-        if todo:
-            citations.update(asyncio.run(check_citations(tasks, todo, Fetcher(store.root / "pages"))))
-            cache.write_text(json.dumps(citations, indent=1))
-        citations = {k: v for k, v in citations.items() if k in wanted}  # only verdicts for the answers being reported
+    cache = store.root / "citations.json"
+    citations = json.loads(cache.read_text()) if cache.exists() else {}
+    from .citations import citation_key
+    wanted = {citation_key(r, p): r for r in records for p in by_task[r.task_id].paths()
+              if r.fields.get(p) and r.fields[p].value is not None and r.fields[p].citations}
+    todo = list({id(r): r for k, r in wanted.items() if k not in citations}.values())
+    if todo and not args.no_citations:  # without new checks, the saved ones are still reported
+        citations.update(asyncio.run(check_citations(tasks, todo, Fetcher(store.root / "pages"))))
+        cache.write_text(json.dumps(citations, indent=1))
+    citations = {k: v for k, v in citations.items() if k in wanted}  # only verdicts for the answers being reported
     index = [json.loads(p.read_text()) for p in sorted((store.root / "index").glob("*.json")) if p.stem in by_task]
     causes = asyncio.run(_causes(store, by_task, records, scores, index))
     (store.root / f"causes-{stem}.json").write_text(json.dumps(causes, indent=1, ensure_ascii=False))

@@ -10,7 +10,7 @@ The answer it gave:
 }
 ```
 
-The agent found the right answer several times and still left it blank. It misread two pages. One says his successor takes over "effective Jan. 1, 2027", and the agent attached that date to him. The other says he "will become executive chair", and the agent read that as his current job not having started. Either mistake is enough to make it stop trusting every other page that names him. We replayed the run without those two readings and it answered correctly. Version 2 fixed one form of this mistake, and these are others.
+The agent found the right answer several times and still left it blank. It misread two pages. One says his successor takes over "effective Jan. 1, 2027", and the agent attached that date to him. The other says he "will become executive chair", and the agent read that as his current job not having started. Either mistake is enough to make it stop trusting every other page that names him. We replayed the run without those two readings and it answered correctly. Version 2 had fixed one form of this mistake, and these were others. Both are fixed in the agent in this repo.
 
 ## The question
 

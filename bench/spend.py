@@ -43,7 +43,8 @@ class ExaSpend:
 
     def total(self) -> float:
         if not self.path.exists():
-            raise SpendError(f"no spend ledger at {self.path}; initialise it with the opening balance before spending")
+            raise SpendError(f"no spend ledger at {self.path}; start one with what this account has already spent: "
+                             "uv run python -c \"from bench.spend import ExaSpend; ExaSpend().initialise(0)\"")
         reserved: dict[str, float] = {}
         settled: dict[str, float] = {}
         other = 0.0

@@ -14,7 +14,8 @@ import re
 
 def export(source: pathlib.Path, target: pathlib.Path, secrets: dict[str, str]) -> dict:
     files = replaced = 0
-    for f in sorted(source.rglob("*.jsonl")):
+    # Long tool outputs are kept in tool-results/*.txt, outside the transcript that refers to them.
+    for f in sorted([*source.rglob("*.jsonl"), *source.glob("*/tool-results/*.txt")]):
         text = f.read_text(errors="surrogateescape")
         for name, value in secrets.items():
             replaced += text.count(value)

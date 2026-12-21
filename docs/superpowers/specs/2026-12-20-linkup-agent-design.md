@@ -302,7 +302,7 @@ README.md       quick start, results table, interpretation
 
 - The quick start needs a Linkup key and a Claude key, and gets to a first answer in under five minutes. Results can be recomputed from stored files with no keys.
 - The README covers results by group, why we win, why we lose, where each index is stronger, the most valuable harness change, what Linkup should build next, and the choices that could favour us.
-- The code has an MIT licence. The GitHub repo itself is private and shared with Linkup, which is what the brief asks for, because results contain page text from other sites. The agent folder can be made public on its own later.
+- The code has an MIT licence. The GitHub repo was private at first, because results contain page text from other sites. It was made public before submission, and personal email addresses in the saved pages were removed. The agent folder can be made public on its own later.
 - Before pushing: rotate the Linkup key, since it appears in the session file. Sessions are added unedited, so read them first.
 
 ## 6. Testing

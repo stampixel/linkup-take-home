@@ -55,13 +55,13 @@ def item(name, role, quote=None):
     return {"name": name, "quote": quote or f"{name}\n{role}", "fields": [{"field": "role", "value": role}]}
 
 
-def go(tmp_path, reading, page=PAGE, features=None):
+def go(tmp_path, reading, page=PAGE, features=None, url=OFFICIAL):
     plan = {"slots": [{"id": "members[]", "question": "board members", "kind": "list", "subject": "Acme board", "official_domains": ["acme.example"]}],
             "searches": [{"query": "Acme board", "depth": "standard", "slot_ids": ["members[]"]}]}
     found = {"candidates": [{"name": "Max Old", "result_index": 0, "quote": "Max Old, a member of the Acme board, spoke"}, {"name": "Jane Doe", "result_index": 0, "quote": "Jane Doe, chair of Acme, agreed"}]}
-    model = FakeModel({"plan": [plan], "discover": [found] + [{"candidates": []}] * 5, "extract": [{"evidence": []}] * 8, "pick_page": [{"urls": [OFFICIAL]}],
+    model = FakeModel({"plan": [plan], "discover": [found] + [{"candidates": []}] * 5, "extract": [{"evidence": []}] * 8, "pick_page": [{"urls": [url]}],
                        "read_list": [reading], "follow_up": [{"searches": [], "fetches": []}] * 5, "text": [{"text": "x"}]})
-    lk = FakeLinkup({"Acme board": NEWS}, {OFFICIAL: {"markdown": page}})
+    lk = FakeLinkup({"Acme board": NEWS}, {url: {"markdown": page}})
     out = asyncio.run(run(Q, effort="low", output_schema=SCHEMA, linkup=lk, model=model, trace_dir=tmp_path, today=T, features=features)).to_dict()
     return out, model, lk
 
@@ -92,6 +92,12 @@ def test_an_incomplete_or_unofficial_page_adds_rows_but_does_not_close_the_list(
         events = [json.loads(l) for l in next(pathlib.Path(d).rglob("trace.jsonl")).read_text().splitlines()]
         assert next(e for e in events if e["type"] == "read_list")["closed"] is False
         assert "John Roe" in json.dumps(out["output"]["structured"])
+
+
+def test_a_page_the_searches_did_not_return_settles_a_list_only_on_the_owners_site(tmp_path):
+    go(tmp_path, FULL, url="https://unrelated.example/board")
+    events = [json.loads(l) for l in next(tmp_path.rglob("trace.jsonl")).read_text().splitlines()]
+    assert next(e for e in events if e["type"] == "read_list")["closed"] is False
 
 
 def test_both_changes_can_be_switched_off(tmp_path):

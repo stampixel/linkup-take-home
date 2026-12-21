@@ -136,7 +136,7 @@ def charts(data: dict, colors: dict) -> dict[str, str]:
 
     trust = Chart(256, colors, "Citations that hold up, and time per task")
     trust.legend()
-    trust.columns(0, 46, 380, "Cited page states the answer", ours["cited"], exa["cited"], 1.0, pct)
+    trust.columns(0, 46, 380, "Cited page backs the answer", ours["cited"], exa["cited"], 1.0, pct)
     trust.columns(420, 46, 380, "Time per task (median)", data["seconds"]["linkup"], data["seconds"]["exa"], 50, sec)
     return {"score-and-cost": score.svg(), "task-types": types.svg(), "search": search.svg(), "why-we-lost": lost.svg(), "citations-and-time": trust.svg(), "version-2": v2.svg()}
 

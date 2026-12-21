@@ -22,6 +22,14 @@ With no search at all, the model alone scores 0.31. After the runs we corrected 
 ([listed below](#corrections-to-the-answer-key)). That widens Exa's lead: 0.98 against 0.84 at low, 0.99 against 0.87 at
 medium, and 0.99 against 0.92 at high.
 
+"Matched effort" means the same level name. The levels are not equal in money or time: our agent may take 45, 120 or 300
+seconds, and we waited up to 300, 600 or 1,800 for Exa's. Ours stopped at its round or budget limit in 23 of 48 low runs, 24
+of 48 medium runs and 5 of 12 high runs.
+
+The filing tasks also ask for the date the quarter ended. That field was left out of the score before the runs, because it only
+says which quarter is meant. Counting the 48 tasks' filings, ours had it right in 7 of 8 at low, 7 of 8 at medium and 2 of 2 at
+high, and Exa in 7 of 8, 8 of 8 and 2 of 2. Version 2 had 8 and 7 of 8. On the two new filing tasks at medium, version 2 got one wrong.
+
 ## By type of task
 
 | Group | We predicted | Low: ours / Exa | Medium: ours / Exa |
@@ -55,12 +63,16 @@ We sent the same plain query to both search APIs and checked whether the known a
 - Speed is the widest gap, about seven times. This was Linkup `standard` against Exa `lite`, the modes our agent and
   the swap use. Linkup's `fast` mode had a median of 1.2 s in our earlier probes, at the same price; we did not test it here.
 
-This tests the text each API returns, not the size of its index.
+This tests whether the answer appears in the text each API returns, not the size of its index. A list counts as found when every
+name on it appears, whether or not its other details do. Times are medians over the 48 tasks. We saved the addresses returned but
+not the text, so the counts can't be re-checked without searching again.
 
 ## Why we lost points
 
 For each field where the two agents' marks differ (on the corrected key), one cause. Ours are read from the trace. Exa's are inferred,
-because its API does not show what it read.
+because its API does not show what it read. A script applies fixed rules, so these are likely causes, not proven ones. It can
+mislabel: the Netflix answer of $3.00 at high effort counts as reasoning, but the real fault was turning "$3" into a number
+without "billion".
 
 | Cause | Fields, all efforts | Share of lost score: low | Medium | What it looks like |
 | - | - | - | - | - |
@@ -68,17 +80,20 @@ because its API does not show what it read.
 | A page had it, we missed it (reading) | 20 | 21% | 12% | The page had it, but it was not extracted, or its quote failed the word-for-word check |
 | Search never found it (retrieval) | 16 | **45%** | 6% | Never in anything we retrieved |
 
-The 74 fields are 55 different ones, some lost at more than one effort level.
+The 74 fields are 55 different ones, some lost at more than one effort level. The rules put none down to a crash or to running out of time or money. Exa lost
+6 fields, all put down to reasoning: the answer was in its search results or on a page it cited, and it gave another.
 
 As a second check we put Exa's search inside our agent. It scored 0.87, against 0.81 with Linkup's search and 0.91
-for Exa Agent. So search explains somewhere between a third of the gap (corrected key) and a little over half (original key)
-at low effort. The interval for that change includes zero (−0.05 to +0.17), and Exa's search also gave the agent more results
-per search (22 against 14).
+for Exa Agent. The interval for that change includes zero (−0.05 to +0.17), and Exa's search also gave the agent more results
+per search (22 against 14). So this can't say how much of the gap is due to search.
 
-## The change to the agent that would help most
+## An estimate from the saved evidence
 
-When the evidence supports a value, give it with a low-confidence label where the agent now leaves a blank. It is the best
-change we could measure. We re-scored the saved evidence with this rule, with no new runs
+We made this estimate before building version 2. It turned out wrong about live runs: the best-guess rule below was never used, and
+reading whole lists looks like the change that helped.
+
+When the evidence supports a value, give it with a low-confidence label where the agent left a blank. It was the best
+change we could measure at the time. We re-scored the saved evidence with this rule, with no new runs
 (`uv run python -m bench.replay`):
 
 | Rule | Low | Medium | Medium: correct / wrong / blank |
@@ -138,14 +153,16 @@ The same 48 tasks, corrected key:
 | Low | 0.93 | 0.92 | 1.00 | −0.01 (−0.12 to +0.06) | −0.08 (−0.18 to −0.01) |
 | Medium | 0.99 | 0.96 | 1.00 | −0.03 (−0.12 to +0.02) | −0.04 (−0.12 to +0.00) |
 
-- Version 2 cost the same as version 1: about $0.014 a task at low and $0.05 at medium.
+- Version 2 cost about the same as version 1: about $0.014 a task at low and $0.05 at medium.
 - What improved on the 48 tasks: lists (0.67 to 0.89 at low, 0.82 to 0.90 at medium) and filling in company rows at medium
   (0.83 to 0.98).
 - What got worse: trap questions (0.88 to 0.62 at low, 0.62 to 0.50 at medium, original key). One lost mark was an answer
   that said the deal was terminated. Our rules count any text as wrong where the right answer is "there isn't one".
-- On the new tasks, version 2's one wrong answer was Intuit's revenue rounded to $4.4 billion ($4.354 billion is right). That
+- On the new tasks, version 2's one wrong scored answer was Intuit's revenue rounded to $4.4 billion ($4.354 billion is right). That
   is just outside our 1% limit, and it cost 0.04 of the medium score.
-- The best-guess rule never fired in 120 runs. The fix to how the agent reads job news had already removed the blanks.
+- The best-guess rule never fired in 120 runs. Version 2 still left 20 fields blank at low and 4 at medium on the 48 tasks, but in
+  none of them did it hold evidence the rule was allowed to use.
+- The changes shipped together, so we can't say how much each one did.
 - We took the new job-change tasks from PR Newswire's newest releases first, not in search order as our rules say.
 
 ## Other common measures
@@ -160,14 +177,22 @@ The field uses more than accuracy, so here are the common ones. Definitions and 
 | SimpleQA F-score | 0.87 / **0.96** | 0.91 / **0.98** | 0.90 / **0.94** |
 | Net score, correct minus wrong | +76 / **+92** | +82 / **+95** | +81 / **+89** |
 | Fields marked "high" that were wrong | 4% / 4% | 4% / **2%** | **4%** / 6% |
-| Cited page states the value | **98%** / 82% | 98% / 97% | **100%** / 86% |
+| Cited page backs the answer | **96%** / 77% | **98%** / 95% | **98%** / 82% |
+| The same, out of all scored fields | **79%** / 73% | 87% / **91%** | **94%** / 77% |
 
 Every row except cost leaves out the list tasks, because each list gets one score instead of right or wrong per field.
 
 Our agent is cheaper at every level. Every filled field has its own
 source and quote. Exa cited a whole row, not the field, for 63% of its answers at low, 38% at medium and 32% at high. Our
-cited pages state the value more often at low and high effort; at medium the two are level. Pages that could not be opened
-are left out for both. We leave a field blank where Exa always answers, but our confident
+cited pages back the answer more often at low and high effort, and slightly more often at medium. Pages that could not be opened
+are left out of the first figure for both. The second counts them, and our blanks, against us.
+
+We replaced our first citation check after the final audit. It only asked whether the value appeared on the page, and gave 98%
+against 82% at low, 98% against 97% at medium and 100% against 86% at high. It had passed a net income of $3.00 for Netflix because
+there was a "3" on the page. The new one asks a model whether the page backs this answer for this company and measure, without
+saying which agent answered. The verdicts are in `results/claim_support.json`.
+
+ We leave a field blank where Exa always answers, but our confident
 answers were no more reliable than Exa's.
 
 ## Checks on the results
@@ -180,9 +205,13 @@ answers were no more reliable than Exa's.
 - Chance: ten tasks run three times at low. Our score changed on 5 of 10 (mean spread 0.38), Exa's on 3 of 10 (0.13).
 - Linkup's 30 sample tasks, which we had already studied, at low: Exa 0.94, ours 0.83 (26 gradable tasks), or
   1.00 against 0.84 on the corrected key. They exposed two number-reading bugs, which we fixed before the 48-task runs. The samples were not rerun.
-- The shipped agent is newer than the benchmarked one. Afterwards we fixed two bugs the runs exposed: "will" in any
-  sentence was read as "has not started yet", and a value labelled "not net income" was accepted. The scores belong to
-  the git tag `benchmarked-agent`.
+- Version 2 also has two fixes for bugs the runs exposed: "will" in any
+  sentence was read as "has not started yet", and a value labelled "not net income" was accepted. The first benchmark's scores belong
+  to the git tag `benchmarked-agent`, and version 2's to `v2-agent`.
+- The agent in this repo is newer than both. A final audit by a second vendor's model found bugs, which we reproduced and fixed
+  ([tests](../tests/test_final_audit.py)). None of the saved runs had gone over its cost limit or returned output that broke the
+  format. We haven't scored the fixed agent. On the eight practice tasks it got nothing wrong: 0.89 and 0.90 at low (0.91
+  before), 1.00 and 0.94 at medium (0.94 before), and 0.99 at high.
 
 ## Corrections to the answer key
 
@@ -202,7 +231,8 @@ The headline uses the original key. These corrections, each with its reason and 
 
 The best change to the agent comes from re-scoring saved evidence, not from the runs with a feature switched off. While scoring the
 samples, and before any headline run, we changed the scorer so that a task with no gradable answer no longer counts as zero
-for either agent. The answers were checked against their sources minutes before the first run, not again after. Runs of both agents overlapped on one machine instead of alternating, so treat the times as
+for either agent. The answers were checked against their sources minutes before the first run, not again after.
+After the runs we changed two measures, though not the score: median times, which had been approximate, and the citation check. Runs of both agents overlapped on one machine instead of alternating, so treat the times as
 rough. The job-change tasks use PR Newswire only, because the other wires refuse automated
 checks. Two people were replaced before any run, one because he was in the practice set. Three filing and trap sources
 are syndicated copies of the issuer's release.

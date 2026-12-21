@@ -14,17 +14,21 @@ The score is the average share of a task's answers that were right. Low and medi
 them. The gap at low and medium is 0.11, which is unlikely to be luck. The gap at high could be. With no search at all, the
 model scores 0.31.
 
+After the runs we found ten mistakes in our own answer key. The chart uses the original key, which is kinder to us. With the
+mistakes fixed, Exa's lead grows at low effort (0.98 to 0.84) and medium (0.99 to 0.87), and stays about the same at high
+(0.99 to 0.92).
+
 These are the results for the first version of our agent. We then fixed what went wrong and [tested again](#version-2-did-fixing-these-things-help).
 Version 2 did better on the same 48 tasks but not on 12 new ones, and Exa Agent stayed ahead on both.
 
 <details>
 <summary>The same results as a table</summary>
 
-| Effort | Tasks | Our score | Exa's score | Gap (95% interval) | Our cost | Exa's cost | Our time | Exa's time |
-| - | - | - | - | - | - | - | - | - |
-| Low | 48 | 0.81 | 0.91 | −0.11 (−0.20 to −0.01) | $0.014 | $0.025 | 15 s | 6 s |
-| Medium | 48 | 0.84 | 0.95 | −0.11 (−0.20 to −0.02) | $0.055 | $0.100 | 23 s | 19 s |
-| High | 12 | 0.83 | 0.90 | −0.07 (−0.17 to +0.00) | $0.104 | $0.500 | 44 s | 13 s |
+| Effort | Tasks | Our score | Exa's score | Gap (95% interval) | With answer-key fixes, ours / Exa | Our cost | Exa's cost | Our time | Exa's time |
+| - | - | - | - | - | - | - | - | - | - |
+| Low | 48 | 0.81 | 0.91 | −0.11 (−0.20 to −0.01) | 0.84 / 0.98 | $0.014 | $0.025 | 15 s | 6 s |
+| Medium | 48 | 0.84 | 0.95 | −0.11 (−0.20 to −0.02) | 0.87 / 0.99 | $0.055 | $0.100 | 23 s | 19 s |
+| High | 12 | 0.83 | 0.90 | −0.07 (−0.17 to +0.00) | 0.92 / 0.99 | $0.104 | $0.500 | 44 s | 13 s |
 
 </details>
 
@@ -58,7 +62,8 @@ result = await run("...", effort="medium", output_schema={...}, input={"data": [
 result.to_dict()
 ```
 
-Each answer comes with a link, the exact quote and a confidence label. Each run also saves a log of every search, page and
+Each answer the agent finds comes with a link, the exact quote and a confidence label. A field it can't fill lists the pages
+it read instead, and a field copied from your rows is marked as yours. Each run also saves a log of every search, page and
 model call, with the tokens, cost and time.
 
 ## How it works
@@ -95,7 +100,7 @@ These are real runs, step by step, with what the agent searched, kept, threw out
 - [A quick answer with a catch](examples/runs/1-quick-answer.md): one search, 8 seconds
 - [Filling in a table of people](examples/runs/2-filling-in-rows.md): four people in one search
 - [Finding a complete list](examples/runs/3-a-list.md): reading it from the official page
-- [A run that failed](examples/runs/4-a-failure.md): it found the right answer and left it blank
+- [A run that failed](examples/runs/4-a-failure.md): it found the right answer and left it blank (fixed since)
 
 To see one of your own runs this way, use `uv run python -m bench.walkthrough runs/<run-id>`.
 
@@ -111,7 +116,7 @@ disprove its own answers.
   <img alt="Score by type of task, ours then Exa's. Low effort: job changes 0.86 and 1.00, registers 0.83 and 0.88, filings 0.88 and 0.88, lists 0.67 and 1.00, filling in rows 0.74 and 0.99, trap questions 0.88 and 0.75. Medium effort: 0.97 and 0.95, 0.79 and 1.00, 1.00 and 1.00, 0.82 and 1.00, 0.83 and 1.00, 0.62 and 0.75." src="results/charts/task-types-light.svg">
 </picture>
 
-Before running anything, we predicted we would win on job changes and on French and German company registers. We lost on
+Before the scored runs, we predicted we would win on job changes and on French and German company registers. We lost on
 registers, and on job changes the best we managed was a near tie at medium effort. There are only eight tasks of each type,
 so small gaps mean little.
 
@@ -127,15 +132,21 @@ On Linkup's own 30 sample tasks, at low effort, Exa Agent scored 0.94 and ours 0
   <img alt="Share of the points we lost, by cause. Low effort: search never found it 45%, a page had it and we missed it 21%, we had it and didn't use it 34%. Medium effort: 6%, 12% and 82%." src="results/charts/why-we-lost-light.svg">
 </picture>
 
-At low effort, the biggest cause was that our searches never turned up the answer. At medium effort, search was rarely the
+A script works out each cause from our agent's log, so read these as a good guess, not a diagnosis. At low effort, the
+biggest cause was that our searches never turned up the answer. At medium effort, search was rarely the
 problem: 82% of the lost points were answers our agent had already collected and then left out or overruled.
 
+Exa Agent lost far fewer: 6 answers to our 74, counted across all effort levels. In all six the answer was within its reach
+and it gave another one.
+
 We also ran our agent with Exa's search in place of Linkup's, at low effort. Its score rose from 0.81 to 0.87, against 0.91
-for Exa Agent. Search probably explains part of the gap, but 48 tasks are too few to say how much.
+for Exa Agent. That could be luck (the change could be anything from −0.05 to +0.17), and Exa's search also gave our agent
+more results each time, 22 against 14. So search may explain part of the gap, but we can't say how much.
 
 ### Linkup's search against Exa's
 
-We sent the same question to both search APIs and checked whether the answer was in the top 10 results.
+We sent the same question to both search APIs and checked whether the answer appeared in the text of the top 10 results. For a
+list, that means every name on it.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="results/charts/search-dark.svg">
@@ -143,7 +154,7 @@ We sent the same question to both search APIs and checked whether the answer was
 </picture>
 
 Linkup trailed on complete lists, recent job changes and company registers. The two were level on company filings, basic
-company facts and trap questions. Linkup never found an answer that Exa missed.
+company facts and trap questions. In these 214 checks, Linkup never found an answer that Exa missed.
 
 A Linkup search took 1.9 seconds and an Exa search 0.25. That compares Linkup's `standard` mode with Exa's `lite` mode.
 Linkup's `fast` mode took about 1.2 seconds in our earlier tests.
@@ -151,25 +162,28 @@ Linkup's `fast` mode took about 1.2 seconds in our earlier tests.
 ### The change to the agent that would help most
 
 Reading a whole list from its official page, instead of collecting names from search results. When we built it, the score on
-lists rose from 0.67 to 0.89 at low effort and from 0.82 to 0.90 at medium.
+lists rose from 0.67 to 0.89 at low effort and from 0.82 to 0.90 at medium. We shipped it together with other changes, so we
+can't be sure it did all of that.
 
 Fixing how the agent reads news about job changes came second. It had taken old articles saying someone "will become" chief
 executive as a sign that they hadn't started yet, and left the answer blank.
 
 We built the agent around three features: checks for outdated facts, a preference for official sources, and asking several
-questions in one search. Switching each one off made no measurable difference to the score.
+questions in one search. Switching each one off made no measurable difference to the score. With the answer-key fixes, the
+agent did slightly better without the preference for official sources.
 
 ### Version 2: did fixing these things help?
 
 We made both changes, plus a rule to give a best guess instead of a blank, and tested again. All the results above are for
-version 1. The agent in this repo is version 2.
+version 1. The agent in this repo is version 2, plus bug fixes from a final outside audit that we haven't scored.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="results/charts/version-2-dark.svg">
   <img alt="Score for our version 1, our version 2 and Exa Agent. The same 48 tasks: low 0.81, 0.85 and 0.91, medium 0.84, 0.87 and 0.95. 12 new tasks: low 0.93, 0.92 and 1.00, medium 0.99, 0.96 and 1.00." src="results/charts/version-2-light.svg">
 </picture>
 
-On the same 48 tasks, version 2 did better and cost the same, but Exa Agent stayed ahead. These tasks showed us what to fix,
+On the same 48 tasks, version 2 did better at a similar cost, but Exa Agent stayed ahead. It got worse on trap questions, from
+0.88 to 0.62 at low effort. These tasks showed us what to fix,
 so they flatter version 2.
 
 On 12 new tasks that neither version had seen, version 2 did no better than version 1. Version 1 already scored 0.93 and
@@ -184,30 +198,31 @@ The best-guess rule was never needed in 120 runs. Before testing, we had expecte
    items that Exa's had.
 2. Rank original sources higher, such as the company's own page, its press release or the official register.
 3. Make search faster, so an agent can afford more rounds.
-4. Put a date on every result. 52% of Linkup's results had none, and 47% of Exa's. Without a date, an agent can't tell an old
+4. Put a date on every result. In our runs, 52% of Linkup's results had none, and 47% of Exa's. Without a date, an agent can't tell an old
    job title from a current one.
 
 ### Where our agent is the better pick
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="results/charts/citations-and-time-dark.svg">
-  <img alt="Cited page states the answer, ours then Exa's: low 98% and 82%, medium 98% and 97%, high 100% and 86%. Median time per task: low 15 and 6 seconds, medium 23 and 19, high 44 and 13." src="results/charts/citations-and-time-light.svg">
+  <img alt="Cited page backs the answer, ours then Exa's: low 96% and 77%, medium 98% and 95%, high 98% and 82%. Median time per task: low 15 and 6 seconds, medium 23 and 19, high 44 and 13." src="results/charts/citations-and-time-light.svg">
 </picture>
 
 It costs about half as much at low and medium effort, and a fifth as much at high. When it cites a page, the page nearly
-always states the answer. Every answer it gives has its own link and quote, while Exa often gives one link for a whole row.
+always backs the answer: a blind check found 96% to 98% did, against 77% to 95% for Exa's. Every answer it gives has its own link and quote, while Exa often gives one link for a whole row.
 
 It is slower, though, and it leaves some answers blank where Exa always gives one.
 
 ## How far to trust this
 
+- "Matched effort" means the same level name: low against low. Exa spends about twice as much per task at low and medium and
+  five times as much at high, and we let it run longer. Our agent stopped at its own limits in about half of its low and
+  medium runs.
 - We wrote the tasks, the answers, the scoring and one of the two agents. Claude did much of that work and also judged the
   text answers. We fixed the rules before writing the tasks, and the tasks before running anything, as the git history shows.
 - A model from another company re-judged 101 decisions without knowing which agent gave the answer. It agreed on 98.
 - Our rules promised that a person would spot-check 30 answers and 30 decisions. The project owner settled two disputed
   names, and Claude checked the rest.
-- After the runs we found ten problems in our answer key. The scores above use the original key. With the fixes, Exa's lead
-  grows at low effort (0.98 to 0.84) and medium (0.99 to 0.87), and stays about the same at high (0.99 to 0.92).
 - Luck plays a part. When we ran ten tasks three times, our score changed on five of them and Exa's on three.
 - We set the rules for testing version 2 before building it, and wrote the new tasks before running them. Version 1 is tagged
   `benchmarked-agent` and version 2 `v2-agent`.
@@ -220,22 +235,23 @@ The full tables, every correction and each place we departed from our own rules 
 You can re-score the saved runs without any search keys.
 
 ```bash
-uv run bench score --tasks tasks/headline.jsonl --no-citations               # the scores above
+uv run bench score --tasks tasks/headline.jsonl --no-citations               # the scores above, with the saved citation checks
 uv run bench score --tasks tasks/headline.jsonl --no-citations --corrected   # with the answer-key fixes
 uv run bench gold  --tasks tasks/headline.jsonl               # re-check every answer against its source
 uv run python -m bench.v2_report                              # version 1, version 2 and Exa Agent
+uv run python -m bench.claim_check                            # does each cited page back its answer?
 uv run python -m bench.readme_numbers                         # the other figures above
 uv run python -m bench.charts                                 # redraw the charts
 uv run pytest -q
 ```
 
-To run the agent on the tasks again (this runs version 2; check out `benchmarked-agent` for version 1):
+To run the agent on the tasks again (for the versions we scored, check out `benchmarked-agent` or `v2-agent` first):
 
 ```bash
 uv run bench run --system linkup --effort low --tasks tasks/headline.jsonl --results my-results
 ```
 
-Running Exa Agent also needs `EXA_API_KEY` and a file that tracks spending. Our Exa runs cost about $19 in total.
+Running Exa Agent also needs `EXA_API_KEY` and a file that tracks spending, which the first run tells you how to start. Our Exa runs cost about $19 in total.
 
 | Folder | What is in it |
 | - | - |
@@ -245,12 +261,13 @@ Running Exa Agent also needs `EXA_API_KEY` and a file that tracks spending. Our 
 | `results/` | Every answer and run log |
 | `research/` | Notes on Exa Agent, Linkup and other benchmarks |
 | `docs/` | Benchmark details, design and plans |
-| `sessions/` | The Claude Code sessions that built this, with the API key removed. They stop shortly before the final commits, and a few long tool outputs were saved outside them and are missing |
+| `sessions/` | The Claude Code sessions that built this, with the API key removed. They stop shortly before the final commits |
 
 ## Known limits
 
 - It can't fill in an object nested inside a list item, or return a bare list with nothing around it. If you ask for a plain
   list of words, it won't search for more items.
+- It can still misread wording about job changes, most of all outside English, and then leave the answer blank.
 - If it can't find a required answer, it returns `null` and says so, even if your format doesn't allow `null`.
 - Low effort can give different results from one run to the next.
 

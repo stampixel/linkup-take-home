@@ -111,7 +111,7 @@ def extra_sections(tasks, records, scores, causes, subsets) -> list[str]:
 def report(tasks: list[Task], records: list[RunRecord], scores: dict[tuple[str, str], list[TaskScore]], index: list[dict],
            citations: dict[str, str], causes: list[dict] | None = None, subsets: dict | None = None) -> str:
     lines = [f"# Results ({len(tasks)} tasks: " + ", ".join(f"{k} {v}" for k, v in sorted(_count(t.set for t in tasks).items())) + ")", ""]
-    lines += ["| System | Effort | Tasks | Task score | Correct | Wrong | Unanswered | Marked high | High but wrong | Citations supported | Cost / task | p50 s | p95 s | Failed | Missing |",
+    lines += ["| System | Effort | Tasks | Task score | Correct | Wrong | Unanswered | Marked high | High but wrong | Answer found on cited page | Cost / task | p50 s | p95 s | Failed | Missing |",
               "| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |"]
     groups: dict[tuple[str, str], list[RunRecord]] = defaultdict(list)
     for r in records:
@@ -138,8 +138,9 @@ def report(tasks: list[Task], records: list[RunRecord], scores: dict[tuple[str, 
         for engine in ("linkup", "exa"):
             rows = [i["engines"][engine] for i in index if engine in i["engines"]]
             hits = [v for r in rows for v in r["found"].values()]
+            queries = sum(len(i["queries"]) for i in index if engine in i["engines"])
             lines.append(f"| {engine} | {sum(hits)}/{len(hits)} | {st.median(r['seconds'] for r in rows):.2f} | {st.median(r['chars'] for r in rows):.0f} | "
-                         f"${st.mean(r['cost'] for r in rows):.4f} |")
+                         f"${sum(r['cost'] for r in rows) / queries:.4f} |")
     lines += extra_sections(tasks, records, scores, causes, subsets)
     lines += ["", "**Per task** (c correct, w wrong, u unanswered, l list score):", "", "| Task | " + " | ".join(f"{s} {e}" for s, e in keys) + " |",
               "| - |" + " - |" * len(keys)]

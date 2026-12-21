@@ -137,7 +137,7 @@ def test_linkup_error_does_not_crash(tmp_path):
     )
     result = asyncio.run(run("Who is the CTO of Stripe?", effort="low", output_schema=NAME_SCHEMA, linkup=linkup, model=model, trace_dir=tmp_path, today=TODAY))
     out = result.to_dict()
-    assert out["status"] == "completed"
+    assert out["status"] == "failed" and "HTTP 500" in out["error"]
     assert out["output"]["structured"] == {"name": None}
     assert out["output"]["grounding"][0]["note"].startswith("every search for this field failed")
     assert out["costDollars"]["linkup"] == 0

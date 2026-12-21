@@ -18,18 +18,23 @@ import json
 import pathlib
 import re
 
-from linkup_agent.ledger import Evidence, Ledger, Slot, same_value
-from linkup_agent.steps import _FUTURE
 from linkup_agent.loop import _coerce, _leaf_schema
 from linkup_agent.text import host, normalize
 
+from .frozen.ledger_v1 import Evidence, Ledger, Slot, same_value  # the rules the saved runs were judged by, not today's
 from .judge import Judge
 from .records import RunRecord
 from .score import score_task
 from .store import Store
 from .tasks import load_tasks
 
-STARTS_LATER = _FUTURE  # the corrected rule, as shipped after the benchmark
+# The corrected rule, as it was when this estimate was made.
+STARTS_LATER = re.compile(
+    r"\b(?:(?:will|would|shall|is set to|set to|is expected to|is due to|due to|is scheduled to) (?:\w+ ){0,2}?(?:become|succeed|replace|take (?:over|office|up|on|the)|"
+    r"assume|join|start|begin|step|serve|leave|resign|retire|depart|hand over|be (?:appointed|named|promoted|replaced|succeeded))|"
+    r"to succeed|to take (?:office|over|up)|takes? office (?:on|in)|incoming|designate|"
+    r"next (?:president|chair|chief|ceo|cfo|cto|cro|head|director|governor)|to step down|to join)\b"
+)
 
 
 def _date(x):

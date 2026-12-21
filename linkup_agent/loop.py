@@ -9,6 +9,7 @@ calls run in parallel, and money is always held back for the final text. Nothing
 from __future__ import annotations
 
 import asyncio
+import contextvars
 import datetime as dt
 import json
 import os
@@ -97,6 +98,9 @@ class _State:
     round_lists: dict = field(default_factory=dict)  # marker -> {"tried": bool, "added": int} for the current round
     list_locks: dict = field(default_factory=dict)  # marker -> lock, so one list's discovery calls see each other's rows
     stop: str | None = None
+    tool_calls: int = 0
+    tool_errors: list = field(default_factory=list)  # the error of every search or page read that failed
+    model_error: str | None = None  # the last model failure
 
     @property
     def spent(self) -> float:
@@ -113,6 +117,30 @@ class _State:
 def _estimate(model_name: str, chars_in: int, max_tokens: int) -> float:
     """Worst-case cost of one model call: a generous prompt estimate plus the full output allowance."""
     return price(model_name, input_tokens=(chars_in + SYSTEM_ALLOWANCE) // 2 + 600, output_tokens=max_tokens)
+
+
+_CALL: contextvars.ContextVar = contextvars.ContextVar("model_call", default=None)  # the reservation the current model call runs under
+
+
+class _Metered:
+    """The model client, held to the cost cap. A step reserves money from an estimate of its prompt; here the finished
+    prompt is known, so a longer one tops the reservation up, or is not sent if that would pass the cap."""
+
+    def __init__(self, inner: ModelClient) -> None:
+        self.inner = inner
+
+    async def ask(self, *, step: str, model: str, system: str, user: str, schema: dict, max_tokens: int, effort: str) -> ModelReply:
+        call = _CALL.get()
+        if call is not None:
+            chars = max(0, len(system) + len(user) + len(json.dumps(schema)) - SYSTEM_ALLOWANCE)
+            extra = _estimate(model, chars, max_tokens) - call["reserved"]
+            if extra > 0:
+                state = call["state"]
+                if not state.affordable(extra, final=call["final"]):
+                    raise ModelError(f"{step}: the prompt was longer than planned and would pass the cost cap, so it was not sent")
+                state.model_cost += extra
+                call["reserved"] += extra
+        return await self.inner.ask(step=step, model=model, system=system, user=user, schema=schema, max_tokens=max_tokens, effort=effort)
 
 
 def _reply_of(result) -> ModelReply | None:
@@ -135,30 +163,40 @@ async def _ask(state: _State, step: str, call, model_name: str, chars_in: int, m
         state.stop = state.stop or "budget"
         return None
     state.model_cost += reserved
+    held = {"state": state, "reserved": reserved, "final": final}
+    token, began = _CALL.set(held), time.monotonic()
     try:
         result = await asyncio.wait_for(call(), timeout=state.time_left())
     except AssertionError:
-        state.model_cost -= reserved
+        state.model_cost -= held["reserved"]
         raise  # a test double ran out of script: never hide it
     except ModelError as exc:
-        state.model_cost += exc.cost - reserved
+        state.model_cost += exc.cost - held["reserved"]
+        state.model_error = str(exc)
         state.usage["modelCalls"] += 1
         state.usage["inputTokens"] += exc.input_tokens
         state.usage["outputTokens"] += exc.output_tokens
-        state.trace.event("error", step=step, error=str(exc), cost=round(exc.cost, 6))
+        state.trace.event("error", step=step, model=model_name, error=str(exc), input_tokens=exc.input_tokens, output_tokens=exc.output_tokens,
+                          cost=round(exc.cost, 6), seconds=round(time.monotonic() - began, 2))
         return None
     except (asyncio.TimeoutError, TimeoutError):
-        state.trace.event("error", step=step, error="timed out; counted at the reserved cost", cost=round(reserved, 6))
+        state.model_error = f"{step}: timed out"
+        state.trace.event("error", step=step, model=model_name, error="timed out; counted at the reserved cost, tokens unknown", cost=round(held["reserved"], 6),
+                          seconds=round(time.monotonic() - began, 2))
         state.stop = state.stop or "time"
         return None
     except Exception as exc:  # the API can fail in many ways; a failed step must not crash the run
-        state.trace.event("error", step=step, error=f"{type(exc).__name__}: {exc}", cost=round(reserved, 6))
+        state.model_error = f"{type(exc).__name__}: {exc}"
+        state.trace.event("error", step=step, model=model_name, error=f"{type(exc).__name__}: {exc}; counted at the reserved cost, tokens unknown",
+                          cost=round(held["reserved"], 6), seconds=round(time.monotonic() - began, 2))
         return None
+    finally:
+        _CALL.reset(token)
     reply = _reply_of(result)
     if reply is None:
-        state.model_cost -= reserved
+        state.model_cost -= held["reserved"]
         return result
-    state.model_cost += reply.cost - reserved
+    state.model_cost += reply.cost - held["reserved"]
     state.usage["modelCalls"] += 1
     state.usage["inputTokens"] += reply.input_tokens
     state.usage["outputTokens"] += reply.output_tokens
@@ -180,7 +218,17 @@ def _note_attempt(state: _State, slot_ids: list[str], hits: list[SearchHit], fai
 
 async def _do_search(state: _State, linkup, spec: SearchSpec, reserved: float) -> list[SearchHit]:
     max_results = 20 if len(spec.slot_ids) > 1 else 10
-    response = await linkup.search(spec.query, depth=spec.depth, max_results=max_results, include_domains=spec.include_domains, from_date=spec.from_date)
+    state.tool_calls += 1
+    began = time.monotonic()
+    try:
+        response = await linkup.search(spec.query, depth=spec.depth, max_results=max_results, include_domains=spec.include_domains, from_date=spec.from_date)
+    except asyncio.CancelledError:
+        state.tool_errors.append("search cut off by the time limit")
+        state.trace.event("search", query=spec.query, depth=spec.depth, slots=spec.slot_ids, include_domains=spec.include_domains, from_date=spec.from_date,
+                          hits=0, cost=reserved, seconds=round(time.monotonic() - began, 2), error="cut off by the time limit; counted at list price", raw=None)
+        raise
+    if response.error:
+        state.tool_errors.append(response.error)
     state.linkup_cost += response.cost - reserved
     raw = state.trace.raw("search", response.raw) if response.raw is not None else None
     state.trace.event("search", query=spec.query, depth=spec.depth, slots=spec.slot_ids, include_domains=spec.include_domains, from_date=spec.from_date,
@@ -192,7 +240,17 @@ async def _do_search(state: _State, linkup, spec: SearchSpec, reserved: float) -
 
 
 async def _do_fetch(state: _State, linkup, spec: FetchSpec, reserved: float) -> list[SearchHit]:
-    response = await linkup.fetch(spec.url)
+    state.tool_calls += 1
+    began = time.monotonic()
+    try:
+        response = await linkup.fetch(spec.url)
+    except asyncio.CancelledError:
+        state.tool_errors.append("page read cut off by the time limit")
+        state.trace.event("fetch", url=spec.url, slots=spec.slot_ids, chars=0, cost=reserved, seconds=round(time.monotonic() - began, 2),
+                          error="cut off by the time limit; counted at list price", raw=None)
+        raise
+    if response.error:
+        state.tool_errors.append(response.error)
     state.linkup_cost += response.cost - reserved
     raw = state.trace.raw("fetch", response.raw) if response.raw is not None else None
     state.trace.event("fetch", url=spec.url, slots=spec.slot_ids, chars=len(response.markdown), cost=response.cost,
@@ -221,7 +279,10 @@ async def _read_whole_lists(state: _State, linkup, model: ModelClient, worker: s
     for spec in state.lists.values():
         picked = await _ask(state, "pick_page", lambda: pick_page(model, worker, query, list(state.seen.values()), today), worker,
                             130 * min(len(state.seen), 40), MAX_TOKENS["pick_page"])
+        site = Slot("_site", "", "list", spec.subject, official_domains=spec.official_domains)
         for url in picked[0] if picked else []:
+            # The model may name a page the searches did not return, but such a page can settle the list only on the owner's own site.
+            trusted = url in state.seen or is_official(url, site, "")
             cost = FETCH_PRICE_PLAIN + _estimate(worker, MAX_LIST_PAGE_CHARS, MAX_TOKENS["read_list"])
             if state.fetches >= state.effort.fetches or not state.affordable(cost) or state.time_left() <= MIN_TIME_TO_START:
                 state.trace.event("skipped", step="read_list", url=url, why="page limit, budget or time")
@@ -242,7 +303,7 @@ async def _read_whole_lists(state: _State, linkup, model: ModelClient, worker: s
                              min(len(page.content), MAX_LIST_PAGE_CHARS), MAX_TOKENS["read_list"])
             if got is None:
                 continue
-            if _take_list(state, ledger, spec, got[0], page, query, today):
+            if _take_list(state, ledger, spec, {**got[0], "official": bool(got[0].get("official")) and trusted}, page, query, today):
                 break
 
 
@@ -514,7 +575,13 @@ def _coerce(value: str | None, leaf: dict, quotes: list[str] | None = None, name
     if value is None:
         return None, True
     types = _types(leaf)
-    if "string" in types or not types - {"null"}:
+    if leaf.get("enum"):
+        # The answer must be one of the schema's own choices, in its own spelling.
+        choice = [o for o in leaf["enum"] if o is not None and normalize(str(o)) == normalize(value)]
+        return (choice[0], True) if len(choice) == 1 else (None, False)
+    if types == {"null"}:
+        return None, True
+    if "string" in types:
         return value, True
     if "integer" in types or "number" in types:
         number = parse_number(value)
@@ -534,7 +601,8 @@ def _coerce(value: str | None, leaf: dict, quotes: list[str] | None = None, name
         if low in ("false", "no"):
             return False, True
     if "array" in types:
-        items = [p.strip() for p in re.split(r",\s*|;\s*|\s+(?:and|et|und|y)\s+", value) if p.strip()]
+        # Semicolons are what the model is asked for, and keep "Trinidad and Tobago" whole; anything else is split loosely.
+        items = [p.strip() for p in re.split(r";\s*" if ";" in value else r",\s*(?:and\s+)?|\s+(?:and|et|und|y)\s+", value) if p.strip()]
         converted = [_coerce(i, leaf.get("items", {"type": "string"})) for i in items]
         if items and all(ok for _, ok in converted):
             return [v for v, _ in converted], True
@@ -565,6 +633,26 @@ def _grounding(state: _State, slot: Slot, v: Verdict, field_name: str, ok: bool 
     return entry
 
 
+def _row_lists(schema: dict, path: str = "") -> list[tuple[str, dict]]:
+    """Every list of objects in the schema, with its path and item fields: the places input rows are filled in."""
+    out = []
+    for name, node in (schema.get("properties") or {}).items():
+        here = f"{path}.{name}" if path else name
+        if "array" in _types(node) and (node.get("items") or {}).get("properties"):
+            out.append((here, node["items"]["properties"]))
+        elif "object" in _types(node):
+            out += _row_lists(node, here)
+    return out
+
+
+def _may_omit(schema: dict, path: str) -> bool:
+    """The schema neither requires this field nor lets it be null, so a missing answer is left out."""
+    parent_path, _, name = path.rpartition(".")
+    parent = _leaf_schema(schema, parent_path) if parent_path else schema
+    leaf = (parent.get("properties") or {}).get(name)
+    return leaf is not None and name not in (parent.get("required") or []) and "null" not in _types(leaf)
+
+
 def _build_output(state: _State, schema, rows, slots, unsupported, verdicts):
     grounding, unfilled = [], []
     if schema is None:
@@ -574,18 +662,17 @@ def _build_output(state: _State, schema, rows, slots, unsupported, verdicts):
         return None, grounding, unfilled
     structured: dict = {}
     if rows:
-        for name, node in (schema.get("properties") or {}).items():
-            if "array" in _types(node):
-                item_props = (node.get("items") or {}).get("properties", {})
-                for i, row in enumerate(rows):
-                    for key, val in row.items():
-                        if key in item_props:
-                            _set(structured, f"{name}[{i}].{key}", val)
-                            grounding.append({"field": f"{name}[{i}].{key}", "citations": [], "confidence": None, "note": "from input"})
+        for name, item_props in _row_lists(schema):
+            for i, row in enumerate(rows):
+                for key, val in row.items():
+                    if key in item_props:
+                        _set(structured, f"{name}[{i}].{key}", json.loads(json.dumps(val)))
+                        grounding.append({"field": f"{name}[{i}].{key}", "citations": [], "confidence": None, "note": "from input"})
     for s in slots:
         v = verdicts[s.id]
         value, ok = _coerce(v.value, _leaf_schema(schema, s.path), [c.quote for c in v.citations], s.path)
-        _set(structured, s.path, value)
+        if value is not None or not _may_omit(schema, s.path):
+            _set(structured, s.path, value)
         grounding.append(_grounding(state, s, v, s.path, ok))
         if value is None:
             unfilled.append(s.path)
@@ -683,7 +770,8 @@ def list_output(ledger: Ledger, spec: ListSpec, today: dt.date, schema: dict, st
             if v.value is None and (state is None or state.features.best_guess):
                 v = ledger.best_guess(next(s for s in ledger.slots if s.id == f"{spec.path}[{i}].{field_name}"), today)
             value, ok = _coerce(v.value, (item_schema.get("properties") or {}).get(field_name, {}), [c.quote for c in v.citations], field_name)
-            row[field_name] = value
+            if value is not None or not _may_omit({"properties": {"row": item_schema}}, f"row.{field_name}"):
+                row[field_name] = value
             slot = next(s for s in ledger.slots if s.id == f"{spec.path}[{i}].{field_name}")
             entry = _grounding(state, slot, v, f"{spec.path}[{j}].{field_name}", ok) if state else {
                 "field": f"{spec.path}[{j}].{field_name}", "citations": [_citation(e) for e in v.citations], "confidence": v.confidence, "note": v.reason}
@@ -759,8 +847,10 @@ async def run(
     today = today or dt.date.today()
     if linkup is None or model is None:
         load_env()
+    if output_schema is not None:
+        jsonschema.validators.validator_for(output_schema).check_schema(output_schema)  # a bad schema fails before anything is spent
     linkup = linkup or LinkupClient(api_key=os.environ["LINKUP_API_KEY"])
-    model = model or AnthropicModel(api_key=os.environ.get("ANTHROPIC_API_KEY"))
+    model = _Metered(model or AnthropicModel(api_key=os.environ.get("ANTHROPIC_API_KEY")))
     rows = (input or {}).get("data")
 
     run_id = f"{time.strftime('%Y%m%d-%H%M%S')}-{uuid.uuid4().hex[:6]}"
@@ -772,7 +862,8 @@ async def run(
     trace.event("start", query=query, effort=effort, schema=output_schema, rows=rows, today=today)
 
     def finish(result: RunResult) -> RunResult:
-        trace.event("finish", status=result.status, stop=result.stop_reason, cost=result.to_dict()["costDollars"], seconds=round(result.seconds, 2))
+        trace.event("finish", status=result.status, stop=result.stop_reason, cost=result.to_dict()["costDollars"], seconds=round(result.seconds, 2),
+                    usage=result.usage, error=result.error)
         (run_dir / "result.json").write_text(json.dumps(result.to_dict(), indent=1, ensure_ascii=False))
         return result
 
@@ -781,7 +872,7 @@ async def run(
                          config.planner, chars, MAX_TOKENS["plan"])
     if planned is None:
         return finish(RunResult(run_id, query, effort, "failed", "", None, [], [], "error", state.linkup_cost, state.model_cost, state.usage,
-                                time.monotonic() - started, str(run_dir), error="planning failed"))
+                                time.monotonic() - started, str(run_dir), error=f"planning failed: {state.model_error or state.stop}"))
     if not state.features.official:
         for s in planned.slots:
             s.official_domains = []
@@ -789,7 +880,7 @@ async def run(
             spec.official_domains = []
     ledger = Ledger(planned.slots)
     state.lists = {spec.marker: spec for spec in planned.lists}
-    trace.event("plan", slots=[s.__dict__ for s in planned.slots], searches=[s.__dict__ for s in planned.searches], unsupported=planned.unsupported)
+    trace.event("plan", slots=[s.__dict__ for s in planned.slots], lists=[{"path": l.path, "subject": l.subject, "official_domains": l.official_domains} for l in planned.lists], searches=[s.__dict__ for s in planned.searches], unsupported=planned.unsupported)
 
     for extra in planned.searches[config.first_round_searches:]:
         trace.event("skipped", step="search", query=extra.query, why="first-round limit")
@@ -911,6 +1002,8 @@ async def run(
         except jsonschema.ValidationError:
             schema_valid = False
     state.usage["rounds"] = state.rounds
-    status = "partial" if schema_valid is False else "completed"
+    status, error = "partial" if schema_valid is False else "completed", None
+    if state.tool_calls and len(state.tool_errors) == state.tool_calls:
+        status, error = "failed", f"every search and page read failed; the last error: {state.tool_errors[-1]}"
     return finish(RunResult(run_id, query, effort, status, text, structured, grounding, unfilled, state.stop or "complete",
-                            state.linkup_cost, state.model_cost, state.usage, time.monotonic() - started, str(run_dir), schema_valid))
+                            state.linkup_cost, state.model_cost, state.usage, time.monotonic() - started, str(run_dir), schema_valid, error))

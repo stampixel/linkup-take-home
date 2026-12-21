@@ -93,8 +93,13 @@ def schema_slots(schema: dict | None, rows: list[dict] | None) -> list[dict]:
 
     def leaf(path: str, node: dict, row: int | None, context: dict | None) -> dict:
         entry = {"path": path, "row": row, "context": context}
-        if node.get("description"):
-            entry["description"] = node["description"]
+        hints = [node["description"]] if node.get("description") else []
+        if node.get("enum"):
+            hints.append("one of: " + ", ".join(str(v) for v in node["enum"] if v is not None))
+        if "array" in _types(node):
+            hints.append("several values are separated by semicolons")
+        if hints:
+            entry["description"] = "; ".join(hints)
         return entry
 
     def walk(node: dict, path: str) -> None:
@@ -115,10 +120,13 @@ def schema_slots(schema: dict | None, rows: list[dict] | None) -> list[dict]:
             item_props = node["items"].get("properties", {})
             for i, row in enumerate(rows):
                 for name, child in item_props.items():
-                    if name in row:
+                    given = row.get(name)
+                    if name in row and not (isinstance(given, dict) and child.get("properties")):
                         continue
                     if "object" in _types(child) and child.get("properties"):
                         for sub, sub_node in child["properties"].items():
+                            if isinstance(given, dict) and sub in given:
+                                continue
                             out.append(leaf(f"{path}[{i}].{name}.{sub}", sub_node, i, row))
                     else:
                         out.append(leaf(f"{path}[{i}].{name}", child, i, row))
@@ -381,6 +389,35 @@ def _holds_it_now(value: str, quote: str) -> bool:
     return any(_ROLE_TITLE.search(part) and not _NOT_YET.search(part) for part in (before, after))
 
 
+_DATE_FIRST = re.compile(r"(?:^|[.;,]\s+|\bthat\s+)(?:on|from|effective|as of|starting|beginning)\b[^.;]{0,24}\b\d{4},?\s+(?:[\w.'&-]+\s+){0,4}$")
+def _before_name(value: str, quote: str) -> str:
+    """The quote up to where the person is named."""
+    text, words = normalize(quote), normalize(value).split()
+    at = text.find(words[0]) if words else -1
+    return text[: max(at, 0)]
+
+
+_JOBS = {"ceo": r"\bceo\b|chief executive", "cfo": r"\bcfo\b|chief financial|finance chief", "cto": r"\bcto\b|chief technology", "coo": r"\bcoo\b|chief operating",
+         "chair": r"\bchair(?:man|woman|person)?\b", "president": r"\bpresident\b(?! of the board)"}
+
+
+def _jobs_in(text: str) -> set[str]:
+    return {job for job, words in _JOBS.items() if re.search(words, text)}
+
+
+def _takes_another_job(value: str, quote: str, question: str) -> bool:
+    """"X will become executive chair", when the question is who the chief executive is: the future part is about a
+    different job, so it does not say that X has yet to start this one."""
+    text, name = normalize(quote), normalize(value).split()[-1] if normalize(value) else ""
+    at = text.find(name) if name else -1
+    marker = _FUTURE.search(text, at + len(name)) if at >= 0 else None
+    if marker is None or re.search(r"[.;]", text[at + len(name): marker.start()]):
+        return False
+    taken = _jobs_in(re.split(r"[.;,]|\bas\b|\bwhile\b|\bwhen\b|\bafter\b|\bto succeed\b|\bsucceeding\b", text[marker.end(): marker.end() + 80])[0])
+    asked = _jobs_in(normalize(question))
+    return bool(taken and asked and not taken & asked)
+
+
 def _future_change(subject: str, quote: str, today: dt.date, dated: bool = True) -> bool:
     """The quote says this subject leaves on a date after today ("...after Christine Lagarde steps down", 8 February
     2027): the subject still holds the role now. The departure verb must follow the subject's surname (as a whole
@@ -519,14 +556,21 @@ def to_evidence(candidates: list[dict], hits: list[SearchHit], slots: list[Slot]
             at = normalize(quote).find(name) if name else -1
             first_future = min([m.start() for m in _FUTURE.finditer(normalize(quote))] + [normalize(quote).find(d.strftime("%Y")) for d in future] or [-1])
             titled = at > 0 and re.search(r"\b(?:incoming|next|designate)\b[^.,;]{0,40}$", normalize(quote)[:at])  # "incoming CEO Jane Doe"
-            if not titled and (at < 0 or first_future < 0 or at > first_future):
+            # "On January 10, 2027, Jane Doe will become ...": the date comes first but is still about her.
+            replaced = _future_change(value, quote, today, dated=False)
+            date_first = at > 0 and future and not replaced and _DATE_FIRST.search(_before_name(value, quote)) and _FUTURE.search(normalize(quote)[at:])
+            if not titled and not date_first and (at < 0 or first_future < 0 or at > first_future):
                 future, future_marker = [], None
+                if effective and effective > today and replaced:
+                    effective = None  # the date belongs to whoever the future wording is about, such as the successor
         if slot.kind == "role" and future_marker and not future:
             past = [d for d in dates_in(normalize(strip_dateline(quote))) if (today - d).days > 365]
             if past or (stance == "supports" and _holds_it_now(value, quote)):
                 future_marker = None  # an old announcement, or a current holder taking on another job
         if slot.kind == "role" and future and stance == "supports" and _holds_it_now(value, quote):
             future, future_marker = [], None
+        if slot.kind == "role" and stance == "supports" and (future or future_marker) and _takes_another_job(value, quote, slot.question):
+            future, future_marker, effective = [], None, None
         if slot.kind == "role" and (future or future_marker):
             leaving = _future_change(value, quote, today, dated=False) or re.search(r"\buntil\b", normalize(quote))
             if stance == "supports" and leaving:

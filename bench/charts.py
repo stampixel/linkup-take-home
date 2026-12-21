@@ -34,7 +34,8 @@ def _keyed(tasks, records, judge, verdicts) -> dict:
         t, k = by_id[r.task_id], (r.system, r.effort)
         scored[k].append(score_task(t, r, judge))
         runs[k].append(r)
-        cites[k] += [v for p in t.paths() if (v := verdicts.get(citation_key(r, p))) in ("supported", "unsupported")]
+        # Lists get one mark each, so they are left out, as are pages that would not open.
+        cites[k] += [v["status"] for p in t.paths() if (v := verdicts.get(citation_key(r, p))) and v["status"] in ("backed", "not backed", "not on page")]
     task_scores = {k: {s.task_id: s.score for s in v if s.marks} for k, v in scored.items()}
     out: dict = {}
     for system in ("linkup", "exa"):
@@ -42,7 +43,7 @@ def _keyed(tasks, records, judge, verdicts) -> dict:
         out[system] = {
             "score": [x["task_score"] for x in rows], "wrong": [x["wrong"] for x in rows], "blank": [x["unanswered"] for x in rows],
             "tasks": [x["tasks"] for x in rows],
-            "cited": [sum(v == "supported" for v in cites[(system, e)]) / len(cites[(system, e)]) for e in EFFORTS],
+            "cited": [sum(v == "backed" for v in cites[(system, e)]) / len(cites[(system, e)]) for e in EFFORTS],
             "groups": {e: [st.mean(v for i, v in task_scores[(system, e)].items() if by_id[i].group == g) for g in GROUPS] for e in ("low", "medium")},
         }
     out["difference"] = [paired(task_scores[("linkup", e)], task_scores[("exa", e)]) for e in EFFORTS]
@@ -56,7 +57,7 @@ def collect() -> dict:
     ids = {t.id for t in tasks}
     records = [r for r in Store("results").load_all() if r.task_id in ids]
     judge = Judge(R / "judge_cache.jsonl")
-    verdicts = json.loads((R / "citations.json").read_text())
+    verdicts = json.loads((R / "claim_support.json").read_text())["verdicts"]
     runs = {(s, e): [r for r in records if (r.system, r.effort) == (s, e)] for s in ("linkup", "exa") for e in EFFORTS}
     index = {t.id: json.loads((R / "index" / f"{t.id}.json").read_text())["engines"] for t in tasks}
 
