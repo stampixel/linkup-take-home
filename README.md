@@ -220,8 +220,8 @@ The full tables, every correction and each place we departed from our own rules 
 You can re-score the saved runs without any search keys.
 
 ```bash
-uv run bench score --tasks tasks/headline.jsonl               # the scores above
-uv run bench score --tasks tasks/headline.jsonl --corrected   # with the answer-key fixes
+uv run bench score --tasks tasks/headline.jsonl --no-citations               # the scores above
+uv run bench score --tasks tasks/headline.jsonl --no-citations --corrected   # with the answer-key fixes
 uv run bench gold  --tasks tasks/headline.jsonl               # re-check every answer against its source
 uv run python -m bench.v2_report                              # version 1, version 2 and Exa Agent
 uv run python -m bench.readme_numbers                         # the other figures above
@@ -229,7 +229,7 @@ uv run python -m bench.charts                                 # redraw the chart
 uv run pytest -q
 ```
 
-To run the agent on the tasks again:
+To run the agent on the tasks again (this runs version 2; check out `benchmarked-agent` for version 1):
 
 ```bash
 uv run bench run --system linkup --effort low --tasks tasks/headline.jsonl --results my-results
@@ -245,7 +245,7 @@ Running Exa Agent also needs `EXA_API_KEY` and a file that tracks spending. Our 
 | `results/` | Every answer and run log |
 | `research/` | Notes on Exa Agent, Linkup and other benchmarks |
 | `docs/` | Benchmark details, design and plans |
-| `sessions/` | The Claude Code sessions that built this, complete except that the API key is removed |
+| `sessions/` | The Claude Code sessions that built this, with the API key removed. They stop shortly before the final commits, and a few long tool outputs were saved outside them and are missing |
 
 ## Known limits
 
