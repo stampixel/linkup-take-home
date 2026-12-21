@@ -134,9 +134,16 @@ async def check_task(task: dict, fetch) -> list[dict]:
         page = await fetch(source["url"])
         if not page:
             # A page plain HTTP cannot open may still count, but only with a recorded second check, and it is reported apart.
-            status = "ok (verified another way)" if source.get("verified_by") else "unreachable"
+            if source.get("verified_by"):
+                status = "ok (verified another way)" if states(value, source["quote"]) else "value not in quote"
+            else:
+                status = "unreachable"
         elif not quote_on_page(source["quote"], page):
-            status = "quote missing"
+            # Plain HTTP got a script-only shell: a recorded second check counts, if the quote itself states the value.
+            if source.get("verified_by"):
+                status = "ok (verified another way)" if states(value, source["quote"]) else "value not in quote"
+            else:
+                status = "quote missing"
         elif isinstance(value, list) and value and isinstance(value[0], dict):
             missing = [str(cell) for row in value for cell in row.values() if cell is not None and not states(cell, page)]
             status = "ok" if not missing else "cell not on page: " + "; ".join(missing[:5])

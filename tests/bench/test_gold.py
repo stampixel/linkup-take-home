@@ -131,3 +131,13 @@ def test_pdf_sources_are_read_as_text(tmp_path, monkeypatch):
     fetch = gold.GoldFetcher(cache_dir=tmp_path, http=httpx.AsyncClient(transport=transport))
     text = asyncio.run(fetch("https://x.example/satzung.pdf"))
     assert "Sitz in Taufkirchen" in text
+
+
+def test_a_script_only_page_with_a_recorded_second_check_is_reported_separately():
+    s = src("Airbus SE has its head office in Leiden", url="https://corp.example/contact")
+    s["verified_by"] = "opened in a headless browser on 2026-12-20: the stored quote is on the page"
+    out = run(task({"city": "Leiden"}, {"city": s}), {"https://corp.example/contact": "Loading... enable JavaScript"})
+    assert out[0]["status"] == "ok (verified another way)"
+    s2 = dict(s, quote="Airbus SE has its head office in Toulouse")  # the second check never excuses a quote that lacks the value
+    out = run(task({"city": "Leiden"}, {"city": s2}), {"https://corp.example/contact": "Loading... enable JavaScript"})
+    assert out[0]["status"] == "value not in quote"
