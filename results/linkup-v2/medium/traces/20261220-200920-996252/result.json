@@ -1,0 +1,60 @@
+{
+ "id": "20261220-200920-996252",
+ "query": "Where does Michael Mills, formerly Chief Revenue Officer of Ivanti, work now, and what is his job title?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Michael Mills, formerly Chief Revenue Officer of Ivanti, now works at ESO (confirmed). His current job title is unconfirmed: the sources found give \"chief revenue officer\" but with low confidence, because they disagree and neither the date nor whether the title is official settles it.",
+  "structured": {
+   "employer": "ESO",
+   "title": "chief revenue officer"
+  },
+  "grounding": [
+   {
+    "field": "employer",
+    "citations": [
+     {
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423548/0/en/eso-names-new-operations-and-revenue-leaders-deepening-its-ems-and-healthcare-expertise.html",
+      "title": "ESO Names New Operations and Revenue Leaders, Deepening Its EMS and Healthcare Expertise",
+      "published": "2026-12-17",
+      "quote": "AUSTIN, Texas, Dec. 17, 2026 (GLOBE NEWSWIRE) -- [ESO Solutions, Inc.](https://www.globenewswire.com/Tracker?data=jpAdGzSnurJGWEnRrolb2AdF5lToF1nIZHqtdgLICy5H1TIIwiqN9vSPmxPCIbipAQ3WasWEPyHjlIrt9aa6BsESWlAt2CIcz03592Y8PBc=) (“ESO”), a leading data services and software provider for fire departments, EMS, hospitals, and government agencies, today announced two additions to its leadership team: Michael Mills as chief revenue officer and Kathrynne Johns as deputy chief operating officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: AnyTeam"
+   },
+   {
+    "field": "title",
+    "citations": [
+     {
+      "url": "https://www.technologue.in/news/90d184a1bc/eso-names-new-operations-and-revenue-leaders-deepening-its-ems-and-healthcare-expertise",
+      "title": "ESO Names New Operations and Revenue Leaders, Deepening Its EMS and Healthcare Expertise | Technologue",
+      "published": "2026-12-17",
+      "quote": "ESO Solutions, Inc. (“ESO”), a leading data services and software provider for fire departments, EMS, hospitals, and government agencies, today announced two additions to its leadership team: Michael Mills as chief revenue officer and Kathrynne Johns as deputy chief operating officer."
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: CRO, GTM Advisor"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.062121,
+  "linkup": 0.03,
+  "model": 0.032121
+ },
+ "usage": {
+  "searches": 5,
+  "fetches": 6,
+  "rounds": 4,
+  "modelCalls": 15,
+  "inputTokens": 62131,
+  "outputTokens": 5292
+ },
+ "seconds": 25.6,
+ "trace": "results/linkup-v2/medium/traces/20261220-200920-996252",
+ "error": null
+}

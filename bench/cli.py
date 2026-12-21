@@ -64,6 +64,8 @@ def system_plan(name: str):
         return "linkup", name, FEATURE_SYSTEMS[name]
     if re.fullmatch(r"(linkup|exa)-r\d+", name):
         return name.split("-r")[0], name, None
+    if name == "linkup-v2":  # the current agent, after the first benchmark (PROTOCOL-V2.md)
+        return "linkup", name, None
     if name in ("linkup", "exa", "baseline", "swap"):
         return name, name, None
     raise SystemExit(f"unknown system {name!r}")

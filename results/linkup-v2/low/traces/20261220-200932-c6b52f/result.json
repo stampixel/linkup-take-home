@@ -1,0 +1,166 @@
+{
+ "id": "20261220-200932-c6b52f",
+ "query": "List every Python 3.15 release published so far (3.15.0 and its bugfix releases, not alphas, betas or release candidates), with the release date of each.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Python 3.15 releases published so far, as of 2026-12-20, are 3.15.0 (2026-10-09), 3.15.1 (2026-10-21), 3.15.2 (2026-10-26), and 3.15.3 (2026-12-08). Each was confirmed as a final (non-alpha, beta, or release candidate) release with its date checked against sources. No unresolved facts remain for this list.",
+  "structured": {
+   "releases": [
+    {
+     "version": "Python 3.15.1",
+     "release_date": "2026-10-21"
+    },
+    {
+     "version": "3.15.0",
+     "release_date": "2026-10-09"
+    },
+    {
+     "version": "3.15.2",
+     "release_date": "2026-10-26"
+    },
+    {
+     "version": "3.15.3",
+     "release_date": "2026-12-08"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "releases[0].version",
+    "citations": [
+     {
+      "url": "https://www.python.org/downloads/release/python-3151/",
+      "title": "Python Release Python 3.15.1 | Python.org",
+      "published": "2026-10-21",
+      "quote": "**Release date:** Oct. 21, 2026"
+     },
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": "2025-05-07",
+      "quote": "Actual:\n\n-   3.15.1: Wednesday, 2026-10-21"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "releases[0].release_date",
+    "citations": [
+     {
+      "url": "https://www.python.org/downloads/release/python-3151/",
+      "title": "Python Release Python 3.15.1 | Python.org",
+      "published": "2026-10-21",
+      "quote": "**Release date:** Oct. 21, 2026"
+     },
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": "2025-05-07",
+      "quote": "Actual:\n\n-   3.15.1: Wednesday, 2026-10-21"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "releases[1].version",
+    "citations": [
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": "2025-05-07",
+      "quote": "3.15.0 final: Friday, 2026-10-09"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "releases[1].release_date",
+    "citations": [
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": "2025-05-07",
+      "quote": "3.15.0 final: Friday, 2026-10-09"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "releases[2].version",
+    "citations": [
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": "2025-05-07",
+      "quote": "-   3.15.2: Monday, 2026-10-26"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "releases[2].release_date",
+    "citations": [
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": "2025-05-07",
+      "quote": "-   3.15.2: Monday, 2026-10-26"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "releases[3].version",
+    "citations": [
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": "2025-05-07",
+      "quote": "-   3.15.3: Tuesday, 2026-12-08"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "releases[3].release_date",
+    "citations": [
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": "2025-05-07",
+      "quote": "-   3.15.3: Tuesday, 2026-12-08"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.009921,
+  "linkup": 0.007,
+  "model": 0.002921
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 2,
+  "rounds": 1,
+  "modelCalls": 6,
+  "inputTokens": 20254,
+  "outputTokens": 1791
+ },
+ "seconds": 16.67,
+ "trace": "results/linkup-v2/low/traces/20261220-200932-c6b52f",
+ "error": null
+}

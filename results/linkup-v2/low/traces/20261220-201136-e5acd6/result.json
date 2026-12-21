@@ -1,0 +1,60 @@
+{
+ "id": "20261220-201136-e5acd6",
+ "query": "Where does Joey Humke work now, and what is his job title?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Joey Humke works for Submittable, where his current job title is Chief Revenue Officer.",
+  "structured": {
+   "employer": "Submittable",
+   "title": "Chief Revenue Officer"
+  },
+  "grounding": [
+   {
+    "field": "employer",
+    "citations": [
+     {
+      "url": "https://palmsprings.newsnetmedia.com/story/626691/submittable-names-joey-humke-chief-revenue-officer-to-lead-its-next-chapter-of-growth/",
+      "title": "Submittable Names Joey Humke Chief Revenue Officer to Lead Its Next Chapter of Growth &#8211; NEWSnet Palm Springs",
+      "published": "2026-12-14",
+      "quote": "today named Joey Humke as Chief Revenue Officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "title",
+    "citations": [
+     {
+      "url": "https://markets.businessinsider.com/news-release/2026/12/14/3420732/0/en/submittable-names-joey-humke-chief-revenue-officer-to-lead-its-next-chapter-of-growth-jo4q54",
+      "title": "Submittable Names Joey Humke Chief Revenue Officer to Lead Its Next Chapter of Growth",
+      "published": "2026-12-14",
+      "quote": "Joey Humke, new Chief Revenue Officer at Submittable · SaaS revenue leader joins a world-class executive team that Submittable is…"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.018269,
+  "linkup": 0.015,
+  "model": 0.003269
+ },
+ "usage": {
+  "searches": 3,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 23459,
+  "outputTokens": 1847
+ },
+ "seconds": 12.89,
+ "trace": "results/linkup-v2/low/traces/20261220-201136-e5acd6",
+ "error": null
+}

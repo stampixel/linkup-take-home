@@ -1,0 +1,116 @@
+{
+ "system": "linkup-v2",
+ "effort": "medium",
+ "task_id": "dev-python315",
+ "status": "completed",
+ "structured": {
+  "releases": [
+   {
+    "version": "3.15.1",
+    "release_date": "2026-10-21"
+   },
+   {
+    "version": "3.15.3",
+    "release_date": "2026-12-08"
+   },
+   {
+    "version": "3.15.2",
+    "release_date": "2026-10-25"
+   },
+   {
+    "version": "3.15.0",
+    "release_date": "2026-10-09"
+   }
+  ]
+ },
+ "text": "Python 3.15.0 was released on 2026-10-09, 3.15.1 on 2026-10-21, 3.15.2 on 2026-10-25, and 3.15.3 on 2026-12-08. The version labels 3.15.0, 3.15.2 and 3.15.3 are unconfirmed, each based on only one unofficial source with medium confidence, though their release dates and qualifying status were confirmed. The version label 3.15.1 and its release date were confirmed, so this list is complete as far as the checked facts go.",
+ "fields": {
+  "releases[0].version": {
+   "value": "3.15.1",
+   "confidence": "high",
+   "citations": [
+    "https://www.python.org/downloads/"
+   ],
+   "granularity": "field"
+  },
+  "releases[0].release_date": {
+   "value": "2026-10-21",
+   "confidence": "high",
+   "citations": [
+    "https://www.python.org/downloads/"
+   ],
+   "granularity": "field"
+  },
+  "releases[1].version": {
+   "value": "3.15.3",
+   "confidence": "medium",
+   "citations": [
+    "https://www.python.org/downloads/"
+   ],
+   "granularity": "field"
+  },
+  "releases[1].release_date": {
+   "value": "2026-12-08",
+   "confidence": "high",
+   "citations": [
+    "https://www.python.org/downloads/"
+   ],
+   "granularity": "field"
+  },
+  "releases[2].version": {
+   "value": "3.15.2",
+   "confidence": "medium",
+   "citations": [
+    "https://www.python.org/downloads/"
+   ],
+   "granularity": "field"
+  },
+  "releases[2].release_date": {
+   "value": "2026-10-25",
+   "confidence": "high",
+   "citations": [
+    "https://www.python.org/downloads/"
+   ],
+   "granularity": "field"
+  },
+  "releases[3].version": {
+   "value": "3.15.0",
+   "confidence": "medium",
+   "citations": [
+    "https://www.python.org/downloads/"
+   ],
+   "granularity": "field"
+  },
+  "releases[3].release_date": {
+   "value": "2026-10-09",
+   "confidence": "high",
+   "citations": [
+    "https://www.python.org/downloads/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.014192,
+ "seconds": 14.75,
+ "raw_path": "results/linkup-v2/medium/dev-python315.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-v2/medium/traces/20261220-201146-ca4852",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 1,
+   "rounds": 1,
+   "modelCalls": 6,
+   "inputTokens": 36550,
+   "outputTokens": 2147
+  },
+  "cost_split": {
+   "total": 0.014192,
+   "linkup": 0.006,
+   "model": 0.008192
+  },
+  "agent_status": "completed"
+ }
+}

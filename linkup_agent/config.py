@@ -20,6 +20,8 @@ class Features:
     checks: bool = True    # stale and conflict checks: evidence against a value, "former" and future wording, departure searches
     official: bool = True  # official sources: domain-limited searches and the official flag on evidence
     packing: bool = True   # many questions in one search ("Run separate web searches for: a; b")
+    best_guess: bool = True   # version 2: the best-supported value, marked low, where nothing is confirmed
+    whole_lists: bool = True  # version 2: read a list whole from its official page
 
 
 @dataclass(frozen=True)

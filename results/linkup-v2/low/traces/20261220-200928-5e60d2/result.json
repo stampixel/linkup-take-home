@@ -1,0 +1,74 @@
+{
+ "id": "20261220-200928-5e60d2",
+ "query": "What did Salesforce agree to pay to acquire Braze, and when was the deal announced?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Salesforce agreed to pay an enterprise value of $5.66 billion, or $47.50 per share, to acquire Braze, the customer engagement software company. The announcement date is unconfirmed: one unofficial source gives 2026-10-20, but this is based on a single unofficial source with medium confidence, so it should not be relied on without an official confirmation.",
+  "structured": {
+   "enterprise_value_usd": 5660000000.0,
+   "price_per_share_usd": 47.5,
+   "announced": "2026-10-20"
+  },
+  "grounding": [
+   {
+    "field": "enterprise_value_usd",
+    "citations": [
+     {
+      "url": "https://investors.braze.com/news/news-details/2026/Salesforce-Signs-Definitive-Agreement-to-Acquire-Braze/default.aspx",
+      "title": "Braze | Salesforce Signs Definitive Agreement to Acquire Braze",
+      "published": "2026-10-20",
+      "quote": "today announced it has entered into a definitive agreement to acquire Braze (NASDAQ: BRZE), a leading customer engagement platform, for approximately $5.66 billion in enterprise value."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "price_per_share_usd",
+    "citations": [
+     {
+      "url": "https://investors.braze.com/news/news-details/2026/Salesforce-Signs-Definitive-Agreement-to-Acquire-Braze/default.aspx",
+      "title": "Braze | Salesforce Signs Definitive Agreement to Acquire Braze",
+      "published": "2026-10-20",
+      "quote": "Under the terms of the agreement, holders of Braze Class A common stock will receive $47.50 in cash per share."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "announced",
+    "citations": [
+     {
+      "url": "https://finstreetwire.com/deals/salesforce-braze-shareholder-vote-proxy/",
+      "title": "Braze sets 12 January vote on Salesforce&#39;s $47.50-a-share buyout after the price rose from $35 | FinStreetWire",
+      "published": "2026-12-05",
+      "quote": "Salesforce, Inc. and Braze, Inc., Joint press release, Exhibit 99.2 to Braze's 8-K of 20 October 2026 (announced 20 October 2026; $47.50 per share in cash; enterprise value approximately $5.66 billion; expected to close in the fiscal year beginning 1 February 2027, Salesforce's fiscal year 2028; no anticipated change to Salesforce's FY27 guidance; Salesforce has not guided FY28; Braze's platform coordinates personalised experiences across mobile apps, websites, email, SMS and WhatsApp; BrazeAI optimises content, offers, channels and timing; approximately 2,770 customers including Canva, Dairy Queen, Equinox, Instacart, Urban Outfitters and Venmo; Patrick Stokes quote on knowing the customer; Bill Magnuson quote on shipping pace and BrazeAI)."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.007063,
+  "linkup": 0.005,
+  "model": 0.002063
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 13840,
+  "outputTokens": 1358
+ },
+ "seconds": 8.1,
+ "trace": "results/linkup-v2/low/traces/20261220-200928-5e60d2",
+ "error": null
+}

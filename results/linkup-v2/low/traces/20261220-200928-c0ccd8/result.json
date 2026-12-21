@@ -1,0 +1,66 @@
+{
+ "id": "20261220-200928-c0ccd8",
+ "query": "Who is the President of the European Central Bank, and since when?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The current President of the European Central Bank took office on 2019-11-01, according to a confirmed fact. However, the identity of that person as of 2026-12-20 is unconfirmed: the sources found point to Pablo Hernández de Cos, but with only medium confidence because the support is undated or older than 12 months, so I cannot verify whether he is still in office or has been replaced. The 2019-11-01 start date is consistent with Christine Lagarde's term, but the sources given do not name her, so that link is not confirmed by the checked facts.",
+  "structured": {
+   "name": "Pablo Hernández de Cos",
+   "since": "2019-11-01"
+  },
+  "grounding": [
+   {
+    "field": "name",
+    "citations": [
+     {
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+      "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+      "published": null,
+      "quote": "Once appointed, Pablo Hernández de Cos will start his term as President on 8 February 2027, immediately after the current President, Christine Lagarde, steps down."
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months; other values seen: Christine Lagarde"
+   },
+   {
+    "field": "since",
+    "citations": [
+     {
+      "url": "https://edgeconsultancykw.com/world-economic-forum-offers-christine-lagarde-the-chair-ahead-of-ecb-departure/",
+      "title": "World Economic Forum Offers Christine Lagarde the Chair Ahead of ECB Departure | The Edge",
+      "published": "2026-12-04",
+      "quote": "The ECB's table of Executive Board terms of office now shows Lagarde's term running from 1 November 2019 to 7 February 2027."
+     },
+     {
+      "url": "https://marketspeaker.com/christine-lagarde-ecb-departure-february-2027/",
+      "title": "Christine Lagarde to Leave ECB Presidency on February 7, 2027",
+      "published": "2026-10-29",
+      "quote": "Lagarde took office on November 1, 2019, succeeding Mario Draghi."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.019081,
+  "linkup": 0.015,
+  "model": 0.00408
+ },
+ "usage": {
+  "searches": 3,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 27290,
+  "outputTokens": 2703
+ },
+ "seconds": 14.82,
+ "trace": "results/linkup-v2/low/traces/20261220-200928-c0ccd8",
+ "error": null
+}

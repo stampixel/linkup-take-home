@@ -1,0 +1,74 @@
+{
+ "id": "20261220-200931-867626",
+ "query": "What did Salesforce agree to pay to acquire Braze, and when was the deal announced?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Salesforce agreed to acquire Braze, Inc. for a total value of $5.66 billion, or $47.50 per share, according to the confirmed facts. The deal was announced on October 20, 2026.",
+  "structured": {
+   "enterprise_value_usd": 5660000000.0,
+   "price_per_share_usd": 47.5,
+   "announced": "2026-10-20"
+  },
+  "grounding": [
+   {
+    "field": "enterprise_value_usd",
+    "citations": [
+     {
+      "url": "https://www.salesforce.com/uk/news/press-releases/2026/10/20/salesforce-signs-definitive-agreement-to-acquire-braze/?bc=DB",
+      "title": "Salesforce Signs Definitive Agreement to Acquire Braze - Salesforce",
+      "published": "2026-10-20",
+      "quote": "today announced it has entered into a definitive agreement to acquire Braze (NASDAQ: BRZE), a leading customer engagement platform, for approximately $5.66 billion in enterprise value."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "price_per_share_usd",
+    "citations": [
+     {
+      "url": "https://www.salesforce.com/uk/news/press-releases/2026/10/20/salesforce-signs-definitive-agreement-to-acquire-braze/?bc=DB",
+      "title": "Salesforce Signs Definitive Agreement to Acquire Braze - Salesforce",
+      "published": "2026-10-20",
+      "quote": "Under the terms of the agreement, holders of Braze Class A common stock will receive $47.50 in cash per share."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "announced",
+    "citations": [
+     {
+      "url": "https://investors.braze.com/news/news-details/2026/Salesforce-Signs-Definitive-Agreement-to-Acquire-Braze/default.aspx",
+      "title": "Braze | Salesforce Signs Definitive Agreement to Acquire Braze",
+      "published": "2026-10-20",
+      "quote": "October 20, 2026"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.02118,
+  "linkup": 0.007,
+  "model": 0.01418
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 2,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 27366,
+  "outputTokens": 1321
+ },
+ "seconds": 10.85,
+ "trace": "results/linkup-v2/medium/traces/20261220-200931-867626",
+ "error": null
+}

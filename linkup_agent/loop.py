@@ -24,7 +24,7 @@ from .config import EFFORTS, Effort, Features, SEARCH_PRICE, load_env
 from .ledger import NUMBER, _SCALE, Evidence, Ledger, Slot, Verdict, is_official, parse_number, same_row, same_value, to_float
 from .linkup import LinkupClient, SearchHit
 from .llm import AnthropicModel, ModelClient, ModelError, ModelReply, price
-from .steps import (MAX_HIT_CHARS, MAX_PAGE_CHARS, MAX_TOKENS, FetchSpec, ListSpec, SearchSpec, check, discover, extract, follow_up, plan, to_candidates,
+from .steps import (MAX_HIT_CHARS, MAX_LIST_PAGE_CHARS, MAX_PAGE_CHARS, MAX_TOKENS, FetchSpec, ListSpec, SearchSpec, check, discover, extract, follow_up, pick_page, plan, read_list, to_candidates,
                     to_evidence, write_text)
 from .text import find_date, normalize
 from .trace import Trace
@@ -215,6 +215,70 @@ def split_packed(spec: SearchSpec) -> list[SearchSpec]:
     return [SearchSpec(p, spec.depth, list(spec.slot_ids), spec.include_domains, spec.from_date) for p in parts] or [spec]
 
 
+async def _read_whole_lists(state: _State, linkup, model: ModelClient, worker: str, query: str, ledger: Ledger, today: dt.date) -> None:
+    """Find each list's official page and read all of it in one go. If the page is official and complete, it decides the
+    list: names picked up elsewhere no longer count. Every row still has to be quoted from the page."""
+    for spec in state.lists.values():
+        picked = await _ask(state, "pick_page", lambda: pick_page(model, worker, query, list(state.seen.values()), today), worker,
+                            130 * min(len(state.seen), 40), MAX_TOKENS["pick_page"])
+        for url in picked[0] if picked else []:
+            cost = FETCH_PRICE_PLAIN + _estimate(worker, MAX_LIST_PAGE_CHARS, MAX_TOKENS["read_list"])
+            if state.fetches >= state.effort.fetches or not state.affordable(cost) or state.time_left() <= MIN_TIME_TO_START:
+                state.trace.event("skipped", step="read_list", url=url, why="page limit, budget or time")
+                break
+            state.fetched.add(url)
+            state.fetches += 1
+            state.usage["fetches"] += 1
+            state.linkup_cost += FETCH_PRICE_PLAIN
+            try:
+                pages = await asyncio.wait_for(_do_fetch(state, linkup, FetchSpec(url, [spec.marker]), FETCH_PRICE_PLAIN), timeout=state.time_left())
+            except Exception as exc:
+                state.trace.event("error", step="read_list", source=url, error=f"{type(exc).__name__}: {exc}")
+                continue
+            if not pages:
+                continue
+            page = pages[0]
+            got = await _ask(state, "read_list", lambda: read_list(model, worker, query, spec, page, today), worker,
+                             min(len(page.content), MAX_LIST_PAGE_CHARS), MAX_TOKENS["read_list"])
+            if got is None:
+                continue
+            if _take_list(state, ledger, spec, got[0], page, query, today):
+                break
+
+
+def _take_list(state: _State, ledger: Ledger, spec: ListSpec, reading: dict, page: SearchHit, query: str, today: dt.date) -> bool:
+    """Add the rows a page states. Returns True when the page is official and complete, and so settles the list."""
+    items = [i for i in reading.get("items") or [] if isinstance(i, dict)]
+    rejected: list[dict] = []
+    good = to_candidates([{"name": i.get("name"), "quote": i.get("quote"), "result_index": 0} for i in items], [page], limit=MAX_LIST_PAGE_CHARS, dropped=rejected)
+    fields = {(i.get("name") or "").strip(): i.get("fields") or [] for i in items}
+    official, on_page, candidates = bool(reading.get("official")), set(), []
+    for c in good:
+        row = next((k for k, known in enumerate(spec.rows) if same_row(c["name"], known)), None)
+        if row is None:
+            row = add_row(ledger, spec, c["name"], page, c["quote"], query, today, cap=False)
+        base = f"{spec.path}[{row}]"
+        on_page.add(row)
+        stated = {f.get("field"): f.get("value") for f in fields.get(c["name"], []) if isinstance(f, dict)}
+        for name, value in [*((n, stated.get(n)) for n in spec.fields), ("__qualifies", "yes")]:
+            if value:
+                candidates.append({"slot_id": f"{base}.{name}", "result_index": 0, "value": str(value), "stance": "supports", "quote": c["quote"], "effective_date": ""})
+        ledger.add(Evidence(f"{base}.{spec.name_field}", c["name"], "supports", c["quote"], page.url, page.name, published=_published(page, today),
+                            official=official, source_text=page.content[:MAX_HIT_CHARS]))
+    slots = [s for s in ledger.slots if s.row in on_page and s.id.startswith(f"{spec.path}[")]
+    kept, dropped = to_evidence(candidates, [page], slots, today, limit=MAX_LIST_PAGE_CHARS, checks=state.features.checks)
+    for e in kept:
+        e.official = e.official or official
+        ledger.add(e)
+    # Most of what the model copied must have checked out before one page may overrule everything else.
+    closed = official and bool(reading.get("complete")) and len(good) >= 2 and len(rejected) * 4 <= len(items)
+    if closed:
+        spec.closed, spec.exhausted = on_page, True
+    state.trace.event("read_list", list=spec.path, url=page.url, official=official, complete=bool(reading.get("complete")), closed=closed,
+                      rows=[spec.rows[i] for i in sorted(on_page)], dropped=rejected + [{k: d.get(k) for k in ("slot_id", "value", "why")} for d in dropped])
+    return closed
+
+
 async def _run_actions(state: _State, linkup, model: ModelClient, worker: str, query: str, ledger: Ledger, actions: list, today: dt.date) -> None:
     """Buy searches and page reads (only if their reading is affordable too), run them in parallel, then extract evidence."""
     if state.time_left() <= MIN_TIME_TO_START:
@@ -370,11 +434,18 @@ def active_rows(ledger: Ledger, spec: ListSpec, today: dt.date) -> int:
 
 
 def _disqualified(ledger: Ledger, spec: ListSpec, i: int, today: dt.date) -> bool:
+    if spec.closed is not None and i not in spec.closed:
+        return True  # not on the official page that sets out the whole list
     slot = next((s for s in ledger.slots if s.id == f"{spec.path}[{i}].__qualifies"), None)
     if slot is None:
         return False
     v = ledger.judge(slot, today)
     return v.value == "no" and v.confidence in ("high", "medium")
+
+
+def _off_list(state: _State, slot: Slot) -> bool:
+    """The slot belongs to a row that the list's official page has already ruled out."""
+    return any(spec.closed is not None and slot.row is not None and slot.id.startswith(f"{spec.path}[") and slot.row not in spec.closed for spec in state.lists.values())
 
 
 def _ev(e) -> dict:
@@ -551,11 +622,11 @@ def _guess_kind(field_name: str, node: dict | None = None) -> str:
 
 
 def add_row(ledger: Ledger, spec: ListSpec, name: str, hit: SearchHit, quote: str, query: str, today: dt.date | None = None,
-            official_domains: list[str] | None = None) -> int | None:
+            official_domains: list[str] | None = None, cap: bool = True) -> int | None:
     """Turn a discovered item into a row: a name slot with its evidence, one slot per field, and a hidden qualifies slot.
     The cap counts only rows not already settled as not qualifying."""
     today = today or dt.date.today()
-    if active_rows(ledger, spec, today) >= spec.max_items or any(same_row(name, existing) for existing in spec.rows):
+    if (cap and active_rows(ledger, spec, today) >= spec.max_items) or any(same_row(name, existing) for existing in spec.rows):
         return None
     i = len(spec.rows)
     spec.rows.append(name)
@@ -591,7 +662,7 @@ def list_output(ledger: Ledger, spec: ListSpec, today: dt.date, schema: dict, st
     item_schema = (_leaf_schema(schema, spec.path) or {}).get("items", {})
     for i, name in enumerate(spec.rows):
         q = verdicts.get(f"{spec.path}[{i}].__qualifies")
-        if q is not None and q.value == "no" and q.confidence in ("high", "medium"):
+        if _disqualified(ledger, spec, i, today):
             continue
         unchecked = q is None or q.value != "yes"
         if unchecked:
@@ -609,6 +680,8 @@ def list_output(ledger: Ledger, spec: ListSpec, today: dt.date, schema: dict, st
                           "confidence": name_v.confidence if name_v else None, "note": note})
         for field_name in spec.fields:
             v = verdicts[f"{spec.path}[{i}].{field_name}"]
+            if v.value is None and (state is None or state.features.best_guess):
+                v = ledger.best_guess(next(s for s in ledger.slots if s.id == f"{spec.path}[{i}].{field_name}"), today)
             value, ok = _coerce(v.value, (item_schema.get("properties") or {}).get(field_name, {}), [c.quote for c in v.citations], field_name)
             row[field_name] = value
             slot = next(s for s in ledger.slots if s.id == f"{spec.path}[{i}].{field_name}")
@@ -723,10 +796,12 @@ async def run(
     if ledger.slots or state.lists:
         await _run_actions(state, linkup, model, config.worker, query, ledger, planned.searches[: config.first_round_searches], today)
         state.rounds = 1
+    if state.lists and state.features.whole_lists:
+        await _read_whole_lists(state, linkup, model, config.worker, query, ledger, today)
 
     include_single = effort != "low"
     while (ledger.slots or state.lists) and state.stop is None:
-        open_slots = ledger.open_slots(today, include_single=include_single)
+        open_slots = [s for s in ledger.open_slots(today, include_single=include_single) if not _off_list(state, s)]
         discovery = [spec for spec in state.lists.values() if not spec.exhausted and active_rows(ledger, spec, today) < spec.max_items]
         if config.checker and not state.checker_done and state.rounds < config.rounds and (not open_slots or state.rounds >= config.rounds - 2):
             state.checker_done = True
@@ -806,6 +881,13 @@ async def run(
     verdicts = ledger.judge_all(today)
     trace.event("verdicts", verdicts={k: {"value": v.value, "confidence": v.confidence, "status": v.status, "ruled_out": v.ruled_out,
                                           "alternatives": v.alternatives, "reason": v.reason} for k, v in verdicts.items()})
+    if state.features.best_guess:
+        for s in ledger.slots:
+            if verdicts[s.id].value is None:
+                verdicts[s.id] = ledger.best_guess(s, today)
+                if verdicts[s.id].value is not None:
+                    trace.event("best_guess", slot=s.id, value=verdicts[s.id].value)
+    said = [s for s in ledger.slots if not _off_list(state, s)]
     list_ids = {s.id for s in ledger.slots for spec in state.lists.values() if s.id.startswith(f"{spec.path}[")}
     structured, grounding, unfilled = _build_output(state, output_schema, rows, [s for s in ledger.slots if s.id not in list_ids], planned.unsupported, verdicts)
     for spec in state.lists.values():
@@ -814,10 +896,10 @@ async def run(
         grounding += list_grounding
         unfilled += list_unfilled
 
-    text = _fallback_text(ledger.slots, verdicts)
-    if ledger.slots:
-        written = await _ask(state, "text", lambda: write_text(model, config.worker, query, ledger.slots, verdicts, today),
-                             config.worker, 600 + 300 * len(ledger.slots), MAX_TOKENS["text"], final=True)
+    text = _fallback_text(said, verdicts)
+    if said:
+        written = await _ask(state, "text", lambda: write_text(model, config.worker, query, said, verdicts, today),
+                             config.worker, 600 + 300 * len(said), MAX_TOKENS["text"], final=True)
         if written is not None and written[0]:
             text = written[0]
 

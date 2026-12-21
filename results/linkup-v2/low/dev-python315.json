@@ -1,0 +1,123 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "dev-python315",
+ "status": "completed",
+ "structured": {
+  "releases": [
+   {
+    "version": "Python 3.15.0",
+    "release_date": "2026-10-09"
+   },
+   {
+    "version": "Python 3.15.1",
+    "release_date": "2026-10-21"
+   },
+   {
+    "version": "Python 3.15.2",
+    "release_date": "2026-10-25"
+   },
+   {
+    "version": "Python 3.15.3",
+    "release_date": "2026-12-08"
+   }
+  ]
+ },
+ "text": "Python 3.15.0 was released 2026-10-09 and Python 3.15.1 on 2026-10-21; both are confirmed. Python 3.15.2 is confirmed as a qualifying release, but its date of 2026-10-25 is low confidence because sources disagree. Python 3.15.3 is confirmed as a qualifying release, with a date of 2026-12-08 resting on one unofficial source, so medium confidence. No further 3.15 bugfix releases are known as of 2026-12-20.",
+ "fields": {
+  "releases[0].version": {
+   "value": "Python 3.15.0",
+   "confidence": "high",
+   "citations": [
+    "https://blog.python.org/2026/10/python-3150-final-is-here/",
+    "https://peps.python.org/pep-0790/"
+   ],
+   "granularity": "field"
+  },
+  "releases[0].release_date": {
+   "value": "2026-10-09",
+   "confidence": "high",
+   "citations": [
+    "https://peps.python.org/pep-0790/",
+    "https://www.python.org/downloads/release/python-3150/"
+   ],
+   "granularity": "field"
+  },
+  "releases[1].version": {
+   "value": "Python 3.15.1",
+   "confidence": "high",
+   "citations": [
+    "https://www.python.org/doc/versions/",
+    "https://peps.python.org/pep-0790/"
+   ],
+   "granularity": "field"
+  },
+  "releases[1].release_date": {
+   "value": "2026-10-21",
+   "confidence": "high",
+   "citations": [
+    "https://www.python.org/doc/versions/",
+    "https://peps.python.org/pep-0790/"
+   ],
+   "granularity": "field"
+  },
+  "releases[2].version": {
+   "value": "Python 3.15.2",
+   "confidence": "high",
+   "citations": [
+    "https://www.python.org/doc/versions/",
+    "https://peps.python.org/pep-0790/"
+   ],
+   "granularity": "field"
+  },
+  "releases[2].release_date": {
+   "value": "2026-10-25",
+   "confidence": "low",
+   "citations": [
+    "https://www.python.org/doc/versions/",
+    "https://test.python.org/downloads/release/python-3152/"
+   ],
+   "granularity": "field"
+  },
+  "releases[3].version": {
+   "value": "Python 3.15.3",
+   "confidence": "high",
+   "citations": [
+    "https://peps.python.org/pep-0790/",
+    "https://docs.python.org/3.5/contents.html"
+   ],
+   "granularity": "field"
+  },
+  "releases[3].release_date": {
+   "value": "2026-12-08",
+   "confidence": "medium",
+   "citations": [
+    "https://peps.python.org/pep-0790/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.018755,
+ "seconds": 31.6,
+ "raw_path": "results/linkup-v2/low/dev-python315.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201144-232ef4",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 2,
+   "rounds": 2,
+   "modelCalls": 9,
+   "inputTokens": 38082,
+   "outputTokens": 5893
+  },
+  "cost_split": {
+   "total": 0.018755,
+   "linkup": 0.012,
+   "model": 0.006755
+  },
+  "agent_status": "completed"
+ }
+}

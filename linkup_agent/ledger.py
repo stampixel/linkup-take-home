@@ -24,6 +24,7 @@ from dataclasses import dataclass, field
 
 from .text import copy_key, dates_in, fold, host, normalize, same_text, title_words, url_slug, slash_dates
 
+FRESH_DAYS = 120  # how long "will become" counts as news about the future
 ROLE_MAX_AGE_DAYS = 365
 NUMBER_TOLERANCE = 0.005  # values within 0.5% are the same number
 MAX_CITATIONS = 3
@@ -380,8 +381,11 @@ class Ledger:
             # If anything says a person starts later, and nothing says they have started, none of their evidence counts yet
             # ("today appointed X" plus "X takes office on 8 February").
             started = [e for e in supports if e.effective and e.effective <= today]
+            # Only fresh news spreads: a stated future date, or "will become" on a page from the last few months. An old or
+            # undated "will become" has most likely happened by now.
+            fresh = [f for f in future if f.effective > today + dt.timedelta(days=1) or (f.published and (today - f.published).days <= FRESH_DAYS)]
             for e in supports:
-                if e not in future and any(same_value(e.value, f.value, slot.kind) for f in future) and not any(
+                if e not in future and any(same_value(e.value, f.value, slot.kind) for f in fresh) and not any(
                     same_value(e.value, s.value, slot.kind) for s in started
                 ):
                     future.append(e)
@@ -463,6 +467,23 @@ class Ledger:
                 return officials[0], False
         best = max(live, key=lambda g: (len(independent_sources(g.items)), g.official(), g.newest(today) or dt.date.min))
         return best, True
+
+    def best_guess(self, slot: Slot, today: dt.date) -> Verdict:
+        """For a slot with no confirmed value: the value the most separate sources support, marked low. Never someone who
+        has been ruled out or has not started yet. If nothing qualifies, the original verdict."""
+        verdict = self.judge(slot, today)
+        if slot.kind in ("check", "list", "listname"):
+            return verdict
+        later = [e.value for e in self.evidence.get(slot.id, []) if e.stance == "supports" and e.value and e.effective and e.effective > today + dt.timedelta(days=1)]
+        waiting = verdict.alternatives if verdict.value is None else []
+        barred = verdict.ruled_out + waiting + later  # ruled out, or known to start later
+        items = [e for e in self.evidence.get(slot.id, []) if e.stance == "supports" and e.value and not (e.effective and e.effective > today)
+                 and not any(same_value(e.value, b, slot.kind) for b in barred)]
+        if not items:
+            return verdict
+        best = max(self._groups(items, slot.kind), key=lambda g: (len(independent_sources(g.items)), g.official(), g.newest(today) or dt.date.min))
+        return Verdict(best.label, "low", "unconfirmed", independent_sources(best.items)[:MAX_CITATIONS], verdict.ruled_out, verdict.alternatives,
+                       "best-supported value found; not confirmed")
 
     def judge_all(self, today: dt.date) -> dict[str, Verdict]:
         return {s.id: self.judge(s, today) for s in self.slots}

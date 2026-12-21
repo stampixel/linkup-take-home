@@ -1,0 +1,62 @@
+{
+ "system": "linkup-v2",
+ "effort": "medium",
+ "task_id": "dev-braze",
+ "status": "completed",
+ "structured": {
+  "enterprise_value_usd": 5660000000.0,
+  "price_per_share_usd": 47.5,
+  "announced": "2026-10-20"
+ },
+ "text": "Salesforce agreed to pay $5.66 billion in total enterprise or equity value to acquire Braze, Inc., at $47.50 per share. The deal was announced on October 20, 2026.",
+ "fields": {
+  "enterprise_value_usd": {
+   "value": 5660000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://investors.braze.com/news/news-details/2026/Salesforce-Signs-Definitive-Agreement-to-Acquire-Braze/default.aspx"
+   ],
+   "granularity": "field"
+  },
+  "price_per_share_usd": {
+   "value": 47.5,
+   "confidence": "high",
+   "citations": [
+    "https://investors.braze.com/news/news-details/2026/Salesforce-Signs-Definitive-Agreement-to-Acquire-Braze/default.aspx"
+   ],
+   "granularity": "field"
+  },
+  "announced": {
+   "value": "2026-10-20",
+   "confidence": "high",
+   "citations": [
+    "https://investors.braze.com/news/news-details/2026/Salesforce-Signs-Definitive-Agreement-to-Acquire-Braze/default.aspx",
+    "https://acquisitions.com/blog/salesforce-acquires-braze/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.021498,
+ "seconds": 12.28,
+ "raw_path": "results/linkup-v2/medium/dev-braze.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-v2/medium/traces/20261220-201143-fed446",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 2,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 26962,
+   "outputTokens": 1616
+  },
+  "cost_split": {
+   "total": 0.021498,
+   "linkup": 0.007,
+   "model": 0.014498
+  },
+  "agent_status": "completed"
+ }
+}

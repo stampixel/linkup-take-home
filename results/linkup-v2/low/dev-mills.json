@@ -1,0 +1,52 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "dev-mills",
+ "status": "completed",
+ "structured": {
+  "employer": "ESO Solutions, Inc.",
+  "title": "chief revenue officer"
+ },
+ "text": "Michael Mills, former Chief Revenue Officer of Ivanti, now works for ESO Solutions, Inc., where his current job title is chief revenue officer.",
+ "fields": {
+  "employer": {
+   "value": "ESO Solutions, Inc.",
+   "confidence": "high",
+   "citations": [
+    "https://www.technologue.in/news/90d184a1bc/eso-names-new-operations-and-revenue-leaders-deepening-its-ems-and-healthcare-expertise"
+   ],
+   "granularity": "field"
+  },
+  "title": {
+   "value": "chief revenue officer",
+   "confidence": "high",
+   "citations": [
+    "https://www.technologue.in/news/90d184a1bc/eso-names-new-operations-and-revenue-leaders-deepening-its-ems-and-healthcare-expertise"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006661,
+ "seconds": 8.21,
+ "raw_path": "results/linkup-v2/low/dev-mills.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201136-9ddc7e",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 9920,
+   "outputTokens": 1337
+  },
+  "cost_split": {
+   "total": 0.006661,
+   "linkup": 0.005,
+   "model": 0.001661
+  },
+  "agent_status": "completed"
+ }
+}

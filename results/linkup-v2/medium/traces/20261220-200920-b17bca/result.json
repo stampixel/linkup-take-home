@@ -1,0 +1,60 @@
+{
+ "id": "20261220-200920-b17bca",
+ "query": "Where does Justin Cates, formerly Chief Revenue Officer of Mitratech, work now, and what is his job title?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Justin Cates, formerly Chief Revenue Officer of Mitratech, now works at Transit Technologies. His current job title is Chief Revenue Officer.",
+  "structured": {
+   "employer": "Transit Technologies",
+   "title": "Chief Revenue Officer"
+  },
+  "grounding": [
+   {
+    "field": "employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/transit-technologies-names-justin-cates-chief-revenue-officer-302959527.html",
+      "title": "Transit Technologies Names Justin Cates Chief Revenue Officer",
+      "published": "2026-12-07",
+      "quote": "has joined the company as Chief Revenue Officer, effective December 1, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/transit-technologies-names-justin-cates-chief-revenue-officer-302959527.html",
+      "title": "Transit Technologies Names Justin Cates Chief Revenue Officer",
+      "published": "2026-12-07",
+      "quote": "has joined the company as Chief Revenue Officer, effective December 1, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.020478,
+  "linkup": 0.007,
+  "model": 0.013478
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 2,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 31518,
+  "outputTokens": 1189
+ },
+ "seconds": 11.04,
+ "trace": "results/linkup-v2/medium/traces/20261220-200920-b17bca",
+ "error": null
+}

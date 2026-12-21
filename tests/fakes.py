@@ -28,6 +28,8 @@ class FakeModel:
 
     async def ask(self, *, step, model, system, user, schema, max_tokens, effort) -> ModelReply:
         self.calls.append({"step": step, "model": model, "user": user})
+        if step == "pick_page" and not self.script.get(step):
+            self.script[step] = [{"urls": []}]  # most tests are not about the official list page
         replies = self.script.get(step)
         assert replies, f"FakeModel has no scripted reply left for step {step!r}"
         data = replies.pop(0)

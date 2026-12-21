@@ -1,0 +1,196 @@
+{
+ "id": "20261220-201144-232ef4",
+ "query": "List every Python 3.15 release published so far (3.15.0 and its bugfix releases, not alphas, betas or release candidates), with the release date of each.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Python 3.15.0 was released 2026-10-09 and Python 3.15.1 on 2026-10-21; both are confirmed. Python 3.15.2 is confirmed as a qualifying release, but its date of 2026-10-25 is low confidence because sources disagree. Python 3.15.3 is confirmed as a qualifying release, with a date of 2026-12-08 resting on one unofficial source, so medium confidence. No further 3.15 bugfix releases are known as of 2026-12-20.",
+  "structured": {
+   "releases": [
+    {
+     "version": "Python 3.15.0",
+     "release_date": "2026-10-09"
+    },
+    {
+     "version": "Python 3.15.1",
+     "release_date": "2026-10-21"
+    },
+    {
+     "version": "Python 3.15.2",
+     "release_date": "2026-10-25"
+    },
+    {
+     "version": "Python 3.15.3",
+     "release_date": "2026-12-08"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "releases[0].version",
+    "citations": [
+     {
+      "url": "https://blog.python.org/2026/10/python-3150-final-is-here/",
+      "title": "Python 3.15.0 (final) is here! | Python Insider",
+      "published": "2026-10-09",
+      "quote": "Python 3.15.0 is now available"
+     },
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": "2025-05-07",
+      "quote": "3.15.0 final: Friday, 2026-10-09"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "releases[0].release_date",
+    "citations": [
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": "2025-05-07",
+      "quote": "3.15.0 final: Friday, 2026-10-09"
+     },
+     {
+      "url": "https://www.python.org/downloads/release/python-3150/",
+      "title": "Python Release Python 3.15.0 | Python.org",
+      "published": "2026-10-09",
+      "quote": "**Release date:** Oct. 9, 2026"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "releases[1].version",
+    "citations": [
+     {
+      "url": "https://www.python.org/doc/versions/",
+      "title": "Python documentation by version | Python.org",
+      "published": "2026-10-25",
+      "quote": "Python 3.15.1, released on 21 October 2026"
+     },
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": "2025-05-07",
+      "quote": "3.15.1: Wednesday, 2026-10-21"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "releases[1].release_date",
+    "citations": [
+     {
+      "url": "https://www.python.org/doc/versions/",
+      "title": "Python documentation by version | Python.org",
+      "published": "2026-10-25",
+      "quote": "Python 3.15: Python 3.15.2, released on 25 October 2026 · Python 3.15.1, released on 21 October 2026 · Python 3.15.0, released on 9 October 2026"
+     },
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": "2026-10-21",
+      "quote": "3.15.0 final: Friday, 2026-10-09 · Actual: 3.15.1: Wednesday, 2026-10-21 · 3.15.2: Monday, 2026-10-26 · 3.15.3: Tuesday, 2026-12-08 · Expected: 3.15.4: Tuesday, 2027-02-02 · 3.15.5: Tuesday, 2027-04-06 · 3.15.6: Tuesday, 2027-06-01 · 3.15.7: Tuesday, 2027-08-03 ·"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "releases[2].version",
+    "citations": [
+     {
+      "url": "https://www.python.org/doc/versions/",
+      "title": "Python documentation by version | Python.org",
+      "published": "2026-10-25",
+      "quote": "Python 3.15.2, released on 25 October 2026"
+     },
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": "2025-05-07",
+      "quote": "3.15.2: Monday, 2026-10-26"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "releases[2].release_date",
+    "citations": [
+     {
+      "url": "https://www.python.org/doc/versions/",
+      "title": "Python documentation by version | Python.org",
+      "published": "2026-10-25",
+      "quote": "Python 3.15: Python 3.15.2, released on 25 October 2026 · Python 3.15.1, released on 21 October 2026 · Python 3.15.0, released on 9 October 2026"
+     },
+     {
+      "url": "https://test.python.org/downloads/release/python-3152/",
+      "title": "Python Release Python 3.15.2 | Python.org",
+      "published": "2026-10-25",
+      "quote": "**Release date:** Oct. 25, 2026"
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: 2026-10-26"
+   },
+   {
+    "field": "releases[3].version",
+    "citations": [
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": "2025-05-07",
+      "quote": "3.15.3: Tuesday, 2026-12-08"
+     },
+     {
+      "url": "https://docs.python.org/3.5/contents.html",
+      "title": "Nouveautés de Python &#8212; Documentation Python 3.15.3",
+      "published": null,
+      "quote": "Python 3.15.3 final"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "releases[3].release_date",
+    "citations": [
+     {
+      "url": "https://peps.python.org/pep-0790/",
+      "title": "PEP 790 – Python 3.15 Release Schedule | peps.python.org",
+      "published": "2026-10-21",
+      "quote": "3.15.0 final: Friday, 2026-10-09 · Actual: 3.15.1: Wednesday, 2026-10-21 · 3.15.2: Monday, 2026-10-26 · 3.15.3: Tuesday, 2026-12-08 · Expected: 3.15.4: Tuesday, 2027-02-02 · 3.15.5: Tuesday, 2027-04-06 · 3.15.6: Tuesday, 2027-06-01 · 3.15.7: Tuesday, 2027-08-03 ·"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.018755,
+  "linkup": 0.012,
+  "model": 0.006755
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 2,
+  "rounds": 2,
+  "modelCalls": 9,
+  "inputTokens": 38082,
+  "outputTokens": 5893
+ },
+ "seconds": 31.6,
+ "trace": "results/linkup-v2/low/traces/20261220-201144-232ef4",
+ "error": null
+}

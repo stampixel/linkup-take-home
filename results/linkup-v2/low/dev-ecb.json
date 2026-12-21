@@ -1,0 +1,50 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "dev-ecb",
+ "status": "completed",
+ "structured": {
+  "name": "Christine Lagarde",
+  "since": null
+ },
+ "text": "The confirmed fact is that Christine Lagarde is the President of the European Central Bank as of December 2026, and no source indicates she has left or been replaced. The date she took office could not be determined, because no page supported a specific value, so the question of since when has no confirmed answer.",
+ "fields": {
+  "name": {
+   "value": "Christine Lagarde",
+   "confidence": "high",
+   "citations": [
+    "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html"
+   ],
+   "granularity": "field"
+  },
+  "since": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  }
+ },
+ "cost": 0.0145,
+ "seconds": 17.47,
+ "raw_path": "results/linkup-v2/low/dev-ecb.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201136-82a97b",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 21676,
+   "outputTokens": 2664
+  },
+  "cost_split": {
+   "total": 0.0145,
+   "linkup": 0.011,
+   "model": 0.0035
+  },
+  "agent_status": "completed"
+ }
+}
