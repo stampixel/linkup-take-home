@@ -63,12 +63,41 @@ model call, with the tokens, cost and time.
 
 ## How it works
 
+```mermaid
+flowchart TD
+    Q["Your question"] --> P["Plan: list the facts to find"]
+    P --> S["Linkup /search<br/>several questions at once"]
+    S --> R["Read the results and copy quotes"]
+    F["Linkup /fetch<br/>open a page"] --> R
+    R --> C{"Is the quote on the page,<br/>and does it contain the answer?"}
+    C -- no --> X["Throw it out"]
+    C -- yes --> T[("Table of evidence:<br/>answer, quote, link, date")]
+    T --> J{"Is anything missing, outdated<br/>or disputed?"}
+    J -- "yes, and there is budget left" --> N["Decide what to look for next"]
+    N --> S
+    N --> F
+    J -- "no, or the limit is reached" --> A["Answer with a link, quote<br/>and confidence for each fact"]
+```
+
+The model plans, searches and reads. Plain code checks the quotes, weighs the evidence and enforces the limits.
+
 The agent keeps a table of the facts it needs. For each one it stores what a page said, the quote, the link and the date.
 
 1. It lists the facts to find and searches for them, often several at once.
 2. It copies quotes from the results. A quote is thrown out unless it appears word for word on the page and contains the answer.
 3. It weighs the evidence. Official and newer sources count for more, and someone who has left a job is ruled out.
 4. It searches again for anything missing or disputed, until it is done or reaches its limit.
+
+For a list, it also looks for the official page and reads the whole list from there.
+
+These are real runs, step by step, with what the agent searched, kept, threw out and spent:
+
+- [A quick answer with a catch](examples/runs/1-quick-answer.md): one search, 8 seconds
+- [Filling in a table of people](examples/runs/2-filling-in-rows.md): four people in one search
+- [Finding a complete list](examples/runs/3-a-list.md): reading it from the official page
+- [A run that failed](examples/runs/4-a-failure.md): it found the right answer and left it blank
+
+To see one of your own runs this way, use `uv run python -m bench.walkthrough runs/<run-id>`.
 
 Low effort can spend up to $0.025 per task, medium $0.10 and high $0.50. High effort also works in parallel and tries to
 disprove its own answers.
