@@ -26,8 +26,8 @@ medium, and 0.99 against 0.92 at high.
 seconds, and we waited up to 300, 600 or 1,800 for Exa's. Ours stopped at its round or budget limit in 23 of 48 low runs, 24
 of 48 medium runs and 5 of 12 high runs.
 
-The filing tasks also ask for the date the quarter ended. That field was left out of the score before the runs, because it only
-says which quarter is meant. Counting the 48 tasks' filings, ours had it right in 7 of 8 at low, 7 of 8 at medium and 2 of 2 at
+The filing tasks also ask for the date the quarter ended. We marked that field as not scored before the runs, but
+didn't write down why. Counting the 48 tasks' filings, ours had it right in 7 of 8 at low, 7 of 8 at medium and 2 of 2 at
 high, and Exa in 7 of 8, 8 of 8 and 2 of 2. Version 2 had 8 and 7 of 8. On the two new filing tasks at medium, version 2 got one wrong.
 
 ## By type of task
