@@ -161,3 +161,17 @@ def test_citation_pages_are_fetched_in_parallel_once_each():
     out = asyncio.run(check_citations([TASK], recs, slow))
     assert len(out) == 12 and set(out.values()) == {"supported"}
     assert 1 < slow.peak <= 8 and slow.urls.count("https://shared.example") == 1
+
+
+def test_a_citation_is_supported_by_a_table_printed_in_millions():
+    import asyncio
+    from bench.citations import check_citations
+
+    class Page:
+        async def get(self, url):
+            return "(in millions) Total revenues 3,325 3,120 Net income 536 421"
+
+    t = Task("t9", "headline", "filings", "q", None, {"rev": 3325000000, "ni": 536000000, "other": 777000000})
+    r = RunRecord("exa", "low", "t9", "completed", {}, "", {p: FieldOut(v, "high", ["https://x.example"], "row") for p, v in t.gold.items()}, 0.0, 1, None, None)
+    out = {k.split("|")[3]: v for k, v in asyncio.run(check_citations([t], [r], Page())).items()}
+    assert out == {"rev": "supported", "ni": "supported", "other": "unsupported"}

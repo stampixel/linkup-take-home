@@ -3,7 +3,7 @@
 | System | Effort | Tasks | Task score | Correct | Wrong | Unanswered | Marked high | High but wrong | Citations supported | Cost / task | p50 s | p95 s | Failed | Missing |
 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | baseline | none | 25 | 0.52 | 56% | 15% | 29% | 0% | 0% | – | $0.000 | 2.2 | 4.6 | 0 | 0 |
-| exa | low | 25 | 1.00 | 100% | 0% | 0% | 94% | 0% | 84% | $0.025 | 2.4 | 4.6 | 0 | 0 |
+| exa | low | 25 | 1.00 | 100% | 0% | 0% | 94% | 0% | 88% | $0.025 | 2.4 | 4.6 | 0 | 0 |
 | linkup | low | 25 | 0.84 | 82% | 9% | 9% | 74% | 9% | 97% | $0.011 | 7.5 | 16.2 | 0 | 0 |
 
 **Paired differences, Linkup minus Exa (task score, 95% bootstrap interval):**

@@ -15,6 +15,7 @@ import httpx
 from linkup_agent.config import load_env
 from linkup_agent.linkup import LinkupClient
 
+from .gold import states  # reads tables printed in thousands or millions, as filings are
 from .index_test import found
 from .records import RunRecord
 from .tasks import Task
@@ -90,6 +91,6 @@ async def check_citations(tasks: list[Task], records: list[RunRecord], fetcher: 
                 continue
             pages = [fetched.get(u) for u in f.citations[:3]]
             reachable = [t for t in pages if t]
-            status = "unreachable" if not reachable else ("supported" if any(found(f.value, t) for t in reachable) else "unsupported")
+            status = "unreachable" if not reachable else ("supported" if any(found(f.value, t) or states(f.value, t) for t in reachable) else "unsupported")
             out[citation_key(r, p)] = status
     return out
