@@ -1,0 +1,63 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-registry-02",
+ "status": "completed",
+ "structured": {
+  "siren": "851035329",
+  "registered_office_postal_code": "92150",
+  "creation_date": "2019-05-16"
+ },
+ "text": "The postal code of Chapsvision's registered office is 92150 and its creation date is 2019-05-16, both confirmed. The SIREN number 851035329 was found in only one unofficial source, so it is unconfirmed and should be treated with caution until checked against an official register such as INPI or INSEE.",
+ "fields": {
+  "siren": {
+   "value": "851035329",
+   "confidence": "medium",
+   "citations": [
+    "https://www.societe.com/societe/chapsvision-851035329.html"
+   ],
+   "granularity": "field"
+  },
+  "registered_office_postal_code": {
+   "value": "92150",
+   "confidence": "high",
+   "citations": [
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/chapsvision-851035329"
+   ],
+   "granularity": "field"
+  },
+  "creation_date": {
+   "value": "2019-05-16",
+   "confidence": "high",
+   "citations": [
+    "https://www.decidento.com/societe/information-sur-la-societe-entreprise-chapsvision-851035329",
+    "https://polesocietes.com/entreprises/851035329/chapsvision",
+    "https://indexa.fr/entreprise/chapsvision/informatique-ssii"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.014795,
+ "seconds": 15.55,
+ "raw_path": "results/linkup-v2/low/h-registry-02.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201307-947865",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 23091,
+   "outputTokens": 2972
+  },
+  "cost_split": {
+   "total": 0.014795,
+   "linkup": 0.011,
+   "model": 0.003795
+  },
+  "agent_status": "completed"
+ }
+}

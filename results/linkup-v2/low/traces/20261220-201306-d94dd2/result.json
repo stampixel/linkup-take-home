@@ -1,0 +1,74 @@
+{
+ "id": "20261220-201306-d94dd2",
+ "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company GitGuardian?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The postal code of GitGuardian's registered office is 75006, and its creation date is 2017-11-20; both are confirmed. The SIREN number 833611742 was found in only one unofficial source, so it is unconfirmed and should be treated as medium confidence.",
+  "structured": {
+   "siren": "833611742",
+   "registered_office_postal_code": "75006",
+   "creation_date": "2017-11-20"
+  },
+  "grounding": [
+   {
+    "field": "siren",
+    "citations": [
+     {
+      "url": "https://www.societe.com/societe/gitguardian-833611742.html",
+      "title": "Société GITGUARDIAN à PARIS (75006). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 833611742",
+      "published": "2026-09-10",
+      "quote": "Dénomination : GitGuardian. Siren : 833611742."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "registered_office_postal_code",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/etablissement/83361174200010",
+      "title": "Siège social - GITGUARDIAN à 75006 PARIS - SIRET 833 611 742 00010 | L’Annuaire des Entreprises",
+      "published": "2017-11-20",
+      "quote": "Il est domicilié au 54 RUE DE SEINE 75006 PARIS."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "creation_date",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/gitguardian-gitguardian-833611742",
+      "title": "Société GITGUARDIAN (GITGUARDIAN) à 75006 PARIS - SIREN 833 611 742 | L’Annuaire des Entreprises",
+      "published": "2017-11-20",
+      "quote": "La société GITGUARDIAN (GITGUARDIAN) a été créée le 20 novembre 2017, il y a 9 ans."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: 2017-11-27"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006651,
+  "linkup": 0.005,
+  "model": 0.001651
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 10666,
+  "outputTokens": 1169
+ },
+ "seconds": 7.27,
+ "trace": "results/linkup-v2/low/traces/20261220-201306-d94dd2",
+ "error": null
+}

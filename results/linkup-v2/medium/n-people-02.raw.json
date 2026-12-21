@@ -1,0 +1,240 @@
+{
+ "id": "20261220-201706-d6528d",
+ "query": "For each person, find where they work now and their current job title.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Matt Talley (formerly at AtkinsRéalis) now works at Michael Baker International as President of Federal & Government Services. Jayant Sonsurkar (formerly at Liquidity.io) now works at Foundation Source as Chief Information Security Officer. Melissa Jones (formerly at Cornerstone Building Brands) now works at Meteor Education as Chief Executive Officer. Ron Pascuzzi (formerly at Zycus) now works at Syspro as Chief Customer Advisory Services Officer.",
+  "structured": {
+   "rows": [
+    {
+     "person": "Matt Talley",
+     "previously_at": "AtkinsRéalis",
+     "current_employer": "Michael Baker International",
+     "current_title": "President of Federal & Government Services"
+    },
+    {
+     "person": "Jayant Sonsurkar",
+     "previously_at": "Liquidity.io",
+     "current_employer": "Foundation Source",
+     "current_title": "Chief Information Security Officer"
+    },
+    {
+     "person": "Melissa Jones",
+     "previously_at": "Cornerstone Building Brands",
+     "current_employer": "Meteor Education",
+     "current_title": "Chief Executive Officer"
+    },
+    {
+     "person": "Ron Pascuzzi",
+     "previously_at": "Zycus",
+     "current_employer": "Syspro",
+     "current_title": "Chief Customer Advisory Services Officer"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://finance.yahoo.com/small-business/articles/michael-baker-international-names-matt-145100570.html",
+      "title": "Michael Baker International Names Matt Talley President of Federal & Government Services",
+      "published": "2026-12-17",
+      "quote": "Mr. Talley joins Michael Baker from AtkinsRéalis, where he served as Senior Vice President and Market Director, Resilience & Emergency Management."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/michael-baker-international-names-matt-talley-president-of-federal--government-services-302970900.html",
+      "title": "Michael Baker International Names Matt Talley President of Federal & Government Services",
+      "published": "2026-12-17",
+      "quote": "Matt Talley, JD, PMP, joined Michael Baker International as President, Federal & Government Services in December 2026 (image courtesy of Michael Baker International) Mr. Talley brings more than 25 years of leadership experience spanning government contracting, infrastructure, disaster recovery and public-sector modernization."
+     },
+     {
+      "url": "https://www.citybiz.co/article/948841/michael-baker-international-appoints-matt-talley-as-president-of-federal-government-services/",
+      "title": "Michael Baker International Appoints Matt Talley as President of Federal & Government Services | citybiz",
+      "published": "2026-12-17",
+      "quote": "Michael Baker International has appointed Matt Talley as President of Federal & Government Services to lead the business's strategic direction and expand the company's presence across federal, defense, civilian, intelligence, and state and local government markets."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://www.cisotribune.com/moves/foundation-source-jayant-sonsurkar",
+      "title": "Jayant Sonsurkar named CISO of Foundation Source (Dec 2026)",
+      "published": "2026-12-17",
+      "quote": "Jayant Sonsurkar is the Chief Information Security Officer of Foundation Source."
+     },
+     {
+      "url": "https://foundationsource.com/newsroom/press-releases/foundation-source-names-jayant-sonsurkar-chief-information-security-officer/",
+      "title": "Foundation Source Names Jayant Sonsurkar Chief Information Security Officer - Foundation Source",
+      "published": "2026-12-17",
+      "quote": "today announced the appointment of [Jayant Sonsurkar](https://foundationsource.com/team/jayant-sonsurkar/) as Chief Information Security Officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://www.cisotribune.com/moves/foundation-source-jayant-sonsurkar",
+      "title": "Jayant Sonsurkar named CISO of Foundation Source (Dec 2026)",
+      "published": "2026-12-17",
+      "quote": "Foundation Source announced the appointment of Jayant Sonsurkar as Chief Information Security Officer on December 17, 2026."
+     },
+     {
+      "url": "https://foundationsource.com/newsroom/press-releases/foundation-source-names-jayant-sonsurkar-chief-information-security-officer/",
+      "title": "Foundation Source Names Jayant Sonsurkar Chief Information Security Officer - Foundation Source",
+      "published": "2026-12-17",
+      "quote": "As Chief Information Security Officer, Mr. Sonsurkar will report to Chief Technology Officer Manu Sood and lead Foundation Source’s information security strategy, governance, risk management and compliance, as well as its cybersecurity operations."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://finance.yahoo.com/small-business/articles/meteor-education-appoints-melissa-jones-190000768.html",
+      "title": "Meteor Education Appoints Melissa Jones as Chief Executive Officer",
+      "published": "2026-12-16",
+      "quote": "GAINESVILLE, Fla., Dec. 16, 2026 /PRNewswire/ -- Meteor Education, a leading provider of innovative learning environments and education solutions, today announced the appointment of Melissa Jones as Chief Executive Officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; ruled out: Cornerstone Building Brands"
+   },
+   {
+    "field": "rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://finance.yahoo.com/small-business/articles/meteor-education-appoints-melissa-jones-190000768.html",
+      "title": "Meteor Education Appoints Melissa Jones as Chief Executive Officer",
+      "published": "2026-12-16",
+      "quote": "GAINESVILLE, Fla., Dec. 16, 2026 /PRNewswire/ -- Meteor Education, a leading provider of innovative learning environments and education solutions, today announced the appointment of Melissa Jones as Chief Executive Officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: President, Surface Solutions"
+   },
+   {
+    "field": "rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://www.machinery.co.uk/content/news/ron-pascuzzi-appointed-syspro-s-chief-customer-advisory-services-officer",
+      "title": "Syspro appoints Ron Pascuzzi to executive committee role - Machinery",
+      "published": "2026-12-17",
+      "quote": "[Syspro](https://www.syspro.com/) has appointed Ron Pascuzzi as its chief customer advisory services officer, a newly created executive role focused on delivering outcome-driven services for industrial AI."
+     },
+     {
+      "url": "https://finance.yahoo.com/technology/ai/articles/syspro-appoints-ron-pascuzzi-lead-140000507.html",
+      "title": "Syspro Appoints Ron Pascuzzi to Lead Outcome-Driven Services for Industrial AI",
+      "published": "2026-12-16",
+      "quote": "Syspro, the industrial AI company for manufacturing and distribution, today appointed Ron Pascuzzi as Chief Customer Advisory Services Officer to accelerate how manufacturers and distributors turn ERP and industrial AI investments into measurable operational improvements."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://www.machinery.co.uk/content/news/ron-pascuzzi-appointed-syspro-s-chief-customer-advisory-services-officer",
+      "title": "Syspro appoints Ron Pascuzzi to executive committee role - Machinery",
+      "published": "2026-12-17",
+      "quote": "[Syspro](https://www.syspro.com/) has appointed Ron Pascuzzi as its chief customer advisory services officer, a newly created executive role focused on delivering outcome-driven services for industrial AI."
+     },
+     {
+      "url": "https://finance.yahoo.com/technology/ai/articles/syspro-appoints-ron-pascuzzi-lead-140000507.html",
+      "title": "Syspro Appoints Ron Pascuzzi to Lead Outcome-Driven Services for Industrial AI",
+      "published": "2026-12-16",
+      "quote": "Syspro, the industrial AI company for manufacturing and distribution, today appointed Ron Pascuzzi as Chief Customer Advisory Services Officer to accelerate how manufacturers and distributors turn ERP and industrial AI investments into measurable operational improvements."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.065653,
+  "linkup": 0.035,
+  "model": 0.030653
+ },
+ "usage": {
+  "searches": 7,
+  "fetches": 1,
+  "rounds": 2,
+  "modelCalls": 10,
+  "inputTokens": 69304,
+  "outputTokens": 7054
+ },
+ "seconds": 23.68,
+ "trace": "results/linkup-v2/medium/traces/20261220-201706-d6528d",
+ "error": null
+}

@@ -1,0 +1,51 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "n-traps-02",
+ "status": "completed",
+ "structured": {
+  "name": "Brian Halligan",
+  "start_date": null
+ },
+ "text": "The current CEO of HubSpot, Inc. is Brian Halligan. No answer was found for the date he took up the role, because no page supported a value for it.",
+ "fields": {
+  "name": {
+   "value": "Brian Halligan",
+   "confidence": "high",
+   "citations": [
+    "https://www.hubspot.com/company-news/leadership-transition",
+    "https://ir.hubspot.com/governance/management"
+   ],
+   "granularity": "field"
+  },
+  "start_date": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  }
+ },
+ "cost": 0.0084,
+ "seconds": 15.51,
+ "raw_path": "results/linkup-v2/low/n-traps-02.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201657-da2c42",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 2,
+   "rounds": 2,
+   "modelCalls": 5,
+   "inputTokens": 17908,
+   "outputTokens": 1219
+  },
+  "cost_split": {
+   "total": 0.0084,
+   "linkup": 0.006,
+   "model": 0.0024
+  },
+  "agent_status": "completed"
+ }
+}

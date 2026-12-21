@@ -1,0 +1,193 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-enrich-07",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "L'Oréal",
+    "chief_executive": "Nicolas Hieronimus",
+    "head_office_city": "Clichy"
+   },
+   {
+    "company": "Carrefour",
+    "chief_executive": "Alexandre Bompard",
+    "head_office_city": null
+   },
+   {
+    "company": "Pernod Ricard",
+    "chief_executive": "Alexandre Ricard",
+    "head_office_city": null
+   },
+   {
+    "company": "Axa",
+    "chief_executive": "Thomas Buberl",
+    "head_office_city": null
+   },
+   {
+    "company": "Stellantis",
+    "chief_executive": "Antonio Filosa",
+    "head_office_city": null
+   },
+   {
+    "company": "Michelin",
+    "chief_executive": "Florent Menegaux",
+    "head_office_city": null
+   }
+  ]
+ },
+ "text": "L'Oréal: CEO Nicolas Hieronimus, head office in Clichy (confirmed). Pernod Ricard: CEO Alexandre Ricard (confirmed), but no source supported its head office city. Axa: CEO Thomas Buberl (confirmed), but no source supported its head office city. Carrefour: CEO Alexandre Bompard is unconfirmed (medium confidence, support undated or older than 12 months), and no source supported its head office city. Stellantis: CEO Antonio Filosa is unconfirmed (medium confidence, support undated or older than 12 months), and no source supported its head office city. Michelin: CEO Florent Menegaux is unconfirmed (medium confidence, support undated or older than 12 months), and no source supported its head office city.",
+ "fields": {
+  "rows[0].company": {
+   "value": "L'Oréal",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Nicolas Hieronimus",
+   "confidence": "high",
+   "citations": [
+    "https://www.unifygtm.com/insights/executives/l-oreal-ceo",
+    "https://simplywall.st/stocks/us/household/otc-lrlc.y/loreal/management"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Clichy",
+   "confidence": "high",
+   "citations": [
+    "https://www.loreal.com/-/media/project/loreal/brand-sites/corp/master/lcorp/press-releases/group/2025/loreal-executive-committee-nominations/pr-loreal--executive-committee-nominations.pdf?rev=98cee9d58539473cae448fb853162e11",
+    "https://www.unifygtm.com/insights/executives/l-oreal-ceo"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Carrefour",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Alexandre Bompard",
+   "confidence": "medium",
+   "citations": [
+    "https://www.carrefour.com/en/group/governance"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].company": {
+   "value": "Pernod Ricard",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Alexandre Ricard",
+   "confidence": "high",
+   "citations": [
+    "https://www.pernod-ricard.com/en/media/pernod-ricard-capital-markets-day"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].company": {
+   "value": "Axa",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Thomas Buberl",
+   "confidence": "high",
+   "citations": [
+    "https://www.axa.com/en/about-us/Legal-Information",
+    "https://axafoundation.org/en/about-foundation"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].company": {
+   "value": "Stellantis",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Antonio Filosa",
+   "confidence": "medium",
+   "citations": [
+    "https://www.stellantis.com/en/news/press-releases/2026/april/results-of-the-stellantis-2026-annual-general-meeting",
+    "https://finance.yahoo.com/economy/policy/articles/stellantis-boss-antonio-filosa-head-174000909.html",
+    "https://evmagz.com/antonio-filosa-begins-tenure-as-stellantis-ceo-announces-new-executive-team/"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].company": {
+   "value": "Michelin",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Florent Menegaux",
+   "confidence": "medium",
+   "citations": [
+    "https://www.michelin.com/en/group"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  }
+ },
+ "cost": 0.019493,
+ "seconds": 19.1,
+ "raw_path": "results/linkup-v2/low/h-enrich-07.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201520-b986c2",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 24669,
+   "outputTokens": 4052
+  },
+  "cost_split": {
+   "total": 0.019493,
+   "linkup": 0.015,
+   "model": 0.004493
+  },
+  "agent_status": "completed"
+ }
+}

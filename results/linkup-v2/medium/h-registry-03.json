@@ -1,0 +1,65 @@
+{
+ "system": "linkup-v2",
+ "effort": "medium",
+ "task_id": "h-registry-03",
+ "status": "completed",
+ "structured": {
+  "siren": "438 791 899",
+  "registered_office_postal_code": "75009",
+  "creation_date": "2001-08-01"
+ },
+ "text": "The French company ITEN has SIREN number 438 791 899, its registered office (siège social) has postal code 75009, and its creation date (date d'immatriculation or date de création) is 2001-08-01.",
+ "fields": {
+  "siren": {
+   "value": "438 791 899",
+   "confidence": "high",
+   "citations": [
+    "https://www.societe.com/societe/iten-438791899.html",
+    "https://app.dataprospects.fr/entreprises/ITEN/438791899"
+   ],
+   "granularity": "field"
+  },
+  "registered_office_postal_code": {
+   "value": "75009",
+   "confidence": "high",
+   "citations": [
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/iten-438791899",
+    "https://www.societe.com/societe/iten-438791899.html",
+    "https://app.dataprospects.fr/entreprises/ITEN/438791899"
+   ],
+   "granularity": "field"
+  },
+  "creation_date": {
+   "value": "2001-08-01",
+   "confidence": "high",
+   "citations": [
+    "https://www.infogreffe.fr/entreprise/c07767d9-e4eb-4f4f-9ec7-02f7d85e1c28",
+    "https://www.verif.com/en/company/ITEN-68d9d0c212992303388e6e82/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.036425,
+ "seconds": 20.52,
+ "raw_path": "results/linkup-v2/medium/h-registry-03.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-v2/medium/traces/20261220-201321-1ce7e5",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 5,
+   "rounds": 3,
+   "modelCalls": 11,
+   "inputTokens": 50659,
+   "outputTokens": 2416
+  },
+  "cost_split": {
+   "total": 0.036425,
+   "linkup": 0.015,
+   "model": 0.021425
+  },
+  "agent_status": "completed"
+ }
+}

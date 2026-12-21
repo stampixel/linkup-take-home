@@ -1,0 +1,193 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "n-enrich-01",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Deutsche Telekom",
+    "chief_executive": null,
+    "head_office_city": "Bonn"
+   },
+   {
+    "company": "Mercedes-Benz Group",
+    "chief_executive": "Ola Källenius",
+    "head_office_city": "Stuttgart"
+   },
+   {
+    "company": "Commerzbank",
+    "chief_executive": "Bettina Orlopp",
+    "head_office_city": "Frankfurt/Main"
+   },
+   {
+    "company": "Deutsche Börse",
+    "chief_executive": "Stephan Leithner",
+    "head_office_city": "Frankfurt"
+   },
+   {
+    "company": "Allianz",
+    "chief_executive": null,
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Bayer",
+    "chief_executive": null,
+    "head_office_city": null
+   }
+  ]
+ },
+ "text": "Ola Källenius is confirmed as chief executive of Mercedes-Benz Group, and Frankfurt is confirmed as the head office city of Deutsche Börse. Bonn (Deutsche Telekom), Stuttgart (Mercedes-Benz Group), Frankfurt/Main (Commerzbank) and Munich (Allianz) are head office cities found in only one unofficial source each, at medium confidence, so they are uncertain. Bettina Orlopp as Commerzbank chief executive is likewise from one unofficial source at medium confidence. Stephan Leithner as Deutsche Börse chief executive is uncertain because the supporting source is undated or older than 12 months. No chief executive was found for Deutsche Telekom, Allianz or Bayer, and no head office city was found for Bayer, because no page supported a value for these questions.",
+ "fields": {
+  "rows[0].company": {
+   "value": "Deutsche Telekom",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].head_office_city": {
+   "value": "Bonn",
+   "confidence": "medium",
+   "citations": [
+    "https://tracxn.com/d/companies/deutsche-telekom/__DI7vlnktRFEaY0oEGzooLRIf9QosgwHWoYhjfX2TV70"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Mercedes-Benz Group",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Ola Källenius",
+   "confidence": "high",
+   "citations": [
+    "https://group.mercedes-benz.com/company/corporate-governance/board-of-management/bom-changes-2027.html",
+    "https://www.handelsblatt.com/themen/ola-kaellenius"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Stuttgart",
+   "confidence": "medium",
+   "citations": [
+    "https://finwire.io/news/business-news/mercedes-benz-ceo-rejects-trump-admin-pitch-to-move-headquarters-to-us-report"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Commerzbank",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Bettina Orlopp",
+   "confidence": "medium",
+   "citations": [
+    "https://www.commerzbank.de/group/newsroom/press-releases/leadership-transition.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Frankfurt/Main",
+   "confidence": "medium",
+   "citations": [
+    "https://www.commerzbank.de/group/who-we-are/management/board-of-management/cv-seats/orlopp-bettina-cv.pdf"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "Deutsche Börse",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Stephan Leithner",
+   "confidence": "medium",
+   "citations": [
+    "https://www.deutsche-boerse.com/dbg-de/media/news-stories/media-releases/Dr.-Stephan-Leithner-wird-Vorstandsvorsitzender-der-Deutsche-B-rse-AG-3879584",
+    "https://tvinvestment.ch/koepfe/stephan-leithner.html",
+    "https://www.wiwo.de/unternehmen/banken/frankfurter-boersenbetreiber-deutsche-boerse-mit-neuem-co-vorstandschef/30016434.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Frankfurt",
+   "confidence": "high",
+   "citations": [
+    "https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/J-rg-Pietzner-to-Leave-Deutsche-B-rse-Group-5634108"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Allianz",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].head_office_city": {
+   "value": "Munich",
+   "confidence": "medium",
+   "citations": [
+    "https://www.reinsurancene.ws/allianz-se-announces-board-of-management-changes-ahead-of-2027-transition/"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Bayer",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].head_office_city": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  }
+ },
+ "cost": 0.019724,
+ "seconds": 18.97,
+ "raw_path": "/Users/bourrasque/Documents/linkup-take-home/results/linkup/low/n-enrich-01.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "/Users/bourrasque/Documents/linkup-take-home/results/linkup/low/traces/20261220-201632-8d7318",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 27334,
+   "outputTokens": 3982
+  },
+  "cost_split": {
+   "total": 0.019724,
+   "linkup": 0.015,
+   "model": 0.004724
+  },
+  "agent_status": "completed"
+ }
+}

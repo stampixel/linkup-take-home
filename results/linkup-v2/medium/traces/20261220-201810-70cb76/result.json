@@ -1,0 +1,66 @@
+{
+ "id": "20261220-201810-70cb76",
+ "query": "Who is the current Chief Executive Officer of HubSpot, and on what date did they take up the role?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "The current CEO of HubSpot is Brian Halligan, who took up the role on November 12, 2026. Both facts were confirmed by checking their sources.",
+  "structured": {
+   "name": "Brian Halligan",
+   "start_date": "November 12, 2026"
+  },
+  "grounding": [
+   {
+    "field": "name",
+    "citations": [
+     {
+      "url": "https://www.hubspot.com/company-news/leadership-transition",
+      "title": "HubSpot Announces Leadership Transition: Co-Founder Brian Halligan Returns as Chief Executive Officer to Lead a Refounding of the Company; Karen Burgess Named Next Chief Financial Officer",
+      "published": "2026-11-12",
+      "quote": "The company's Board of Directors has appointed co-founder Brian Halligan as Chief Executive Officer, effective the same day."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "start_date",
+    "citations": [
+     {
+      "url": "https://au.marketscreener.com/news/hubspot-inc-announces-ceo-changes-effective-november-12-2026-ce785ed9dc8af624",
+      "title": "HubSpot, Inc. Announces CEO Changes, Effective November 12, 2026 | MarketScreener Australia",
+      "published": "2026-11-12",
+      "quote": "The company?s Board of Directors appointed Brian Halligan as Chief Executive Officer, effective November 12, 2026."
+     },
+     {
+      "url": "https://www.citybiz.co/article/932539/hubspot-co-founder-brian-halligan-returns-as-ceo-karen-burgess-named-cfo-successor/",
+      "title": "HubSpot Co-Founder Brian Halligan Returns as CEO, Karen Burgess Named CFO Successor | citybiz",
+      "published": "2026-11-12",
+      "quote": "HubSpot, Inc](http://www.hubspot.com). (NYSE: HUBS) has appointed co-founder **Brian Halligan** as Chief Executive Officer, effective November 12, 2026, succeeding **Yamini Rangan** as the software company prepares for a broad transformation centered on artificial intelligence."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.0113,
+  "linkup": 0.005,
+  "model": 0.0063
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 11544,
+  "outputTokens": 1098
+ },
+ "seconds": 7.75,
+ "trace": "results/linkup-v2/medium/traces/20261220-201810-70cb76",
+ "error": null
+}

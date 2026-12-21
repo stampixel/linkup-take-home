@@ -1,0 +1,166 @@
+{
+ "id": "20261220-201527-97a254",
+ "query": "List every laureate of the 2026 Kyoto Prize, with the field in which each was awarded (for example 'Electronics' within Advanced Technology).",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Three 2026 Kyoto Prize laureates are confirmed: Tsutomu Miyasaka in Electronics (Advanced Technology), Farooq Azam in Biological Sciences (Basic Sciences), and Laurie Anderson in Music (Arts and Philosophy). The facts checked do not establish whether this is the complete list of 2026 laureates, so the full list remains unverified.",
+  "structured": {
+   "laureates": [
+    {
+     "name": "Tsutomu Miyasaka",
+     "field": "Electronics (Advanced Technology)"
+    },
+    {
+     "name": "Farooq Azam",
+     "field": "Biological Sciences (Basic Sciences)"
+    },
+    {
+     "name": "Laurie Anderson",
+     "field": "Music (Arts and Philosophy)"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "laureates[0].name",
+    "citations": [
+     {
+      "url": "https://www.kyotoprize.org/en/laureates/",
+      "title": "Laureates | Kyoto Prize",
+      "published": null,
+      "quote": "Tsutomu Miyasaka\n\nChemist2026\n\n\\[Electronics\\]"
+     },
+     {
+      "url": "https://www.kyotoprize.ox.ac.uk/",
+      "title": "Homepage | Kyoto Prize at Oxford",
+      "published": null,
+      "quote": "The Inamori Foundation is pleased to present the 2026 Kyoto Prize in Advanced Technology to Tsutomu Miyasaka."
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "laureates[0].field",
+    "citations": [
+     {
+      "url": "https://kyotoprize-us.org/news/2026-kyoto-prize-laureates-pwkxg",
+      "title": "Inamori Foundation Announces 2026 Kyoto Prize Laureates — Kyoto Prize Symposium",
+      "published": "2026-06-21",
+      "quote": "Tsutomu Miyasaka will receive the Kyoto Prize in Advanced Technology, specifically in the field of Electronics for his contributions to…"
+     },
+     {
+      "url": "https://www.kyotoprize.org/en/laureates-yearly",
+      "title": "Laureates by Years | Kyoto Prize",
+      "published": null,
+      "quote": "41st (2026): - Tsutomu Miyasaka/ Chemist Advanced Technology Electronics Farooq Azam/ Marine Microbiologist Basic Sciences Biological Sciences"
+     },
+     {
+      "url": "https://uk.kyocera.com/news/2026/06/19120334.html",
+      "title": "Announcement of the 2026 Kyoto Prize laureates | News | KYOCERA United Kingdom",
+      "published": null,
+      "quote": "## **Advanced technology: Tsutomu Miyasaka**"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "laureates[1].name",
+    "citations": [
+     {
+      "url": "https://www.kyotoprize.org/en/laureates/",
+      "title": "Laureates | Kyoto Prize",
+      "published": null,
+      "quote": "Farooq Azam\n\nMarine Microbiologist2026\n\n\\[Biological Sciences\\]"
+     },
+     {
+      "url": "https://www.kyotoprize.ox.ac.uk/",
+      "title": "Homepage | Kyoto Prize at Oxford",
+      "published": "2025-05-07",
+      "quote": "The Inamori Foundation is pleased to present the 2026 Kyoto Prize in Basic Sciences to Farooq Azam. ..."
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "laureates[1].field",
+    "citations": [
+     {
+      "url": "https://kyotoprize-us.org/news/2026-kyoto-prize-laureates-pwkxg",
+      "title": "Inamori Foundation Announces 2026 Kyoto Prize Laureates — Kyoto Prize Symposium",
+      "published": "2026-06-21",
+      "quote": "Farooq Azam will receive the Kyoto Prize in Basic Sciences, specifically in the field of Biological Sciences, for his pioneering work elucidating the “microbial loop,” which has influenced our understanding of the ocean’s role in sustaining life and regulating the planet."
+     },
+     {
+      "url": "https://www.kyotoprize.org/en/laureates-yearly",
+      "title": "Laureates by Years | Kyoto Prize",
+      "published": null,
+      "quote": "41st (2026): - Tsutomu Miyasaka/ Chemist Advanced Technology Electronics Farooq Azam/ Marine Microbiologist Basic Sciences Biological Sciences"
+     },
+     {
+      "url": "https://uk.kyocera.com/news/2026/06/19120334.html",
+      "title": "Announcement of the 2026 Kyoto Prize laureates | News | KYOCERA United Kingdom",
+      "published": null,
+      "quote": "## **Basic sciences: Farooq Azam**"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "laureates[2].name",
+    "citations": [
+     {
+      "url": "https://www.kyotoprize.org/en/laureates/",
+      "title": "Laureates | Kyoto Prize",
+      "published": null,
+      "quote": "Laurie Anderson\n\nMultimedia Artist2026\n\n\\[Music\\]"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "laureates[2].field",
+    "citations": [
+     {
+      "url": "https://kyotoprize-us.org/news/2026-kyoto-prize-laureates-pwkxg",
+      "title": "Inamori Foundation Announces 2026 Kyoto Prize Laureates — Kyoto Prize Symposium",
+      "published": "2026-06-21",
+      "quote": "Laurie Anderson will receive the Kyoto Prize in Arts and Philosophy, specifically in the field of Music, for her lifelong interdisciplinary pioneer whose performances merge her narrative voice, physical presence, and inventive electronic media."
+     },
+     {
+      "url": "https://uk.kyocera.com/news/2026/06/19120334.html",
+      "title": "Announcement of the 2026 Kyoto Prize laureates | News | KYOCERA United Kingdom",
+      "published": null,
+      "quote": "## **Arts and philosophy: Laurie Anderson  **"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.045346,
+  "linkup": 0.025,
+  "model": 0.020346
+ },
+ "usage": {
+  "searches": 4,
+  "fetches": 5,
+  "rounds": 2,
+  "modelCalls": 14,
+  "inputTokens": 77708,
+  "outputTokens": 4019
+ },
+ "seconds": 25.33,
+ "trace": "results/linkup-v2/medium/traces/20261220-201527-97a254",
+ "error": null
+}

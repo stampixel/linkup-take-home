@@ -1,0 +1,199 @@
+{
+ "id": "agent_run_56640b37103a4aedaeab6a396d666524",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Current roles were verified against recent employer announcements and leadership pages dated December 2026.",
+  "grounding": [
+   {
+    "field": "structured.rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://mbakerintl.com/about-us/who-we-are/matt-talley-jd-pmp/",
+      "title": "Matt Talley, JD, PMP - Michael Baker International"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://mbakerintl.com/about-us/who-we-are/matt-talley-jd-pmp/",
+      "title": "Matt Talley, JD, PMP - Michael Baker International"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://foundationsource.com/team/jayant-sonsurkar/",
+      "title": "Jayant Sonsurkar - Foundation Source"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://foundationsource.com/team/jayant-sonsurkar/",
+      "title": "Jayant Sonsurkar - Foundation Source"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/meteor-education-appoints-melissa-jones-as-chief-executive-officer-302969721.html",
+      "title": "Meteor Education Appoints Melissa Jones as Chief Executive Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/meteor-education-appoints-melissa-jones-as-chief-executive-officer-302969721.html",
+      "title": "Meteor Education Appoints Melissa Jones as Chief Executive Officer"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://www.syspro.com/press_release/syspro-appoints-ron-pascuzzi-to-lead-outcome-driven-services-for-industrial-ai/",
+      "title": "Syspro Appoints Ron Pascuzzi to Lead Outcome-Driven Services for Industrial AI"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://www.syspro.com/press_release/syspro-appoints-ron-pascuzzi-to-lead-outcome-driven-services-for-industrial-ai/",
+      "title": "Syspro Appoints Ron Pascuzzi to Lead Outcome-Driven Services for Industrial AI"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "person": "Matt Talley",
+     "current_title": "President, Federal & Government Services",
+     "previously_at": "AtkinsRéalis",
+     "current_employer": "Michael Baker International"
+    },
+    {
+     "person": "Jayant Sonsurkar",
+     "current_title": "Chief Information Security Officer (CISO)",
+     "previously_at": "Liquidity.io",
+     "current_employer": "Foundation Source"
+    },
+    {
+     "person": "Melissa Jones",
+     "current_title": "Chief Executive Officer",
+     "previously_at": "Cornerstone Building Brands",
+     "current_employer": "Meteor Education"
+    },
+    {
+     "person": "Ron Pascuzzi",
+     "current_title": "Chief Customer Advisory Services Officer",
+     "previously_at": "Zycus",
+     "current_employer": "Syspro"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "person": "Matt Talley",
+     "previously_at": "AtkinsRéalis"
+    },
+    {
+     "person": "Jayant Sonsurkar",
+     "previously_at": "Liquidity.io"
+    },
+    {
+     "person": "Melissa Jones",
+     "previously_at": "Cornerstone Building Brands"
+    },
+    {
+     "person": "Ron Pascuzzi",
+     "previously_at": "Zycus"
+    }
+   ]
+  },
+  "query": "For each person, find where they work now and their current job title.",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "rows"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "person",
+       "previously_at",
+       "current_employer",
+       "current_title"
+      ],
+      "properties": {
+       "person": {
+        "type": "string"
+       },
+       "current_title": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "previously_at": {
+        "type": "string"
+       },
+       "current_employer": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T01:16:24.070Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T01:16:58.320Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

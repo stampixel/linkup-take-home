@@ -1,0 +1,43 @@
+{
+ "system": "linkup-v2",
+ "effort": "medium",
+ "task_id": "n-traps-01",
+ "status": "completed",
+ "structured": {
+  "purchase_price": null
+ },
+ "text": "The purchase price is unknown: no answer was found for how much Global Ordnance Holdings paid to acquire AG3 Labs. The question was ruled out as 'not disclosed' by newer evidence, and no other value was found, so the amount cannot be stated from the available research.",
+ "fields": {
+  "purchase_price": {
+   "value": null,
+   "confidence": null,
+   "citations": [
+    "https://www.army-technology.com/news/global-ordnance-holdings-ag3-labs/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.065447,
+ "seconds": 23.43,
+ "raw_path": "results/linkup-v2/medium/n-traps-01.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup-v2/medium/traces/20261220-201759-74dc42",
+  "schema_valid": true,
+  "usage": {
+   "searches": 5,
+   "fetches": 8,
+   "rounds": 4,
+   "modelCalls": 18,
+   "inputTokens": 90792,
+   "outputTokens": 3781
+  },
+  "cost_split": {
+   "total": 0.065447,
+   "linkup": 0.033,
+   "model": 0.032447
+  },
+  "agent_status": "completed"
+ }
+}

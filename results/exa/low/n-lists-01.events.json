@@ -1,0 +1,301 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_c23bb362e1bc4a719010b5e2e43c3318",
+   "status": "queued",
+   "createdAt": "2026-12-21T01:16:17.885Z"
+  },
+  "t": 0.399
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_c23bb362e1bc4a719010b5e2e43c3318",
+   "status": "running"
+  },
+  "t": 0.399
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_c23bb362e1bc4a719010b5e2e43c3318_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "9d8d5f3a-1fd6-43a5-9d8f-e9666e9e1b69",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_c23bb362e1bc4a719010b5e2e43c3318",
+   "output_index": 0
+  },
+  "t": 3.459
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_c23bb362e1bc4a719010b5e2e43c3318_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_c23bb362e1bc4a719010b5e2e43c3318",
+   "output_index": 0
+  },
+  "t": 3.459
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ruby-lang.org/en/news/2025/12/25/ruby-4-0-0-released/",
+    "title": "Ruby 4.0.0 Released | Ruby",
+    "callId": "9d8d5f3a-1fd6-43a5-9d8f-e9666e9e1b69"
+   }
+  },
+  "t": 3.459
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ruby-lang.org/en/downloads/releases/",
+    "title": "Ruby Releases | Ruby",
+    "callId": "9d8d5f3a-1fd6-43a5-9d8f-e9666e9e1b69"
+   }
+  },
+  "t": 3.459
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ruby-lang.org/en/news/2026/01/13/ruby-4-0-1-released/",
+    "title": "Ruby 4.0.1 Released | Ruby",
+    "callId": "9d8d5f3a-1fd6-43a5-9d8f-e9666e9e1b69"
+   }
+  },
+  "t": 3.459
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ruby-lang.org/en/news/2026/03/16/ruby-4-0-2-released/",
+    "title": "Ruby 4.0.2 Released | Ruby",
+    "callId": "9d8d5f3a-1fd6-43a5-9d8f-e9666e9e1b69"
+   }
+  },
+  "t": 3.459
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://github.com/ruby/ruby/releases/tag/v4.0.0",
+    "title": "4.0.0",
+    "callId": "9d8d5f3a-1fd6-43a5-9d8f-e9666e9e1b69"
+   }
+  },
+  "t": 3.459
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://github.com/ruby/www.ruby-lang.org/blob/master/_data/releases.yml",
+    "title": "_data/releases.yml",
+    "callId": "9d8d5f3a-1fd6-43a5-9d8f-e9666e9e1b69"
+   }
+  },
+  "t": 3.459
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ruby-lang.org/en/downloads/branches/",
+    "title": "Ruby Maintenance Branches | Ruby",
+    "callId": "9d8d5f3a-1fd6-43a5-9d8f-e9666e9e1b69"
+   }
+  },
+  "t": 3.459
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://aidb.si/d/ruby-releases.html",
+    "title": "Ruby programming language releases — AIDb",
+    "callId": "9d8d5f3a-1fd6-43a5-9d8f-e9666e9e1b69"
+   }
+  },
+  "t": 3.459
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://git.ruby-lang.org/ruby.git/refs/tags",
+    "title": "ruby.git - The Ruby Programming Language",
+    "callId": "9d8d5f3a-1fd6-43a5-9d8f-e9666e9e1b69"
+   }
+  },
+  "t": 3.459
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://github.com/ruby/ruby/releases",
+    "title": "Releases · ruby/ruby · GitHub",
+    "callId": "9d8d5f3a-1fd6-43a5-9d8f-e9666e9e1b69"
+   }
+  },
+  "t": 3.459
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "9d8d5f3a-1fd6-43a5-9d8f-e9666e9e1b69"
+  },
+  "t": 3.46
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Ruby 4.0 release dates and patches",
+   "tool": "search",
+   "callId": "9d8d5f3a-1fd6-43a5-9d8f-e9666e9e1b69"
+  },
+  "t": 3.46
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_c23bb362e1bc4a719010b5e2e43c3318",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Ruby 4.0 had 11 stable releases published by 20 December 2026: the initial 4.0.0 release on 25 December 2025, followed by patch releases 4.0.1 through 4.0.10 through 18 November 2026. Previews and release candidates are excluded.",
+    "grounding": [
+     {
+      "field": "structured.releases",
+      "citations": [
+       {
+        "url": "https://www.ruby-lang.org/en/downloads/releases/",
+        "title": "Ruby Releases | Ruby"
+       },
+       {
+        "url": "https://github.com/ruby/www.ruby-lang.org/blob/master/_data/releases.yml",
+        "title": "_data/releases.yml"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "releases": [
+      {
+       "version": "4.0.0",
+       "release_date": "2025-12-25"
+      },
+      {
+       "version": "4.0.1",
+       "release_date": "2026-01-13"
+      },
+      {
+       "version": "4.0.2",
+       "release_date": "2026-03-16"
+      },
+      {
+       "version": "4.0.3",
+       "release_date": "2026-04-21"
+      },
+      {
+       "version": "4.0.4",
+       "release_date": "2026-05-11"
+      },
+      {
+       "version": "4.0.5",
+       "release_date": "2026-05-20"
+      },
+      {
+       "version": "4.0.6",
+       "release_date": "2026-07-14"
+      },
+      {
+       "version": "4.0.7",
+       "release_date": "2026-09-15"
+      },
+      {
+       "version": "4.0.8",
+       "release_date": "2026-10-22"
+      },
+      {
+       "version": "4.0.9",
+       "release_date": "2026-10-23"
+      },
+      {
+       "version": "4.0.10",
+       "release_date": "2026-11-18"
+      }
+     ]
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "List every release of Ruby 4.0 published up to 20 December 2026 (4.0.0 and all of its later patch releases; exclude previews and release candidates), with the release date of each.",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "releases"
+     ],
+     "properties": {
+      "releases": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "version",
+         "release_date"
+        ],
+        "properties": {
+         "version": {
+          "type": "string"
+         },
+         "release_date": {
+          "type": [
+           "string",
+           "null"
+          ],
+          "description": "Release date, YYYY-MM-DD"
+         }
+        }
+       },
+       "maxItems": 12
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T01:16:17.885Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T01:16:22.009Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 4.597
+ }
+]

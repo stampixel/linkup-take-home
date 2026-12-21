@@ -1,0 +1,175 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "n-people-02",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "person": "Matt Talley",
+    "previously_at": "AtkinsRéalis",
+    "current_employer": "Michael Baker International",
+    "current_title": "President, Federal & Government Services"
+   },
+   {
+    "person": "Jayant Sonsurkar",
+    "previously_at": "Liquidity.io",
+    "current_employer": "Foundation Source",
+    "current_title": "Chief Information Security Officer"
+   },
+   {
+    "person": "Melissa Jones",
+    "previously_at": "Cornerstone Building Brands",
+    "current_employer": "Meteor Education",
+    "current_title": "Chief Executive Officer"
+   },
+   {
+    "person": "Ron Pascuzzi",
+    "previously_at": "Zycus",
+    "current_employer": "Syspro",
+    "current_title": "Chief Customer Advisory Services Officer"
+   }
+  ]
+ },
+ "text": "Matt Talley, formerly of AtkinsRéalis, now works at Michael Baker International as President, Federal & Government Services. Jayant Sonsurkar, formerly of Liquidity.io, now works at Foundation Source as Chief Information Security Officer. Melissa Jones, formerly of Cornerstone Building Brands, now works at Meteor Education as Chief Executive Officer. For Ron Pascuzzi, formerly of Zycus, one unofficial source reports he works at Syspro as Chief Customer Advisory Services Officer, but this is only medium confidence because it rests on a single unofficial source.",
+ "fields": {
+  "rows[0].person": {
+   "value": "Matt Talley",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].previously_at": {
+   "value": "AtkinsRéalis",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].current_employer": {
+   "value": "Michael Baker International",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/michael-baker-international-names-matt-talley-president-of-federal--government-services-302970900.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].current_title": {
+   "value": "President, Federal & Government Services",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/michael-baker-international-names-matt-talley-president-of-federal--government-services-302970900.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].person": {
+   "value": "Jayant Sonsurkar",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].previously_at": {
+   "value": "Liquidity.io",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].current_employer": {
+   "value": "Foundation Source",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/foundation-source-names-jayant-sonsurkar-chief-information-security-officer-302969915.html",
+    "https://www.cisotribune.com/moves/foundation-source-jayant-sonsurkar",
+    "https://foundationsource.com/team/jayant-sonsurkar/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].current_title": {
+   "value": "Chief Information Security Officer",
+   "confidence": "high",
+   "citations": [
+    "https://www.cisotribune.com/moves/foundation-source-jayant-sonsurkar",
+    "https://foundationsource.com/team/jayant-sonsurkar/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].person": {
+   "value": "Melissa Jones",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].previously_at": {
+   "value": "Cornerstone Building Brands",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].current_employer": {
+   "value": "Meteor Education",
+   "confidence": "high",
+   "citations": [
+    "https://finance.yahoo.com/small-business/articles/meteor-education-appoints-melissa-jones-190000768.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].current_title": {
+   "value": "Chief Executive Officer",
+   "confidence": "high",
+   "citations": [
+    "https://finance.yahoo.com/small-business/articles/meteor-education-appoints-melissa-jones-190000768.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].person": {
+   "value": "Ron Pascuzzi",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].previously_at": {
+   "value": "Zycus",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].current_employer": {
+   "value": "Syspro",
+   "confidence": "medium",
+   "citations": [
+    "https://www.syspro.com/press_release/syspro-appoints-ron-pascuzzi-to-lead-outcome-driven-services-for-industrial-ai/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].current_title": {
+   "value": "Chief Customer Advisory Services Officer",
+   "confidence": "medium",
+   "citations": [
+    "https://www.syspro.com/press_release/syspro-appoints-ron-pascuzzi-to-lead-outcome-driven-services-for-industrial-ai/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.01654,
+ "seconds": 19.47,
+ "raw_path": "/Users/bourrasque/Documents/linkup-take-home/results/linkup/low/n-people-02.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "/Users/bourrasque/Documents/linkup-take-home/results/linkup/low/traces/20261220-201612-69480d",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 31177,
+   "outputTokens": 4844
+  },
+  "cost_split": {
+   "total": 0.01654,
+   "linkup": 0.011,
+   "model": 0.00554
+  },
+  "agent_status": "completed"
+ }
+}

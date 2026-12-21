@@ -1,0 +1,53 @@
+{
+ "system": "exa",
+ "effort": "medium",
+ "task_id": "n-filings-01",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 4354000000,
+  "net_income_usd": 695000000,
+  "fiscal_quarter_end": "2026-10-31"
+ },
+ "text": "Intuit’s most recent fiscal quarter reported by November 30, 2026 was Q1 fiscal 2027, ended October 31, 2026. Total revenue was $4.354 billion and GAAP net income was $695 million.",
+ "fields": {
+  "revenue_usd": {
+   "value": 4354000000,
+   "confidence": "high",
+   "citations": [
+    "https://investors.intuit.com/news-events/press-releases/detail/1331/intuit-reports-first-quarter-results-and-enters-agreement-to-sell-mailchimp-to-bending-spoons"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 695000000,
+   "confidence": "high",
+   "citations": [
+    "https://investors.intuit.com/news-events/press-releases/detail/1331/intuit-reports-first-quarter-results-and-enters-agreement-to-sell-mailchimp-to-bending-spoons"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-10-31",
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/896878/000089687826000045/intu-20261031.htm"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.1,
+ "seconds": 17.187096083071083,
+ "raw_path": "results/exa/medium/n-filings-01.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_a49073e7357b4addb7ff175eff0ab74c",
+  "usage": {
+   "emails": 0,
+   "searches": 12,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.4
+  },
+  "events_path": "results/exa/medium/n-filings-01.events.json"
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "id": "20261220-201309-08248d",
+ "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company ITEN?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The SIREN number of ITEN is reported as 438 791 899, but this is uncertain: only one unofficial source supports it, so medium confidence. The postal code of its registered office (siège social) is confirmed as 75009. No answer can be given for the creation date, because no page supported a value for it.",
+  "structured": {
+   "siren": "438 791 899",
+   "registered_office_postal_code": "75009",
+   "creation_date": null
+  },
+  "grounding": [
+   {
+    "field": "siren",
+    "citations": [
+     {
+      "url": "https://www.pappers.fr/entreprise/iten-438791899",
+      "title": "Société ITEN (438791899) : Chiffre d'affaires, statuts, extrait d'immatriculation",
+      "published": null,
+      "quote": "SIREN :: 438 791 899 · SIRET (siège) :: 438 791 899 00026 · Forme juridique :: SARL, société à responsabilité limitée · Numéro de TVA :: FR58438791899"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "registered_office_postal_code",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/iten-438791899",
+      "title": "Société ITEN à 75009 PARIS - SIREN 438 791 899 | L’Annuaire des Entreprises",
+      "published": null,
+      "quote": "Son siège social est domicilié au 15 RUE TAITBOUT 75009 PARIS."
+     },
+     {
+      "url": "https://www.pappers.fr/entreprise/iten-438791899",
+      "title": "Société ITEN (438791899) : Chiffre d'affaires, statuts, extrait d'immatriculation",
+      "published": null,
+      "quote": "Adresse :: 15 RUE TAITBOUT, 75009 PARIS · Activité :: Conseil pour les affaires et autres conseils de gestion · Effectif :: 0 salarié (donnée 2026)"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "creation_date",
+    "citations": [],
+    "confidence": null,
+    "note": "no page supported a value",
+    "checked": [
+     "https://annuaire-entreprises.data.gouv.fr/entreprise/iten-438791899",
+     "https://www.pappers.fr/entreprise/iten-438791899",
+     "https://www.infogreffe.fr/entreprise/c07767d9-e4eb-4f4f-9ec7-02f7d85e1c28",
+     "https://annuaire-entreprises.data.gouv.fr/entreprise/438791899",
+     "https://annuaire-entreprises.data.gouv.fr/etablissement/43879189900026",
+     "https://www.pappers.fr/entreprise/iten-894440445",
+     "https://www.pappers.fr/entreprise/inten-751037797",
+     "https://www.pappers.fr/entreprise/iten-benjamin-894253780",
+     "https://www.pappers.fr/entreprise/iten-ulrike-831045133",
+     "https://annuaire-entreprises.data.gouv.fr/entreprise/i-ten-538712894"
+    ]
+   }
+  ],
+  "unfilled": [
+   "creation_date"
+  ]
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.011796,
+  "linkup": 0.01,
+  "model": 0.001796
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 1,
+  "rounds": 2,
+  "modelCalls": 5,
+  "inputTokens": 11082,
+  "outputTokens": 1375
+ },
+ "seconds": 11.1,
+ "trace": "results/linkup-v2/low/traces/20261220-201309-08248d",
+ "error": null
+}

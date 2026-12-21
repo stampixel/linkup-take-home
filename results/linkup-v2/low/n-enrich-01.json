@@ -1,0 +1,197 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "n-enrich-01",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Deutsche Telekom",
+    "chief_executive": "Tim Höttges",
+    "head_office_city": "Bonn"
+   },
+   {
+    "company": "Mercedes-Benz Group",
+    "chief_executive": "Ola Källenius",
+    "head_office_city": "Stuttgart"
+   },
+   {
+    "company": "Commerzbank",
+    "chief_executive": null,
+    "head_office_city": "Frankfurt"
+   },
+   {
+    "company": "Deutsche Börse",
+    "chief_executive": null,
+    "head_office_city": "Frankfurt"
+   },
+   {
+    "company": "Allianz",
+    "chief_executive": "Oliver Bäte",
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Bayer",
+    "chief_executive": "Bill Anderson",
+    "head_office_city": "Leverkusen"
+   }
+  ]
+ },
+ "text": "Deutsche Telekom: CEO Tim Höttges and head office in Bonn were found, but both are unconfirmed; the CEO support is undated or older than 12 months, and the Bonn city rests on one unofficial source. Mercedes-Benz Group: CEO Ola Källenius is confirmed, while the Stuttgart head office is unconfirmed, resting on one unofficial source. Commerzbank: the head office in Frankfurt is confirmed, but no CEO answer was found because no page supported a value. Deutsche Börse: the head office in Frankfurt is confirmed, but no CEO answer was found because no page supported a value. Allianz: CEO Oliver Bäte and head office in Munich were found, but both are unconfirmed; the CEO support is undated or older than 12 months, and the Munich city rests on one unofficial source. Bayer: CEO Bill Anderson is confirmed, while the Leverkusen head office is unconfirmed, resting on one unofficial source.",
+ "fields": {
+  "rows[0].company": {
+   "value": "Deutsche Telekom",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Tim Höttges",
+   "confidence": "medium",
+   "citations": [
+    "https://www.telekom.com/en/newsroom/latest-updates/media-information/2025/1/board-of-management"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Bonn",
+   "confidence": "medium",
+   "citations": [
+    "https://tracxn.com/d/companies/deutsche-telekom/__DI7vlnktRFEaY0oEGzooLRIf9QosgwHWoYhjfX2TV70"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Mercedes-Benz Group",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Ola Källenius",
+   "confidence": "high",
+   "citations": [
+    "https://media.mercedes-benz.com/article/0985f90e-9b8e-4f61-aa7d-efe3b8bb36c6",
+    "https://group.mercedes-benz.com/company/corporate-governance/board-of-management/bom-changes-2027.html",
+    "https://www.handelsblatt.com/themen/ola-kaellenius"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Stuttgart",
+   "confidence": "medium",
+   "citations": [
+    "https://businesschief.com/company/mercedes-benz-group"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Commerzbank",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].head_office_city": {
+   "value": "Frankfurt",
+   "confidence": "high",
+   "citations": [
+    "https://aventure.vc/investors/firms/commerzbank-frankfurt-de/employees",
+    "https://www.commerzbank.de/group/who-we-are/management/board-of-management/cv-seats/orlopp-bettina-cv.pdf"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "Deutsche Börse",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].head_office_city": {
+   "value": "Frankfurt",
+   "confidence": "high",
+   "citations": [
+    "https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/J-rg-Pietzner-to-Leave-Deutsche-B-rse-Group-5634108"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Allianz",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Oliver Bäte",
+   "confidence": "medium",
+   "citations": [
+    "https://corpdigest.com/company/allianz/ceo-history"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "Munich",
+   "confidence": "medium",
+   "citations": [
+    "https://corpdigest.com/company/allianz/ceo-history"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Bayer",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Bill Anderson",
+   "confidence": "high",
+   "citations": [
+    "https://www.bayer.com/en/about-us/leadership/board-of-management/bill-anderson"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Leverkusen",
+   "confidence": "medium",
+   "citations": [
+    "https://corpdigest.com/company/bayer/founders"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.019598,
+ "seconds": 19.32,
+ "raw_path": "results/linkup-v2/low/n-enrich-01.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201632-f55486",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 25979,
+   "outputTokens": 4001
+  },
+  "cost_split": {
+   "total": 0.019598,
+   "linkup": 0.015,
+   "model": 0.004598
+  },
+  "agent_status": "completed"
+ }
+}

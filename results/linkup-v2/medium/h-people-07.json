@@ -1,0 +1,176 @@
+{
+ "system": "linkup-v2",
+ "effort": "medium",
+ "task_id": "h-people-07",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "person": "Chuck Shehadi",
+    "previously_at": "Solugen",
+    "current_employer": "Unspun",
+    "current_title": "CEO, unspun"
+   },
+   {
+    "person": "Simon Kendall",
+    "previously_at": "TOM FORD FASHION",
+    "current_employer": "Rhone",
+    "current_title": "President"
+   },
+   {
+    "person": "Brian Matthews",
+    "previously_at": "itel",
+    "current_employer": "Cisive",
+    "current_title": "Chief Executive Officer"
+   },
+   {
+    "person": "Kevin Marcus",
+    "previously_at": "WestCap",
+    "current_employer": "Green Street",
+    "current_title": "Chief Executive Officer"
+   }
+  ]
+ },
+ "text": "Chuck Shehadi (formerly at Solugen) now works at Unspun as CEO. Simon Kendall (formerly at TOM FORD FASHION) now works at Rhone as President. Brian Matthews (formerly at itel) now works at Cisive as Chief Executive Officer. Kevin Marcus (formerly at WestCap) now works at Green Street as Chief Executive Officer.",
+ "fields": {
+  "rows[0].person": {
+   "value": "Chuck Shehadi",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].previously_at": {
+   "value": "Solugen",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].current_employer": {
+   "value": "Unspun",
+   "confidence": "high",
+   "citations": [
+    "https://finance.yahoo.com/technology/articles/unspun-appoints-chuck-shehadi-chief-140000509.html",
+    "https://fashionunited.com/news/people/unspun-taps-former-nike-and-apple-executive-as-ceo-to-scale-on-demand-apparel-production/2026111675781"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].current_title": {
+   "value": "CEO, unspun",
+   "confidence": "high",
+   "citations": [
+    "https://specialtyfabricsreview.com/2026/11/30/shehadi/",
+    "https://fashionunited.com/news/people/unspun-taps-former-nike-and-apple-executive-as-ceo-to-scale-on-demand-apparel-production/2026111675781"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].person": {
+   "value": "Simon Kendall",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].previously_at": {
+   "value": "TOM FORD FASHION",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].current_employer": {
+   "value": "Rhone",
+   "confidence": "high",
+   "citations": [
+    "https://www.webull.com/news/16024408258978816"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].current_title": {
+   "value": "President",
+   "confidence": "high",
+   "citations": [
+    "https://www.webull.com/news/16024408258978816"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].person": {
+   "value": "Brian Matthews",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].previously_at": {
+   "value": "itel",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].current_employer": {
+   "value": "Cisive",
+   "confidence": "high",
+   "citations": [
+    "https://finance.yahoo.com/technology/articles/cisive-appoints-brian-matthews-chief-141600257.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].current_title": {
+   "value": "Chief Executive Officer",
+   "confidence": "high",
+   "citations": [
+    "https://finance.yahoo.com/technology/articles/cisive-appoints-brian-matthews-chief-141600257.html",
+    "https://www.linkedin.com/in/bdmatthews99"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].person": {
+   "value": "Kevin Marcus",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].previously_at": {
+   "value": "WestCap",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].current_employer": {
+   "value": "Green Street",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/green-street-appoints-kevin-marcus-as-chief-executive-officer-302942472.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].current_title": {
+   "value": "Chief Executive Officer",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/green-street-appoints-kevin-marcus-as-chief-executive-officer-302942472.html",
+    "https://www.greenstreet.com/kevin-marcus/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.047058,
+ "seconds": 22.84,
+ "raw_path": "results/linkup-v2/medium/h-people-07.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-v2/medium/traces/20261220-201258-722cb8",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 6,
+   "rounds": 3,
+   "modelCalls": 11,
+   "inputTokens": 54002,
+   "outputTokens": 3525
+  },
+  "cost_split": {
+   "total": 0.047058,
+   "linkup": 0.015,
+   "model": 0.032058
+  },
+  "agent_status": "completed"
+ }
+}

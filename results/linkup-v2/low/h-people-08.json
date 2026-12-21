@@ -1,0 +1,173 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-people-08",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "person": "Dave McCann",
+    "previously_at": "IBM Consulting",
+    "current_employer": "Zafin",
+    "current_title": "Chief Revenue Officer"
+   },
+   {
+    "person": "Randy Guy",
+    "previously_at": "FIS",
+    "current_employer": "Stavtar",
+    "current_title": "Chief Technology Officer"
+   },
+   {
+    "person": "Jon Gregoire",
+    "previously_at": "P1 Dental Partners",
+    "current_employer": "Parkview Dental Partners",
+    "current_title": "Chief Executive Officer"
+   },
+   {
+    "person": "Tim West",
+    "previously_at": "ConnectWise",
+    "current_employer": "Paessler",
+    "current_title": "Chief Revenue Officer"
+   }
+  ]
+ },
+ "text": "Tim West now works at Paessler as Chief Revenue Officer; this is confirmed. Dave McCann is reported to work at Zafin as Chief Revenue Officer, Randy Guy at Stavtar as Chief Technology Officer, and Jon Gregoire at Parkview Dental Partners as Chief Executive Officer, but each of these rests on a single unofficial source with medium confidence, so they are unverified.",
+ "fields": {
+  "rows[0].person": {
+   "value": "Dave McCann",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].previously_at": {
+   "value": "IBM Consulting",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].current_employer": {
+   "value": "Zafin",
+   "confidence": "medium",
+   "citations": [
+    "https://claveprep.com/news/p/zafin-appoints-former-ibm-executive-dave-mccann-as-chief-revenue-officer"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].current_title": {
+   "value": "Chief Revenue Officer",
+   "confidence": "medium",
+   "citations": [
+    "https://claveprep.com/news/p/zafin-appoints-former-ibm-executive-dave-mccann-as-chief-revenue-officer"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].person": {
+   "value": "Randy Guy",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].previously_at": {
+   "value": "FIS",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].current_employer": {
+   "value": "Stavtar",
+   "confidence": "medium",
+   "citations": [
+    "https://stavtar.com/resource/stavtar-appoints-former-fis-capital-markets-cto-randy-guy-as-chief-technology-officer/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].current_title": {
+   "value": "Chief Technology Officer",
+   "confidence": "medium",
+   "citations": [
+    "https://stavtar.com/resource/stavtar-appoints-former-fis-capital-markets-cto-randy-guy-as-chief-technology-officer/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].person": {
+   "value": "Jon Gregoire",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].previously_at": {
+   "value": "P1 Dental Partners",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].current_employer": {
+   "value": "Parkview Dental Partners",
+   "confidence": "medium",
+   "citations": [
+    "https://www.cathaycapital.com/parkview-dental-partners-appoints-jon-gregoire-as-chief-executive-officer/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].current_title": {
+   "value": "Chief Executive Officer",
+   "confidence": "medium",
+   "citations": [
+    "https://www.cathaycapital.com/parkview-dental-partners-appoints-jon-gregoire-as-chief-executive-officer/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].person": {
+   "value": "Tim West",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].previously_at": {
+   "value": "ConnectWise",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].current_employer": {
+   "value": "Paessler",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/paessler-appoints-tim-west-as-chief-revenue-officer-and-darren-yetzer-as-channel-chief-to-lead-partner-first-growth-302967634.html",
+    "https://www.itpro.com/it-leadership/paessler-targets-partner-growth-with-latest-leadership-hires"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].current_title": {
+   "value": "Chief Revenue Officer",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/paessler-appoints-tim-west-as-chief-revenue-officer-and-darren-yetzer-as-channel-chief-to-lead-partner-first-growth-302967634.html"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.01485,
+ "seconds": 13.38,
+ "raw_path": "results/linkup-v2/low/h-people-08.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201253-83f446",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 25496,
+   "outputTokens": 2600
+  },
+  "cost_split": {
+   "total": 0.01485,
+   "linkup": 0.011,
+   "model": 0.00385
+  },
+  "agent_status": "completed"
+ }
+}

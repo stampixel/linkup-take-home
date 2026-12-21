@@ -1,0 +1,119 @@
+{
+ "id": "agent_run_8134b5a628024a8d97422c83b397d0d9",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Bechtle AG is registered at the Amtsgericht Stuttgart (local court) under number HRB 108581, with its registered seat in Neckarsulm.",
+  "grounding": [
+   {
+    "field": "structured.register_court",
+    "citations": [
+     {
+      "url": "https://www.online-handelsregister.de/handelsregisterauszug/bw/Stuttgart/HRB/108581/Bechtle-Aktiengesellschaft",
+      "title": "Handelsregisterauszug von Bechtle Aktiengesellschaft aus Neckarsulm (HRB 108581)"
+     },
+     {
+      "url": "https://www.bechtle-comsoft.de/dam/jcr:2a5aa4a6-e766-4aff-a331-dc3dbeeb95ec/einzelabschlussbechtleag2018.pdf",
+      "title": "Bechtle AG Neckarsulm"
+     },
+     {
+      "url": "https://www.bechtle.com/dam/jcr:16362afd-8c3f-4064-a280-b1ee0a47f2b2/gemeinsamer_bericht_Bechtle_AM.pdf",
+      "title": "Beherrschungs- und Gewinnabfiihrungsvertrag zwischen der Bechtle Aktiengesellschaft und der Bechtle Additive Manufacturing Deutschland GmbH nach § 293a AktG vom 07. Mirz 2024"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.register_number",
+    "citations": [
+     {
+      "url": "https://www.online-handelsregister.de/handelsregisterauszug/bw/Stuttgart/HRB/108581/Bechtle-Aktiengesellschaft",
+      "title": "Handelsregisterauszug von Bechtle Aktiengesellschaft aus Neckarsulm (HRB 108581)"
+     },
+     {
+      "url": "https://www.bechtle-comsoft.de/dam/jcr:2a5aa4a6-e766-4aff-a331-dc3dbeeb95ec/einzelabschlussbechtleag2018.pdf",
+      "title": "Bechtle AG Neckarsulm"
+     },
+     {
+      "url": "https://www.bechtle.com/dam/jcr:16362afd-8c3f-4064-a280-b1ee0a47f2b2/gemeinsamer_bericht_Bechtle_AM.pdf",
+      "title": "Beherrschungs- und Gewinnabfiihrungsvertrag zwischen der Bechtle Aktiengesellschaft und der Bechtle Additive Manufacturing Deutschland GmbH nach § 293a AktG vom 07. Mirz 2024"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.seat_city",
+    "citations": [
+     {
+      "url": "https://www.online-handelsregister.de/handelsregisterauszug/bw/Stuttgart/HRB/108581/Bechtle-Aktiengesellschaft",
+      "title": "Handelsregisterauszug von Bechtle Aktiengesellschaft aus Neckarsulm (HRB 108581)"
+     },
+     {
+      "url": "https://www.bechtle-comsoft.de/dam/jcr:2a5aa4a6-e766-4aff-a331-dc3dbeeb95ec/einzelabschlussbechtleag2018.pdf",
+      "title": "Bechtle AG Neckarsulm"
+     },
+     {
+      "url": "https://www.bechtle.com/dam/jcr:16362afd-8c3f-4064-a280-b1ee0a47f2b2/gemeinsamer_bericht_Bechtle_AM.pdf",
+      "title": "Beherrschungs- und Gewinnabfiihrungsvertrag zwischen der Bechtle Aktiengesellschaft und der Bechtle Additive Manufacturing Deutschland GmbH nach § 293a AktG vom 07. Mirz 2024"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "seat_city": "Neckarsulm",
+   "register_court": "Amtsgericht Stuttgart",
+   "register_number": "HRB 108581"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "For the German company Bechtle AG (the listed holding company): which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "register_court",
+    "register_number",
+    "seat_city"
+   ],
+   "properties": {
+    "seat_city": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "register_court": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "register_number": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "for example HRB 12345"
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T01:16:11.129Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T01:16:13.321Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

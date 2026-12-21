@@ -1,0 +1,63 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-filings-08",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 114500000000.0,
+  "net_income_usd": 30711000000.0,
+  "fiscal_quarter_end": "2026-09-26"
+ },
+ "text": "Apple's total net revenue for its most recent fiscal quarter reported on or before 30 November 2026 was $114.5 billion, and its GAAP net income was $30.711 billion. The fiscal quarter end date of 2026-09-26 is unconfirmed: it rests on one unofficial source with medium confidence, so the specific quarter identified cannot be fully verified.",
+ "fields": {
+  "revenue_usd": {
+   "value": 114500000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://files.quartr.com/reports/4801854393aaf20558456442adf5c84b-2026-11-02-21-31-49.pdf",
+    "https://www.akka.app/post/apple-earnings"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 30711000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://www.akka.app/post/apple-earnings",
+    "https://www.mactrast.com/2026/11/apple-posts-fiscal-q4-2026-results-30-7b-profit-on-114-5b-revenue/amp/"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-09-26",
+   "confidence": "medium",
+   "citations": [
+    "https://files.quartr.com/reports/4801854393aaf20558456442adf5c84b-2026-11-02-21-31-49.pdf"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.0068,
+ "seconds": 6.56,
+ "raw_path": "results/linkup-v2/low/h-filings-08.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201351-5c569a",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 12769,
+   "outputTokens": 1046
+  },
+  "cost_split": {
+   "total": 0.0068,
+   "linkup": 0.005,
+   "model": 0.0018
+  },
+  "agent_status": "completed"
+ }
+}

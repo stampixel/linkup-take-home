@@ -1,0 +1,64 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "n-registry-02",
+ "status": "completed",
+ "structured": {
+  "register_court": "Amtsgericht Stuttgart",
+  "register_number": "HRB 108581",
+  "seat_city": "Neckarsulm"
+ },
+ "text": "The commercial register entry of Bechtle AG is kept by the Amtsgericht Stuttgart, and its register number is HRB 108581. The registered seat (Sitz) is reported as Neckarsulm, but this is unconfirmed: it rests on one unofficial source with medium confidence, so it should be verified against an official register extract before being relied on.",
+ "fields": {
+  "register_court": {
+   "value": "Amtsgericht Stuttgart",
+   "confidence": "high",
+   "citations": [
+    "https://www.bechtle.com/impressum",
+    "https://itforum-mitteldeutschland.de/impressum/",
+    "https://www.online-handelsregister.de/handelsregisterauszug/bw/Stuttgart/HRB/108581/Bechtle-Aktiengesellschaft"
+   ],
+   "granularity": "field"
+  },
+  "register_number": {
+   "value": "HRB 108581",
+   "confidence": "high",
+   "citations": [
+    "https://itforum-mitteldeutschland.de/impressum/",
+    "https://assetcensus.com/country/de/courts/amtsgericht-stuttgart"
+   ],
+   "granularity": "field"
+  },
+  "seat_city": {
+   "value": "Neckarsulm",
+   "confidence": "medium",
+   "citations": [
+    "https://de.wikipedia.org/wiki/Bechtle_AG"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.013607,
+ "seconds": 12.07,
+ "raw_path": "/Users/bourrasque/Documents/linkup-take-home/results/linkup/low/n-registry-02.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "/Users/bourrasque/Documents/linkup-take-home/results/linkup/low/traces/20261220-201612-a929eb",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 16427,
+   "outputTokens": 1929
+  },
+  "cost_split": {
+   "total": 0.013607,
+   "linkup": 0.011,
+   "model": 0.002607
+  },
+  "agent_status": "completed"
+ }
+}

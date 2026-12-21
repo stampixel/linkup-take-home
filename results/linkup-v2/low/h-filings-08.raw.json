@@ -1,0 +1,86 @@
+{
+ "id": "20261220-201351-5c569a",
+ "query": "What were Apple's total revenue and GAAP net income for its most recent fiscal quarter reported on or before 30 November 2026? Answer in US dollars.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Apple's total net revenue for its most recent fiscal quarter reported on or before 30 November 2026 was $114.5 billion, and its GAAP net income was $30.711 billion. The fiscal quarter end date of 2026-09-26 is unconfirmed: it rests on one unofficial source with medium confidence, so the specific quarter identified cannot be fully verified.",
+  "structured": {
+   "revenue_usd": 114500000000.0,
+   "net_income_usd": 30711000000.0,
+   "fiscal_quarter_end": "2026-09-26"
+  },
+  "grounding": [
+   {
+    "field": "revenue_usd",
+    "citations": [
+     {
+      "url": "https://files.quartr.com/reports/4801854393aaf20558456442adf5c84b-2026-11-02-21-31-49.pdf",
+      "title": "Apple reports fourth quarter results",
+      "published": "2026-11-02",
+      "quote": "The Company posted quarterly revenue of $114.5 billion, up 12 percent year over year."
+     },
+     {
+      "url": "https://www.akka.app/post/apple-earnings",
+      "title": "Apple earnings: fiscal Q4 results explained",
+      "published": "2026-11-02",
+      "quote": "Revenue rose to $114.477 billion from $102.466 billion a year earlier, an increase Apple described as 12%."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "net_income_usd",
+    "citations": [
+     {
+      "url": "https://www.akka.app/post/apple-earnings",
+      "title": "Apple earnings: fiscal Q4 results explained",
+      "published": "2026-11-02",
+      "quote": "Net income was $30.711 billion, against $27.466 billion in the same quarter of 2025."
+     },
+     {
+      "url": "https://www.mactrast.com/2026/11/apple-posts-fiscal-q4-2026-results-30-7b-profit-on-114-5b-revenue/amp/",
+      "title": "Apple Posts Fiscal Q4 2026 Results: $30.7B Profit on $114.5B Revenue",
+      "published": null,
+      "quote": "Net profit: $30.7 billion · Earnings per share: $2.10 · iPhone revenue: $54.3 billion"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "fiscal_quarter_end",
+    "citations": [
+     {
+      "url": "https://files.quartr.com/reports/4801854393aaf20558456442adf5c84b-2026-11-02-21-31-49.pdf",
+      "title": "Apple reports fourth quarter results",
+      "published": "2026-11-02",
+      "quote": "Apple today announced financial results for its fiscal 2026 fourth quarter ended September 26, 2026."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.0068,
+  "linkup": 0.005,
+  "model": 0.0018
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 12769,
+  "outputTokens": 1046
+ },
+ "seconds": 6.56,
+ "trace": "results/linkup-v2/low/traces/20261220-201351-5c569a",
+ "error": null
+}

@@ -1,0 +1,205 @@
+{
+ "system": "exa",
+ "effort": "low",
+ "task_id": "n-enrich-02",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Croda International",
+    "chief_executive": "Steve Foots",
+    "head_office_city": "Snaith"
+   },
+   {
+    "company": "IHG Hotels & Resorts",
+    "chief_executive": "Elie Maalouf",
+    "head_office_city": "Windsor"
+   },
+   {
+    "company": "IMI",
+    "chief_executive": "Roy Twite",
+    "head_office_city": "Birmingham"
+   },
+   {
+    "company": "Balfour Beatty",
+    "chief_executive": "Philip Hoare",
+    "head_office_city": "London"
+   },
+   {
+    "company": "Coca-Cola Europacific Partners",
+    "chief_executive": "Damian Gammell",
+    "head_office_city": "Uxbridge"
+   },
+   {
+    "company": "Standard Chartered",
+    "chief_executive": "Bill Winters",
+    "head_office_city": "London"
+   }
+  ]
+ },
+ "text": "For the six companies, the chief executives and head office cities are: Croda International — Steve Foots, Snaith; IHG Hotels & Resorts — Elie Maalouf, Windsor; IMI — Roy Twite, Birmingham; Balfour Beatty — Philip Hoare, London; Coca-Cola Europacific Partners — Damian Gammell, Uxbridge; Standard Chartered — Bill Winters, London.",
+ "fields": {
+  "rows[0].company": {
+   "value": "Croda International",
+   "confidence": "high",
+   "citations": [
+    "https://croda.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[0].chief_executive": {
+   "value": "Steve Foots",
+   "confidence": "high",
+   "citations": [
+    "https://croda.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[0].head_office_city": {
+   "value": "Snaith",
+   "confidence": "high",
+   "citations": [
+    "https://croda.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[1].company": {
+   "value": "IHG Hotels & Resorts",
+   "confidence": "high",
+   "citations": [
+    "https://ihgplc.com/",
+    "https://ichotelsgroup.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[1].chief_executive": {
+   "value": "Elie Maalouf",
+   "confidence": "high",
+   "citations": [
+    "https://ihgplc.com/",
+    "https://ichotelsgroup.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[1].head_office_city": {
+   "value": "Windsor",
+   "confidence": "high",
+   "citations": [
+    "https://ihgplc.com/",
+    "https://ichotelsgroup.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[2].company": {
+   "value": "IMI",
+   "confidence": "high",
+   "citations": [
+    "https://imiplc.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[2].chief_executive": {
+   "value": "Roy Twite",
+   "confidence": "high",
+   "citations": [
+    "https://imiplc.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[2].head_office_city": {
+   "value": "Birmingham",
+   "confidence": "high",
+   "citations": [
+    "https://imiplc.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[3].company": {
+   "value": "Balfour Beatty",
+   "confidence": "high",
+   "citations": [
+    "https://balfourbeatty.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[3].chief_executive": {
+   "value": "Philip Hoare",
+   "confidence": "high",
+   "citations": [
+    "https://balfourbeatty.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[3].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://balfourbeatty.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[4].company": {
+   "value": "Coca-Cola Europacific Partners",
+   "confidence": "high",
+   "citations": [
+    "https://cocacolaep.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[4].chief_executive": {
+   "value": "Damian Gammell",
+   "confidence": "high",
+   "citations": [
+    "https://cocacolaep.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[4].head_office_city": {
+   "value": "Uxbridge",
+   "confidence": "high",
+   "citations": [
+    "https://cocacolaep.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[5].company": {
+   "value": "Standard Chartered",
+   "confidence": "high",
+   "citations": [
+    "https://sc.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[5].chief_executive": {
+   "value": "Bill Winters",
+   "confidence": "high",
+   "citations": [
+    "https://sc.com/"
+   ],
+   "granularity": "row"
+  },
+  "rows[5].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://sc.com/"
+   ],
+   "granularity": "row"
+  }
+ },
+ "cost": 0.025,
+ "seconds": 4.583232458913699,
+ "raw_path": "results/exa/low/n-enrich-02.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_2d7211cb551a4820b08322f899cc6870",
+  "usage": {
+   "emails": 0,
+   "searches": 3,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.1
+  },
+  "events_path": "results/exa/low/n-enrich-02.events.json"
+ }
+}

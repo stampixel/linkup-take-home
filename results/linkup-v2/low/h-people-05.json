@@ -1,0 +1,173 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-people-05",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "person": "Andrew Schneider",
+    "previously_at": "Stanley Steemer International",
+    "current_employer": "TruGreen",
+    "current_title": "Chief Marketing Officer"
+   },
+   {
+    "person": "Lauren Boyman",
+    "previously_at": "KPMG",
+    "current_employer": "Broadridge Financial Solutions",
+    "current_title": "Chief Marketing and Communications Officer"
+   },
+   {
+    "person": "Mario Sawaya",
+    "previously_at": "AECOM",
+    "current_employer": "Mace Consult",
+    "current_title": "President of the Americas"
+   },
+   {
+    "person": "Adam Drapczuk",
+    "previously_at": "NEXGEL",
+    "current_employer": "Salaera",
+    "current_title": "Chief Financial Officer"
+   }
+  ]
+ },
+ "text": "Mario Sawaya now works at Mace Consult as President of the Americas, and Adam Drapczuk now works at Salaera as Chief Financial Officer; both are confirmed. Andrew Schneider's current employer (reportedly TruGreen) and job title (reportedly Chief Marketing Officer) are unconfirmed, based on one unofficial source with medium confidence. Lauren Boyman's current employer (reportedly Broadridge Financial Solutions) and job title (reportedly Chief Marketing and Communications Officer) are likewise unconfirmed, based on one unofficial source with medium confidence.",
+ "fields": {
+  "rows[0].person": {
+   "value": "Andrew Schneider",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].previously_at": {
+   "value": "Stanley Steemer International",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].current_employer": {
+   "value": "TruGreen",
+   "confidence": "medium",
+   "citations": [
+    "https://wildrootdigital.com/press-releases/trugreen-announces-andrew-schneider-as-new-chief-marketing-officer"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].current_title": {
+   "value": "Chief Marketing Officer",
+   "confidence": "medium",
+   "citations": [
+    "https://wildrootdigital.com/press-releases/trugreen-announces-andrew-schneider-as-new-chief-marketing-officer"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].person": {
+   "value": "Lauren Boyman",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].previously_at": {
+   "value": "KPMG",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].current_employer": {
+   "value": "Broadridge Financial Solutions",
+   "confidence": "medium",
+   "citations": [
+    "https://ca.marketscreener.com/news/broadridge-financial-solutions-inc-announces-management-changes-ce785eddd881f32d"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].current_title": {
+   "value": "Chief Marketing and Communications Officer",
+   "confidence": "medium",
+   "citations": [
+    "https://ca.marketscreener.com/news/broadridge-financial-solutions-inc-announces-management-changes-ce785eddd881f32d"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].person": {
+   "value": "Mario Sawaya",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].previously_at": {
+   "value": "AECOM",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].current_employer": {
+   "value": "Mace Consult",
+   "confidence": "high",
+   "citations": [
+    "https://anchorage.newsnetmedia.com/story/592437/mace-consult-appoints-new-president-for-the-americas/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].current_title": {
+   "value": "President of the Americas",
+   "confidence": "high",
+   "citations": [
+    "https://anchorage.newsnetmedia.com/story/592437/mace-consult-appoints-new-president-for-the-americas/",
+    "https://www.consulting.us/news/14257/mace-consult-appoints-mario-sawaya-as-president-for-americas"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].person": {
+   "value": "Adam Drapczuk",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].previously_at": {
+   "value": "NEXGEL",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].current_employer": {
+   "value": "Salaera",
+   "confidence": "high",
+   "citations": [
+    "https://meddeviceguide.com/press-releases/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-of-the-board-of-directors-20261215la20405"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].current_title": {
+   "value": "Chief Financial Officer",
+   "confidence": "high",
+   "citations": [
+    "https://meddeviceguide.com/press-releases/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-of-the-board-of-directors-20261215la20405"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.013906,
+ "seconds": 24.98,
+ "raw_path": "results/linkup-v2/low/h-people-05.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201252-9bceb1",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 5,
+   "inputTokens": 24821,
+   "outputTokens": 2847
+  },
+  "cost_split": {
+   "total": 0.013906,
+   "linkup": 0.01,
+   "model": 0.003906
+  },
+  "agent_status": "completed"
+ }
+}

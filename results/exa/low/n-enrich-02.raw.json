@@ -1,0 +1,187 @@
+{
+ "id": "agent_run_2d7211cb551a4820b08322f899cc6870",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "For the six companies, the chief executives and head office cities are: Croda International — Steve Foots, Snaith; IHG Hotels & Resorts — Elie Maalouf, Windsor; IMI — Roy Twite, Birmingham; Balfour Beatty — Philip Hoare, London; Coca-Cola Europacific Partners — Damian Gammell, Uxbridge; Standard Chartered — Bill Winters, London.",
+  "grounding": [
+   {
+    "field": "structured.rows[0]",
+    "citations": [
+     {
+      "url": "https://croda.com/",
+      "title": "Croda"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1]",
+    "citations": [
+     {
+      "url": "https://ihgplc.com/",
+      "title": "IHG Hotels & Resorts"
+     },
+     {
+      "url": "https://ichotelsgroup.com/",
+      "title": "Crowne Plaza Shanghai Pudong"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2]",
+    "citations": [
+     {
+      "url": "https://imiplc.com/",
+      "title": "IMI"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3]",
+    "citations": [
+     {
+      "url": "https://balfourbeatty.com/",
+      "title": "Balfour Beatty plc"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[4]",
+    "citations": [
+     {
+      "url": "https://cocacolaep.com/",
+      "title": "Coca-Cola Europacific Partners"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[5]",
+    "citations": [
+     {
+      "url": "https://sc.com/",
+      "title": "Standard Chartered"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "company": "Croda International",
+     "chief_executive": "Steve Foots",
+     "head_office_city": "Snaith"
+    },
+    {
+     "company": "IHG Hotels & Resorts",
+     "chief_executive": "Elie Maalouf",
+     "head_office_city": "Windsor"
+    },
+    {
+     "company": "IMI",
+     "chief_executive": "Roy Twite",
+     "head_office_city": "Birmingham"
+    },
+    {
+     "company": "Balfour Beatty",
+     "chief_executive": "Philip Hoare",
+     "head_office_city": "London"
+    },
+    {
+     "company": "Coca-Cola Europacific Partners",
+     "chief_executive": "Damian Gammell",
+     "head_office_city": "Uxbridge"
+    },
+    {
+     "company": "Standard Chartered",
+     "chief_executive": "Bill Winters",
+     "head_office_city": "London"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "company": "Croda International"
+    },
+    {
+     "company": "IHG Hotels & Resorts"
+    },
+    {
+     "company": "IMI"
+    },
+    {
+     "company": "Balfour Beatty"
+    },
+    {
+     "company": "Coca-Cola Europacific Partners"
+    },
+    {
+     "company": "Standard Chartered"
+    }
+   ]
+  },
+  "query": "For each company, find the name of its chief executive and the city of its head office.",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "rows"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "company",
+       "chief_executive",
+       "head_office_city"
+      ],
+      "properties": {
+       "company": {
+        "type": "string"
+       },
+       "chief_executive": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "head_office_city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T01:16:19.461Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T01:16:23.675Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

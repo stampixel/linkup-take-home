@@ -1,0 +1,191 @@
+{
+ "id": "agent_run_702f927eaafe41fab8904b05f2044da8",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Current employers and job titles verified from recent employer announcements and leadership pages dated December 2026.",
+  "grounding": [
+   {
+    "field": "structured.rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://www.bestlawyers.com/press/new-cmo-hire"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://www.bestlawyers.com/press/new-cmo-hire"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://jumpcloud.com/press/jumpcloud-appoints-veteran-tech-leader-matt-bates-as-new-cfo"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://jumpcloud.com/press/jumpcloud-appoints-veteran-tech-leader-matt-bates-as-new-cfo"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://www.roller.software/blog/roller-appoints-charlie-marriott-as-president"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://www.roller.software/blog/roller-appoints-charlie-marriott-as-president"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://truckparkingclub.com/news/tim-wroblewski-joins-truck-parking-club-chief-success-officer/"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://truckparkingclub.com/news/tim-wroblewski-joins-truck-parking-club-chief-success-officer/"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "person": "Sterling Jackson",
+     "current_title": "Chief Marketing Officer",
+     "previously_at": "JPMorganChase",
+     "current_employer": "Best Lawyers"
+    },
+    {
+     "person": "Matt Bates",
+     "current_title": "Chief Financial Officer",
+     "previously_at": "NewGlobe",
+     "current_employer": "JumpCloud"
+    },
+    {
+     "person": "Charlie Marriott",
+     "current_title": "President",
+     "previously_at": "Storable",
+     "current_employer": "ROLLER"
+    },
+    {
+     "person": "Tim Wroblewski",
+     "current_title": "Chief Success Officer",
+     "previously_at": "Krispy Krunchy Foods",
+     "current_employer": "Truck Parking Club"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "person": "Sterling Jackson",
+     "previously_at": "JPMorganChase"
+    },
+    {
+     "person": "Matt Bates",
+     "previously_at": "NewGlobe"
+    },
+    {
+     "person": "Charlie Marriott",
+     "previously_at": "Storable"
+    },
+    {
+     "person": "Tim Wroblewski",
+     "previously_at": "Krispy Krunchy Foods"
+    }
+   ]
+  },
+  "query": "For each person, find where they work now and their current job title.",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "rows"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "person",
+       "previously_at",
+       "current_employer",
+       "current_title"
+      ],
+      "properties": {
+       "person": {
+        "type": "string"
+       },
+       "current_title": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "previously_at": {
+        "type": "string"
+       },
+       "current_employer": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T01:16:24.061Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T01:16:54.391Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

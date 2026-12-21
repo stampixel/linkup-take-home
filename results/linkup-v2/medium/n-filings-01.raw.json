@@ -1,0 +1,86 @@
+{
+ "id": "20261220-201721-da9f74",
+ "query": "What were Intuit's total revenue and GAAP net income for its most recent fiscal quarter reported on or before 30 November 2026? Answer in US dollars.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Intuit's total revenue for its most recent fiscal quarter reported on or before 30 November 2026 was $4.4 billion, for the fiscal quarter ending 2026-07-31. Its GAAP net income for that quarter is unconfirmed: the figure found was $695 million, but sources disagree and neither the reporting date nor whether the figure is official settles it, so it should not be relied on.",
+  "structured": {
+   "revenue_usd": 4400000000.0,
+   "net_income_usd": 695000000.0,
+   "fiscal_quarter_end": "2026-07-31"
+  },
+  "grounding": [
+   {
+    "field": "revenue_usd",
+    "citations": [
+     {
+      "url": "https://investors.intuit.com/_assets/_ec6fa3d84099c818e3499aef167549b7/intuit/db/946/10425/webcast_transcript/Q1_FY27_Earnings_Script.pdf",
+      "title": "Q1 FY27 Earnings Script",
+      "published": null,
+      "quote": "Our results for the first quarter of fiscal 2027 include: ● Revenue of 4.4 billion dollars, up 12 percent."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: $4.354 billion"
+   },
+   {
+    "field": "net_income_usd",
+    "citations": [
+     {
+      "url": "https://www.minichart.com.sg/2026/11/20/intuit-q1-revenue-rises-12-to-4-35b-operating-income-jumps-to-868m/",
+      "title": "Intuit Q1 Revenue Rises 12% to $4.35B, Operating Income Jumps to $868M &#8211; Minichart",
+      "published": "2026-11-20",
+      "quote": "Net income reached $695 million, or $2.59 per diluted share, versus $446 million, or $1.59 per diluted share, a year earlier."
+     },
+     {
+      "url": "https://tickerscout.ai/intu/",
+      "title": "Intuit Inc. (INTU)",
+      "published": "2026-11-20",
+      "quote": "Net income was $695 million."
+     },
+     {
+      "url": "https://positiontracker.trading/sec-filings/64396ebce893ceb7",
+      "title": "$INTU 10-Q — INTUIT INC. | Position Tracker",
+      "published": "2026-11-19",
+      "quote": "Net income $695M vs $446M; diluted EPS $2.59 vs $1.59."
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: $0.36 billion"
+   },
+   {
+    "field": "fiscal_quarter_end",
+    "citations": [
+     {
+      "url": "https://investors.intuit.com/news-events/press-releases/detail/1320/intuit-reports-fourth-quarter-and-full-year-fiscal-2026-results-sets-fiscal-2027-guidance",
+      "title": "Intuit Reports Fourth Quarter and Full Year Fiscal 2026 Results; Sets Fiscal 2027 Guidance :: Intuit Inc. (INTU)",
+      "published": "2026-08-25",
+      "quote": "announced financial results for the fourth quarter and full fiscal year 2026, which ended July 31, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.05918,
+  "linkup": 0.02,
+  "model": 0.03918
+ },
+ "usage": {
+  "searches": 3,
+  "fetches": 6,
+  "rounds": 4,
+  "modelCalls": 13,
+  "inputTokens": 81003,
+  "outputTokens": 4457
+ },
+ "seconds": 37.64,
+ "trace": "results/linkup-v2/medium/traces/20261220-201721-da9f74",
+ "error": null
+}

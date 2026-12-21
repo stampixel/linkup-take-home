@@ -1,0 +1,322 @@
+{
+ "id": "20261220-201633-59b662",
+ "query": "For each company, find the name of its chief executive and the city of its head office.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Confirmed: TotalEnergies is led by CEO Patrick Pouyanné, with its head office in Paris La Défense; Safran is led by Olivier Andriès, headquartered in Paris; Société Générale is led by Slawomir Krupa, headquartered in Paris; Air Liquide is headquartered in Paris. Airbus is headquartered in Toulouse. Air Liquide's CEO is reported as François Jackow, but this rests on one unofficial source, so it is uncertain. Airbus's CEO is reported as Guillaume Faury, but the supporting source is undated or more than 12 months old, so it is uncertain. Bureau Veritas's CEO is reported as Hinda Gharbi, but the supporting source is undated or more than 12 months old, so it is uncertain. Bureau Veritas's head office is reported as Neuilly-sur-Seine, but sources disagree and neither date nor officialness settles it, so it is low confidence and uncertain.",
+  "structured": {
+   "rows": [
+    {
+     "company": "TotalEnergies",
+     "chief_executive": "Patrick Pouyanné",
+     "head_office_city": "Paris La Défense"
+    },
+    {
+     "company": "Safran",
+     "chief_executive": "Olivier Andriès",
+     "head_office_city": "Paris"
+    },
+    {
+     "company": "Société Générale",
+     "chief_executive": "Slawomir Krupa",
+     "head_office_city": "Paris"
+    },
+    {
+     "company": "Air Liquide",
+     "chief_executive": "François Jackow",
+     "head_office_city": "Paris"
+    },
+    {
+     "company": "Airbus",
+     "chief_executive": "Guillaume Faury",
+     "head_office_city": "Toulouse"
+    },
+    {
+     "company": "Bureau Veritas",
+     "chief_executive": "Hinda Gharbi",
+     "head_office_city": "Neuilly-sur-Seine"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[4].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[5].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].chief_executive",
+    "citations": [
+     {
+      "url": "https://totalenergies.com/newsroom/le-conseil-dadministration-de-totalenergies-reaffirme-la-pertinence-de-la-strategie-de-la-compagnie-et-sa-confiance-dans-la-gouvernance-et-le-management-pour-poursuivre-sa-mise-en-oeuvre-500851/?lang=eng",
+      "title": "The Board of Directors of TotalEnergies reaffirms the releva",
+      "published": "2026-09-25",
+      "quote": "Accordingly, the Board of Directors wishes that Patrick Pouyanné, Chairman and Chief Executive Officer, continues to drive this strategy's deployment at the helm of the Company."
+     },
+     {
+      "url": "https://www.rigzone.com/news/totalenergies_backs_pouyanne_to_remain_chair_and_ceo-25-sep-2026-184703-article/",
+      "title": "TotalEnergies Backs Pouyanne to Remain Chair and CEO | Rigzone",
+      "published": "2026-09-25",
+      "quote": "TotalEnergies SE said Friday it will propose the renewal of Patrick Pouyanné's mandate as chair and chief executive when shareholders meet May 2027."
+     },
+     {
+      "url": "https://energies.newstank.fr/article/view/454860/totalenergies-patrick-pouyanne-propose-comme-pdg-assemblee-generale-21-05.html",
+      "title": "TotalEnergies : Patrick Pouyanné proposé par le CA comme PDG à l’assemblée générale du 21/05/2027 - News Tank Energies",
+      "published": "2026-09-25",
+      "quote": "Le conseil d'administration de TotalEnergies, sur proposition du Comité de gouvernance et d'éthique, décide à l'unanimité de proposer la reconduction de Patrick Pouyanné comme PDG de l'entreprise à l'assemblée générale des actionnaires du 21/05/2027, indique l'énergéticien français le 25/09/2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[0].head_office_city",
+    "citations": [
+     {
+      "url": "https://fondation.totalenergies.com/en/legal",
+      "title": "Legal | TotalEnergies Foundation",
+      "published": null,
+      "quote": "TotalEnergies S.E. Head office: Tour Coupole - 2, place Jean Millier - 92078 Paris La Défense Cedex - France."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Courbevoie"
+   },
+   {
+    "field": "rows[1].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.morningstar.com/news/dow-jones/202612025949/safran-renews-ceo-chairman-mandates",
+      "title": "Safran Renews CEO, Chairman Mandates | Morningstar",
+      "published": "2026-12-02",
+      "quote": "Safran said it was renewing the mandates of Chief Executive Olivier Andries and Board Chairman Ross McInnes."
+     },
+     {
+      "url": "https://www.bfmtv.com/economie/entreprises/industries/safran-prolonge-jusqu-en-2030-le-mandat-de-son-directeur-general-olivier-andries-il-atteindra-alors-la-limite-d-age_AD-202612020828.html",
+      "title": "Safran prolonge jusqu&#39;en 2030 le mandat de son directeur général Olivier Andriès, il atteindra alors la limite d&#39;âge",
+      "published": "2026-12-02",
+      "quote": "Le directeur général de Safran, Olivier Andriès, est parti pour rester aux commandes du géant français de l'aéronautique et de défense jusqu'en 2030 après la décision annoncée mercredi de prolonger de trois ans son mandat, qui arrivait à échéance l'an prochain."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].head_office_city",
+    "citations": [
+     {
+      "url": "https://graphiq.ai/dossier/safran",
+      "title": "Safran Headquarters &amp; Office Locations | GraphIQ.ai",
+      "published": "2026-11-23",
+      "quote": "Safran's main headquarters office is in Paris, Île-de-France, France."
+     },
+     {
+      "url": "https://energydigital.com/company/safran",
+      "title": "Safran | Energy Digital",
+      "published": null,
+      "quote": "With its headquarters in Paris, France, Safran is committed to providing cutting-edge solutions for its clients around the globe."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].chief_executive",
+    "citations": [
+     {
+      "url": "https://investors.societegenerale.com/fr/sg_gouvernance_member/slawomir-krupa",
+      "title": "Slawomir Krupa - Société Générale",
+      "published": "2026-10-02",
+      "quote": "Slawomir Krupa est Directeur général et membre du Conseil d’administration de Société Générale, groupe bancaire et financier européen de premier plan, depuis le 23 mai 2023."
+     },
+     {
+      "url": "https://www.societegenerale.com/en/societe-generale-group/governance/general-management",
+      "title": "General Management - Société Générale",
+      "published": null,
+      "quote": "The General Management team currently consists of Chief Executive Officer Slawomir Krupa assisted by a Deputy Chief Executive Officer…"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.societegenerale.com/en/legal-information",
+      "title": "Legal information - Société Générale",
+      "published": null,
+      "quote": "Registered office: 29 Boulevard Haussmann 75009 Paris · VAT number: FR 27 552 120 222"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Nanterre"
+   },
+   {
+    "field": "rows[3].chief_executive",
+    "citations": [
+     {
+      "url": "https://grokipedia.com/page/Air_Liquide",
+      "title": "Air Liquide — Grokipedia",
+      "published": "2026-09-29",
+      "quote": "François Jackow, appointed CEO on the same date, also holds a directorship with a term through"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[3].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.airliquide.com/about-air-liquide",
+      "title": "About Air Liquide: Key Facts, Activities, and Global Presence",
+      "published": null,
+      "quote": "Head Office: 75, quai d’Orsay, 75007 Paris, France · Number of employees: About 65,000 employees · Number of countries: 59 countries"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[4].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.airbus.com/en/about-us/our-governance/guillaume-faury",
+      "title": "Guillaume Faury | Airbus",
+      "published": null,
+      "quote": "Guillaume Faury was appointed Airbus Chief Executive Officer (CEO) in April 2019 and re-appointed in 2025."
+     },
+     {
+      "url": "https://tvinvestment.ch/koepfe/guillaume-faury.html",
+      "title": "Guillaume Faury: CEO von Airbus (seit April 2019) | TVinvestment",
+      "published": "2026-12-05",
+      "quote": "Anfang 2018 übernahm er die Führung der Verkehrsflugzeugsparte, im April 2019 folgte er Tom Enders als Konzernchef von Airbus."
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months"
+   },
+   {
+    "field": "rows[4].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.airbus.com/en/about-us/our-worldwide-presence/airbus-in-europe/airbus-in-france",
+      "title": "Airbus in France | Airbus",
+      "published": null,
+      "quote": "France is one of Airbus' four founding countries, as well as home to the company's headquarters facility – which is located in Toulouse."
+     },
+     {
+      "url": "https://www.militaryperiscope.com/defense-companies/airbus/",
+      "title": "Airbus — Defense Companies — Military Periscope",
+      "published": null,
+      "quote": "2 Rond-point Dewoitine, BP 90112 31703 Blagnac Cedex, Toulouse, France"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Leiden"
+   },
+   {
+    "field": "rows[5].chief_executive",
+    "citations": [
+     {
+      "url": "https://group.bureauveritas.com/newsroom/changes-bureau-veritas-corporate-governance",
+      "title": "Changes to Bureau Veritas’ corporate governance | Bureau Veritas",
+      "published": null,
+      "quote": "Hinda Gharbi as Chief Executive Officer of Bureau Veritas with effect from today, succeeding Didier Michaud-Daniel."
+     },
+     {
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-16-bureau-veritas-acquires-a-leading-technical-due-diligence-and-advisory-platform-strengthening-the-renewables-stronghold",
+      "title": "Bureau Veritas Acquires a Leading Technical Due Diligence and Advisory Platform Strengthening the Renewables Stronghold | FinancialContent",
+      "published": "2026-12-16",
+      "quote": "\"This acquisition is a clear example of our LEAP | 28 strategy in action, accelerating growth in strategic markets through bolt-on acquisitions\", said Hinda Gharbi, Chief Executive Officer of Bureau Veritas."
+     },
+     {
+      "url": "https://hk.marketscreener.com/insider/HINDA-GHARBI-A17EA0/",
+      "title": "Hinda Gharbi: Positions, Relations and Network - MarketScreener Hong Kong",
+      "published": null,
+      "quote": "Hinda Gharbi is currently the Chief Executive Officer at Bureau Veritas SA and Bureau Veritas Colombia Ltda."
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months"
+   },
+   {
+    "field": "rows[5].head_office_city",
+    "citations": [
+     {
+      "url": "https://en.wikipedia.org/wiki/Bureau_Veritas",
+      "title": "Bureau Veritas - Wikipedia",
+      "published": null,
+      "quote": "Headquarters: Neuilly-sur-Seine, Paris, France · Area served: Worldwide (140 countries) · Key people: Hinda Gharbi (CEO)"
+     },
+     {
+      "url": "https://www.forbes.com/companies/bureau-veritas/",
+      "title": "Bureau Veritas | Company Overview & News",
+      "published": null,
+      "quote": "The company was founded in June 1828 and is headquartered in Neuilly-sur-Seine, France."
+     },
+     {
+      "url": "https://stockanalysis.com/quote/epa/BVI/company/",
+      "title": "Bureau Veritas (EPA:BVI) Company Profile &amp; Description",
+      "published": null,
+      "quote": "Bureau Veritas SA was founded in 1828 and is headquartered in Neuilly-sur-Seine, France."
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: Paris"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "budget",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.085779,
+  "linkup": 0.05,
+  "model": 0.035779
+ },
+ "usage": {
+  "searches": 10,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 13,
+  "inputTokens": 72865,
+  "outputTokens": 8159
+ },
+ "seconds": 21.45,
+ "trace": "results/linkup-v2/medium/traces/20261220-201633-59b662",
+ "error": null
+}

@@ -1,0 +1,56 @@
+{
+ "system": "linkup-v2",
+ "effort": "medium",
+ "task_id": "h-traps-02",
+ "status": "completed",
+ "structured": {
+  "name": "John Ternus",
+  "start_date": "2026-09-01"
+ },
+ "text": "The current CEO of Apple is John Ternus, who took up the role on 2026-09-01. Both facts were confirmed against their sources.",
+ "fields": {
+  "name": {
+   "value": "John Ternus",
+   "confidence": "high",
+   "citations": [
+    "https://www.apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/",
+    "https://investor.apple.com/leadership-and-governance/person-details/default.aspx?ItemId=74ee6968-1323-4887-a108-d80ab5c35b02",
+    "https://www.macrumors.com/guide/tim-cook/"
+   ],
+   "granularity": "field"
+  },
+  "start_date": {
+   "value": "2026-09-01",
+   "confidence": "high",
+   "citations": [
+    "https://techbiva.com/tech-people/get-to-know-the-board-of-directors-for-apple/",
+    "https://corpdigest.com/company/apple/ceo-history",
+    "https://en.wikipedia.org/wiki/John_Ternus"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.05045,
+ "seconds": 22.62,
+ "raw_path": "results/linkup-v2/medium/h-traps-02.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-v2/medium/traces/20261220-201646-4293b2",
+  "schema_valid": true,
+  "usage": {
+   "searches": 4,
+   "fetches": 5,
+   "rounds": 3,
+   "modelCalls": 13,
+   "inputTokens": 62387,
+   "outputTokens": 4872
+  },
+  "cost_split": {
+   "total": 0.05045,
+   "linkup": 0.025,
+   "model": 0.02545
+  },
+  "agent_status": "completed"
+ }
+}

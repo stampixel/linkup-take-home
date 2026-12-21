@@ -1,0 +1,64 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-filings-07",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 12874000000.0,
+  "net_income_usd": 3664000000.0,
+  "fiscal_quarter_end": "2026-09-30"
+ },
+ "text": "Netflix's total revenue for its most recent quarter reported on or before 30 November 2026 (expected to be Q3 2026) was $12,874 million, and its GAAP net income for that quarter was $3,664 million. The quarter end date of 2026-09-30 is unconfirmed: it rests on one unofficial source with medium confidence, so the quarter being Q3 2026 is not fully verified.",
+ "fields": {
+  "revenue_usd": {
+   "value": 12874000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://www.stocktitan.net/sec-filings/NFLX/10-q-netflix-inc-quarterly-earnings-report-85c366bdd1f0.html",
+    "https://beancount.io/blog/2026/10/20/netflix-fy2026-q3-earnings-analysis"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 3664000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://www.mundodeportivo.com/en/20261021/1004241612/netflix-reports-12-874-billion-in-revenue-for-q3-2026.html",
+    "https://www.stocktitan.net/sec-filings/NFLX/10-q-netflix-inc-quarterly-earnings-report-85c366bdd1f0.html",
+    "https://beancount.io/blog/2026/10/20/netflix-fy2026-q3-earnings-analysis"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-09-30",
+   "confidence": "medium",
+   "citations": [
+    "https://walnutinvest.com/stocks/nflx/earnings"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.007087,
+ "seconds": 10.02,
+ "raw_path": "results/linkup-v2/low/h-filings-07.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201343-93929b",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 11940,
+   "outputTokens": 1786
+  },
+  "cost_split": {
+   "total": 0.007087,
+   "linkup": 0.005,
+   "model": 0.002087
+  },
+  "agent_status": "completed"
+ }
+}

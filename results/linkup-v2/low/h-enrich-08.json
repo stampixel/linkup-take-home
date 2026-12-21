@@ -1,0 +1,202 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-enrich-08",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "TotalEnergies",
+    "chief_executive": "Patrick Pouyanné",
+    "head_office_city": "Paris La Défense"
+   },
+   {
+    "company": "Safran",
+    "chief_executive": "Olivier Andriès",
+    "head_office_city": "Paris"
+   },
+   {
+    "company": "Société Générale",
+    "chief_executive": "Slawomir Krupa",
+    "head_office_city": "Nanterre"
+   },
+   {
+    "company": "Air Liquide",
+    "chief_executive": "François Jackow",
+    "head_office_city": "Paris"
+   },
+   {
+    "company": "Airbus",
+    "chief_executive": "Guillaume Faury",
+    "head_office_city": "Toulouse"
+   },
+   {
+    "company": "Bureau Veritas",
+    "chief_executive": "Hinda Gharbi",
+    "head_office_city": "Courbevoie"
+   }
+  ]
+ },
+ "text": "TotalEnergies: its head office is in Paris La Défense (confirmed). Its CEO is reported as Patrick Pouyanné, but this rests on one unofficial source at medium confidence, and whether he has been replaced as of 2026 is not confirmed. Safran: its head office is in Paris (confirmed). Its CEO is reported as Olivier Andriès, but this rests on one unofficial source at medium confidence, and his status in 2026 is not confirmed. Société Générale: CEO Slawomir Krupa is confirmed; the head office city is unconfirmed, with sources disagreeing on Nanterre at low confidence. Air Liquide: CEO François Jackow and head office in Paris are both confirmed. Airbus: head office in Toulouse is confirmed; the CEO Guillaume Faury is medium confidence with support that is undated or older than 12 months, so his current status in 2026 is unknown. Bureau Veritas: head office in Courbevoie is confirmed; the CEO Hinda Gharbi is medium confidence with undated or outdated support, so her status in 2026 is unknown.",
+ "fields": {
+  "rows[0].company": {
+   "value": "TotalEnergies",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Patrick Pouyanné",
+   "confidence": "medium",
+   "citations": [
+    "https://corporate.totalenergies.us/investor-relations"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Paris La Défense",
+   "confidence": "high",
+   "citations": [
+    "https://fondation.totalenergies.com/en/legal",
+    "https://www.datanyze.com/companies/totalenergies/551257307"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Safran",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Olivier Andriès",
+   "confidence": "medium",
+   "citations": [
+    "https://www.bfmtv.com/economie/entreprises/industries/safran-prolonge-jusqu-en-2030-le-mandat-de-son-directeur-general-olivier-andries-il-atteindra-alors-la-limite-d-age_AD-202612020828.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Paris",
+   "confidence": "high",
+   "citations": [
+    "https://graphiq.ai/dossier/safran",
+    "https://www.globaldata.com/company-profile/safran-sa/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Société Générale",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Slawomir Krupa",
+   "confidence": "high",
+   "citations": [
+    "https://investors.societegenerale.com/en/sg_gouvernance_member/slawomir-krupa",
+    "https://www.societegenerale.com/en/societe-generale-group/governance/general-management",
+    "https://www.marketscreener.com/quote/stock/SOCIETE-GENERALE-4702/company/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Nanterre",
+   "confidence": "low",
+   "citations": [
+    "https://newikis.com/en/Soci%C3%A9t%C3%A9_G%C3%A9n%C3%A9rale"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "Air Liquide",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "François Jackow",
+   "confidence": "high",
+   "citations": [
+    "https://www.airliquide.com/group/press-releases-news/2026-07-28/h1-2026-results-acceleration-second-quarter-air-liquide-combines-growth-continuous-performance"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Paris",
+   "confidence": "high",
+   "citations": [
+    "https://www.airliquide.com/about-air-liquide"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Airbus",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Guillaume Faury",
+   "confidence": "medium",
+   "citations": [
+    "https://www.airbus.com/en/about-us/our-governance/guillaume-faury"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "Toulouse",
+   "confidence": "high",
+   "citations": [
+    "https://www.airbus.com/en/about-us/our-worldwide-presence/airbus-in-europe/airbus-in-france"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Bureau Veritas",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Hinda Gharbi",
+   "confidence": "medium",
+   "citations": [
+    "https://group.bureauveritas.com/about-us/governance/our-executive-committee"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Courbevoie",
+   "confidence": "high",
+   "citations": [
+    "https://group.bureauveritas.com/investors/agenda-contacts"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.019725,
+ "seconds": 18.99,
+ "raw_path": "results/linkup-v2/low/h-enrich-08.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201521-287dd3",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 23876,
+   "outputTokens": 4674
+  },
+  "cost_split": {
+   "total": 0.019725,
+   "linkup": 0.015,
+   "model": 0.004725
+  },
+  "agent_status": "completed"
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "system": "linkup-v2",
+ "effort": "medium",
+ "task_id": "n-enrich-01",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Deutsche Telekom",
+    "chief_executive": "Timotheus Höttges",
+    "head_office_city": "Bonn"
+   },
+   {
+    "company": "Mercedes-Benz Group",
+    "chief_executive": "Ola Källenius",
+    "head_office_city": "Stuttgart"
+   },
+   {
+    "company": "Commerzbank",
+    "chief_executive": "Bettina Orlopp",
+    "head_office_city": "Frankfurt am Main"
+   },
+   {
+    "company": "Deutsche Börse",
+    "chief_executive": "Stephan Leithner",
+    "head_office_city": "Frankfurt am Main"
+   },
+   {
+    "company": "Allianz",
+    "chief_executive": "Oliver Bäte",
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Bayer",
+    "chief_executive": "Bill Anderson",
+    "head_office_city": "Leverkusen"
+   }
+  ]
+ },
+ "text": "Deutsche Telekom: CEO Timotheus Höttges, head office in Bonn. Mercedes-Benz Group: CEO Ola Källenius, head office in Stuttgart. Commerzbank: CEO Bettina Orlopp, head office in Frankfurt am Main. Allianz SE: CEO Oliver Bäte is confirmed, but its head office city is unconfirmed; the sources disagree and neither date nor officialness settles it, so Munich is a low-confidence answer. Deutsche Börse: the CEO Stephan Leithner and the head office city Frankfurt am Main are both unconfirmed; the CEO claim rests on support that is undated or older than 12 months (medium confidence), and the city claim has low confidence because sources disagree. Bayer AG: head office in Leverkusen is confirmed, but the CEO Bill Anderson is unconfirmed because the support is undated or older than 12 months (medium confidence).",
+ "fields": {
+  "rows[0].company": {
+   "value": "Deutsche Telekom",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Timotheus Höttges",
+   "confidence": "high",
+   "citations": [
+    "https://www.telekom.com/de/ueber-uns/unternehmensfuehrung/vorstand/lebenslauf-tim-hoettges",
+    "https://telekomcom-uattest.telekom.de/de/konzern/vorstand/lebenslauf/timotheus-hoettges-336200"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Bonn",
+   "confidence": "high",
+   "citations": [
+    "https://www.telekom.com/en/company/companyprofile/company-profile-625808",
+    "https://www.forbes.com/companies/deutsche-telekom/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Mercedes-Benz Group",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Ola Källenius",
+   "confidence": "high",
+   "citations": [
+    "https://group.mercedes-benz.com/company/corporate-governance/board-of-management/bom-changes-2027.html",
+    "https://baike.baidu.com/en/item/Mercedes-Benz%20Group%20AG/1529379?fromModule=lemma_innerlink"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Stuttgart",
+   "confidence": "high",
+   "citations": [
+    "https://preview.www.fool.com/quote/etr/dai/",
+    "https://baike.baidu.com/en/item/Mercedes-Benz%20Group%20AG/1529379?fromModule=lemma_innerlink"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Commerzbank",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Bettina Orlopp",
+   "confidence": "high",
+   "citations": [
+    "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/commerzbank-s-orlopp-pushes-back-on-unicredit-s-restructuring-math-as-regulators-give-green-light/70541071",
+    "https://apexhierarchy.com/profile/commerzbank-ag",
+    "https://newikis.com/de/Bettina_Orlopp"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Frankfurt am Main",
+   "confidence": "high",
+   "citations": [
+    "https://app.parqet.com/en/stocks/commerzbank-DE000CBK1001",
+    "https://www.zoominfo.com/hq/commerzbank-ag-office-address/67128888"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "Deutsche Börse",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Stephan Leithner",
+   "confidence": "medium",
+   "citations": [
+    "https://www.deutsche-boerse.com/dbg-de/media/news-stories/media-releases/Dr.-Stephan-Leithner-wird-Vorstandsvorsitzender-der-Deutsche-B-rse-AG-3879584",
+    "https://tvinvestment.ch/koepfe/stephan-leithner.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Frankfurt am Main",
+   "confidence": "low",
+   "citations": [
+    "https://llmpedia.net/gpt-5-mini/Deutsche_B%C3%B6rse.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Allianz",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Oliver Bäte",
+   "confidence": "high",
+   "citations": [
+    "https://grokipedia.com/page/Allianz",
+    "https://corpdigest.com/company/allianz/ceo-history"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "Munich",
+   "confidence": "low",
+   "citations": [
+    "https://www.allianz.com/en/investor_relations/shareholders/faq.html",
+    "https://corpdigest.com/company/allianz/ceo-history"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Bayer",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Bill Anderson",
+   "confidence": "medium",
+   "citations": [
+    "https://www.bayer.com/media/en-us/supervisory-board-of-bayer-ag-extends-contract-of-ceo-bill-anderson/",
+    "https://www.die-stadtzeitung.de/index.php/2025/07/08/bayer-verlaengert-bill-andersons-vertrag-bis-2029/",
+    "https://ceo.wiki/wiki/Bill_Anderson"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Leverkusen",
+   "confidence": "high",
+   "citations": [
+    "https://corpdigest.com/company/bayer/founders",
+    "https://en.wikipedia.org/wiki/Bayer"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.08702,
+ "seconds": 22.61,
+ "raw_path": "results/linkup-v2/medium/n-enrich-01.raw.json",
+ "error": null,
+ "stop_reason": "budget",
+ "extra": {
+  "trace": "results/linkup-v2/medium/traces/20261220-201731-ece27c",
+  "schema_valid": true,
+  "usage": {
+   "searches": 10,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 13,
+   "inputTokens": 71674,
+   "outputTokens": 7652
+  },
+  "cost_split": {
+   "total": 0.08702,
+   "linkup": 0.05,
+   "model": 0.03702
+  },
+  "agent_status": "completed"
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "system": "linkup-v2",
+ "effort": "medium",
+ "task_id": "n-registry-01",
+ "status": "completed",
+ "structured": {
+  "siren": "823 248 703",
+  "registered_office_postal_code": "69009",
+  "creation_date": "2016-10-13"
+ },
+ "text": "Agicap, the Lyon-based cash-management software company, has SIREN number 823 248 703, registered office postal code 69009, and creation date 2016-10-13. All three facts were confirmed against their sources.",
+ "fields": {
+  "siren": {
+   "value": "823 248 703",
+   "confidence": "high",
+   "citations": [
+    "https://www.infogreffe.fr/entreprise/1ea772bd-db07-4fc3-b806-ce3eb4bf60a4",
+    "https://www.societe.com/societe/agicap-823248703.html",
+    "https://www.pappers.fr/entreprise/agicap-823248703"
+   ],
+   "granularity": "field"
+  },
+  "registered_office_postal_code": {
+   "value": "69009",
+   "confidence": "high",
+   "citations": [
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/agicap-823248703",
+    "https://www.pappers.fr/entreprise/agicap-823248703"
+   ],
+   "granularity": "field"
+  },
+  "creation_date": {
+   "value": "2016-10-13",
+   "confidence": "high",
+   "citations": [
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/agicap-823248703"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.020908,
+ "seconds": 13.45,
+ "raw_path": "results/linkup-v2/medium/n-registry-01.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-v2/medium/traces/20261220-201708-cf6b5d",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 3,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 25264,
+   "outputTokens": 1544
+  },
+  "cost_split": {
+   "total": 0.020908,
+   "linkup": 0.007,
+   "model": 0.013908
+  },
+  "agent_status": "completed"
+ }
+}

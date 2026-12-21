@@ -1,0 +1,346 @@
+{
+ "id": "20261220-201743-f37f7c",
+ "query": "For each company, find the name of its chief executive and the city of its head office.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Croda International's chief executive is Stephen Foots and its head office is in Goole. IHG Hotels & Resorts' chief executive is Elie Maalouf, with its head office in Windsor. IMI plc's chief executive is Roy Twite, with its head office in Birmingham. Coca-Cola Europacific Partners' chief executive is Damian Gammell, with its head office in Uxbridge. Balfour Beatty's head office is in London, but its chief executive is reported as Phillip Hoare based on only one unofficial source, so this is uncertain. Standard Chartered's head office is in London, but its chief executive is reported as Bill Winters with low confidence because sources disagree and neither the date nor officialness of the claim could be settled.",
+  "structured": {
+   "rows": [
+    {
+     "company": "Croda International",
+     "chief_executive": "Stephen Foots",
+     "head_office_city": "Goole"
+    },
+    {
+     "company": "IHG Hotels & Resorts",
+     "chief_executive": "Elie Maalouf",
+     "head_office_city": "Windsor"
+    },
+    {
+     "company": "IMI",
+     "chief_executive": "Roy Twite",
+     "head_office_city": "Birmingham"
+    },
+    {
+     "company": "Balfour Beatty",
+     "chief_executive": "Phillip Hoare",
+     "head_office_city": "London"
+    },
+    {
+     "company": "Coca-Cola Europacific Partners",
+     "chief_executive": "Damian Gammell",
+     "head_office_city": "Uxbridge"
+    },
+    {
+     "company": "Standard Chartered",
+     "chief_executive": "Bill Winters",
+     "head_office_city": "London"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[4].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[5].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].chief_executive",
+    "citations": [
+     {
+      "url": "https://finance.yahoo.com/quote/CRDA.L/profile/",
+      "title": "Croda International Plc (CRDA.L) Company Profile & Facts - Yahoo Finance",
+      "published": "2026-12-01",
+      "quote": "Name: Mr. Stephen Edward Foots CBE; Title: Group Chief Executive &amp; Executive Director; Pay: 1.73M; Exercised: --; Year Born: 1968"
+     },
+     {
+      "url": "https://www.globaldata.com/company-profile/croda-international-plc/executives/",
+      "title": "Croda International Plc Executive & Employee Information - GlobalData",
+      "published": null,
+      "quote": "Mr. Stephen Edward Foots has been the Chief Executive Officer and Director of Croda since 2012."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[0].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.croda.com/en-gb/about-us/mediaassets/0506f0c152734ff3a8f643e6861fe807.ashx",
+      "title": "Croda International Plc Cowick Hall, Snaith Goole, East Yorkshire",
+      "published": "2018-04-18",
+      "quote": "Cowick Hall, Snaith Goole, East Yorkshire DN14 9AA United Kingdom · I refer to the appointment letter dated 18 April 2018 which confirmed your appointment as a Non-"
+     },
+     {
+      "url": "https://finance.yahoo.com/quote/CRDA.L/profile/",
+      "title": "Croda International Plc (CRDA.L) Company Profile & Facts - Yahoo Finance",
+      "published": "2026-12-01",
+      "quote": "Croda International Plc was incorporated in 1925 and is headquartered in Goole, the United Kingdom."
+     },
+     {
+      "url": "https://www.northdata.com/Croda%20International%20plc,%20Goole/Companies%20House%2000206132",
+      "title": "Croda International plc, Goole",
+      "published": null,
+      "quote": "Address: Snaith, Cowick Hall, Goole DN14 9AA, United Kingdom · Central Square 29 Wellington Street Leeds, United Kingdom"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Snaith"
+   },
+   {
+    "field": "rows[1].chief_executive",
+    "citations": [
+     {
+      "url": "https://theluxuryofattention.com/who-runs-what/groups/ihg-hotels-and-resorts/",
+      "title": "Who runs IHG hotels: general managers and executive chefs | The Luxury of Attention",
+      "published": "2026-11-14",
+      "quote": "Elie Maalouf, Chief Executive Officer · Michael Glover, Chief Financial Officer · Daniel Aylmer, Chief Executive Officer, Greater China"
+     },
+     {
+      "url": "https://everything-pr.com/who-owns-ihg-hotels",
+      "title": "Who Owns IHG Hotels? Owner, Brands and Hotel Count | EPR",
+      "published": "2026-06-15",
+      "quote": "Elie Maalouf has been CEO of IHG Hotels & Resorts since July 2023, succeeding Keith Barr."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2023/ihg-hotels-and-resorts-opens-global-headquarters-in-windsor",
+      "title": "IHG Hotels & Resorts opens global headquarters in Windsor - InterContinental Hotels Group PLC",
+      "published": "2023-01-11",
+      "quote": "IHG Hotels & Resorts, one of the world’s leading hotel companies, is delighted to formally open its new global headquarters in Windsor, UK."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.imiplc.com/en/investors/",
+      "title": "Investors - IMI plc",
+      "published": "2026-12-01",
+      "quote": "Our Chief Executive Roy Twite, and Chief Financial Officer, Luke Grant, discuss IMI’s Half Year results for 2026, highlighting the core themes so far…"
+     },
+     {
+      "url": "https://app.parqet.com/en/stocks/imi-plc-GB00BGLP8L22",
+      "title": "IMI PLC stock - Real-time prices &amp; charts - GB00BGLP8L22 | Parqet",
+      "published": null,
+      "quote": "| CEO | Roy Michael Twite |"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.imiplc.com/contacts",
+      "title": "Contact - IMI plc",
+      "published": null,
+      "quote": "Deloitte LLP: 4 Brindley Place Birmingham B1 2HZ · Map with a pin showing Corporate Headquarters"
+     },
+     {
+      "url": "https://www.zoominfo.com/hq/imi-plc-office-address/18891056",
+      "title": "Where is IMI Headquarters? Main Office Address and Global Locations",
+      "published": null,
+      "quote": "With its headquarters located in Birmingham, UK, IMI operates from a central hub that supports its global network."
+     },
+     {
+      "url": "https://lydiaa.bnb.dweb3.wtf/wiki/IMI_plc.html",
+      "title": "IMI plc",
+      "published": null,
+      "quote": "is a British-based engineering company headquartered in [Birmingham](Birmingham.html), [England](England.html)."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].chief_executive",
+    "citations": [
+     {
+      "url": "https://api.finexus.net/api/news/events/0b9c9262-220b-4754-9bfb-947df493ffe0/html",
+      "title": "Balfour Beatty Boosts 2026 Outlook After Robust Second Half in U.S. and U.K. | Finexus",
+      "published": "2026-12-02",
+      "quote": "Chief Executive Phillip Hoare highlighted that the firm’s optimism is not limited to a single sector."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source; other values seen: Philip Hoare"
+   },
+   {
+    "field": "rows[3].head_office_city",
+    "citations": [
+     {
+      "url": "https://graphiq.ai/dossier/balfour-beatty",
+      "title": "Balfour Beatty Headquarters &amp; Office Locations | GraphIQ.ai",
+      "published": "2026-11-23",
+      "quote": "Balfour Beatty's main headquarters office is in London, England, United Kingdom."
+     },
+     {
+      "url": "https://westhighlandchamber.co.uk/members/balfour-beatty/",
+      "title": "Balfour Beatty - West Highland Chamber",
+      "published": null,
+      "quote": "Balfour Beatty plc is an international infrastructure group headquartered in London, delivering essential construction, support and investment services across the UK, US and Hong Kong."
+     },
+     {
+      "url": "https://www.globaldata.com/company-profile/balfour-beatty-plc/locations/",
+      "title": "Balfour Beatty Plc Locations - Headquarters &amp; Offices - GlobalData",
+      "published": null,
+      "quote": "Canary Wharf, 5 Churchill Place, Nan, London, England, E145HU"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[4].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.marketscreener.com/quote/stock/COCA-COLA-EUROPACIFIC-PAR-27862553/",
+      "title": "Coca-Cola Europacific Partners plc Stock (CCEP) - Quote Euronext Amsterdam- MarketScreener",
+      "published": "2026-12-01",
+      "quote": "Damian Gammell CEO Coca-Cola Europacific Partners plc\") CEO | Chief Executive Officer | 55 | 2016-12-27 |"
+     },
+     {
+      "url": "https://fooddigital.com/company/coca-cola-europacific-partners",
+      "title": "Coca-Cola Europacific Partners | Food and Drink Digital",
+      "published": null,
+      "quote": "Under the leadership of CEO Damian Gammell, CCEP continues to innovate and adapt to changing market needs."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[4].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.cocacolaep.com/contact/",
+      "title": "Contact Us - Coca-Cola Europacific Partners",
+      "published": null,
+      "quote": "Registered office address: Pemberton House Bakers Road Uxbridge, Middlesex UB8 1EZ United Kingdom"
+     },
+     {
+      "url": "https://nl.wikipedia.org/wiki/Coca-Cola_Europacific_Partners",
+      "title": "Coca-Cola Europacific Partners",
+      "published": null,
+      "quote": "Het bedrijf heeft zijn hoofdkantoor in Uxbridge, Verenigd Koninkrijk, en is beursgenoteerd aan Euronext Amsterdam, Nasdaq en de London Stock Exchange."
+     },
+     {
+      "url": "https://www.globaldata.com/company-profile/coca-cola-europacific-partners-plc/locations/",
+      "title": "Coca-Cola Europacific Partners Plc Locations - Headquarters &amp; Offices - GlobalData",
+      "published": null,
+      "quote": "Pemberton House, Bakers Road, Nan, Uxbridge, Greater London, UB81EZ"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: London"
+   },
+   {
+    "field": "rows[5].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.nationpress.com/national/fm-sitharaman-meets-stanchart-ceo-winters",
+      "title": "FM Sitharaman meets Standard Chartered CEO Bill Winters | Nation Press",
+      "published": "2026-12-09",
+      "quote": "**Winters** has led the group as CEO since **2015**, after senior roles at JPMorgan Chase."
+     },
+     {
+      "url": "https://equibles.com/people/0e3d7519-2b1b-4d04-a7b1-4b4a1e21772b/bill-winters",
+      "title": "Bill Winters, Executive Profile & Earnings Calls - Equibles",
+      "published": "2026-12-01",
+      "quote": "Bill Winters has spoken on 3 earnings calls and 4 other investor events across 1 company, most recently for STANDARD CHARTERED PLC on December 1, 2026."
+     },
+     {
+      "url": "https://newikis.com/en/Bill_Winters",
+      "title": "Bill Winters - Newikis",
+      "published": null,
+      "quote": "Title | Group Chief Executive, [Standard Chartered](/en/Standard_Chartered \"Standard Chartered\") |"
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: William Thomas Winters"
+   },
+   {
+    "field": "rows[5].head_office_city",
+    "citations": [
+     {
+      "url": "https://graphiq.ai/dossier/standard-chartered",
+      "title": "Standard Chartered Headquarters &amp; Office Locations | GraphIQ.ai",
+      "published": "2026-11-23",
+      "quote": "Standard Chartered's main headquarters office is in London, England, United Kingdom."
+     },
+     {
+      "url": "https://www.zoominfo.com/hq/standard-chartered-office-address/113688949",
+      "title": "Where is Standard Chartered Headquarters? Main Office Address and Global Locations",
+      "published": null,
+      "quote": "The official headquarters of Standard Chartered is located at 1 Basinghall Avenue, London, United Kingdom."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "budget",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.081218,
+  "linkup": 0.044,
+  "model": 0.037218
+ },
+ "usage": {
+  "searches": 8,
+  "fetches": 4,
+  "rounds": 2,
+  "modelCalls": 15,
+  "inputTokens": 77426,
+  "outputTokens": 8547
+ },
+ "seconds": 25.8,
+ "trace": "/Users/bourrasque/Documents/linkup-take-home/results/linkup/medium/traces/20261220-201743-f37f7c",
+ "error": null
+}

@@ -1,0 +1,46 @@
+{
+ "id": "20261220-201547-5ec162",
+ "query": "How much did Cohere pay to acquire AISLE?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The only finding is unconfirmed: one unofficial source, reported as a merger by Reuters, gives a figure of about $20 billion for Cohere's acquisition of AISLE, but this was not confirmed by official announcement or other sources, so the price should be treated as uncertain. No confirmed answer to the question exists in the checked material.",
+  "structured": {
+   "purchase_price": "about $20 billion (Reuters, reported as merger; not confirmed)"
+  },
+  "grounding": [
+   {
+    "field": "purchase_price",
+    "citations": [
+     {
+      "url": "https://techaiwire.com/articles/cohere-aisle-acquisition-ai-vulnerability-cohere-cyber/",
+      "title": "Cohere to buy AISLE: AI vulnerability finder, Cohere Cyber",
+      "published": "2026-10-15",
+      "quote": "Reuters calls it a merger reported to be worth about $20 billion."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.014112,
+  "linkup": 0.011,
+  "model": 0.003112
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 1,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 24210,
+  "outputTokens": 1382
+ },
+ "seconds": 11.26,
+ "trace": "results/linkup-v2/low/traces/20261220-201547-5ec162",
+ "error": null
+}

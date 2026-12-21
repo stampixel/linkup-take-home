@@ -1,0 +1,61 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-registry-01",
+ "status": "completed",
+ "structured": {
+  "siren": "833611742",
+  "registered_office_postal_code": "75006",
+  "creation_date": "2017-11-20"
+ },
+ "text": "The postal code of GitGuardian's registered office is 75006, and its creation date is 2017-11-20; both are confirmed. The SIREN number 833611742 was found in only one unofficial source, so it is unconfirmed and should be treated as medium confidence.",
+ "fields": {
+  "siren": {
+   "value": "833611742",
+   "confidence": "medium",
+   "citations": [
+    "https://www.societe.com/societe/gitguardian-833611742.html"
+   ],
+   "granularity": "field"
+  },
+  "registered_office_postal_code": {
+   "value": "75006",
+   "confidence": "high",
+   "citations": [
+    "https://annuaire-entreprises.data.gouv.fr/etablissement/83361174200010"
+   ],
+   "granularity": "field"
+  },
+  "creation_date": {
+   "value": "2017-11-20",
+   "confidence": "high",
+   "citations": [
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/gitguardian-gitguardian-833611742"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006651,
+ "seconds": 7.27,
+ "raw_path": "results/linkup-v2/low/h-registry-01.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201306-d94dd2",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 10666,
+   "outputTokens": 1169
+  },
+  "cost_split": {
+   "total": 0.006651,
+   "linkup": 0.005,
+   "model": 0.001651
+  },
+  "agent_status": "completed"
+ }
+}

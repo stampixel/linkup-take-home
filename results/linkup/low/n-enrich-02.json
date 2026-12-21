@@ -1,0 +1,196 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "n-enrich-02",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Croda International",
+    "chief_executive": "Stephen Edward Foots",
+    "head_office_city": "Goole"
+   },
+   {
+    "company": "IHG Hotels & Resorts",
+    "chief_executive": "Elie Maalouf",
+    "head_office_city": "Windsor"
+   },
+   {
+    "company": "IMI",
+    "chief_executive": "Roy Twite",
+    "head_office_city": null
+   },
+   {
+    "company": "Balfour Beatty",
+    "chief_executive": "Philip Hoare",
+    "head_office_city": "London"
+   },
+   {
+    "company": "Coca-Cola Europacific Partners",
+    "chief_executive": "Damian Gammell",
+    "head_office_city": "Uxbridge"
+   },
+   {
+    "company": "Standard Chartered",
+    "chief_executive": null,
+    "head_office_city": "London"
+   }
+  ]
+ },
+ "text": "Croda International plc: chief executive Stephen Edward Foots and head office in Goole, both unconfirmed, each resting on a single unofficial source with medium confidence. IHG Hotels & Resorts (InterContinental Hotels Group plc): chief executive Elie Maalouf (medium confidence, support undated or older than 12 months) and head office Windsor (one unofficial source), both unconfirmed. IMI plc: chief executive Roy Twite is confirmed, but no page supported a head office city, so that question has no answer. Balfour Beatty plc: chief executive Philip Hoare and head office London, both unconfirmed, each from one unofficial source. Coca-Cola Europacific Partners plc: chief executive Damian Gammell (medium confidence, undated or older than 12 months) and head office Uxbridge (one unofficial source), both unconfirmed. Standard Chartered PLC: no page supported a chief executive, so that question has no answer, while the head office city London is unconfirmed, from one unofficial source.",
+ "fields": {
+  "rows[0].company": {
+   "value": "Croda International",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Stephen Edward Foots",
+   "confidence": "medium",
+   "citations": [
+    "https://uk.finance.yahoo.com/quote/CRDA.L/profile/"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Goole",
+   "confidence": "medium",
+   "citations": [
+    "https://uk.finance.yahoo.com/quote/CRDA.L/profile/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "IHG Hotels & Resorts",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Elie Maalouf",
+   "confidence": "medium",
+   "citations": [
+    "https://www.linkedin.com/in/eliewmaalouf"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Windsor",
+   "confidence": "medium",
+   "citations": [
+    "https://www.wikiwand.com/en/IHG_Hotels_&_Resorts"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "IMI",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Roy Twite",
+   "confidence": "high",
+   "citations": [
+    "https://www.imiplc.com/en/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].company": {
+   "value": "Balfour Beatty",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Philip Hoare",
+   "confidence": "medium",
+   "citations": [
+    "https://www.unifygtm.com/insights/executives/balfour-beatty-ceo"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "London",
+   "confidence": "medium",
+   "citations": [
+    "https://www.globalbankingandfinance.com/BALFOUR-BEATTY-CEO-8de67827-fb08-414e-94f5-5210ff4e7f78/"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Coca-Cola Europacific Partners",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Damian Gammell",
+   "confidence": "medium",
+   "citations": [
+    "https://ir.cocacolaep.com/news-releases/news-release-details/damian-gammell-succeed-john-f-brock-chief-executive-officer-coca",
+    "https://uk.advfn.com/stock-market/london/cocacola-europacific-par-CCEP/share-news/Coca-Cola-Europacific-Partners-plc-Proposed-Denm/99921307",
+    "https://www.cocacolaep.com/pt/sobre-nos/as-nossas-pessoas/leadership-team/view/damian-gammell-0/"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "Uxbridge",
+   "confidence": "medium",
+   "citations": [
+    "https://newikis.com/en/Coca-Cola_Europacific_Partners"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Standard Chartered",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].head_office_city": {
+   "value": "London",
+   "confidence": "medium",
+   "citations": [
+    "https://ca.investing.com/equities/standard-chartered-7-prf-company-profile"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.019359,
+ "seconds": 18.84,
+ "raw_path": "/Users/bourrasque/Documents/linkup-take-home/results/linkup/low/n-enrich-02.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "/Users/bourrasque/Documents/linkup-take-home/results/linkup/low/traces/20261220-201633-44b8ea",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 23866,
+   "outputTokens": 3945
+  },
+  "cost_split": {
+   "total": 0.019359,
+   "linkup": 0.015,
+   "model": 0.004359
+  },
+  "agent_status": "completed"
+ }
+}

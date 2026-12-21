@@ -1,0 +1,210 @@
+{
+ "id": "20261220-201612-bd30c3",
+ "query": "For each person, find where they work now and their current job title.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Sterling Jackson now works at Best Lawyers as chief marketing officer, after previously being at JPMorganChase. Matt Bates now works at JumpCloud as chief financial officer, after previously being at NewGlobe. Charlie Marriott now works at ROLLER as President, after previously being at Storable. Tim Wroblewski now works at Truck Parking Club as Chief Success Officer, after previously being at Krispy Krunchy Foods.",
+  "structured": {
+   "rows": [
+    {
+     "person": "Sterling Jackson",
+     "previously_at": "JPMorganChase",
+     "current_employer": "Best Lawyers",
+     "current_title": "chief marketing officer"
+    },
+    {
+     "person": "Matt Bates",
+     "previously_at": "NewGlobe",
+     "current_employer": "JumpCloud",
+     "current_title": "chief financial officer"
+    },
+    {
+     "person": "Charlie Marriott",
+     "previously_at": "Storable",
+     "current_employer": "ROLLER",
+     "current_title": "President"
+    },
+    {
+     "person": "Tim Wroblewski",
+     "previously_at": "Krispy Krunchy Foods",
+     "current_employer": "Truck Parking Club",
+     "current_title": "Chief Success Officer"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://signalnewsbinghamton.com/press-releases/175238/best-lawyers-names-sterling-jackson-its-first-chief-marketing-officer/",
+      "title": "Best Lawyers Names Sterling Jackson Its First Chief Marketing Officer - SignalNews Binghamton",
+      "published": "2026-12-18",
+      "quote": "Best Lawyers®, the most established global network of vetted legal professionals, names Sterling Jackson as its first chief marketing officer (CMO)."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://signalnewsbinghamton.com/press-releases/175238/best-lawyers-names-sterling-jackson-its-first-chief-marketing-officer/",
+      "title": "Best Lawyers Names Sterling Jackson Its First Chief Marketing Officer - SignalNews Binghamton",
+      "published": "2026-12-18",
+      "quote": "Best Lawyers®, the most established global network of vetted legal professionals, names Sterling Jackson as its first chief marketing officer (CMO)."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/jumpcloud-appoints-veteran-tech-leader-matt-bates-as-new-cfo-302971530.html",
+      "title": "JumpCloud Appoints Veteran Tech Leader Matt Bates as New CFO",
+      "published": "2026-12-18",
+      "quote": "LOUISVILLE, Colo., Dec. 18, 2026 /PRNewswire/ -- JumpCloud Inc. today announced the appointment of Matt Bates as chief financial officer (CFO)."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/jumpcloud-appoints-veteran-tech-leader-matt-bates-as-new-cfo-302971530.html",
+      "title": "JumpCloud Appoints Veteran Tech Leader Matt Bates as New CFO",
+      "published": "2026-12-18",
+      "quote": "LOUISVILLE, Colo., Dec. 18, 2026 /PRNewswire/ -- JumpCloud Inc. today announced the appointment of Matt Bates as chief financial officer (CFO)."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/roller-appoints-former-storable-president-charlie-marriott-to-help-accelerate-global-growth-302971261.html",
+      "title": "ROLLER Appoints Former Storable President Charlie Marriott to Help Accelerate Global Growth",
+      "published": "2026-12-17",
+      "quote": "AUSTIN, Texas, Dec. 17, 2026 /PRNewswire/ -- ROLLER, the all-in-one venue management platform for the attractions industry, today announced the appointment of Charlie Marriott as President."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/roller-appoints-former-storable-president-charlie-marriott-to-help-accelerate-global-growth-302971261.html",
+      "title": "ROLLER Appoints Former Storable President Charlie Marriott to Help Accelerate Global Growth",
+      "published": "2026-12-17",
+      "quote": "AUSTIN, Texas, Dec. 17, 2026 /PRNewswire/ -- ROLLER, the all-in-one venue management platform for the attractions industry, today announced the appointment of Charlie Marriott as President."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://pr.portlandtribune.com/article/Truck-Parking-Club-Adds-Tim-Wroblewski-as-Chief-Success-Officer-to-Scale-Operations-Across-Its-Growing-Network/6b24252595886b8aded63d17",
+      "title": "Truck Parking Club Adds Tim Wroblewski as Chief Success Officer to Scale Operations Across Its Growing Network PR Newswire",
+      "published": "2026-12-17",
+      "quote": "Truck Parking Club, the nation's largest marketplace for instantly reservable truck, trailer, and container parking and storage, today announced the hiring of Tim Wroblewski as Chief Success Officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://pr.portlandtribune.com/article/Truck-Parking-Club-Adds-Tim-Wroblewski-as-Chief-Success-Officer-to-Scale-Operations-Across-Its-Growing-Network/6b24252595886b8aded63d17",
+      "title": "Truck Parking Club Adds Tim Wroblewski as Chief Success Officer to Scale Operations Across Its Growing Network PR Newswire",
+      "published": "2026-12-17",
+      "quote": "Truck Parking Club, the nation's largest marketplace for instantly reservable truck, trailer, and container parking and storage, today announced the hiring of Tim Wroblewski as Chief Success Officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.007078,
+  "linkup": 0.005,
+  "model": 0.002078
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 10833,
+  "outputTokens": 1989
+ },
+ "seconds": 10.14,
+ "trace": "/Users/bourrasque/Documents/linkup-take-home/results/linkup/low/traces/20261220-201612-bd30c3",
+ "error": null
+}

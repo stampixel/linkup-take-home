@@ -1,0 +1,136 @@
+{
+ "id": "20261220-201431-8ad74b",
+ "query": "List every laureate of the 2026 Kyoto Prize, with the field in which each was awarded (for example 'Electronics' within Advanced Technology).",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Three 2026 Kyoto Prize laureates are confirmed by the checks: Tsutomu Miyasaka, Farooq Azam, and Laurie Anderson. Their fields are not confirmed: Miyasaka's field was reported as Advanced Technology, Electronics, Azam's as Basic Sciences, and Anderson's as Arts and Philosophy (Music), each from one unofficial source with medium confidence. The list may not be complete, since the facts provided do not establish every laureate of the 2026 prize.",
+  "structured": {
+   "laureates": [
+    {
+     "name": "Tsutomu Miyasaka",
+     "field": "Advanced Technology, Electronics"
+    },
+    {
+     "name": "Farooq Azam",
+     "field": "Basic Sciences"
+    },
+    {
+     "name": "Laurie Anderson",
+     "field": "Arts and Philosophy (Music)"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "laureates[0].name",
+    "citations": [
+     {
+      "url": "https://www.kyotoprize.org/en/260619",
+      "title": "The 2026 Kyoto Prize Laureates Announced! | Kyoto Prize",
+      "published": null,
+      "quote": "Tsutomu Miyasaka"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "laureates[0].field",
+    "citations": [
+     {
+      "url": "https://www.kyotoprize.org/en/laureates-yearly",
+      "title": "Laureates by Years | Kyoto Prize",
+      "published": null,
+      "quote": "41st (2026): - Tsutomu Miyasaka/ Chemist Advanced Technology Electronics Farooq Azam/ Marine Microbiologist Basic Sciences Biological Sciences"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "laureates[1].name",
+    "citations": [
+     {
+      "url": "https://www.kyotoprize.org/en/laureates/",
+      "title": "Laureates | Kyoto Prize",
+      "published": null,
+      "quote": "Farooq Azam\n    \n    Marine Microbiologist2026\n    \n    \\[Biological Sciences\\]"
+     },
+     {
+      "url": "https://www.kyotoprize.ox.ac.uk/",
+      "title": "Homepage | Kyoto Prize at Oxford",
+      "published": null,
+      "quote": "The Inamori Foundation is pleased to present the 2026 Kyoto Prize in Basic Sciences to Farooq Azam."
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "laureates[1].field",
+    "citations": [
+     {
+      "url": "https://www.kyotoprize.ox.ac.uk/",
+      "title": "Homepage | Kyoto Prize at Oxford",
+      "published": null,
+      "quote": "The Inamori Foundation is pleased to present the 2026 Kyoto Prize in Basic Sciences to Farooq Azam."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "laureates[2].name",
+    "citations": [
+     {
+      "url": "https://www.kyotoprize.org/en/260619",
+      "title": "The 2026 Kyoto Prize Laureates Announced! | Kyoto Prize",
+      "published": null,
+      "quote": "Laurie Anderson"
+     },
+     {
+      "url": "https://www.kyotoprize.ox.ac.uk/",
+      "title": "Homepage | Kyoto Prize at Oxford",
+      "published": null,
+      "quote": "The Inamori Foundation is pleased to present the 2026 Kyoto Prize in Arts and Philosophy to Laurie Anderson."
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "laureates[2].field",
+    "citations": [
+     {
+      "url": "https://www.europesays.com/japan/43693/",
+      "title": "Inamori Foundation Announces 2026 Kyoto Prize Laureates - Japan",
+      "published": "2026-06-19",
+      "quote": "The 2026 Kyoto Prize in Arts and Philosophy focuses on the field of Music. Multimedia artist Laurie Anderson will receive the prize as a lifelong interdisciplinary pioneer whose performances merge her narrative voice, physical presence, and inventive electronic media."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.018293,
+  "linkup": 0.012,
+  "model": 0.006293
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 2,
+  "rounds": 2,
+  "modelCalls": 8,
+  "inputTokens": 47189,
+  "outputTokens": 3148
+ },
+ "seconds": 29.01,
+ "trace": "results/linkup-v2/low/traces/20261220-201431-8ad74b",
+ "error": null
+}

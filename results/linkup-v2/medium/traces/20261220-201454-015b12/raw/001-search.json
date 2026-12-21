@@ -1,0 +1,77 @@
+{
+ "results": [
+  {
+   "name": "curl (curl) | LICENSEWARE Wiki",
+   "url": "https://wiki.licenseware.io/products/curl/curl/",
+   "content": "curl is a command line tool for transferring data with URLs, used in scripts and on the command line.\ncurl is a curl product filed under Application Development Software. Lifecycle: versioned, 16 versions listed, latest 8.24.0 (9 Dec 2026).\n## Releases and Lifecycle\nRelease and support dates as published by curl; dates within the next 12 months are highlighted, past dates dimmed. Retrieved 2026-12-12.  \n**curl 16 versions**  \n| Version | Released | Source |\n|---|---|---|\n| 8.24.0 | 9 Dec 2026 | [\\[1\\]](https://curl.se/docs/releases.html) |\n| 8.23.0 | 14 Oct 2026 | [\\[1\\]](https://curl.se/docs/releases.html) |\n| 8.22.0 | 2 Sep 2026 | [\\[1\\]](https://curl.se/docs/releases.html) |\n| 8.21.0 | 24 Jun 2026 | [\\[1\\]](https://curl.se/docs/releases.html) |\n| 8.20.0 | 29 Apr 2026 | [\\[1\\]](https://curl.se/docs/releases.html) |\n| 8.19.0 | 11 Mar 2026 | [\\[1\\]](https://curl.se/docs/releases.html) |\n| 8.18.0 | 7 Jan 2026 | [\\[1\\]](https://curl.se/docs/releases.html) |",
+   "favicon": "https://favicons.linkup.so?domain=wiki.licenseware.io",
+   "type": "text"
+  },
+  {
+   "name": "curl 8.24.0 fixes security checks that depend on the build | Zyel",
+   "url": "https://zyel.io/updates/curl-824-security-update-build-and-backend-scope/",
+   "content": "curl 8.24.0 was released on December 9, 2026. [\\[2\\]](#source-2)\nThe upstream advisories recommend 8.24.0 or the relevant patches. Many also identify repaired 8.14.X, 8.16.X and 8.20.X branch versions, but those exceptions are advisory-specific.\nThe changelog also removes NTLM support and OpenSSL’s common-name fallback.\n01. [curl security advisories: December 9, 2026 entries](https://curl.se/docs/security.html)curl project · Checked Dec 18, 2026\n02. [curl 8.24.0 changelog: December 9, 2026](https://curl.se/changes.html)curl project · Checked Dec 18, 2026\n03. [CVE-2026-125701: Proxy authentication and an HTTP/3 origin](https://curl.se/docs/CVE-2026-125701.html)curl project · Checked Dec 18, 2026\n04. [CVE-2026-115528: wolfSSL connection without a server certificate](https://curl.se/docs/CVE-2026-115528.html)curl project · Checked Dec 18, 2026\n05. [CVE-2026-124332: Schannel minimum TLS version on older Windows](https://curl.se/docs/CVE-2026-124332.html)curl project · Checked Dec 18, 2026\n06. [CVE-2026-111483: GnuTLS OCSP verification regression](https://curl.se/docs/CVE-2026-111483.html)curl project · Checked Dec 18, 2026\n07. [CVE-2026-111484: OpenSSL with Apple SecTrust and OCSP staples](https://curl.se/docs/CVE-2026-111484.html)curl project · Checked Dec 18, 2026\n08. [CVE-2026-111952: OpenSSL provider lifetime and the earlier incomplete fix](https://curl.se/docs/CVE-2026-111952.html)curl project · Checked Dec 18, 2026\n09. [CVE-2026-124334: SCP upload failure reporting with libssh2](https://curl.se/docs/CVE-2026-124334.html)curl project · Checked Dec 18, 2026",
+   "favicon": "https://favicons.linkup.so?domain=zyel.io",
+   "publishedAt": "2026-12-11",
+   "type": "text"
+  },
+  {
+   "name": "Does curl support ML-KEM? curl 8.13.0 with wolfSSL",
+   "url": "https://referencesource.org/ml-kem-support-by-release/curl/",
+   "content": "Two entries in curl's own change log carry the whole story: 8.13.0's \"wolfssl: when using PQ KEM, use ML-KEM, not Kyber\", which is the move off the pre-standard algorithm, and 8.16.0's \"wolfssl: rename ML-KEM hybrids to match IETF draft\", which is the group names changing under it. With an OpenSSL build, curl inherits OpenSSL 3.5's defaults instead and nothing in curl's log mentions it Read from curl's own change log at curl.se/changes.html, under \"Fixed in 8.13.0 - April 2 2025\", \"Fixed in 8.16.0 - September 10 2025\" and \"Fixed in 7.73.0 - October 14 2020\", read 14 December 2026. Recorded from its source on 2026-12-14.  \n> wolfssl: when using PQ KEM, use ML-KEM, not Kyber\n> wolfssl: when using PQ KEM, use ML-KEM, not Kyber  \n— [curl.se](https://curl.se/changes.html), retrieved 2026-12-14\n- [curl.se](https://curl.se/changes.html)https://curl.se/changes.html",
+   "favicon": "https://favicons.linkup.so?domain=referencesource.org",
+   "type": "text"
+  },
+  {
+   "name": "curl - Release procedure and release schedule",
+   "url": "https://curl.se/dev/release-procedure.html",
+   "content": "Based on the description above, here are some planned future release dates: October 14, 2026 · December 9, 2026 · February 3, 2027 · March 31, 2027 · May 26, 2027 · July 21, 2027\nThere is no exact definition of how to assess such criticality, but if an issue is highly disturbing or has a security impact on a large enough share of the user population it might qualify. If you think an issue qualifies, bring it to the curl-library mailing list and push for it. Based on the description above, here are some planned future release dates: October 14, 2026 · December 9, 2026 ·\nif there are any advisories associated with the release, send each markdown file to the above lists as well as to oss-security@lists.openwall.com (unless the problem is unique to the non-open operating systems) suitable beverage intake is encouraged for the festivities · We normally do releases every 8 weeks on Wednesdays. If important problems arise, we can insert releases outside the schedule or we can move the release date.\nRelease candidate three (rc3) ships nine days later, seven days before the release. On a Wednesday.\nRelease candidate tarballs are ephemeral and each such tarball is only kept around for a few weeks. They are provided on their dedicated webpage at: https://curl.se/rc/",
+   "favicon": "https://favicons.linkup.so?domain=curl.se",
+   "type": "text"
+  },
+  {
+   "name": "curl Release History: httpget to curl 8, TLS Backends and Security | Safeguard Blog",
+   "url": "https://safeguard.sh/resources/blog/curl-release-history-from-httpget-to-curl-8-protocols-tls-backends-and-the-security-process",
+   "content": "### What is the latest version of curl?  \nAs of 25 October 2026, curl 8.23.0, released on 14 October 2026. The next release is planned for 9 December 2026.\n- [curl: History of curl](https://curl.se/docs/history.html)\n- [curl: Changelog](https://curl.se/changes.html)\n- [curl: Release table](https://curl.se/docs/releases.html)\n- [curl: Version numbering](https://curl.se/docs/versions.html)",
+   "favicon": "https://favicons.linkup.so?domain=safeguard.sh",
+   "publishedAt": "2026-10-25",
+   "type": "text"
+  },
+  {
+   "name": "curl&#x27;s High flaw sat in 13 releases; curl lists eight conditions | P.K. Sharma",
+   "url": "https://www.pk-sharma.com/briefing/curl-8-23-0-cve-2026-92392-first-high-in-1099-days-in-13-releases-eight-conditions-for-code-execution",
+   "content": "curl's [release procedure](https://curl.se/dev/release-procedure.html) says it normally releases every 8 weeks, 56 days. A [capture of that page dated 6 October 2026](https://web.archive.org/web/20261006231507/https://curl.se/dev/release-procedure.html) listed 28 October as the next date, 56 days after 8.22.0. 8.23.0 shipped on 14 October, 42 days after 8.22.0, 14 days early (derived). The live page now lists 14 October and then 9 December, 56 days later.\nThe 8.23.0 changelog lists 4 changes and 283 bugfixes, which agrees with the release table (derived), eight of them begin \"http2:\", and the page names no CVE.\nPrimary[Changes in 8.23.0, 14 October 2026: 4 changes and 283 bugfixes counted, the http2 lines, and the line matching the fix commit subject](https://curl.se/ch/8.23.0.html)curl projectaccessed 2026-10-14\n04. Primary[curl's release table: release dates and day counts for 8.12.0 to 8.23.0, the 13 affected releases, the 42 day interval, the next planned release on 9 December 2026](https://curl.se/docs/releases.html)curl projectaccessed 2026-10-14",
+   "favicon": "https://favicons.linkup.so?domain=www.pk-sharma.com",
+   "publishedAt": "2026-10-14",
+   "type": "text"
+  },
+  {
+   "name": "[SECURITY ADVISORIES] curl 8.24.0",
+   "url": "https://www.mail-archive.com/curl-library@lists.haxx.se/msg03821.html",
+   "content": "`I would like to inform you all about nineteen new vulnerabilities that have`  \n`been fixed in the latest curl release - 8.24.0. Five are severity MEDIUM, the`  \n`remaining fourteen issues are all severity LOW.`\n`I only list the CVE Ids and their titles in this mail; all further details`  \n`about these vulnerabilities can be found on`  \n[https://curl.se/docs/security.html](https://curl.se/docs/security.html)  \n```\nCVE-2026-125700: borrowed header list duphandle UAF\nCVE-2026-125701: HTTP/2 proxy CONNECT leaks auth to HTTP/3 origin\nCVE-2026-124335: schannel refcount UAF\nCVE-2026-124334: SCP upload failure ignored\nCVE-2026-124333: pinning bypass with TLS early data\nCVE-2026-124332: Schannel user-specified TLS 1.3 is ignored in old Windows\nCVE-2026-115529: Schannel TLS auto client session resumption\nCVE-2026-115528: wolfSSL TLS connect without cert\nCVE-2026-111951: curl -OJ truncate without filename\nCVE-2026-111954: upload reader failed redirect UAF\nCVE-2026-111953: GnuTLS SecTrust OCSP staple bypass\nCVE-2026-111952: OpenSSL provider use-after-free again\nCVE-2026-111484: OpenSSL with SecTrust accepts bad OCSP staples\nCVE-2026-111950: TLS session cache diff scheme reuse\nCVE-2026-111878: OpenSSL provider UAF on TLS shutdown\nCVE-2026-111483: GnuTLS accepts non-successful OCSP staples\nCVE-2026-111482: libssh2 known hosts prefix match\nCVE-2026-111481: server-set cookie still aborts cookie jar load\nCVE-2026-111480: pause UAF from within callback",
+   "favicon": "https://favicons.linkup.so?domain=www.mail-archive.com",
+   "type": "text"
+  },
+  {
+   "name": "release | daniel.haxx.se",
+   "url": "https://daniel.haxx.se/blog/tag/release/",
+   "content": "Welcome to this new release. Get it as always from [https://curl.se](https://curl.se).  \nIf you rather want a security-patched older release branch, stay tuned for the follow-up [Rock-solid curl](https://rock-solid.curl.dev/) announcement within a few days.\n## Security  \nAssociated with this release, we publish ten new CVEs. Nine of them are for curl and libcurl, and one is for wcurl.  \n- [CVE-2026-13608](https://curl.se/docs/CVE-2026-13608.html): OpenLDAP SASL authentication bypass\n- [CVE-2026-18924](https://curl.se/docs/CVE-2026-18924.html): HTTP/2 server push UAF\n- [CVE-2026-19931](https://curl.se/docs/CVE-2026-19931.html): Negotiate ambient user conn reuse\n- [CVE-2026-80229](https://curl.se/docs/CVE-2026-80229.html): OpenSSL provider use-after-free\n- [CVE-2026-80230](https://curl.se/docs/CVE-2026-80230.html): OpenSSL pinning bypass\n- [CVE-2026-80231](https://curl.se/docs/CVE-2026-80231.html): native CA store conn reuse\n- [CVE-2026-80255](https://curl.se/docs/CVE-2026-80255.html): secure cookie attribute bypass with tab\n- [CVE-2026-82208](https://curl.se/docs/CVE-2026-82208.html): wolfSSL CA-cache hit overrides callback\n- [CVE-2026-82209](https://curl.se/docs/CVE-2026-82209.html): domain-scoped PSL domain cookie  \nThe wcurl one:  \n[CVE-2026-80256](https://curl.se/docs/CVE-2026-80256.html): wcurl backslash bypass\n## Next  \nWe plan the next curl release to happen at the end of October unless there are some bad regressions reported against 8.22.0.",
+   "favicon": "https://favicons.linkup.so?domain=daniel.haxx.se",
+   "type": "text"
+  },
+  {
+   "name": "curl 8.22.0",
+   "url": "https://unsafe.sh/go-439372.html",
+   "content": "Welcome to this new release. Get it as always from [https://curl.se](https://curl.se).\n## Security  \nAssociated with this release, we publish ten new CVEs. Nine of them are for curl and libcurl, and one is for wcurl.  \n- [CVE-2026-13608](https://curl.se/docs/CVE-2026-13608.html): OpenLDAP SASL authentication bypass\n- [CVE-2026-18924](https://curl.se/docs/CVE-2026-18924.html): HTTP/2 server push UAF\n- [CVE-2026-19931](https://curl.se/docs/CVE-2026-19931.html): Negotiate ambient user conn reuse\n- [CVE-2026-80229](https://curl.se/docs/CVE-2026-80229.html): OpenSSL provider use-after-free\n- [CVE-2026-80230](https://curl.se/docs/CVE-2026-80230.html): OpenSSL pinning bypass\n- [CVE-2026-80231](https://curl.se/docs/CVE-2026-80231.html): native CA store conn reuse\n- [CVE-2026-80255](https://curl.se/docs/CVE-2026-80255.html): secure cookie attribute bypass with tab\n- [CVE-2026-82208](https://curl.se/docs/CVE-2026-82208.html): wolfSSL CA-cache hit overrides callback\n- [CVE-2026-82209](https://curl.se/docs/CVE-2026-82209.html): domain-scoped PSL domain cookie  \nThe wcurl one:  \n[CVE-2026-80256](https://curl.se/docs/CVE-2026-80256.html): wcurl backslash bypass\n## Next  \nWe plan the next curl release to happen at the end of October unless there are some bad regressions reported against 8.22.0.",
+   "favicon": "https://favicons.linkup.so?domain=unsafe.sh",
+   "type": "text"
+  },
+  {
+   "name": "curl 8.22.0",
+   "url": "https://buaq.net/go-439372.html",
+   "content": "Welcome to this new release. Get it as always from [https://curl.se](https://curl.se).\n## Security  \nAssociated with this release, we publish ten new CVEs. Nine of them are for curl and libcurl, and one is for wcurl.  \n- [CVE-2026-13608](https://curl.se/docs/CVE-2026-13608.html): OpenLDAP SASL authentication bypass\n- [CVE-2026-18924](https://curl.se/docs/CVE-2026-18924.html): HTTP/2 server push UAF\n- [CVE-2026-19931](https://curl.se/docs/CVE-2026-19931.html): Negotiate ambient user conn reuse\n- [CVE-2026-80229](https://curl.se/docs/CVE-2026-80229.html): OpenSSL provider use-after-free\n- [CVE-2026-80230](https://curl.se/docs/CVE-2026-80230.html): OpenSSL pinning bypass\n- [CVE-2026-80231](https://curl.se/docs/CVE-2026-80231.html): native CA store conn reuse\n- [CVE-2026-80255](https://curl.se/docs/CVE-2026-80255.html): secure cookie attribute bypass with tab\n- [CVE-2026-82208](https://curl.se/docs/CVE-2026-82208.html): wolfSSL CA-cache hit overrides callback\n- [CVE-2026-82209](https://curl.se/docs/CVE-2026-82209.html): domain-scoped PSL domain cookie  \nThe wcurl one:  \n[CVE-2026-80256](https://curl.se/docs/CVE-2026-80256.html): wcurl backslash bypass\n## Next  \nWe plan the next curl release to happen at the end of October unless there are some bad regressions reported against 8.22.0.",
+   "favicon": "https://favicons.linkup.so?domain=buaq.net",
+   "type": "text"
+  }
+ ]
+}

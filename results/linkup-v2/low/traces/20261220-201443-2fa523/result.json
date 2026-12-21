@@ -1,0 +1,311 @@
+{
+ "id": "20261220-201443-2fa523",
+ "query": "For each company, find the name of its chief executive and the city of its head office.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Marc Rowan is confirmed as CEO of Apollo Global Management, though its New York City head office rests on only one unofficial source. Emcor's CEO is reported as Anthony J. Guzzi and its head office as Norwalk, Waters Corporation's CEO as Udit Batra and its head office as Milford, Massachusetts, C.H. Robinson's CEO as Dave Bozeman, NiSource's CEO as Lloyd Yates, and Amcor's head office as Zurich, Switzerland; these are unconfirmed because the CEO sources are undated or older than 12 months and the head-office locations rest on one unofficial source each. No answer was found for the head office of C.H. Robinson, the head office of NiSource, or the CEO of Amcor, because no page supported a value for them.",
+  "structured": {
+   "rows": [
+    {
+     "company": "Emcor",
+     "chief_executive": "Anthony J. Guzzi",
+     "head_office_city": "Norwalk"
+    },
+    {
+     "company": "Waters Corporation",
+     "chief_executive": "Udit Batra",
+     "head_office_city": "Milford, Massachusetts"
+    },
+    {
+     "company": "C.H. Robinson",
+     "chief_executive": "Dave Bozeman",
+     "head_office_city": null
+    },
+    {
+     "company": "NiSource",
+     "chief_executive": "Lloyd Yates",
+     "head_office_city": null
+    },
+    {
+     "company": "Amcor",
+     "chief_executive": null,
+     "head_office_city": "Zurich, Switzerland"
+    },
+    {
+     "company": "Apollo Global Management",
+     "chief_executive": "Marc Rowan",
+     "head_office_city": "New York City, New York"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[4].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[5].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].chief_executive",
+    "citations": [
+     {
+      "url": "https://emcorgroup.com/about-us/executive-team/anthony-j-guzzi",
+      "title": "EMCOR Group, Inc. | Anthony J. Guzzi, President and COO of EMCOR Group",
+      "published": null,
+      "quote": "Anthony (Tony) J. Guzzi is Chairman, President and Chief Executive Officer of EMCOR Group, Inc., (NYSE: EME), a Fortune 500® leader in mechanical and electrical construction, industrial and energy infrastructure, and building services for a diverse range of businesses and government, with 2025 revenues of $16.99B and ~47,700 employees."
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months"
+   },
+   {
+    "field": "rows[0].head_office_city",
+    "citations": [
+     {
+      "url": "https://emcorgroup.gcs-web.com/static-files/5b1177dd-acff-460b-8c35-e1da001ce7ad",
+      "title": "Form 10-K for Emcor Group INC filed 02/26/2026",
+      "published": null,
+      "quote": "301 Merritt Seven | Norwalk, Connecticut | 06851-1092 · (Address of principal executive offices) | (Zip Code)"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[1].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.waters.com/nextgen/us/en/about-waters/leadership.html",
+      "title": "Waters Corporation Leadership | Executive Management & Board of Directors | Waters",
+      "published": null,
+      "quote": "As President and CEO of Waters Corporation, Dr. Udit Batra brings more than two decades of leadership and operational expertise in healthcare and life…"
+     },
+     {
+      "url": "https://theceolens.com/leaders/udit-batra/",
+      "title": "Udit Batra: Waters CEO since 2020 | The CEO Lens",
+      "published": "2026-12-01",
+      "quote": "Udit Batra became president and chief executive officer of Waters in September 2020."
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months"
+   },
+   {
+    "field": "rows[1].head_office_city",
+    "citations": [
+     {
+      "url": "https://whomakethis.com/who-owns-waters-corporation/",
+      "title": "Who Owns Waters Corporation in 2026: After the BD Deal",
+      "published": "2026-02-09",
+      "quote": "Waters makes laboratory instruments, and after the deal it also makes flow cytometry and diagnostic systems, is based in Milford, Massachusetts, and is led by president and chief executive Udit Batra."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[2].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.chrobinson.com/en-us/about-us/leadership/dave-bozeman/",
+      "title": "Dave Bozeman | Leadership | C.H. Robinson",
+      "published": null,
+      "quote": "Dave Bozeman is President and Chief Executive Officer and a member of the Board of Directors of C.H. Robinson."
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months"
+   },
+   {
+    "field": "rows[2].head_office_city",
+    "citations": [],
+    "confidence": null,
+    "note": "no page supported a value",
+    "checked": [
+     "https://emcorgroup.gcs-web.com/static-files/5b1177dd-acff-460b-8c35-e1da001ce7ad",
+     "https://emcorgroup.com/investor-relations",
+     "https://emcorgroup.com/about-us/executive-team/anthony-j-guzzi",
+     "https://finviz.com/news/425802/emcor-group-inc-announces-participation-in-upcoming-investor-event",
+     "https://www.waters.com/nextgen/us/en/about-waters/leadership.html",
+     "https://whomakethis.com/who-owns-waters-corporation/",
+     "https://www.linkedin.com/in/udit-batra-64a58923",
+     "https://finance.yahoo.com/quote/WAT/profile/",
+     "https://www.chrobinson.com/en-us/about-us/leadership/",
+     "https://www.chrobinson.com/en-us/about-us/leadership/dave-bozeman/",
+     "https://investor.chrobinson.com/governance/senior-leadership-team/default.aspx",
+     "https://www.nisource.com/company/leadership",
+     "https://www.nisource.com/company/leadership/lloyd-yates",
+     "https://investors.nisource.com/corporate-governance/Person-Details/default.aspx?ItemId=65b7328b-4319-4568-8f03-b0b6ab617057",
+     "https://www.amcor.com/investors/corporate-gov/board-of-directors",
+     "https://www.amcor.com/about/overview/executive-officers",
+     "https://www.usdanalytics.com/company-profiles/amcor-plc",
+     "https://ir.apollo.com/sec-filings/content/0001858681-26-000074/exhibit991pressreleasedate.htm",
+     "https://ir.apollo.com/news-events/press-releases/detail/664/apollo-announces-leadership-appointments-reinforcing",
+     "https://www.kadoa.com/companies/apo"
+    ]
+   },
+   {
+    "field": "rows[3].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.nisource.com/company/leadership/lloyd-yates",
+      "title": "Lloyd Yates - NiSource",
+      "published": null,
+      "quote": "Lloyd Yates has been NiSource President and Chief Executive Officer since February 2022, and was also elected to the…"
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months"
+   },
+   {
+    "field": "rows[3].head_office_city",
+    "citations": [],
+    "confidence": null,
+    "note": "no page supported a value",
+    "checked": [
+     "https://emcorgroup.gcs-web.com/static-files/5b1177dd-acff-460b-8c35-e1da001ce7ad",
+     "https://emcorgroup.com/investor-relations",
+     "https://emcorgroup.com/about-us/executive-team/anthony-j-guzzi",
+     "https://finviz.com/news/425802/emcor-group-inc-announces-participation-in-upcoming-investor-event",
+     "https://www.waters.com/nextgen/us/en/about-waters/leadership.html",
+     "https://whomakethis.com/who-owns-waters-corporation/",
+     "https://www.linkedin.com/in/udit-batra-64a58923",
+     "https://finance.yahoo.com/quote/WAT/profile/",
+     "https://www.chrobinson.com/en-us/about-us/leadership/",
+     "https://www.chrobinson.com/en-us/about-us/leadership/dave-bozeman/",
+     "https://investor.chrobinson.com/governance/senior-leadership-team/default.aspx",
+     "https://www.nisource.com/company/leadership",
+     "https://www.nisource.com/company/leadership/lloyd-yates",
+     "https://investors.nisource.com/corporate-governance/Person-Details/default.aspx?ItemId=65b7328b-4319-4568-8f03-b0b6ab617057",
+     "https://www.amcor.com/investors/corporate-gov/board-of-directors",
+     "https://www.amcor.com/about/overview/executive-officers",
+     "https://www.usdanalytics.com/company-profiles/amcor-plc",
+     "https://ir.apollo.com/sec-filings/content/0001858681-26-000074/exhibit991pressreleasedate.htm",
+     "https://ir.apollo.com/news-events/press-releases/detail/664/apollo-announces-leadership-appointments-reinforcing",
+     "https://www.kadoa.com/companies/apo"
+    ]
+   },
+   {
+    "field": "rows[4].chief_executive",
+    "citations": [],
+    "confidence": null,
+    "note": "no page supported a value",
+    "checked": [
+     "https://emcorgroup.gcs-web.com/static-files/5b1177dd-acff-460b-8c35-e1da001ce7ad",
+     "https://emcorgroup.com/investor-relations",
+     "https://emcorgroup.com/about-us/executive-team/anthony-j-guzzi",
+     "https://finviz.com/news/425802/emcor-group-inc-announces-participation-in-upcoming-investor-event",
+     "https://www.waters.com/nextgen/us/en/about-waters/leadership.html",
+     "https://whomakethis.com/who-owns-waters-corporation/",
+     "https://www.linkedin.com/in/udit-batra-64a58923",
+     "https://finance.yahoo.com/quote/WAT/profile/",
+     "https://www.chrobinson.com/en-us/about-us/leadership/",
+     "https://www.chrobinson.com/en-us/about-us/leadership/dave-bozeman/",
+     "https://investor.chrobinson.com/governance/senior-leadership-team/default.aspx",
+     "https://www.nisource.com/company/leadership",
+     "https://www.nisource.com/company/leadership/lloyd-yates",
+     "https://investors.nisource.com/corporate-governance/Person-Details/default.aspx?ItemId=65b7328b-4319-4568-8f03-b0b6ab617057",
+     "https://www.amcor.com/investors/corporate-gov/board-of-directors",
+     "https://www.amcor.com/about/overview/executive-officers",
+     "https://www.usdanalytics.com/company-profiles/amcor-plc",
+     "https://ir.apollo.com/sec-filings/content/0001858681-26-000074/exhibit991pressreleasedate.htm",
+     "https://ir.apollo.com/news-events/press-releases/detail/664/apollo-announces-leadership-appointments-reinforcing",
+     "https://www.kadoa.com/companies/apo"
+    ]
+   },
+   {
+    "field": "rows[4].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.usdanalytics.com/company-profiles/amcor-plc",
+      "title": "Amcor plc Company Profile: Segments, Portfolio &amp; Berry Merger",
+      "published": null,
+      "quote": "Amcor plc is a global consumer-packaging and dispensing-solutions company incorporated in Jersey, with its current primary executive office in Zurich, Switzerland."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[5].chief_executive",
+    "citations": [
+     {
+      "url": "https://ir.apollo.com/sec-filings/content/0001858681-26-000074/exhibit991pressreleasedate.htm",
+      "title": "8-K: Current report | Apollo Global Management, Inc. (APO)",
+      "published": "2026-12-09",
+      "quote": "Marc Rowan will continue as CEO and Chair of AGM and James Zelter will continue as President."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[5].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.kadoa.com/companies/apo",
+      "title": "Apollo Global Management (APO) Board of Directors, Owners and Market Cap | Company Tracker",
+      "published": "2026-10-20",
+      "quote": "Chair and CEO: Marc J. Rowan Sector: FinancialsAsset Management & Custody Banks Headquarters: New York City, New York"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   }
+  ],
+  "unfilled": [
+   "rows[2].head_office_city",
+   "rows[3].head_office_city",
+   "rows[4].chief_executive"
+  ]
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.019246,
+  "linkup": 0.015,
+  "model": 0.004246
+ },
+ "usage": {
+  "searches": 3,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 23680,
+  "outputTokens": 3756
+ },
+ "seconds": 18.64,
+ "trace": "results/linkup-v2/low/traces/20261220-201443-2fa523",
+ "error": null
+}

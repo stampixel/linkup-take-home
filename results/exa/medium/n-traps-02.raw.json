@@ -1,0 +1,84 @@
+{
+ "id": "agent_run_b837d1a4ca5b442ca877886654f5c2b6",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Brian Halligan is HubSpot’s current Chief Executive Officer, effective November 12, 2026.",
+  "grounding": [
+   {
+    "field": "structured.name",
+    "citations": [
+     {
+      "url": "https://www.hubspot.com/company-news/leadership-transition",
+      "title": "HubSpot Announces Leadership Transition"
+     },
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526457055/d77303d8k.htm",
+      "title": "HubSpot Inc. Form 8-K filed November 12, 2026"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.start_date",
+    "citations": [
+     {
+      "url": "https://www.hubspot.com/company-news/leadership-transition",
+      "title": "HubSpot Announces Leadership Transition"
+     },
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526457055/d77303d8k.htm",
+      "title": "HubSpot Inc. Form 8-K filed November 12, 2026"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "name": "Brian Halligan",
+   "start_date": "2026-11-12"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "Who is the current Chief Executive Officer of HubSpot, and on what date did they take up the role?",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "name",
+    "start_date"
+   ],
+   "properties": {
+    "name": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "start_date": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T01:17:36.770Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T01:17:49.520Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

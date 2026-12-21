@@ -1,0 +1,66 @@
+{
+ "id": "20261220-201521-7a796b",
+ "query": "Who is the current Chief Executive Officer of Cascale, and on what date did they take up the role?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The current CEO of Cascale (formerly the Sustainable Apparel Coalition) is Ying McGuire, who took up the role on 2026-06-01.",
+  "structured": {
+   "name": "Ying McGuire",
+   "start_date": "2026-06-01"
+  },
+  "grounding": [
+   {
+    "field": "name",
+    "citations": [
+     {
+      "url": "https://cascale.org/resources/press-news/press-releases/cascale-announces-ceo-appointment/",
+      "title": "Cascale Announces CEO Appointment | Cascale",
+      "published": "2026-06-01",
+      "quote": "Cascale announced the appointment of Ying McGuire as Chief Executive Officer, effective June 1, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "start_date",
+    "citations": [
+     {
+      "url": "https://cascale.org/resources/press-news/press-releases/cascale-announces-ceo-appointment/",
+      "title": "Cascale Announces CEO Appointment | Cascale",
+      "published": "2026-06-01",
+      "quote": "Cascale announced the appointment of Ying McGuire as Chief Executive Officer, effective June 1, 2026."
+     },
+     {
+      "url": "https://www.just-style.com/news/cascale-council-guidance-higg-index/",
+      "title": "New Cascale council provides “structured” input for Higg Index",
+      "published": "2026-03-10",
+      "quote": "Last month, Cascale appointed Ying McGuire as its new chief executive officer (CEO), with her tenure set to begin on 1 June 2026"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006495,
+  "linkup": 0.005,
+  "model": 0.001495
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 9703,
+  "outputTokens": 1049
+ },
+ "seconds": 7.04,
+ "trace": "results/linkup-v2/low/traces/20261220-201521-7a796b",
+ "error": null
+}

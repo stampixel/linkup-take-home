@@ -1,0 +1,172 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-people-06",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "person": "Dana Worth",
+    "previously_at": "Plenty",
+    "current_employer": "UPSIDE Foods",
+    "current_title": "president"
+   },
+   {
+    "person": "Zach Gates",
+    "previously_at": "Bevel Work",
+    "current_employer": "OTAVA",
+    "current_title": "Vice President of Engineering"
+   },
+   {
+    "person": "Suroor Raheemullah",
+    "previously_at": "Univar Solutions",
+    "current_employer": null,
+    "current_title": "Chief Human Resources Officer"
+   },
+   {
+    "person": "Ken Torre",
+    "previously_at": "Planet Home Lending",
+    "current_employer": "Cornerstone Capital Bank",
+    "current_title": "Executive Vice President of Capital Markets"
+   }
+  ]
+ },
+ "text": "Dana Worth currently works at UPSIDE Foods; her current job title is reported as president, but this is unconfirmed, based on one unofficial source with medium confidence. Zach Gates works at OTAVA as Vice President of Engineering. Suroor Raheemullah's current job title is Chief Human Resources Officer, but no source supported a current employer, so where they work is unanswered. Ken Torre works at Cornerstone Capital Bank as Executive Vice President of Capital Markets.",
+ "fields": {
+  "rows[0].person": {
+   "value": "Dana Worth",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].previously_at": {
+   "value": "Plenty",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].current_employer": {
+   "value": "UPSIDE Foods",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/upside-foods-appoints-food-tech-veteran-dana-worth-as-president-to-lead-commercial-expansion-302967437.html",
+    "https://vegconomist.com/company-news/upside-foods-names-impossible-burgers-first-sales-chief-president-cultivated-chicken-rollout/",
+    "https://www.meatpoultry.com/articles/34455-upside-foods-taps-dana-worth-to-lead-commercial-expansion"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].current_title": {
+   "value": "president",
+   "confidence": "medium",
+   "citations": [
+    "https://www.provisioneronline.com/articles/121665-upside-foods-names-president-to-lead-commercial-expansion"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].person": {
+   "value": "Zach Gates",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].previously_at": {
+   "value": "Bevel Work",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].current_employer": {
+   "value": "OTAVA",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/otava-appoints-zach-gates-as-vice-president-of-engineering-302960631.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].current_title": {
+   "value": "Vice President of Engineering",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/otava-appoints-zach-gates-as-vice-president-of-engineering-302960631.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].person": {
+   "value": "Suroor Raheemullah",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].previously_at": {
+   "value": "Univar Solutions",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].current_employer": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].current_title": {
+   "value": "Chief Human Resources Officer",
+   "confidence": "high",
+   "citations": [
+    "https://www.tmcnet.com/usubmit/-inventus-power-expands-executive-team-with-suroor-raheemullah-/2026/12/16/10497370.htm"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].person": {
+   "value": "Ken Torre",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].previously_at": {
+   "value": "Planet Home Lending",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].current_employer": {
+   "value": "Cornerstone Capital Bank",
+   "confidence": "high",
+   "citations": [
+    "https://www.webull.com/news/16024172046590976"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].current_title": {
+   "value": "Executive Vice President of Capital Markets",
+   "confidence": "high",
+   "citations": [
+    "https://www.webull.com/news/16024172046590976"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.018978,
+ "seconds": 16.46,
+ "raw_path": "results/linkup-v2/low/h-people-06.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201252-c7c628",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 22167,
+   "outputTokens": 3522
+  },
+  "cost_split": {
+   "total": 0.018978,
+   "linkup": 0.015,
+   "model": 0.003978
+  },
+  "agent_status": "completed"
+ }
+}

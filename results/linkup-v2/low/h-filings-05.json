@@ -1,0 +1,62 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-filings-05",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 127577000000.0,
+  "net_income_usd": 26170000000.0,
+  "fiscal_quarter_end": "2026-09-30"
+ },
+ "text": "The quarter end date of 30 September 2026 for Alphabet's most recent quarter reported on or before 30 November 2026 is unconfirmed: it rests on one unofficial source at medium confidence. Alphabet's total revenue of $127,577 million for that quarter is also unconfirmed, with medium confidence, based on one unofficial source. Its GAAP net income of $26,170 million is unconfirmed at low confidence because sources disagree and neither the date nor the officialness of the sources settles the discrepancy. No figure is confirmed, so the question's answer cannot be stated as verified.",
+ "fields": {
+  "revenue_usd": {
+   "value": 127577000000.0,
+   "confidence": "medium",
+   "citations": [
+    "https://www.marketscreener.com/news/alphabet-2026-q3-earnings-press-release-ce785cd3d981f42c"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 26170000000.0,
+   "confidence": "low",
+   "citations": [
+    "https://www.marketscreener.com/news/alphabet-2026-q3-earnings-press-release-ce785cd3d981f42c",
+    "https://www.securities.io/alphabet-q3-revenue-rises-25-as-google-cloud-revenue-jumps-103/"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-09-30",
+   "confidence": "medium",
+   "citations": [
+    "https://beta.earningswhispers.com/epsdetails/GOOGL/202609"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.014833,
+ "seconds": 13.65,
+ "raw_path": "results/linkup-v2/low/h-filings-05.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201343-87136f",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 28002,
+   "outputTokens": 2066
+  },
+  "cost_split": {
+   "total": 0.014833,
+   "linkup": 0.011,
+   "model": 0.003833
+  },
+  "agent_status": "completed"
+ }
+}

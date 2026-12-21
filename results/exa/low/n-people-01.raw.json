@@ -1,0 +1,175 @@
+{
+ "id": "agent_run_f033a6ce0ab34c258ea69e25f88b637a",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "All four people have current roles confirmed by recent announcements or professional profiles: Sterling Jackson moved from JPMorganChase to Best Lawyers as Chief Marketing Officer; Matt Bates moved from NewGlobe to JumpCloud as Chief Financial Officer; Charlie Marriott moved from Storable to ROLLER as President; and Tim Wroblewski moved from Krispy Krunchy Foods to Truck Parking Club as Chief Success Officer.",
+  "grounding": [
+   {
+    "field": "structured.rows[0]",
+    "citations": [
+     {
+      "url": "https://linkedin.com/in/sterlingwjackson",
+      "title": "Sterling Jackson"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1]",
+    "citations": [
+     {
+      "url": "https://jumpcloud.com/press/jumpcloud-appoints-veteran-tech-leader-matt-bates-as-new-cfo",
+      "title": "JumpCloud Appoints Veteran Tech Leader Matt Bates as New CFO"
+     },
+     {
+      "url": "https://www.citybiz.co/article/949159/jumpcloud-appoints-former-newglobe-and-zenoss-cfo-matt-bates-as-chief-financial-officer/",
+      "title": "JumpCloud Appoints Former NewGlobe and Zenoss CFO Matt Bates as Chief Financial Officer | citybiz"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2]",
+    "citations": [
+     {
+      "url": "https://www.roller.software/blog/roller-appoints-charlie-marriott-as-president",
+      "title": "ROLLER Appoints Charlie Marriott as President | ROLLER"
+     },
+     {
+      "url": "https://businessnewsthisweek.com/business/roller-appoints-former-storable-president-charlie-marriott-to-help-accelerate-global-growth/",
+      "title": "ROLLER Appoints Former Storable President Charlie Marriott to Help Accelerate Global Growth | Business News This Week"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3]",
+    "citations": [
+     {
+      "url": "https://truckparkingclub.com/news/tim-wroblewski-joins-truck-parking-club-chief-success-officer/",
+      "title": "Truck Parking Club Adds Tim Wroblewski as Chief Success Officer to Scale Operations Across Its Growing Network | Truck Parking Club"
+     },
+     {
+      "url": "https://executivechanges.com/articles/truck-parking-club-hires-tim-wroblewski-as-chief-success-officer",
+      "title": "Truck Parking Club Hires Tim Wroblewski as Chief Success Officer — Executive Changes"
+     },
+     {
+      "url": "https://www.prnewswire.com/news-releases/truck-parking-club-adds-tim-wroblewski-as-chief-success-officer-to-scale-operations-across-its-growing-network-302971112.html",
+      "title": "Truck Parking Club Adds Tim Wroblewski as Chief Success Officer to Scale Operations Across Its Growing Network"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "person": "Sterling Jackson",
+     "current_title": "Chief Marketing Officer",
+     "previously_at": "JPMorganChase",
+     "current_employer": "Best Lawyers"
+    },
+    {
+     "person": "Matt Bates",
+     "current_title": "Chief Financial Officer",
+     "previously_at": "NewGlobe",
+     "current_employer": "JumpCloud"
+    },
+    {
+     "person": "Charlie Marriott",
+     "current_title": "President",
+     "previously_at": "Storable",
+     "current_employer": "ROLLER"
+    },
+    {
+     "person": "Tim Wroblewski",
+     "current_title": "Chief Success Officer",
+     "previously_at": "Krispy Krunchy Foods",
+     "current_employer": "Truck Parking Club"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "person": "Sterling Jackson",
+     "previously_at": "JPMorganChase"
+    },
+    {
+     "person": "Matt Bates",
+     "previously_at": "NewGlobe"
+    },
+    {
+     "person": "Charlie Marriott",
+     "previously_at": "Storable"
+    },
+    {
+     "person": "Tim Wroblewski",
+     "previously_at": "Krispy Krunchy Foods"
+    }
+   ]
+  },
+  "query": "For each person, find where they work now and their current job title.",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "rows"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "person",
+       "previously_at",
+       "current_employer",
+       "current_title"
+      ],
+      "properties": {
+       "person": {
+        "type": "string"
+       },
+       "current_title": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "previously_at": {
+        "type": "string"
+       },
+       "current_employer": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T01:16:11.136Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T01:16:17.480Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-enrich-02",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Steel Dynamics",
+    "chief_executive": "Theresa E. Wagler (to become President and CEO)",
+    "head_office_city": "Fort Wayne"
+   },
+   {
+    "company": "Kinder Morgan",
+    "chief_executive": "Kimberly Allen Dang",
+    "head_office_city": "Houston"
+   },
+   {
+    "company": "Atmos Energy",
+    "chief_executive": null,
+    "head_office_city": "Dallas"
+   },
+   {
+    "company": "FedEx",
+    "chief_executive": "Raj Subramaniam",
+    "head_office_city": "Memphis"
+   },
+   {
+    "company": "Marsh McLennan",
+    "chief_executive": "John Q. Doyle",
+    "head_office_city": "New York City"
+   },
+   {
+    "company": "Veralto",
+    "chief_executive": "Jennifer L. Honeycutt",
+    "head_office_city": "Waltham"
+   }
+  ]
+ },
+ "text": "Steel Dynamics is headquartered in Fort Wayne (confirmed), and its CEO is unconfirmed: Theresa E. Wagler, who was to become President and CEO, per one unofficial source of medium confidence. Kinder Morgan is headquartered in Houston (confirmed), with CEO Kimberly Allen Dang unconfirmed, supported only by undated or older-than-12-month sources. Atmos Energy is headquartered in Dallas (confirmed), but no answer was found for its CEO because no page supported a value. FedEx is headquartered in Memphis (confirmed), with CEO Raj Subramaniam unconfirmed due to undated or outdated support. Marsh McLennan's CEO is unconfirmed as John Q. Doyle, and its head office city is unconfirmed as New York City, both from one unofficial source of medium confidence. Veralto is headquartered in Waltham (confirmed), with CEO Jennifer L. Honeycutt unconfirmed due to undated or outdated support.",
+ "fields": {
+  "rows[0].company": {
+   "value": "Steel Dynamics",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Theresa E. Wagler (to become President and CEO)",
+   "confidence": "medium",
+   "citations": [
+    "https://www.stocktitan.net/sec-filings/STLD/8-k-a-steel-dynamics-inc-amends-material-event-report-bd193af6638e.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Fort Wayne",
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1022671/000110465925108723/tm2530635d1_8k.htm",
+    "https://ir.steeldynamics.com/sec-filings/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Kinder Morgan",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Kimberly Allen Dang",
+   "confidence": "medium",
+   "citations": [
+    "https://www.kindermorgan.com/About-Us/Management",
+    "https://app.boardroomalpha.com/profiles/people/A1058218-KIMBERLY_A_DANG",
+    "https://bullfincher.io/companies/kinder-morgan/news"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Houston",
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1506307/000150630726000002/kmi-20260121.htm",
+    "https://ir.kindermorgan.com/financials/sec-filings/default.aspx"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Atmos Energy",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].head_office_city": {
+   "value": "Dallas",
+   "confidence": "high",
+   "citations": [
+    "https://www.atmosenergy.com/sites/default/files/ato_s120315.htm"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "FedEx",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Raj Subramaniam",
+   "confidence": "medium",
+   "citations": [
+    "https://www.fedex.com/en-us/about/leadership.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Memphis",
+   "confidence": "high",
+   "citations": [
+    "https://quant500.com/company-analysis/FDX",
+    "https://stockanalysis.com/stocks/fdx/company/"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Marsh McLennan",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "John Q. Doyle",
+   "confidence": "medium",
+   "citations": [
+    "https://www.kadoa.com/companies/mrsh"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "New York City",
+   "confidence": "medium",
+   "citations": [
+    "https://lydiaa.bnb.dweb3.wtf/wiki/Guy_Carpenter.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Veralto",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Jennifer L. Honeycutt",
+   "confidence": "medium",
+   "citations": [
+    "https://www.veralto.com/leadership/"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Waltham",
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1967680/000196768025000143/vlto-20251125.htm",
+    "https://stockanalysis.com/stocks/vlto/company/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.021088,
+ "seconds": 22.86,
+ "raw_path": "results/linkup-v2/low/h-enrich-02.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201456-b5cb71",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 30235,
+   "outputTokens": 6130
+  },
+  "cost_split": {
+   "total": 0.021088,
+   "linkup": 0.015,
+   "model": 0.006089
+  },
+  "agent_status": "completed"
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-registry-07",
+ "status": "completed",
+ "structured": {
+  "register_court": "Montabaur",
+  "register_number": "HRB 25386",
+  "seat_city": "Montabaur"
+ },
+ "text": "The commercial register entry of IONOS Group SE is kept by the Montabaur court, under register number HRB 25386. Its registered seat is in Montabaur.",
+ "fields": {
+  "register_court": {
+   "value": "Montabaur",
+   "confidence": "high",
+   "citations": [
+    "https://www.ionos-group.com/imprint.html",
+    "https://www.online-handelsregister.de/handelsregisterauszug/rp/Montabaur/HRB/25386/IONOS-Group-SE"
+   ],
+   "granularity": "field"
+  },
+  "register_number": {
+   "value": "HRB 25386",
+   "confidence": "high",
+   "citations": [
+    "https://www.ionos-group.com/imprint.html"
+   ],
+   "granularity": "field"
+  },
+  "seat_city": {
+   "value": "Montabaur",
+   "confidence": "high",
+   "citations": [
+    "https://www.ionos-group.com/imprint.html"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006535,
+ "seconds": 6.97,
+ "raw_path": "results/linkup-v2/low/h-registry-07.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201322-44a29b",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 10153,
+   "outputTokens": 1039
+  },
+  "cost_split": {
+   "total": 0.006535,
+   "linkup": 0.005,
+   "model": 0.001535
+  },
+  "agent_status": "completed"
+ }
+}

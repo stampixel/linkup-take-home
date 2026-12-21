@@ -1,0 +1,66 @@
+{
+ "system": "linkup-v2",
+ "effort": "medium",
+ "task_id": "h-registry-04",
+ "status": "completed",
+ "structured": {
+  "siren": "819489626",
+  "registered_office_postal_code": "75010",
+  "creation_date": "2016-04-04"
+ },
+ "text": "The SIREN number of Qonto (Olinda SAS) is 819489626, and the postal code of its registered office is 75010. The creation date is unconfirmed: the figure found is 2016-04-04, but sources disagree and the checks could not settle whether it is correct, so it should not be relied on without verification from an official register.",
+ "fields": {
+  "siren": {
+   "value": "819489626",
+   "confidence": "high",
+   "citations": [
+    "https://actulegales.fr/recherche/siren/819489626",
+    "https://wiki.private.law/en/qonto",
+    "https://www.societe.com/societe/qonto-819489626.html"
+   ],
+   "granularity": "field"
+  },
+  "registered_office_postal_code": {
+   "value": "75010",
+   "confidence": "high",
+   "citations": [
+    "https://www.societe.com/societe/qonto-819489626.html",
+    "https://elucidate.co/directory/qonto-qntofrp1"
+   ],
+   "granularity": "field"
+  },
+  "creation_date": {
+   "value": "2016-04-04",
+   "confidence": "low",
+   "citations": [
+    "https://entreprises.lefigaro.fr/olinda-75/entreprise-819489626",
+    "https://entreprises.lagazettefrance.fr/entreprise/qonto-819489626",
+    "https://polesocietes.com/entreprises/819489626/olinda"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.062494,
+ "seconds": 41.63,
+ "raw_path": "results/linkup-v2/medium/h-registry-04.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup-v2/medium/traces/20261220-201324-3cf664",
+  "schema_valid": true,
+  "usage": {
+   "searches": 4,
+   "fetches": 8,
+   "rounds": 4,
+   "modelCalls": 17,
+   "inputTokens": 95801,
+   "outputTokens": 6868
+  },
+  "cost_split": {
+   "total": 0.062494,
+   "linkup": 0.028,
+   "model": 0.034494
+  },
+  "agent_status": "completed"
+ }
+}

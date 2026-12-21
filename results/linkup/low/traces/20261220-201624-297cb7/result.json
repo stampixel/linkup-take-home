@@ -1,0 +1,274 @@
+{
+ "id": "20261220-201624-297cb7",
+ "query": "List every release of Ruby 4.0 published up to 20 December 2026 (4.0.0 and all of its later patch releases; exclude previews and release candidates), with the release date of each.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The confirmed Ruby 4.0 releases are 4.0.0, 4.0.1, ruby-4.0.2, 4.0.3, ruby-4.0.4, ruby-4.0.5, ruby-4.0.6, and 4.0.10, but every release date is unconfirmed: each rests on a single unofficial source with medium confidence, so the dates given are 4.0.0 2025-12-25, 4.0.1 2026-01-13, 4.0.2 2026-03-16, 4.0.3 2026-04-21, 4.0.4 2026-05-11, 4.0.5 2026-05-20, 4.0.6 2026-07-14, and 4.0.10 2026-11-18. The list has a gap: no 4.0.7, 4.0.8, or 4.0.9 was found in the facts, so it is uncertain whether those releases exist or were published by 20 December 2026, and this list cannot confirm completeness.",
+  "structured": {
+   "releases": [
+    {
+     "version": "Ruby 4.0.0",
+     "release_date": "2025-12-25"
+    },
+    {
+     "version": "Ruby 4.0.1",
+     "release_date": "2026-01-13"
+    },
+    {
+     "version": "ruby-4.0.2",
+     "release_date": "2026-03-16"
+    },
+    {
+     "version": "Ruby 4.0.3",
+     "release_date": "2026-04-21"
+    },
+    {
+     "version": "ruby-4.0.4",
+     "release_date": "2026-05-11"
+    },
+    {
+     "version": "ruby-4.0.5",
+     "release_date": "2026-05-20"
+    },
+    {
+     "version": "ruby-4.0.6",
+     "release_date": "2026-07-14"
+    },
+    {
+     "version": "Ruby 4.0.10",
+     "release_date": "2026-11-18"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "releases[0].version",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/news/2025/12/25/ruby-4-0-0-released/",
+      "title": "Ruby 4.0.0 Released | Ruby",
+      "published": "2025-12-25",
+      "quote": "We are pleased to announce the release of Ruby 4.0.0."
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[0].release_date",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/downloads/releases/",
+      "title": "Ruby Releases | Ruby",
+      "published": "2026-01-13",
+      "quote": "Ruby 4.0.1 · 2026-01-13 · download · more... Ruby 4.0.0 · 2025-12-25 · download · more..."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[1].version",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/downloads/releases/",
+      "title": "Ruby Releases | Ruby",
+      "published": "2026-01-13",
+      "quote": "Ruby 4.0.1 · 2026-01-13 · download · more..."
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[1].release_date",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/downloads/releases/",
+      "title": "Ruby Releases | Ruby",
+      "published": "2026-01-13",
+      "quote": "Ruby 4.0.1 · 2026-01-13 · download · more... Ruby 4.0.0 · 2025-12-25 · download · more..."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[2].version",
+    "citations": [
+     {
+      "url": "https://cache.ruby-lang.org/pub/ruby/4.0/",
+      "title": "pub/ruby/4.0/",
+      "published": "2025-11-17",
+      "quote": "ruby-4.0.2.tar.gz 23824654 2026-03-16T23:36:16.000Z"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[2].release_date",
+    "citations": [
+     {
+      "url": "https://cache.ruby-lang.org/pub/ruby/4.0/",
+      "title": "pub/ruby/4.0/",
+      "published": "2025-11-17",
+      "quote": "ruby-4.0.2.tar.gz 23824654 2026-03-16T23:36:16.000Z"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[3].version",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/news/2026/04/",
+      "title": "April 2026 Archives | Ruby",
+      "published": "2026-04-21",
+      "quote": "Ruby 4.0.3 has been released."
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[3].release_date",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/news/2026/04/",
+      "title": "April 2026 Archives | Ruby",
+      "published": "2026-04-21",
+      "quote": "Posted by **k0kubun** on 21 Apr 2026"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[4].version",
+    "citations": [
+     {
+      "url": "https://cache.ruby-lang.org/pub/ruby/4.0/",
+      "title": "pub/ruby/4.0/",
+      "published": "2025-11-17",
+      "quote": "ruby-4.0.4.tar.gz 23816838 2026-05-11T21:26:47.000Z"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[4].release_date",
+    "citations": [
+     {
+      "url": "https://cache.ruby-lang.org/pub/ruby/4.0/",
+      "title": "pub/ruby/4.0/",
+      "published": "2025-11-17",
+      "quote": "ruby-4.0.4.tar.gz 23816838 2026-05-11T21:26:47.000Z"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[5].version",
+    "citations": [
+     {
+      "url": "https://cache.ruby-lang.org/pub/ruby/4.0/",
+      "title": "pub/ruby/4.0/",
+      "published": "2025-11-17",
+      "quote": "ruby-4.0.5.tar.gz 23818557 2026-05-20T00:29:35.000Z"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[5].release_date",
+    "citations": [
+     {
+      "url": "https://cache.ruby-lang.org/pub/ruby/4.0/",
+      "title": "pub/ruby/4.0/",
+      "published": "2025-11-17",
+      "quote": "ruby-4.0.5.tar.gz 23818557 2026-05-20T00:29:35.000Z"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[6].version",
+    "citations": [
+     {
+      "url": "https://cache.ruby-lang.org/pub/ruby/4.0/",
+      "title": "pub/ruby/4.0/",
+      "published": "2025-11-17",
+      "quote": "ruby-4.0.6.tar.gz 23904779 2026-07-14T01:46:19.000Z"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[6].release_date",
+    "citations": [
+     {
+      "url": "https://cache.ruby-lang.org/pub/ruby/4.0/",
+      "title": "pub/ruby/4.0/",
+      "published": "2025-11-17",
+      "quote": "ruby-4.0.6.tar.gz 23904779 2026-07-14T01:46:19.000Z"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[7].version",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/news/2025/12/25/ruby-4-0-0-released/",
+      "title": "Ruby 4.0.0 Released | Ruby",
+      "published": "2025-12-25",
+      "quote": "Ruby 4.0.10 has been released."
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[7].release_date",
+    "citations": [
+     {
+      "url": "https://cache.ruby-lang.org/pub/ruby/4.0/",
+      "title": "pub/ruby/4.0/",
+      "published": "2025-11-17",
+      "quote": "ruby-4.0.10.tar.gz 23973483 2026-11-18T23:34:42.000Z"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.014716,
+  "linkup": 0.01,
+  "model": 0.004716
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 5,
+  "inputTokens": 23547,
+  "outputTokens": 4723
+ },
+ "seconds": 24.11,
+ "trace": "/Users/bourrasque/Documents/linkup-take-home/results/linkup/low/traces/20261220-201624-297cb7",
+ "error": null
+}

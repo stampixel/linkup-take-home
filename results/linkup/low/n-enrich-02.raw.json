@@ -1,0 +1,301 @@
+{
+ "id": "20261220-201633-44b8ea",
+ "query": "For each company, find the name of its chief executive and the city of its head office.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Croda International plc: chief executive Stephen Edward Foots and head office in Goole, both unconfirmed, each resting on a single unofficial source with medium confidence. IHG Hotels & Resorts (InterContinental Hotels Group plc): chief executive Elie Maalouf (medium confidence, support undated or older than 12 months) and head office Windsor (one unofficial source), both unconfirmed. IMI plc: chief executive Roy Twite is confirmed, but no page supported a head office city, so that question has no answer. Balfour Beatty plc: chief executive Philip Hoare and head office London, both unconfirmed, each from one unofficial source. Coca-Cola Europacific Partners plc: chief executive Damian Gammell (medium confidence, undated or older than 12 months) and head office Uxbridge (one unofficial source), both unconfirmed. Standard Chartered PLC: no page supported a chief executive, so that question has no answer, while the head office city London is unconfirmed, from one unofficial source.",
+  "structured": {
+   "rows": [
+    {
+     "company": "Croda International",
+     "chief_executive": "Stephen Edward Foots",
+     "head_office_city": "Goole"
+    },
+    {
+     "company": "IHG Hotels & Resorts",
+     "chief_executive": "Elie Maalouf",
+     "head_office_city": "Windsor"
+    },
+    {
+     "company": "IMI",
+     "chief_executive": "Roy Twite",
+     "head_office_city": null
+    },
+    {
+     "company": "Balfour Beatty",
+     "chief_executive": "Philip Hoare",
+     "head_office_city": "London"
+    },
+    {
+     "company": "Coca-Cola Europacific Partners",
+     "chief_executive": "Damian Gammell",
+     "head_office_city": "Uxbridge"
+    },
+    {
+     "company": "Standard Chartered",
+     "chief_executive": null,
+     "head_office_city": "London"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[4].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[5].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].chief_executive",
+    "citations": [
+     {
+      "url": "https://uk.finance.yahoo.com/quote/CRDA.L/profile/",
+      "title": "Croda International Plc (CRDA.L) company profile and facts - Yahoo Finance",
+      "published": "2026-09-01",
+      "quote": "Name: Mr. Stephen Edward Foots CBE; Title: Group Chief Executive &amp; Executive Director; Pay: 1.73M; Exercised: --; Year born: 1968"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[0].head_office_city",
+    "citations": [
+     {
+      "url": "https://uk.finance.yahoo.com/quote/CRDA.L/profile/",
+      "title": "Croda International Plc (CRDA.L) company profile and facts - Yahoo Finance",
+      "published": "2026-09-01",
+      "quote": "Croda International Plc was incorporated in 1925 and is headquartered in Goole, the United Kingdom."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[1].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.linkedin.com/in/eliewmaalouf",
+      "title": "Elie W Maalouf",
+      "published": "2023-07-01",
+      "quote": "Chief Executive Officer at IHG Hotels & Resorts · Windsor, England, United Kingdom (2023-07-01 – Present)"
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months"
+   },
+   {
+    "field": "rows[1].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.wikiwand.com/en/IHG_Hotels_&_Resorts",
+      "title": "IHG Hotels & Resorts - Wikiwand",
+      "published": null,
+      "quote": "InterContinental Hotels Group PLC[5] (IHG), marketed as IHG Hotels & Resorts, is a British multinational hospitality company headquartered in Windsor, Berkshire, England.[6]"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[2].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.imiplc.com/en/",
+      "title": "IMI plc - A global leader in fluid and motion control",
+      "published": "2026-12-18",
+      "quote": "Our Chief Executive Roy Twite, and Chief Financial Officer, Luke Grant, discuss IMI's Half Year results for 2026, highlighting the core themes so far this year and how we continue with our disciplined approach towards sustainable, profitable growth."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].head_office_city",
+    "citations": [],
+    "confidence": null,
+    "note": "no page supported a value",
+    "checked": [
+     "https://www.croda.com/en-gb/about-us/mediaassets/0506f0c152734ff3a8f643e6861fe807.ashx",
+     "https://ca.investing.com/equities/croda-international-prf-company-profile",
+     "https://au.investing.com/equities/croda-company-profile",
+     "https://uk.finance.yahoo.com/quote/CRDA.L/profile/",
+     "https://www.linkedin.com/in/eliewmaalouf",
+     "https://www.breakingtravelnews.com/tags/tag/ihg+hotels+&+resorts/P516/",
+     "https://theluxuryofattention.com/who-runs-what/groups/ihg-hotels-and-resorts/",
+     "https://www.wikiwand.com/en/IHG_Hotels_&_Resorts",
+     "https://www.imiplc.com/en/about-us/leadership/",
+     "https://www.imiplc.com/en/",
+     "https://www.imiplc.com/en/investors/",
+     "https://www.unifygtm.com/insights/executives/balfour-beatty-ceo",
+     "https://www.globalbankingandfinance.com/BALFOUR-BEATTY-CEO-8de67827-fb08-414e-94f5-5210ff4e7f78/",
+     "https://www.building.co.uk/news/balfour-beatty-chief-leo-quinn-stepping-down-to-be-replaced-by-atkinsrealis-coo/5134782.article",
+     "https://www.cocacolaep.com/who-we-are/governance/board-of-directors/",
+     "https://www.globaldata.com/company-profile/coca-cola-europacific-partners-plc/executives/",
+     "https://newikis.com/en/Coca-Cola_Europacific_Partners",
+     "https://ca.investing.com/equities/standard-chartered-7-prf-company-profile",
+     "https://elucidate.co/directory/standard-chartered-bank-ag-scbldefx",
+     "https://www.nationpress.com/national/fm-sitharaman-meets-stanchart-ceo-winters"
+    ]
+   },
+   {
+    "field": "rows[3].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.unifygtm.com/insights/executives/balfour-beatty-ceo",
+      "title": "Who is the CEO of Balfour Beatty in 2026? Philip Hoare",
+      "published": "2026-08-11",
+      "quote": "Philip Hoare is the Group Chief Executive Officer of Balfour Beatty. Philip has held the CEO seat since September 2025, and was previously Chief Operating Officer at AtkinsRéalis."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[3].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.globalbankingandfinance.com/BALFOUR-BEATTY-CEO-8de67827-fb08-414e-94f5-5210ff4e7f78/",
+      "title": "Balfour Beatty Announces Philip Hoare as New Chief Executive",
+      "published": "2025-03-05",
+      "quote": "Shares of the London-headquartered company fell as much as 5.8% to 429.2 pence, hitting its lowest since January 15."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[4].chief_executive",
+    "citations": [
+     {
+      "url": "https://ir.cocacolaep.com/news-releases/news-release-details/damian-gammell-succeed-john-f-brock-chief-executive-officer-coca",
+      "title": "Damian Gammell to Succeed John F. Brock as Chief Executive Officer of Coca-Cola European Partners | Coca-Cola Europacific Partners",
+      "published": "2021-11-12",
+      "quote": "today announces the appointment of Damian Gammell as the company’s Chief Executive Officer, effective 28 December, 2016."
+     },
+     {
+      "url": "https://uk.advfn.com/stock-market/london/cocacola-europacific-par-CCEP/share-news/Coca-Cola-Europacific-Partners-plc-Proposed-Denm/99921307",
+      "title": "Coca-Cola Europacific Partners plc - Proposed Denmark and Finland Franchise Transition - ADVFN",
+      "published": "2026-12-17",
+      "quote": "\"This is an exciting opportunity to unlock the Nordics' significant growth potential,\" Damian Gammell, Chief Executive Officer of CCEP, said."
+     },
+     {
+      "url": "https://www.cocacolaep.com/pt/sobre-nos/as-nossas-pessoas/leadership-team/view/damian-gammell-0/",
+      "title": "Damian Gammell",
+      "published": "2024-11-11",
+      "quote": "Damian é o gestor internacional com mais experiência dentro do universo da Coca-Cola."
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months"
+   },
+   {
+    "field": "rows[4].head_office_city",
+    "citations": [
+     {
+      "url": "https://newikis.com/en/Coca-Cola_Europacific_Partners",
+      "title": "Coca-Cola Europacific Partners - Newikis",
+      "published": null,
+      "quote": "Headquarters[Uxbridge](/en/Uxbridge \"Uxbridge\"), England"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[5].chief_executive",
+    "citations": [],
+    "confidence": null,
+    "note": "no page supported a value",
+    "checked": [
+     "https://www.croda.com/en-gb/about-us/mediaassets/0506f0c152734ff3a8f643e6861fe807.ashx",
+     "https://ca.investing.com/equities/croda-international-prf-company-profile",
+     "https://au.investing.com/equities/croda-company-profile",
+     "https://uk.finance.yahoo.com/quote/CRDA.L/profile/",
+     "https://www.linkedin.com/in/eliewmaalouf",
+     "https://www.breakingtravelnews.com/tags/tag/ihg+hotels+&+resorts/P516/",
+     "https://theluxuryofattention.com/who-runs-what/groups/ihg-hotels-and-resorts/",
+     "https://www.wikiwand.com/en/IHG_Hotels_&_Resorts",
+     "https://www.imiplc.com/en/about-us/leadership/",
+     "https://www.imiplc.com/en/",
+     "https://www.imiplc.com/en/investors/",
+     "https://www.unifygtm.com/insights/executives/balfour-beatty-ceo",
+     "https://www.globalbankingandfinance.com/BALFOUR-BEATTY-CEO-8de67827-fb08-414e-94f5-5210ff4e7f78/",
+     "https://www.building.co.uk/news/balfour-beatty-chief-leo-quinn-stepping-down-to-be-replaced-by-atkinsrealis-coo/5134782.article",
+     "https://www.cocacolaep.com/who-we-are/governance/board-of-directors/",
+     "https://www.globaldata.com/company-profile/coca-cola-europacific-partners-plc/executives/",
+     "https://newikis.com/en/Coca-Cola_Europacific_Partners",
+     "https://ca.investing.com/equities/standard-chartered-7-prf-company-profile",
+     "https://elucidate.co/directory/standard-chartered-bank-ag-scbldefx",
+     "https://www.nationpress.com/national/fm-sitharaman-meets-stanchart-ceo-winters"
+    ]
+   },
+   {
+    "field": "rows[5].head_office_city",
+    "citations": [
+     {
+      "url": "https://ca.investing.com/equities/standard-chartered-7-prf-company-profile",
+      "title": "About Standard Chartered 8 14% Non Cum Pref (STAC_p) - Investing.com Canada",
+      "published": "2026-11-09",
+      "quote": "Standard Chartered PLC was founded in 1853 and is headquartered in London, the United Kingdom."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   }
+  ],
+  "unfilled": [
+   "rows[2].head_office_city",
+   "rows[5].chief_executive"
+  ]
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.019359,
+  "linkup": 0.015,
+  "model": 0.004359
+ },
+ "usage": {
+  "searches": 3,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 23866,
+  "outputTokens": 3945
+ },
+ "seconds": 18.84,
+ "trace": "/Users/bourrasque/Documents/linkup-take-home/results/linkup/low/traces/20261220-201633-44b8ea",
+ "error": null
+}

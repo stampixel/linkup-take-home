@@ -1,0 +1,322 @@
+{
+ "id": "20261220-201624-cb7c9d",
+ "query": "For each company, find the name of its chief executive and the city of its head office.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Confirmed: MTU Aero Engines head office is in Munich; Symrise CEO is Jean-Yves Parisot and its head office is in Holzminden; RWE CEO is Markus Krebber with head office in Essen; Fresenius SE CEO is Michael Sen; Siemens AG CEO is Roland Busch with head office in Munich; Airbus CEO is Guillaume Faury with head office in Toulouse. Unconfirmed: the MTU Aero Engines CEO is given as Johannes Bussmann, but this is only medium confidence because the support is undated or older than 12 months. The Fresenius SE head office city is given as Bad Homburg vor der Höhe, but this is only medium confidence because it rests on one unofficial source.",
+  "structured": {
+   "rows": [
+    {
+     "company": "MTU Aero Engines",
+     "chief_executive": "Johannes Bussmann",
+     "head_office_city": "Munich"
+    },
+    {
+     "company": "Symrise",
+     "chief_executive": "Jean-Yves Parisot",
+     "head_office_city": "Holzminden"
+    },
+    {
+     "company": "RWE",
+     "chief_executive": "Markus Krebber",
+     "head_office_city": "Essen"
+    },
+    {
+     "company": "Fresenius",
+     "chief_executive": "Michael Sen",
+     "head_office_city": "Bad Homburg vor der Höhe"
+    },
+    {
+     "company": "Siemens",
+     "chief_executive": "Roland Busch",
+     "head_office_city": "Munich"
+    },
+    {
+     "company": "Airbus",
+     "chief_executive": "Guillaume Faury",
+     "head_office_city": "Toulouse"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[4].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[5].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.mtu.de/about-us/corporate-governance/executive-board/",
+      "title": "Executive Board - MTU Aero Engines",
+      "published": "2025-09-01",
+      "quote": "Since September 1, 2025, Dr. Johannes Bussmann has been Chairman of the Executive Board and Chief Sustainability Officer (CSO) of MTU."
+     },
+     {
+      "url": "https://www.marketscreener.com/quote/stock/MTU-AERO-ENGINES-AG-50916557/company-governance/",
+      "title": "MTU Aero Engines AG: Governance, Directors and Executives & Committees - MarketScreener",
+      "published": "2025-08-31",
+      "quote": "Manager: Johannes Bussmann Johannes Bussmann 57 year; Positions held Since: Chief Executive Officer 2025-08-31"
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months"
+   },
+   {
+    "field": "rows[0].head_office_city",
+    "citations": [
+     {
+      "url": "https://uk.investing.com/equities/mtu-aero-engines-ag-company-profile",
+      "title": "MTU Aero Engines AG ADR Company Profile (MTUAY) - Investing.com UK",
+      "published": "2026-11-13",
+      "quote": "MTU Aero Engines AG was founded in 1913 and is headquartered in Munich, Germany."
+     },
+     {
+      "url": "https://www.militaryperiscope.com/defense-companies/mtu-aero-engines/",
+      "title": "MTU Aero Engines — Defense Companies — Military Periscope",
+      "published": null,
+      "quote": "MTU Aero Engines GmbH  Dachauer Strasse 665  80995 Munich, Germany"
+     },
+     {
+      "url": "https://www.globaldata.com/company-profile/mtu-aero-engines-ag/locations/",
+      "title": "MTU Aero Engines AG Locations - Headquarters &amp; Offices &#x2013; GlobalData - GlobalData",
+      "published": null,
+      "quote": "Dachauer Strasse 665, Munich, Bayern, 80995"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.symrise.com/remuneration-report",
+      "title": "Remuneration Report of Symrise AG 2025",
+      "published": "2026-01-31",
+      "quote": "Dr Jean-Yves Parisot, member of the Executive Board since October 1, 2016, CEO since April 1, 2024"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.symrise.com/newsroom/media-contacts/",
+      "title": "Media contacts -We answer your questions - Symrise",
+      "published": null,
+      "quote": "Reach out at our corporate headquarters in Holzminden at: Telephone: +49 (0) 5531/90-0 E-mail: [info@symrise.com.](https://www.symrise.com/newsroom/media-contacts/mailto:info@symrise.com)"
+     },
+     {
+      "url": "https://www.cbinsights.com/company/symrise",
+      "title": "Symrise - Products, Competitors, Financials, Employees, Headquarters Locations",
+      "published": null,
+      "quote": "Symrise's headquarters is located at Mühlenfeldstrasse 1, Holzminden."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.miningstockeducation.com/2026/11/rwe-americas-announces-leadership-changes/",
+      "title": "RWE Americas announces leadership changes - Mining Stock Education",
+      "published": "2026-11-18",
+      "quote": "Markus Krebber, CEO of RWE AG said:"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.cbinsights.com/company/rwe",
+      "title": "RWE - Products, Competitors, Financials, Employees, Headquarters Locations",
+      "published": null,
+      "quote": "RWE's headquarters is located at RWE Platz 1, Essen."
+     },
+     {
+      "url": "https://www.zoominfo.com/hq/rwe-ag-office-address/33456764",
+      "title": "Where is RWE Headquarters? Main Office Address and Global Locations",
+      "published": null,
+      "quote": "The official headquarters of RWE AG is located at Opernplatz 1, 45128 Essen, Nordrhein-Westfalen, Germany."
+     },
+     {
+      "url": "https://www.globaldata.com/company-profile/rwe-ag/",
+      "title": "RWE AG Company Profile - RWE AG Overview - GlobalData",
+      "published": null,
+      "quote": "RWE is headquartered in Essen, Nordrhein-Westfalen, Germany."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.fresenius.com/node/7311",
+      "title": "Fresenius Supervisory Board extends ahead of schedule CEO Michael Sen’s contract by five years --- Christian Pawlu to join Management Board for Fresenius Helios effective July 1, 2026 | FSE",
+      "published": "2026-07-01",
+      "quote": "Michael Sen (57) has been CEO of Fresenius since October 1, 2022."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].head_office_city",
+    "citations": [
+     {
+      "url": "https://en.wikipedia.org/wiki/Fresenius_(company)",
+      "title": "Fresenius (company)",
+      "published": null,
+      "quote": "Fresenius SE & Co. KGaA is a German multinational health care company based in Bad Homburg vor der Höhe."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[4].chief_executive",
+    "citations": [
+     {
+      "url": "https://press.siemens.com/global/en/pressrelease/supervisory-board-siemens-ag-announces-further-steps-orderly-succession-planning",
+      "title": "Supervisory Board of Siemens AG announces further steps in the orderly succession planning for the Managing Board | Press | Company | Siemens",
+      "published": "2026-04-01",
+      "quote": "Roland Busch, President and CEO of Siemens AG, says: “I would like to express my sincere thanks to Ralf Thomas – for his extraordinary achievements and the extremely good and trusting cooperation."
+     },
+     {
+      "url": "https://wisevoter.com/world/2026/12/07/siemens-nvidia-partnership-continues-huang-resignation",
+      "title": "Siemens Says NVIDIA Partnership Will Continue | Wisevoter",
+      "published": "2026-12-07",
+      "quote": "Siemens Chief Executive Roland Busch said the companies' partnership will continue."
+     },
+     {
+      "url": "https://personalblatt.de/2026/12/02/siemens-chef-busch-erhaelt-14-7-millionen-euro-was-das-verguetungssystem-persona/",
+      "title": "Siemens Vorstandsvergütung 2026: Busch erhält 14,7 Mio. | Personalblatt",
+      "published": "2026-12-02",
+      "quote": "Siemens-Vorstandschef Roland Busch hat für das Geschäftsjahr 2025/26, das am 30. September 2026 endete, insgesamt 14,66 Millionen Euro einschließlich Altersversorgung erhalten."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[4].head_office_city",
+    "citations": [
+     {
+      "url": "https://unanswered.io/guide/siemens-headquarters",
+      "title": "Where is Siemens&#39; headquarters? · Unanswered",
+      "published": "2026-11-30",
+      "quote": "Siemens AG has its international headquarters in Munich, the capital of the German state of Bavaria."
+     },
+     {
+      "url": "https://www.companieshistory.com/siemens/",
+      "title": "Siemens",
+      "published": null,
+      "quote": "Siemens AG headquarters is located in Munich, Germany, at Werner-von-Siemens-Straße 1."
+     },
+     {
+      "url": "https://keyfactsenergy.com/directory/1016/",
+      "title": "KeyfactsEnergy",
+      "published": null,
+      "quote": "The Company is incorporated in Germany, with their corporate headquarters situated in Munich."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[5].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.airbus.com/en/investors",
+      "title": "Investors | Airbus",
+      "published": "2026-10-16",
+      "quote": "### Guillaume Faury - Chief Executive Officer (CEO)"
+     },
+     {
+      "url": "https://ceo.wiki/wiki/Guillaume_Faury",
+      "title": "Guillaume Faury: CEO of Airbus SE | CEO.wiki",
+      "published": "2026-12-03",
+      "quote": "Faury leads the company's executive committee.[2] As of December 2026 he remains chief executive.[2]"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[5].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.airbus.com/en/about-us/our-worldwide-presence/airbus-in-europe/airbus-in-france",
+      "title": "Airbus in France | Airbus",
+      "published": null,
+      "quote": "France is one of Airbus’ four founding countries, as well as home to the company’s headquarters facility – which is located in Toulouse."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "budget",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.085765,
+  "linkup": 0.05,
+  "model": 0.035765
+ },
+ "usage": {
+  "searches": 10,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 13,
+  "inputTokens": 67763,
+  "outputTokens": 7977
+ },
+ "seconds": 23.02,
+ "trace": "results/linkup-v2/medium/traces/20261220-201624-cb7c9d",
+ "error": null
+}

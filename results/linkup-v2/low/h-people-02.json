@@ -1,0 +1,172 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-people-02",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "person": "Anand Iqbal Gulati",
+    "previously_at": "Rheinmetall",
+    "current_employer": "GomSpace",
+    "current_title": "Vice President Sales, APAC"
+   },
+   {
+    "person": "Michael Bettini",
+    "previously_at": "RedSail Technologies",
+    "current_employer": "Aventria Health Group",
+    "current_title": "Chief Commercial Officer"
+   },
+   {
+    "person": "Carnell Elliott",
+    "previously_at": "Henry Schein One",
+    "current_employer": "TriNetX",
+    "current_title": "Chief Commercial Officer"
+   },
+   {
+    "person": "David Vanuch",
+    "previously_at": "C3.ai",
+    "current_employer": "VIA Science, Inc.",
+    "current_title": "Senior Vice President of Contracts and Government Affairs"
+   }
+  ]
+ },
+ "text": "Michael Bettini (formerly of RedSail Technologies) is confirmed to work at Aventria Health Group as Chief Commercial Officer, and David Vanuch (formerly of C3.ai) is confirmed to work at VIA Science, Inc.; however, his current job title was found only in one unofficial source, Senior Vice President of Contracts and Government Affairs, so it is uncertain. Anand Iqbal Gulati's current employer (GomSpace) and job title (Vice President Sales, APAC) were each found in only one unofficial source with medium confidence, so they are uncertain. Carnell Elliott's current employer (TriNetX) and job title (Chief Commercial Officer) were also each found in only one unofficial source with medium confidence, so they are uncertain.",
+ "fields": {
+  "rows[0].person": {
+   "value": "Anand Iqbal Gulati",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].previously_at": {
+   "value": "Rheinmetall",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].current_employer": {
+   "value": "GomSpace",
+   "confidence": "medium",
+   "citations": [
+    "https://news.cision.com/gomspace-a-s/r/gomspace-strengthens-global-commercial-organization-with-appointment-of-new-vice-presidents-of-sales,c4419755"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].current_title": {
+   "value": "Vice President Sales, APAC",
+   "confidence": "medium",
+   "citations": [
+    "https://news.cision.com/gomspace-a-s/r/gomspace-strengthens-global-commercial-organization-with-appointment-of-new-vice-presidents-of-sales,c4419755"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].person": {
+   "value": "Michael Bettini",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].previously_at": {
+   "value": "RedSail Technologies",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].current_employer": {
+   "value": "Aventria Health Group",
+   "confidence": "high",
+   "citations": [
+    "https://pharmadossier.com/press-releases/aventria-health-group-names-michael-bettini-as-chief-commercial-officer-20261210ny17174"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].current_title": {
+   "value": "Chief Commercial Officer",
+   "confidence": "high",
+   "citations": [
+    "https://pharmadossier.com/press-releases/aventria-health-group-names-michael-bettini-as-chief-commercial-officer-20261210ny17174"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].person": {
+   "value": "Carnell Elliott",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].previously_at": {
+   "value": "Henry Schein One",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].current_employer": {
+   "value": "TriNetX",
+   "confidence": "medium",
+   "citations": [
+    "https://trinetx.com/press-releases/trinetx-names-carnell-elliott-chief-commercial-officer/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].current_title": {
+   "value": "Chief Commercial Officer",
+   "confidence": "medium",
+   "citations": [
+    "https://trinetx.com/press-releases/trinetx-names-carnell-elliott-chief-commercial-officer/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].person": {
+   "value": "David Vanuch",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].previously_at": {
+   "value": "C3.ai",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].current_employer": {
+   "value": "VIA Science, Inc.",
+   "confidence": "high",
+   "citations": [
+    "https://uk.advfn.com/stock-market/share-news/VIA-Taps-David-Vanuch-to-Lead-Government-Affairs/99618443"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].current_title": {
+   "value": "Senior Vice President of Contracts and Government Affairs",
+   "confidence": "medium",
+   "citations": [
+    "https://uk.advfn.com/stock-market/share-news/VIA-Taps-David-Vanuch-to-Lead-Government-Affairs/99618443"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.015278,
+ "seconds": 15.75,
+ "raw_path": "results/linkup-v2/low/h-people-02.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201236-c320a0",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 28639,
+   "outputTokens": 2828
+  },
+  "cost_split": {
+   "total": 0.015278,
+   "linkup": 0.011,
+   "model": 0.004278
+  },
+  "agent_status": "completed"
+ }
+}

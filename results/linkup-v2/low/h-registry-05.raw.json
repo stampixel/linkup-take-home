@@ -1,0 +1,92 @@
+{
+ "id": "20261220-201317-721202",
+ "query": "For the German company Hensoldt: which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Hensoldt AG's commercial register entry is kept by the Amtsgericht München (Munich local court), under register number HRB 258711. Its registered seat is in Taufkirchen.",
+  "structured": {
+   "register_court": "Amtsgericht München",
+   "register_number": "HRB 258711",
+   "seat_city": "Taufkirchen"
+  },
+  "grounding": [
+   {
+    "field": "register_court",
+    "citations": [
+     {
+      "url": "https://www.creditsafe.com/business-index/de-de/company/hensoldt-ag-de30719262",
+      "title": "Hensoldt AG | Creditsafe",
+      "published": null,
+      "quote": "Die Registernummer für Hensoldt AG lautet HRB 258711 beim Amtsgericht 80333 München und die Safe-Nummer DE30719262."
+     },
+     {
+      "url": "https://www.unternehmen24.info/Firmeninformationen/Deutschland/Firma/4764091",
+      "title": "HENSOLDT AG | Firmenauskunft, Bonität & Handelsregisterauszug – HRB 258711",
+      "published": null,
+      "quote": "Handelsregisterdaten: EU-ID: · DED2601V.HRB258711 · Amtsgericht: · München · HR-Nummer: · HRB 258711"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "register_number",
+    "citations": [
+     {
+      "url": "https://www.creditsafe.com/business-index/de-de/company/hensoldt-ag-de30719262",
+      "title": "Hensoldt AG | Creditsafe",
+      "published": null,
+      "quote": "Die Registernummer für Hensoldt AG lautet HRB 258711 beim Amtsgericht 80333 München und die Safe-Nummer DE30719262."
+     },
+     {
+      "url": "https://www.unternehmen24.info/Firmeninformationen/Deutschland/Firma/4764091",
+      "title": "HENSOLDT AG | Firmenauskunft, Bonität & Handelsregisterauszug – HRB 258711",
+      "published": null,
+      "quote": "Firmeninformationen zur HENSOLDT AG, HRB 258711. Bestellen Sie tagesaktuelle Handelsegisterauszüge, Bonitätsauskünfte und Jahresabschlüsse online – schnell & zuverlässig."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "seat_city",
+    "citations": [
+     {
+      "url": "https://annualreport.hensoldt.net/resource/PDF/HENSOLDT_AG_Gescha%CC%88ftsbericht_2024.pdf",
+      "title": "Geschäftsbericht der HENSOLDT AG 2024",
+      "published": null,
+      "quote": "Die HENSOLDT-Gruppe umfasst die HENSOLDT AG (die „Gesellschaft“) mit Sitz in Taufkirchen (eingetragener"
+     },
+     {
+      "url": "https://de.wikipedia.org/wiki/Hensoldt_(Unternehmensgruppe)",
+      "title": "Hensoldt (Unternehmensgruppe)",
+      "published": null,
+      "quote": "Die Hensoldt AG ist ein börsennotierter Rüstungskonzern mit Sitz in Taufkirchen im Landkreis München."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006398,
+  "linkup": 0.005,
+  "model": 0.001398
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 8253,
+  "outputTokens": 1146
+ },
+ "seconds": 7.4,
+ "trace": "results/linkup-v2/low/traces/20261220-201317-721202",
+ "error": null
+}

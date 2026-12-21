@@ -1,0 +1,213 @@
+{
+ "system": "linkup",
+ "effort": "medium",
+ "task_id": "n-enrich-02",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Croda International",
+    "chief_executive": "Stephen Foots",
+    "head_office_city": "Goole"
+   },
+   {
+    "company": "IHG Hotels & Resorts",
+    "chief_executive": "Elie Maalouf",
+    "head_office_city": "Windsor"
+   },
+   {
+    "company": "IMI",
+    "chief_executive": "Roy Twite",
+    "head_office_city": "Birmingham"
+   },
+   {
+    "company": "Balfour Beatty",
+    "chief_executive": "Phillip Hoare",
+    "head_office_city": "London"
+   },
+   {
+    "company": "Coca-Cola Europacific Partners",
+    "chief_executive": "Damian Gammell",
+    "head_office_city": "Uxbridge"
+   },
+   {
+    "company": "Standard Chartered",
+    "chief_executive": "Bill Winters",
+    "head_office_city": "London"
+   }
+  ]
+ },
+ "text": "Croda International's chief executive is Stephen Foots and its head office is in Goole. IHG Hotels & Resorts' chief executive is Elie Maalouf, with its head office in Windsor. IMI plc's chief executive is Roy Twite, with its head office in Birmingham. Coca-Cola Europacific Partners' chief executive is Damian Gammell, with its head office in Uxbridge. Balfour Beatty's head office is in London, but its chief executive is reported as Phillip Hoare based on only one unofficial source, so this is uncertain. Standard Chartered's head office is in London, but its chief executive is reported as Bill Winters with low confidence because sources disagree and neither the date nor officialness of the claim could be settled.",
+ "fields": {
+  "rows[0].company": {
+   "value": "Croda International",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Stephen Foots",
+   "confidence": "high",
+   "citations": [
+    "https://finance.yahoo.com/quote/CRDA.L/profile/",
+    "https://www.globaldata.com/company-profile/croda-international-plc/executives/"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Goole",
+   "confidence": "high",
+   "citations": [
+    "https://www.croda.com/en-gb/about-us/mediaassets/0506f0c152734ff3a8f643e6861fe807.ashx",
+    "https://finance.yahoo.com/quote/CRDA.L/profile/",
+    "https://www.northdata.com/Croda%20International%20plc,%20Goole/Companies%20House%2000206132"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "IHG Hotels & Resorts",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Elie Maalouf",
+   "confidence": "high",
+   "citations": [
+    "https://theluxuryofattention.com/who-runs-what/groups/ihg-hotels-and-resorts/",
+    "https://everything-pr.com/who-owns-ihg-hotels"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Windsor",
+   "confidence": "high",
+   "citations": [
+    "https://www.ihgplc.com/en/news-and-media/news-releases/2023/ihg-hotels-and-resorts-opens-global-headquarters-in-windsor"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "IMI",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Roy Twite",
+   "confidence": "high",
+   "citations": [
+    "https://www.imiplc.com/en/investors/",
+    "https://app.parqet.com/en/stocks/imi-plc-GB00BGLP8L22"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Birmingham",
+   "confidence": "high",
+   "citations": [
+    "https://www.imiplc.com/contacts",
+    "https://www.zoominfo.com/hq/imi-plc-office-address/18891056",
+    "https://lydiaa.bnb.dweb3.wtf/wiki/IMI_plc.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "Balfour Beatty",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Phillip Hoare",
+   "confidence": "medium",
+   "citations": [
+    "https://api.finexus.net/api/news/events/0b9c9262-220b-4754-9bfb-947df493ffe0/html"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://graphiq.ai/dossier/balfour-beatty",
+    "https://westhighlandchamber.co.uk/members/balfour-beatty/",
+    "https://www.globaldata.com/company-profile/balfour-beatty-plc/locations/"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Coca-Cola Europacific Partners",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Damian Gammell",
+   "confidence": "high",
+   "citations": [
+    "https://www.marketscreener.com/quote/stock/COCA-COLA-EUROPACIFIC-PAR-27862553/",
+    "https://fooddigital.com/company/coca-cola-europacific-partners"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "Uxbridge",
+   "confidence": "high",
+   "citations": [
+    "https://www.cocacolaep.com/contact/",
+    "https://nl.wikipedia.org/wiki/Coca-Cola_Europacific_Partners",
+    "https://www.globaldata.com/company-profile/coca-cola-europacific-partners-plc/locations/"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Standard Chartered",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Bill Winters",
+   "confidence": "low",
+   "citations": [
+    "https://www.nationpress.com/national/fm-sitharaman-meets-stanchart-ceo-winters",
+    "https://equibles.com/people/0e3d7519-2b1b-4d04-a7b1-4b4a1e21772b/bill-winters",
+    "https://newikis.com/en/Bill_Winters"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://graphiq.ai/dossier/standard-chartered",
+    "https://www.zoominfo.com/hq/standard-chartered-office-address/113688949"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.081218,
+ "seconds": 25.8,
+ "raw_path": "/Users/bourrasque/Documents/linkup-take-home/results/linkup/medium/n-enrich-02.raw.json",
+ "error": null,
+ "stop_reason": "budget",
+ "extra": {
+  "trace": "/Users/bourrasque/Documents/linkup-take-home/results/linkup/medium/traces/20261220-201743-f37f7c",
+  "schema_valid": true,
+  "usage": {
+   "searches": 8,
+   "fetches": 4,
+   "rounds": 2,
+   "modelCalls": 15,
+   "inputTokens": 77426,
+   "outputTokens": 8547
+  },
+  "cost_split": {
+   "total": 0.081218,
+   "linkup": 0.044,
+   "model": 0.037218
+  },
+  "agent_status": "completed"
+ }
+}

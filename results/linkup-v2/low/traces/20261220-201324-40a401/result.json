@@ -1,0 +1,92 @@
+{
+ "id": "20261220-201324-40a401",
+ "query": "For the German company Atoss Software: which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The commercial register entry of ATOSS Software AG is kept by the Amtsgericht München, and its register number is HRB 293304. For the registered seat, the city given is München, but this is unconfirmed: the sources disagree, and neither their date nor their official status settles which is correct.",
+  "structured": {
+   "register_court": "Amtsgericht München",
+   "register_number": "HRB 293304",
+   "seat_city": "München"
+  },
+  "grounding": [
+   {
+    "field": "register_court",
+    "citations": [
+     {
+      "url": "https://www.atoss.com/de/impressum",
+      "title": "Impressum und Kontakt der ATOSS Software SE",
+      "published": null,
+      "quote": "Handelsregister – Abteilung B (HRB) 29 33 04 Amtsgericht München · Umsatzsteueridentifikationsnummer DE 812 622 540"
+     },
+     {
+      "url": "https://www.atoss.fr/imprint",
+      "title": "Mentions Légales &amp; Contact",
+      "published": null,
+      "quote": "29 33 04 Amtsgericht München"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "register_number",
+    "citations": [
+     {
+      "url": "https://www.atoss.com/de/impressum",
+      "title": "Impressum und Kontakt der ATOSS Software SE",
+      "published": null,
+      "quote": "Handelsregister – Abteilung B (HRB) 29 33 04 Amtsgericht München · Umsatzsteueridentifikationsnummer DE 812 622 540"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: HRB 124084"
+   },
+   {
+    "field": "seat_city",
+    "citations": [
+     {
+      "url": "https://backend.atoss.com/sites/default/files/2024-03/atoss-beleg-bundesanzeiger-einberufung-am-20032024-zur-atoss-hv-2024.pdf",
+      "title": "Bundesanzeiger Herausgegeben vom Bundesministerium der Justiz",
+      "published": null,
+      "quote": "(2) Die ATOSS Software AG ist eine nach deutschem Recht gegründete Aktiengesellschaft mit Sitz und Hauptverwaltung in München, Deutschland."
+     },
+     {
+      "url": "https://www.atoss.com/de/impressum",
+      "title": "Impressum und Kontakt der ATOSS Software SE",
+      "published": null,
+      "quote": "29 33 04 Amtsgericht München"
+     },
+     {
+      "url": "https://www.northdata.de/?id=5367584965001216",
+      "title": "ATOSS Software SE - Ein­tra­gung · Vst.: P. K., Ch. L., A. O. · ppa: R. H., K. S. · Formwechsel: ATOSS Software AG · Anschrift · Kapital: 7.953.136 € · Wan­del­schuld­ver­schrei­bung · Rechts­form: SE …",
+      "published": null,
+      "quote": "b) Entstanden durch formwechselnde Umwandlung der ATOSS Software AG mit dem Sitz in München (Amtsgericht München HRB 124084)."
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: Munich"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.015127,
+  "linkup": 0.011,
+  "model": 0.004127
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 1,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 23444,
+  "outputTokens": 3566
+ },
+ "seconds": 19.1,
+ "trace": "results/linkup-v2/low/traces/20261220-201324-40a401",
+ "error": null
+}

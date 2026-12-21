@@ -1,0 +1,80 @@
+{
+ "id": "20261220-201657-da2c42",
+ "query": "Who is the current Chief Executive Officer of HubSpot, and on what date did they take up the role?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The current CEO of HubSpot, Inc. is Brian Halligan. No answer was found for the date he took up the role, because no page supported a value for it.",
+  "structured": {
+   "name": "Brian Halligan",
+   "start_date": null
+  },
+  "grounding": [
+   {
+    "field": "name",
+    "citations": [
+     {
+      "url": "https://www.hubspot.com/company-news/leadership-transition",
+      "title": "HubSpot Announces Leadership Transition: Co-Founder Brian Halligan Returns as Chief Executive Officer to Lead a Refounding of the Company; Karen Burgess Named Next Chief Financial Officer",
+      "published": "2026-11-12",
+      "quote": "The company’s Board of Directors has appointed co-founder Brian Halligan as Chief Executive Officer, effective the same day."
+     },
+     {
+      "url": "https://ir.hubspot.com/governance/management",
+      "title": "Management | HubSpot",
+      "published": null,
+      "quote": "Brian Halligan is the CEO of HubSpot, the company he co-founded with Dharmesh Shah in 2005."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "start_date",
+    "citations": [],
+    "confidence": null,
+    "note": "no page supported a value",
+    "checked": [
+     "https://ir.hubspot.com/governance/management",
+     "https://www.hubspot.com/company-news/leadership-transition",
+     "https://www.bloomberg.com/news/articles/2026-11-12/hubspot-replaces-ceo-and-cfo-in-refounding-of-software-company",
+     "https://corpdigest.com/compare/hubspot-vs-salesforce/leadership-and-history",
+     "https://www.gogenerational.com/stories/yamini-rangan-hubspot-halligan-return-2026",
+     "https://corpdigest.com/compare/freshworks-vs-hubspot/leadership-and-history",
+     "https://widerblog.com/yamini-rangan-the-journey-of-hubspots-visionary-ceo",
+     "https://businesschief.com/news/hubspot-names-new-ceo-amid-company-turnaround-strategy",
+     "https://www.weekcrm.com/news/2026-12-10-hubspot-names-co-founder-brian-halligan-ceo-replacing-yamini",
+     "https://www.theinformation.com/briefings/hubspot-co-founder-halligan-returning-ceo-rangan-steps",
+     "https://www.renascence.io/news/187923/hubspot-reappoints-brian-halligan-as-ceo-yamini-rangan-steps-down",
+     "https://bruno.digital/news/hubspot-brings-back-its-founder-as-ceo-calling-an-ai-pressured-business-a-re-founding",
+     "https://ir.hubspot.com/news-releases/news-release-details/hubspot-announces-leadership-transition-co-founder-brian",
+     "https://readitquik.com/news/hubspot-names-brian-halligan-ceo-as-yamini-rangan-steps-down/",
+     "https://technology-signals.com/hubspot-names-brian-halligan-ceo-as-yamini-rangan-steps-down/",
+     "https://www.itresearchonline.com/hubspot-names-brian-halligan-ceo-as-yamini-rangan-steps-down/",
+     "http://business.woonsocketcall.com/woonsocketcall/article/bizwire-2026-11-12-hubspot-announces-leadership-transition-co-founder-brian-halligan-returns-as-chief-executive-officer-to-lead-a-refounding-of-the-company-karen-burgess-named-next-chief-financial-officer"
+    ]
+   }
+  ],
+  "unfilled": [
+   "start_date"
+  ]
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.0084,
+  "linkup": 0.006,
+  "model": 0.0024
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 2,
+  "rounds": 2,
+  "modelCalls": 5,
+  "inputTokens": 17908,
+  "outputTokens": 1219
+ },
+ "seconds": 15.51,
+ "trace": "results/linkup-v2/low/traces/20261220-201657-da2c42",
+ "error": null
+}

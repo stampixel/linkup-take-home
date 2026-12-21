@@ -1,0 +1,280 @@
+{
+ "id": "20261220-201521-287dd3",
+ "query": "For each company, find the name of its chief executive and the city of its head office.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "TotalEnergies: its head office is in Paris La Défense (confirmed). Its CEO is reported as Patrick Pouyanné, but this rests on one unofficial source at medium confidence, and whether he has been replaced as of 2026 is not confirmed. Safran: its head office is in Paris (confirmed). Its CEO is reported as Olivier Andriès, but this rests on one unofficial source at medium confidence, and his status in 2026 is not confirmed. Société Générale: CEO Slawomir Krupa is confirmed; the head office city is unconfirmed, with sources disagreeing on Nanterre at low confidence. Air Liquide: CEO François Jackow and head office in Paris are both confirmed. Airbus: head office in Toulouse is confirmed; the CEO Guillaume Faury is medium confidence with support that is undated or older than 12 months, so his current status in 2026 is unknown. Bureau Veritas: head office in Courbevoie is confirmed; the CEO Hinda Gharbi is medium confidence with undated or outdated support, so her status in 2026 is unknown.",
+  "structured": {
+   "rows": [
+    {
+     "company": "TotalEnergies",
+     "chief_executive": "Patrick Pouyanné",
+     "head_office_city": "Paris La Défense"
+    },
+    {
+     "company": "Safran",
+     "chief_executive": "Olivier Andriès",
+     "head_office_city": "Paris"
+    },
+    {
+     "company": "Société Générale",
+     "chief_executive": "Slawomir Krupa",
+     "head_office_city": "Nanterre"
+    },
+    {
+     "company": "Air Liquide",
+     "chief_executive": "François Jackow",
+     "head_office_city": "Paris"
+    },
+    {
+     "company": "Airbus",
+     "chief_executive": "Guillaume Faury",
+     "head_office_city": "Toulouse"
+    },
+    {
+     "company": "Bureau Veritas",
+     "chief_executive": "Hinda Gharbi",
+     "head_office_city": "Courbevoie"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[4].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[5].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].chief_executive",
+    "citations": [
+     {
+      "url": "https://corporate.totalenergies.us/investor-relations",
+      "title": "Investor Relations | TotalEnergies USA",
+      "published": "2026-09-28",
+      "quote": "On September 28, 2026, TotalEnergies Chairman and CEO Patrick Pouyanné rang the Closing Bell at the"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[0].head_office_city",
+    "citations": [
+     {
+      "url": "https://fondation.totalenergies.com/en/legal",
+      "title": "Legal | TotalEnergies Foundation",
+      "published": null,
+      "quote": "TotalEnergies S.E. Head office: Tour Coupole - 2, place Jean Millier - 92078 Paris La Défense Cedex - France."
+     },
+     {
+      "url": "https://www.datanyze.com/companies/totalenergies/551257307",
+      "title": "TotalEnergies Company Profile | Management and Employees List",
+      "published": null,
+      "quote": "TotalEnergies was founded in 1924 & is headquartered in Paris, France."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Courbevoie"
+   },
+   {
+    "field": "rows[1].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.bfmtv.com/economie/entreprises/industries/safran-prolonge-jusqu-en-2030-le-mandat-de-son-directeur-general-olivier-andries-il-atteindra-alors-la-limite-d-age_AD-202612020828.html",
+      "title": "Safran prolonge jusqu&#39;en 2030 le mandat de son directeur général Olivier Andriès, il atteindra alors la limite d&#39;âge",
+      "published": "2026-12-02",
+      "quote": "Le directeur général de Safran, Olivier Andriès, est parti pour rester aux commandes du géant français de l'aéronautique et de défense jusqu'en 2030 après la décision annoncée mercredi de prolonger de trois ans son mandat, qui arrivait à échéance l'an prochain."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[1].head_office_city",
+    "citations": [
+     {
+      "url": "https://graphiq.ai/dossier/safran",
+      "title": "Safran Headquarters &amp; Office Locations | GraphIQ.ai",
+      "published": "2026-11-23",
+      "quote": "Safran's main headquarters office is in Paris, Île-de-France, France."
+     },
+     {
+      "url": "https://www.globaldata.com/company-profile/safran-sa/",
+      "title": "Safran SA Company Profile - Overview - GlobalData",
+      "published": null,
+      "quote": "Safran is headquartered in Paris, Ile-de-France, France."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].chief_executive",
+    "citations": [
+     {
+      "url": "https://investors.societegenerale.com/en/sg_gouvernance_member/slawomir-krupa",
+      "title": "Slawomir Krupa - Société Générale",
+      "published": "2026-10-02",
+      "quote": "Slawomir Krupa is Chief Executive Officer and member of the Board of Directors of Societe Generale, a leading European banking and financial services group, since 23 May 2023."
+     },
+     {
+      "url": "https://www.societegenerale.com/en/societe-generale-group/governance/general-management",
+      "title": "General Management - Société Générale",
+      "published": null,
+      "quote": "The General Management team currently consists of Chief Executive Officer Slawomir Krupa assisted by a Deputy Chief Executive Officer…"
+     },
+     {
+      "url": "https://www.marketscreener.com/quote/stock/SOCIETE-GENERALE-4702/company/",
+      "title": "Société Générale: Shareholders Board Members Managers and Company Profile | FR0000130809 | MarketScreener",
+      "published": "2023-05-22",
+      "quote": "Manager: Slawomir Krupa CEO; Title: Chief Executive Officer; Age: 52; Since: 2023-05-22"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].head_office_city",
+    "citations": [
+     {
+      "url": "https://newikis.com/en/Soci%C3%A9t%C3%A9_G%C3%A9n%C3%A9rale",
+      "title": "Société Générale - Newikis",
+      "published": null,
+      "quote": "Société Générale's head office is in the [Tours Société Générale](https://newikis.com/en/Tours_Soci%C3%A9t%C3%A9_G%C3%A9n%C3%A9rale) in the business district of [La Défense](https://newikis.com/en/La_D%C3%A9fense) in the city of [Nanterre](https://newikis.com/en/Nanterre), west of Paris."
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: Paris"
+   },
+   {
+    "field": "rows[3].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.airliquide.com/group/press-releases-news/2026-07-28/h1-2026-results-acceleration-second-quarter-air-liquide-combines-growth-continuous-performance",
+      "title": "H1 2026 Results: with an acceleration in the second quarter, Air Liquide combines growth with continuous performance improvement | Air Liquide",
+      "published": "2026-07-28",
+      "quote": "Commenting on the first half of 2026,**François Jackow, Chief Executive Oﬃcer of the Air Liquide Group,** stated:"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.airliquide.com/about-air-liquide",
+      "title": "About Air Liquide: Key Facts, Activities, and Global Presence",
+      "published": null,
+      "quote": "Head Office: 75, quai d’Orsay, 75007 Paris, France · Number of employees: About 65,000 employees · Number of countries: 59 countries"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[4].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.airbus.com/en/about-us/our-governance/guillaume-faury",
+      "title": "Guillaume Faury | Airbus",
+      "published": null,
+      "quote": "Guillaume Faury was appointed Airbus Chief Executive Officer (CEO) in April 2019 and re-appointed in 2025."
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months"
+   },
+   {
+    "field": "rows[4].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.airbus.com/en/about-us/our-worldwide-presence/airbus-in-europe/airbus-in-france",
+      "title": "Airbus in France | Airbus",
+      "published": null,
+      "quote": "France is one of Airbus’ four founding countries, as well as home to the company’s headquarters facility – which is located in Toulouse."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[5].chief_executive",
+    "citations": [
+     {
+      "url": "https://group.bureauveritas.com/about-us/governance/our-executive-committee",
+      "title": "Our Executive Committee | Bureau Veritas",
+      "published": null,
+      "quote": "Hinda Gharbi – Chief Executive Officer Australian Hinda Gharbi has served as Chief Executive Officer of Bureau Veritas since June 2023, following her…"
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months"
+   },
+   {
+    "field": "rows[5].head_office_city",
+    "citations": [
+     {
+      "url": "https://group.bureauveritas.com/investors/agenda-contacts",
+      "title": "Agenda & Contacts | Bureau Veritas",
+      "published": null,
+      "quote": "Head Office Bureau Veritas Tour Alto - 4 Place des Saisons 92400 Courbevoie, France · Upcoming eventsPublicationDate FY 2026 ResultsFebruary 25, 2027 (pre market) Q1 2027 RevenueApril 22…"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.019725,
+  "linkup": 0.015,
+  "model": 0.004725
+ },
+ "usage": {
+  "searches": 3,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 23876,
+  "outputTokens": 4674
+ },
+ "seconds": 18.99,
+ "trace": "results/linkup-v2/low/traces/20261220-201521-287dd3",
+ "error": null
+}

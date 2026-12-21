@@ -1,0 +1,845 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2",
+   "status": "queued",
+   "createdAt": "2026-12-21T01:16:24.708Z"
+  },
+  "t": 0.236
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2",
+   "status": "running"
+  },
+  "t": 0.236
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "95dad5ca-6476-4bad-a3b8-b184f041bd6d",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2",
+   "output_index": 0
+  },
+  "t": 6.857
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2",
+   "output_index": 0
+  },
+  "t": 6.857
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "cc1bbb37-1f97-4816-a09d-5530ecc0c511",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2",
+   "output_index": 1
+  },
+  "t": 6.857
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2",
+   "output_index": 1
+  },
+  "t": 6.857
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://agicap.com/",
+    "title": "Agicap",
+    "callId": "95dad5ca-6476-4bad-a3b8-b184f041bd6d"
+   }
+  },
+  "t": 6.863
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://augea.fr/",
+    "title": "AUGEA",
+    "callId": "95dad5ca-6476-4bad-a3b8-b184f041bd6d"
+   }
+  },
+  "t": 6.863
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://dougs.fr/",
+    "title": "Dougs Compta",
+    "callId": "95dad5ca-6476-4bad-a3b8-b184f041bd6d"
+   }
+  },
+  "t": 6.863
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://avicap.fr/",
+    "title": "Avicap",
+    "callId": "95dad5ca-6476-4bad-a3b8-b184f041bd6d"
+   }
+  },
+  "t": 6.863
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://axe-capital.tech/",
+    "title": "Axe Capital",
+    "callId": "95dad5ca-6476-4bad-a3b8-b184f041bd6d"
+   }
+  },
+  "t": 6.863
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://pappers.fr/",
+    "title": "Pappers",
+    "callId": "95dad5ca-6476-4bad-a3b8-b184f041bd6d"
+   }
+  },
+  "t": 6.863
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://pappers.fr/entreprise/mla-conseil-societe-davocats-480133511",
+    "title": "MLA CONSEIL - Société d'avocats",
+    "callId": "95dad5ca-6476-4bad-a3b8-b184f041bd6d"
+   }
+  },
+  "t": 6.863
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/holding-lvaj",
+    "title": "HOLDING LVAJ",
+    "callId": "95dad5ca-6476-4bad-a3b8-b184f041bd6d"
+   }
+  },
+  "t": 6.863
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/leys-developpement",
+    "title": "LEYS DEVELOPPEMENT",
+    "callId": "95dad5ca-6476-4bad-a3b8-b184f041bd6d"
+   }
+  },
+  "t": 6.863
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://pappers.fr/entreprise/wilson-roosevelt-337768543",
+    "title": "SCI WILSON ROOSEVELT",
+    "callId": "95dad5ca-6476-4bad-a3b8-b184f041bd6d"
+   }
+  },
+  "t": 6.863
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "95dad5ca-6476-4bad-a3b8-b184f041bd6d"
+  },
+  "t": 6.863
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/823248703",
+    "title": "AGICAP",
+    "callId": "cc1bbb37-1f97-4816-a09d-5530ecc0c511"
+   }
+  },
+  "t": 6.863
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.pappers.fr/entreprise/agicap-823248703",
+    "title": "Société AGICAP (823248703) : Chiffre d'affaires, statuts, extrait d'immatriculation",
+    "callId": "cc1bbb37-1f97-4816-a09d-5530ecc0c511"
+   }
+  },
+  "t": 6.863
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://entreprises.lefigaro.fr/agicap-69/entreprise-823248703",
+    "title": "Agicap (69009) : siret, siren, TVA, adresse...",
+    "callId": "cc1bbb37-1f97-4816-a09d-5530ecc0c511"
+   }
+  },
+  "t": 6.863
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://agicap.com/en-us/legal-notice/",
+    "title": "Legal Notice | Agicap",
+    "callId": "cc1bbb37-1f97-4816-a09d-5530ecc0c511"
+   }
+  },
+  "t": 6.863
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://agicap.com/fr/mentions-legales/",
+    "title": "Mentions Légales | Agicap",
+    "callId": "cc1bbb37-1f97-4816-a09d-5530ecc0c511"
+   }
+  },
+  "t": 6.863
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.societe.com/societe/agicap-823248703.html",
+    "title": "Société AGICAP à LYON (69009). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 823248703",
+    "callId": "cc1bbb37-1f97-4816-a09d-5530ecc0c511"
+   }
+  },
+  "t": 6.863
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Agicap’s registration and headquarters details",
+   "tool": "search",
+   "callId": "95dad5ca-6476-4bad-a3b8-b184f041bd6d"
+  },
+  "t": 6.863
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2_2",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "cd17cb67-1e85-4ba7-ab4e-c8a2d02246ab",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2",
+   "output_index": 2
+  },
+  "t": 13.055
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2",
+   "output_index": 2
+  },
+  "t": 13.055
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2_3",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "a9d481be-2c36-40be-8466-14553033cfac",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2",
+   "output_index": 3
+  },
+  "t": 13.055
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2_3",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2",
+   "output_index": 3
+  },
+  "t": 13.055
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.pappers.fr/entreprise/agicap-823248703",
+    "title": "Société AGICAP (823248703) : Chiffre d'affaires, statuts, extrait d'immatriculation",
+    "callId": "a9d481be-2c36-40be-8466-14553033cfac"
+   }
+  },
+  "t": 13.055
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://entreprises.lefigaro.fr/agicap-69/entreprise-823248703",
+    "title": "Agicap (69009) : siret, siren, TVA, adresse...",
+    "callId": "a9d481be-2c36-40be-8466-14553033cfac"
+   }
+  },
+  "t": 13.055
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.capital-os.net/entreprises/agicap-823248703",
+    "title": "AGICAP à LYON — SIREN 823248703",
+    "callId": "a9d481be-2c36-40be-8466-14553033cfac"
+   }
+  },
+  "t": 13.055
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/823248703",
+    "title": "AGICAP",
+    "callId": "a9d481be-2c36-40be-8466-14553033cfac"
+   }
+  },
+  "t": 13.055
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://rubypayeur.com/societe/agicap-823248703",
+    "title": "Société AGICAP à LYON - SIREN : 823248703",
+    "callId": "a9d481be-2c36-40be-8466-14553033cfac"
+   }
+  },
+  "t": 13.055
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.societe.com/societe/agicap-823248703.html",
+    "title": "Société AGICAP à LYON (69009). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 823248703",
+    "callId": "a9d481be-2c36-40be-8466-14553033cfac"
+   }
+  },
+  "t": 13.055
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.leguichetdesformalites.fr/entreprise/823248703-agicap",
+    "title": "AGICAP (69009 Lyon 9e Arrondissement) : dirigeants, SIREN et documents",
+    "callId": "a9d481be-2c36-40be-8466-14553033cfac"
+   }
+  },
+  "t": 13.055
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://origami-entreprises.fr/entreprise/agicap-823248703/",
+    "title": "AGICAP",
+    "callId": "a9d481be-2c36-40be-8466-14553033cfac"
+   }
+  },
+  "t": 13.055
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://origami-entreprises.fr/entreprise/823248703/histoire/",
+    "title": "AGICAP",
+    "callId": "a9d481be-2c36-40be-8466-14553033cfac"
+   }
+  },
+  "t": 13.055
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.verif.com/societe/AGICAP-823248703/",
+    "title": "AGICAP (82324870300063) , LYON, Verif",
+    "callId": "a9d481be-2c36-40be-8466-14553033cfac"
+   }
+  },
+  "t": 13.055
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "a9d481be-2c36-40be-8466-14553033cfac"
+  },
+  "t": 13.055
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting Agicap’s registered office and incorporation dates",
+   "tool": "contents",
+   "callId": "cd17cb67-1e85-4ba7-ab4e-c8a2d02246ab"
+  },
+  "t": 13.055
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.pappers.fr/entreprise/agicap-823248703",
+    "title": "Société AGICAP (823248703) : Chiffre d'affaires, statuts, extrait d'immatriculation",
+    "callId": "cd17cb67-1e85-4ba7-ab4e-c8a2d02246ab"
+   }
+  },
+  "t": 23.517
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.societe.com/societe/agicap-823248703.html",
+    "title": "Société AGICAP à LYON (69009). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 823248703",
+    "callId": "cd17cb67-1e85-4ba7-ab4e-c8a2d02246ab"
+   }
+  },
+  "t": 23.517
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2_4",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "89d42460-9022-4600-ae88-3deaea63fd69",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2",
+   "output_index": 4
+  },
+  "t": 28.415
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2_4",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2",
+   "output_index": 4
+  },
+  "t": 28.415
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2_5",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "d3962ff3-89b6-4af1-b25b-17cbeddf00d0",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2",
+   "output_index": 5
+  },
+  "t": 28.415
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2_5",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2",
+   "output_index": 5
+  },
+  "t": 28.415
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.lejournaldesentreprises.com/entreprise/agicap",
+    "title": "AGICAP",
+    "callId": "d3962ff3-89b6-4af1-b25b-17cbeddf00d0"
+   }
+  },
+  "t": 28.415
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.registrius.com/entreprise/agicap-823248703",
+    "title": "AGICAP à Lyon – SIREN 823 248 703 | Registrius",
+    "callId": "d3962ff3-89b6-4af1-b25b-17cbeddf00d0"
+   }
+  },
+  "t": 28.415
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://sifin.fr/entreprise/agicap-823248703",
+    "title": "AGICAP (823 248 703) à Lyon 9e Arrondissement | SIFin",
+    "callId": "d3962ff3-89b6-4af1-b25b-17cbeddf00d0"
+   }
+  },
+  "t": 28.415
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.referencement-annuaire.fr/entreprise/agicap-823248703/",
+    "title": "AGICAP à Lyon 9e Arrondissement (823248703)",
+    "callId": "d3962ff3-89b6-4af1-b25b-17cbeddf00d0"
+   }
+  },
+  "t": 28.415
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.pappers.fr/entreprise/agicap-823248703",
+    "title": "Société AGICAP (823248703) : Chiffre d'affaires, statuts, extrait d'immatriculation",
+    "callId": "d3962ff3-89b6-4af1-b25b-17cbeddf00d0"
+   }
+  },
+  "t": 28.415
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://france.welipro.com/entreprise/agicap-823248703",
+    "title": "AGICAP : décisions de justice, dirigeants, SIREN 823 248 703",
+    "callId": "d3962ff3-89b6-4af1-b25b-17cbeddf00d0"
+   }
+  },
+  "t": 28.415
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/823248703",
+    "title": "AGICAP",
+    "callId": "d3962ff3-89b6-4af1-b25b-17cbeddf00d0"
+   }
+  },
+  "t": 28.416
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://agicap.com/fr/mentions-legales/",
+    "title": "Mentions Légales | Agicap",
+    "callId": "d3962ff3-89b6-4af1-b25b-17cbeddf00d0"
+   }
+  },
+  "t": 28.416
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/823248703",
+    "title": "AGICAP",
+    "callId": "89d42460-9022-4600-ae88-3deaea63fd69"
+   }
+  },
+  "t": 28.416
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.deedz.fr/entreprise/agicap-823248703",
+    "title": "Société AGICAP à Lyon (823248703) : dirigeants, SIRET",
+    "callId": "89d42460-9022-4600-ae88-3deaea63fd69"
+   }
+  },
+  "t": 28.416
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.societe.com/societe/agicap-823248703.html",
+    "title": "Société AGICAP à LYON (69009). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 823248703",
+    "callId": "89d42460-9022-4600-ae88-3deaea63fd69"
+   }
+  },
+  "t": 28.416
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annuaire-entreprises.data.gouv.fr/",
+    "title": "L’Annuaire des Entreprises françaises : les informations légales officielles de l’administration",
+    "callId": "89d42460-9022-4600-ae88-3deaea63fd69"
+   }
+  },
+  "t": 28.416
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/97z7566nmjq",
+    "title": "Pompes funèbres An Avel - Tfl",
+    "callId": "89d42460-9022-4600-ae88-3deaea63fd69"
+   }
+  },
+  "t": 28.416
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://guides.data.gouv.fr/annuaire-des-entreprises/pour-bien-commencer/comprendre-les-onglets-de-la-page-entreprise/fiche-resume",
+    "title": "Fiche résumé | Documentation de l’Annuaire des Entreprises | Guides de data.gouv.fr",
+    "callId": "89d42460-9022-4600-ae88-3deaea63fd69"
+   }
+  },
+  "t": 28.416
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://avis-situation-sirene.insee.fr//",
+    "title": "Avis de situation Sirene | Insee",
+    "callId": "89d42460-9022-4600-ae88-3deaea63fd69"
+   }
+  },
+  "t": 28.416
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.insee.fr/fr/information/1896441",
+    "title": "Stocks d'entreprises et établissements (REE/Sirene) | Insee",
+    "callId": "89d42460-9022-4600-ae88-3deaea63fd69"
+   }
+  },
+  "t": 28.416
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.insee.fr/fr/metadonnees/source/serie/s1020?debut=0",
+    "title": "Système d'identification du répertoire des entreprises | Insee",
+    "callId": "89d42460-9022-4600-ae88-3deaea63fd69"
+   }
+  },
+  "t": 28.416
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.insee.fr/fr/information/6790269?question=co-quand-et-comment-aurai-je-mon-numero-siren",
+    "title": "Quand et comment obtenir le numéro Siren d'une entreprise ?",
+    "callId": "89d42460-9022-4600-ae88-3deaea63fd69"
+   }
+  },
+  "t": 28.416
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "89d42460-9022-4600-ae88-3deaea63fd69"
+  },
+  "t": 28.416
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Agicap’s official creation date",
+   "tool": "search",
+   "callId": "89d42460-9022-4600-ae88-3deaea63fd69"
+  },
+  "t": 28.416
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "AGICAP’s SIREN is 823248703; its registered office is in postal code 69009; its creation date is 2016-10-13.",
+    "grounding": [
+     {
+      "field": "structured.siren",
+      "citations": [
+       {
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/823248703",
+        "title": "AGICAP — Annuaire des Entreprises"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.registered_office_postal_code",
+      "citations": [
+       {
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/823248703",
+        "title": "AGICAP — Annuaire des Entreprises"
+       },
+       {
+        "url": "https://agicap.com/fr/mentions-legales/",
+        "title": "Mentions légales — Agicap"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.creation_date",
+      "citations": [
+       {
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/823248703",
+        "title": "AGICAP — Annuaire des Entreprises"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "siren": "823248703",
+     "creation_date": "2016-10-13",
+     "registered_office_postal_code": "69009"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company Agicap (the Lyon-based cash-management software company)?",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "siren",
+      "registered_office_postal_code",
+      "creation_date"
+     ],
+     "properties": {
+      "siren": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "9 digits"
+      },
+      "creation_date": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "YYYY-MM-DD"
+      },
+      "registered_office_postal_code": {
+       "type": [
+        "string",
+        "null"
+       ]
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T01:16:24.708Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T01:16:56.366Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 32.698
+ }
+]

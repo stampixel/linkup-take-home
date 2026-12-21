@@ -1,0 +1,167 @@
+{
+ "id": "agent_run_7a8617b5d64d4515a795b70784c251eb",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "All four people have current roles confirmed by recent announcements: Matt Talley at Michael Baker International, Jayant Sonsurkar at Foundation Source, Melissa Jones at Meteor Education, and Ron Pascuzzi at Syspro.",
+  "grounding": [
+   {
+    "field": "structured.rows[0]",
+    "citations": [
+     {
+      "url": "https://mbakerintl.com/news-insights/news-release/michael-baker-international-names-matt-talley-president-of-federal-government-services/",
+      "title": "Michael Baker International Names Matt Talley President of Federal & Government Services - Michael Baker International"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1]",
+    "citations": [
+     {
+      "url": "https://foundationsource.com/team/jayant-sonsurkar/",
+      "title": "Jayant Sonsurkar - Foundation Source"
+     },
+     {
+      "url": "https://foundationsource.com/newsroom/press-releases/foundation-source-names-jayant-sonsurkar-chief-information-security-officer/",
+      "title": "Foundation Source Names Jayant Sonsurkar Chief Information Security Officer - Foundation Source"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2]",
+    "citations": [
+     {
+      "url": "https://executivechanges.com/articles/25-year-operator-melissa-jones-named-ceo-of-meteor-education",
+      "title": "Melissa Jones Named CEO of Meteor Education — Executive Changes"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3]",
+    "citations": [
+     {
+      "url": "https://www.syspro.com/press_release/syspro-appoints-ron-pascuzzi-to-lead-outcome-driven-services-for-industrial-ai/",
+      "title": "Syspro Appoints Ron Pascuzzi to Lead Outcome-Driven Services for Industrial AI - Syspro"
+     },
+     {
+      "url": "https://www.prnewswire.com/news-releases/syspro-appoints-ron-pascuzzi-to-lead-outcome-driven-services-for-industrial-ai-302968754.html",
+      "title": "Syspro Appoints Ron Pascuzzi to Lead Outcome-Driven Services for Industrial AI"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "person": "Matt Talley",
+     "current_title": "President, Federal & Government Services",
+     "previously_at": "AtkinsRéalis",
+     "current_employer": "Michael Baker International"
+    },
+    {
+     "person": "Jayant Sonsurkar",
+     "current_title": "Chief Information Security Officer (CISO)",
+     "previously_at": "Liquidity.io",
+     "current_employer": "Foundation Source"
+    },
+    {
+     "person": "Melissa Jones",
+     "current_title": "Chief Executive Officer",
+     "previously_at": "Cornerstone Building Brands",
+     "current_employer": "Meteor Education"
+    },
+    {
+     "person": "Ron Pascuzzi",
+     "current_title": "Chief Customer Advisory Services Officer",
+     "previously_at": "Zycus",
+     "current_employer": "Syspro"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "person": "Matt Talley",
+     "previously_at": "AtkinsRéalis"
+    },
+    {
+     "person": "Jayant Sonsurkar",
+     "previously_at": "Liquidity.io"
+    },
+    {
+     "person": "Melissa Jones",
+     "previously_at": "Cornerstone Building Brands"
+    },
+    {
+     "person": "Ron Pascuzzi",
+     "previously_at": "Zycus"
+    }
+   ]
+  },
+  "query": "For each person, find where they work now and their current job title.",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "rows"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "person",
+       "previously_at",
+       "current_employer",
+       "current_title"
+      ],
+      "properties": {
+       "person": {
+        "type": "string"
+       },
+       "current_title": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "previously_at": {
+        "type": "string"
+       },
+       "current_employer": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T01:16:11.167Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T01:16:18.313Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

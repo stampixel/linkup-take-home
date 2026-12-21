@@ -1,0 +1,65 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-registry-06",
+ "status": "completed",
+ "structured": {
+  "register_court": "Amtsgericht Bonn",
+  "register_number": "HRB 6794",
+  "seat_city": "Bonn"
+ },
+ "text": "The registered seat of Deutsche Telekom AG is confirmed to be Bonn, and its commercial register number is confirmed as HRB 6794. The court keeping the register entry is unconfirmed: the finding names the Amtsgericht Bonn, but with low confidence, because sources disagree and neither the date nor the officialness of the source settles the question.",
+ "fields": {
+  "register_court": {
+   "value": "Amtsgericht Bonn",
+   "confidence": "low",
+   "citations": [
+    "https://www.telekom.com/de/allgemein/impressum",
+    "https://bericht.telekom.com/geschaeftsbericht-2018/anhang/grundlagen-und-methoden/allgemeine-angaben.html",
+    "https://www.online-handelsregister.de/handelsregisterauszug/nw/Bonn/HRB/6794/Deutsche-Telekom-AG"
+   ],
+   "granularity": "field"
+  },
+  "register_number": {
+   "value": "HRB 6794",
+   "confidence": "high",
+   "citations": [
+    "https://www.telekom.com/de/allgemein/impressum",
+    "https://www.northdata.de/?id=5687041648",
+    "https://www.online-handelsregister.de/handelsregisterauszug/nw/Bonn/HRB/6794/Deutsche-Telekom-AG"
+   ],
+   "granularity": "field"
+  },
+  "seat_city": {
+   "value": "Bonn",
+   "confidence": "high",
+   "citations": [
+    "https://www.telekom.com/de/allgemein/impressum"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.014247,
+ "seconds": 22.09,
+ "raw_path": "results/linkup-v2/low/h-registry-06.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201320-ec5857",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 22075,
+   "outputTokens": 2079
+  },
+  "cost_split": {
+   "total": 0.014247,
+   "linkup": 0.011,
+   "model": 0.003247
+  },
+  "agent_status": "completed"
+ }
+}

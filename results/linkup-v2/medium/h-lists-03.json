@@ -1,0 +1,160 @@
+{
+ "system": "linkup-v2",
+ "effort": "medium",
+ "task_id": "h-lists-03",
+ "status": "completed",
+ "structured": {
+  "releases": [
+   {
+    "version": "go1.27.0",
+    "release_date": "2026-08-19"
+   },
+   {
+    "version": "go1.27.1",
+    "release_date": "2026-09-01"
+   },
+   {
+    "version": "go1.27.2",
+    "release_date": "2026-10-08"
+   },
+   {
+    "version": "go1.27.3",
+    "release_date": "2026-10-19"
+   },
+   {
+    "version": "go1.27.4",
+    "release_date": "2026-11-10"
+   },
+   {
+    "version": "go1.27.5",
+    "release_date": "2026-12-08"
+   }
+  ]
+ },
+ "text": "Confirmed: go1.27.0 was released on 2026-08-19, and go1.27.2 on 2026-10-08. Go1.27.5 is confirmed to meet the task conditions, but its release date of 2026-12-08 is low confidence because sources disagree. Unofficial sources only (medium confidence) point to go1.27.1 (2026-09-01, low confidence as sources disagree), go1.27.3 (2026-10-19), and go1.27.4 (2026-11-10), and these versions and dates are not confirmed by official sources. Go1.27.4 and the others may be incomplete, so the list cannot be declared complete; the full list is therefore not fully settled.",
+ "fields": {
+  "releases[0].version": {
+   "value": "go1.27.0",
+   "confidence": "high",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[0].release_date": {
+   "value": "2026-08-19",
+   "confidence": "high",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[1].version": {
+   "value": "go1.27.1",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[1].release_date": {
+   "value": "2026-09-01",
+   "confidence": "low",
+   "citations": [
+    "https://go.dev/doc/devel/release",
+    "https://pkg.go.dev/golang.org/dl/go1.27.1"
+   ],
+   "granularity": "field"
+  },
+  "releases[2].version": {
+   "value": "go1.27.2",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[2].release_date": {
+   "value": "2026-10-08",
+   "confidence": "high",
+   "citations": [
+    "https://pkg.go.dev/golang.org/dl/go1.27.2",
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[3].version": {
+   "value": "go1.27.3",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[3].release_date": {
+   "value": "2026-10-19",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/VERSION?m=text%27"
+   ],
+   "granularity": "field"
+  },
+  "releases[4].version": {
+   "value": "go1.27.4",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[4].release_date": {
+   "value": "2026-11-10",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[5].version": {
+   "value": "go1.27.5",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[5].release_date": {
+   "value": "2026-12-08",
+   "confidence": "low",
+   "citations": [
+    "https://duonary.com/blog/upgrading-to-go-1-27-5-security-patch/",
+    "https://webtamine.com/news/go-1-27-5-security-fixes",
+    "https://tldrdailynews.com/news/technology/technology/go-1275-patched-for-json-decoding-memory-flaw-6av0g2w1wb"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.0721,
+ "seconds": 49.06,
+ "raw_path": "results/linkup-v2/medium/h-lists-03.raw.json",
+ "error": null,
+ "stop_reason": "budget",
+ "extra": {
+  "trace": "results/linkup-v2/medium/traces/20261220-201438-c445e8",
+  "schema_valid": true,
+  "usage": {
+   "searches": 5,
+   "fetches": 7,
+   "rounds": 3,
+   "modelCalls": 18,
+   "inputTokens": 110752,
+   "outputTokens": 13410
+  },
+  "cost_split": {
+   "total": 0.0721,
+   "linkup": 0.032,
+   "model": 0.040099
+  },
+  "agent_status": "completed"
+ }
+}

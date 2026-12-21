@@ -1,0 +1,205 @@
+{
+ "system": "linkup",
+ "effort": "medium",
+ "task_id": "n-enrich-01",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Deutsche Telekom",
+    "chief_executive": "Tim Höttges",
+    "head_office_city": "Bonn"
+   },
+   {
+    "company": "Mercedes-Benz Group",
+    "chief_executive": "Ola Källenius",
+    "head_office_city": "Stuttgart"
+   },
+   {
+    "company": "Commerzbank",
+    "chief_executive": null,
+    "head_office_city": "Frankfurt am Main"
+   },
+   {
+    "company": "Deutsche Börse",
+    "chief_executive": "Stephan Leithner",
+    "head_office_city": "Frankfurt"
+   },
+   {
+    "company": "Allianz",
+    "chief_executive": "Oliver Bäte",
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Bayer",
+    "chief_executive": "Bill Anderson",
+    "head_office_city": "Leverkusen"
+   }
+  ]
+ },
+ "text": "Deutsche Telekom: CEO Tim Höttges, head office in Bonn. Mercedes-Benz Group: head office in Stuttgart; its CEO is unconfirmed, with Ola Källenius named in one unofficial source, so this is medium confidence. Commerzbank: head office in Frankfurt am Main; no page supported a CEO name, so that question has no answer. Deutsche Börse: CEO Stephan Leithner, head office in Frankfurt. Allianz SE: CEO Oliver Bäte, head office in Munich. Bayer AG: head office in Leverkusen; its CEO is unconfirmed, with Bill Anderson named but the support is undated or older than 12 months, so this is medium confidence and may be outdated.",
+ "fields": {
+  "rows[0].company": {
+   "value": "Deutsche Telekom",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Tim Höttges",
+   "confidence": "high",
+   "citations": [
+    "https://mainstreetindependent.com/articles/2026-06-10-deutsche-telekom-ceo-h-ttges-pursues-blockbuster-t-mobile-merger",
+    "https://www.telko.in/hottges-pozostaje-ceo-deutsche-telekom"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Bonn",
+   "confidence": "high",
+   "citations": [
+    "https://www.telekom.com/en/about-us/company-profile"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Mercedes-Benz Group",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Ola Källenius",
+   "confidence": "medium",
+   "citations": [
+    "https://www.just-auto.com/news/mercedes-benz-re-organises-top-management-tier/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Stuttgart",
+   "confidence": "high",
+   "citations": [
+    "https://group.mercedes-benz.com/unternehmen/",
+    "https://en.wikipedia.org/wiki/Mercedes-Benz_Group"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Commerzbank",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].head_office_city": {
+   "value": "Frankfurt am Main",
+   "confidence": "high",
+   "citations": [
+    "https://www.signalhire.com/companies/commerzbank-ag",
+    "https://www.commerzbank.de/private-client/imprint/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "Deutsche Börse",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Stephan Leithner",
+   "confidence": "high",
+   "citations": [
+    "https://www.mergersight.com/post/deutsche-b%C3%B6rse-s-5-3bn-acquisition-of-allfunds",
+    "https://app.parqet.com/en/stocks/deutsche-borse-DE0005810055",
+    "https://koalagains.com/stocks/XETRA/DB1/management-team"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Frankfurt",
+   "confidence": "high",
+   "citations": [
+    "https://www.deutsche-boerse.com/dbg-en/about-us/deutsche-boerse-group"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Allianz",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Oliver Bäte",
+   "confidence": "high",
+   "citations": [
+    "https://tech.allianz.com/en/who-we-are/Sustainability.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "Munich",
+   "confidence": "high",
+   "citations": [
+    "https://www.reinsurancene.ws/allianz-se-announces-board-of-management-changes-ahead-of-2027-transition/",
+    "https://en.wikipedia.org/wiki/Allianz"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Bayer",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Bill Anderson",
+   "confidence": "medium",
+   "citations": [
+    "https://www.bayer.com/media/en-us/supervisory-board-of-bayer-ag-extends-contract-of-ceo-bill-anderson/",
+    "https://www.die-stadtzeitung.de/index.php/2025/07/08/bayer-verlaengert-bill-andersons-vertrag-bis-2029/",
+    "https://ceo.wiki/wiki/Bill_Anderson"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Leverkusen",
+   "confidence": "high",
+   "citations": [
+    "https://graphiq.ai/dossier/bayer",
+    "https://www.globaldata.com/company-profile/bayer-ag/locations/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.084492,
+ "seconds": 23.12,
+ "raw_path": "/Users/bourrasque/Documents/linkup-take-home/results/linkup/medium/n-enrich-01.raw.json",
+ "error": null,
+ "stop_reason": "budget",
+ "extra": {
+  "trace": "/Users/bourrasque/Documents/linkup-take-home/results/linkup/medium/traces/20261220-201736-211cf4",
+  "schema_valid": true,
+  "usage": {
+   "searches": 9,
+   "fetches": 2,
+   "rounds": 2,
+   "modelCalls": 13,
+   "inputTokens": 68706,
+   "outputTokens": 7177
+  },
+  "cost_split": {
+   "total": 0.084492,
+   "linkup": 0.047,
+   "model": 0.037492
+  },
+  "agent_status": "completed"
+ }
+}

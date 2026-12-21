@@ -1,0 +1,62 @@
+{
+ "system": "linkup-v2",
+ "effort": "medium",
+ "task_id": "h-filings-08",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 114500000000.0,
+  "net_income_usd": 30710000000.0,
+  "fiscal_quarter_end": "2026-09-26"
+ },
+ "text": "Apple's total revenue for the fiscal quarter ended 26 September 2026 (fiscal Q4 2026, the most recent quarter reported on or before 30 November 2026) was $114.5 billion, confirmed. Its GAAP net income for that quarter is reported as $30.71 billion, but this is unconfirmed: it comes from only one unofficial source, so it is uncertain and should not be relied on without checking Apple's official filing.",
+ "fields": {
+  "revenue_usd": {
+   "value": 114500000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/",
+    "https://www.netz-trends.de/uk/apple-best-september-quarter-new-ceo-europe-32-billion/"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 30710000000.0,
+   "confidence": "medium",
+   "citations": [
+    "https://www.andmilo.com/stocks/aapl"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-09-26",
+   "confidence": "high",
+   "citations": [
+    "https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.038941,
+ "seconds": 18.29,
+ "raw_path": "results/linkup-v2/medium/h-filings-08.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup-v2/medium/traces/20261220-201420-8b2a1e",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 4,
+   "rounds": 4,
+   "modelCalls": 11,
+   "inputTokens": 46407,
+   "outputTokens": 2156
+  },
+  "cost_split": {
+   "total": 0.038941,
+   "linkup": 0.014,
+   "model": 0.024941
+  },
+  "agent_status": "completed"
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "system": "linkup",
+ "effort": "medium",
+ "task_id": "n-registry-01",
+ "status": "completed",
+ "structured": {
+  "siren": "823248703",
+  "registered_office_postal_code": "69009",
+  "creation_date": "2016-10-13"
+ },
+ "text": "The SIREN number of Agicap is 823248703, and the postal code of its registered office is 69009. The creation date is unconfirmed: the value found was 2016-10-13, but the sources disagree and neither the date nor its official status could be settled, so this date should not be relied on.",
+ "fields": {
+  "siren": {
+   "value": "823248703",
+   "confidence": "high",
+   "citations": [
+    "https://www.societe.com/societe/agicap-823248703.html",
+    "https://facturoscope.fr/plateformes-agreees/agicap/",
+    "https://www.lejournaldesentreprises.com/entreprise/agicap"
+   ],
+   "granularity": "field"
+  },
+  "registered_office_postal_code": {
+   "value": "69009",
+   "confidence": "high",
+   "citations": [
+    "https://rubypayeur.com/societe/agicap-823248703",
+    "https://www.petitesaffiches.fr/vie-des-societes/annonces-legales/agicap-1016262814.html"
+   ],
+   "granularity": "field"
+  },
+  "creation_date": {
+   "value": "2016-10-13",
+   "confidence": "low",
+   "citations": [
+    "https://entreprises.lefigaro.fr/agicap-69/entreprise-823248703",
+    "https://facturoscope.fr/plateformes-agreees/agicap/",
+    "https://travail-industrie.com/employeurs/agicap-823248703"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.061073,
+ "seconds": 37.7,
+ "raw_path": "/Users/bourrasque/Documents/linkup-take-home/results/linkup/medium/n-registry-01.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "/Users/bourrasque/Documents/linkup-take-home/results/linkup/medium/traces/20261220-201659-d5532d",
+  "schema_valid": true,
+  "usage": {
+   "searches": 4,
+   "fetches": 8,
+   "rounds": 4,
+   "modelCalls": 16,
+   "inputTokens": 84092,
+   "outputTokens": 7080
+  },
+  "cost_split": {
+   "total": 0.061073,
+   "linkup": 0.027,
+   "model": 0.034073
+  },
+  "agent_status": "completed"
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "system": "linkup-v2",
+ "effort": "medium",
+ "task_id": "h-enrich-01",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Emcor",
+    "chief_executive": "Anthony J. Guzzi",
+    "head_office_city": "Norwalk"
+   },
+   {
+    "company": "Waters Corporation",
+    "chief_executive": "Udit Batra",
+    "head_office_city": "Milford"
+   },
+   {
+    "company": "C.H. Robinson",
+    "chief_executive": "David Bozeman",
+    "head_office_city": "Eden Prairie, Minnesota"
+   },
+   {
+    "company": "NiSource",
+    "chief_executive": "Lloyd Yates",
+    "head_office_city": "Merrillville, Indiana"
+   },
+   {
+    "company": "Amcor",
+    "chief_executive": "Peter Konieczny",
+    "head_office_city": "Zurich"
+   },
+   {
+    "company": "Apollo Global Management",
+    "chief_executive": "Marc Rowan",
+    "head_office_city": "New York"
+   }
+  ]
+ },
+ "text": "Emcor Group: head office in Norwalk is confirmed, but the CEO Anthony J. Guzzi is unconfirmed because the support is undated or older than 12 months, so it is uncertain whether he is still CEO. Waters Corporation: head office in Milford is confirmed, but the CEO Udit Batra is unconfirmed for the same reason (support undated or older than 12 months). C.H. Robinson: CEO David Bozeman and head office in Eden Prairie, Minnesota are confirmed. NiSource: head office in Merrillville, Indiana is confirmed, but the CEO Lloyd Yates is unconfirmed because the support is undated or older than 12 months. Amcor plc: CEO Peter Konieczny and head office in Zurich are confirmed. Apollo Global Management: head office in New York is confirmed, but the CEO Marc Rowan is unconfirmed because he is supported by only one unofficial source.",
+ "fields": {
+  "rows[0].company": {
+   "value": "Emcor",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Anthony J. Guzzi",
+   "confidence": "medium",
+   "citations": [
+    "https://emcorgroup.com/investor-relations/directors-officers"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Norwalk",
+   "confidence": "high",
+   "citations": [
+    "https://www.zoominfo.com/hq/emcor-office-address/12812382",
+    "https://www.globaldata.com/company-profile/emcor-group-inc/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Waters Corporation",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Udit Batra",
+   "confidence": "medium",
+   "citations": [
+    "https://www.waters.com/nextgen/us/en/about-waters/leadership.html",
+    "https://theceolens.com/leaders/udit-batra/",
+    "https://en.everybodywiki.com/Udit_Batra"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Milford",
+   "confidence": "high",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Waters_Corporation",
+    "https://www.zoominfo.com/hq/waters-corp-office-address/244793485"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "C.H. Robinson",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "David Bozeman",
+   "confidence": "high",
+   "citations": [
+    "https://www.tipranks.com/news/company-announcements/ch-robinson-approves-special-executive-awards-tied-to-rxo-acquisition",
+    "https://secwatch.observer/filing/0001193125-26-503242"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Eden Prairie, Minnesota",
+   "confidence": "high",
+   "citations": [
+    "https://www.chrobinson.com/en-us/contact/find-an-office/",
+    "https://newikis.com/en/C._H._Robinson"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "NiSource",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Lloyd Yates",
+   "confidence": "medium",
+   "citations": [
+    "https://www.nisource.com/company/leadership",
+    "https://www.pp.nipsco.com/company/leadership/lloyd-yates"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Merrillville, Indiana",
+   "confidence": "high",
+   "citations": [
+    "https://www.nisource.com/company",
+    "https://en-academic.com/dic.nsf/enwiki/894343https:/en-academic.com/dic.nsf/enwiki/1734523"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Amcor",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Peter Konieczny",
+   "confidence": "high",
+   "citations": [
+    "https://amcor.com/media/news/amcor-announces-board-chair-transition",
+    "https://simplywall.st/stocks/us/materials/nyse-amcr/amcor/management"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "Zurich",
+   "confidence": "high",
+   "citations": [
+    "https://www.sec.gov/Archives/edgar/data/1748790/000174879019000003/amcor-2019form10xkxjune302.htm",
+    "https://fortune.com/company/amcor/",
+    "https://weissratings.com/en/stock/amcr-nyse/profile"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Apollo Global Management",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Marc Rowan",
+   "confidence": "medium",
+   "citations": [
+    "https://thedigestlab.com/press-releases/apollo-announces-leadership-appointments-reinforcing-continuity-under-ceo-marc-rowan-and"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "New York",
+   "confidence": "high",
+   "citations": [
+    "https://www.apollo.com/aboutus/our-locations.html"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.086434,
+ "seconds": 23.06,
+ "raw_path": "results/linkup-v2/medium/h-enrich-01.raw.json",
+ "error": null,
+ "stop_reason": "budget",
+ "extra": {
+  "trace": "results/linkup-v2/medium/traces/20261220-201538-32c9e7",
+  "schema_valid": true,
+  "usage": {
+   "searches": 10,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 13,
+   "inputTokens": 63045,
+   "outputTokens": 9012
+  },
+  "cost_split": {
+   "total": 0.086434,
+   "linkup": 0.05,
+   "model": 0.036434
+  },
+  "agent_status": "completed"
+ }
+}

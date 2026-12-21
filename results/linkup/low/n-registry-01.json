@@ -1,0 +1,61 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "n-registry-01",
+ "status": "completed",
+ "structured": {
+  "siren": "823248703",
+  "registered_office_postal_code": "69009",
+  "creation_date": "2016-10-13"
+ },
+ "text": "The creation date of Agicap is confirmed as 2016-10-13. The SIREN number 823248703 is unconfirmed: it comes from one unofficial source with medium confidence, so it should not be treated as verified. The postal code 69009 for the registered office is also unconfirmed, based on one unofficial source with medium confidence.",
+ "fields": {
+  "siren": {
+   "value": "823248703",
+   "confidence": "medium",
+   "citations": [
+    "https://www.societe.com/societe/agicap-823248703.html"
+   ],
+   "granularity": "field"
+  },
+  "registered_office_postal_code": {
+   "value": "69009",
+   "confidence": "medium",
+   "citations": [
+    "https://www.societe.com/societe/agicap-823248703.html"
+   ],
+   "granularity": "field"
+  },
+  "creation_date": {
+   "value": "2016-10-13",
+   "confidence": "high",
+   "citations": [
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/agicap-823248703"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.0071,
+ "seconds": 10.6,
+ "raw_path": "/Users/bourrasque/Documents/linkup-take-home/results/linkup/low/n-registry-01.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "/Users/bourrasque/Documents/linkup-take-home/results/linkup/low/traces/20261220-201612-feed7e",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 11327,
+   "outputTokens": 1934
+  },
+  "cost_split": {
+   "total": 0.0071,
+   "linkup": 0.005,
+   "model": 0.0021
+  },
+  "agent_status": "completed"
+ }
+}

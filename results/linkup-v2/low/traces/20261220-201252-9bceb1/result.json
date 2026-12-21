@@ -1,0 +1,216 @@
+{
+ "id": "20261220-201252-9bceb1",
+ "query": "For each person, find where they work now and their current job title.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Mario Sawaya now works at Mace Consult as President of the Americas, and Adam Drapczuk now works at Salaera as Chief Financial Officer; both are confirmed. Andrew Schneider's current employer (reportedly TruGreen) and job title (reportedly Chief Marketing Officer) are unconfirmed, based on one unofficial source with medium confidence. Lauren Boyman's current employer (reportedly Broadridge Financial Solutions) and job title (reportedly Chief Marketing and Communications Officer) are likewise unconfirmed, based on one unofficial source with medium confidence.",
+  "structured": {
+   "rows": [
+    {
+     "person": "Andrew Schneider",
+     "previously_at": "Stanley Steemer International",
+     "current_employer": "TruGreen",
+     "current_title": "Chief Marketing Officer"
+    },
+    {
+     "person": "Lauren Boyman",
+     "previously_at": "KPMG",
+     "current_employer": "Broadridge Financial Solutions",
+     "current_title": "Chief Marketing and Communications Officer"
+    },
+    {
+     "person": "Mario Sawaya",
+     "previously_at": "AECOM",
+     "current_employer": "Mace Consult",
+     "current_title": "President of the Americas"
+    },
+    {
+     "person": "Adam Drapczuk",
+     "previously_at": "NEXGEL",
+     "current_employer": "Salaera",
+     "current_title": "Chief Financial Officer"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://wildrootdigital.com/press-releases/trugreen-announces-andrew-schneider-as-new-chief-marketing-officer",
+      "title": "TruGreen Announces Andrew Schneider as New Chief Marketing Officer",
+      "published": "2026-12-03",
+      "quote": "TruGreen, America's No. 1 lawn care company, today publicly announced the appointment of Andrew Schneider as Chief Marketing Officer (CMO), effective immediately."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://wildrootdigital.com/press-releases/trugreen-announces-andrew-schneider-as-new-chief-marketing-officer",
+      "title": "TruGreen Announces Andrew Schneider as New Chief Marketing Officer",
+      "published": "2026-12-03",
+      "quote": "TruGreen, America's No. 1 lawn care company, today publicly announced the appointment of Andrew Schneider as Chief Marketing Officer (CMO), effective immediately."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://ca.marketscreener.com/news/broadridge-financial-solutions-inc-announces-management-changes-ce785eddd881f32d",
+      "title": "Broadridge Financial Solutions, Inc. Announces Management Changes | MarketScreener Canada",
+      "published": "2026-11-18",
+      "quote": "Broadridge Financial Solutions, Inc. announced the appointment of Lauren Boyman as Chief Marketing and Communications Officer."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://ca.marketscreener.com/news/broadridge-financial-solutions-inc-announces-management-changes-ce785eddd881f32d",
+      "title": "Broadridge Financial Solutions, Inc. Announces Management Changes | MarketScreener Canada",
+      "published": "2026-11-18",
+      "quote": "Broadridge Financial Solutions, Inc. announced the appointment of Lauren Boyman as Chief Marketing and Communications Officer."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://anchorage.newsnetmedia.com/story/592437/mace-consult-appoints-new-president-for-the-americas/",
+      "title": "Mace Consult appoints new President for the Americas &#8211; NEWSnet Anchorage",
+      "published": "2026-11-19",
+      "quote": "NEW YORK AND LONDON, Nov. 19, 2026 /PRNewswire/ — Mace Consult, a leading global program and project management consultancy, has appointed Mario Sawaya as President of its Americas business, reinforcing the company’s commitment to building on its strong presence across North and South America."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://anchorage.newsnetmedia.com/story/592437/mace-consult-appoints-new-president-for-the-americas/",
+      "title": "Mace Consult appoints new President for the Americas &#8211; NEWSnet Anchorage",
+      "published": "2026-11-19",
+      "quote": "NEW YORK AND LONDON, Nov. 19, 2026 /PRNewswire/ — Mace Consult, a leading global program and project management consultancy, has appointed Mario Sawaya as President of its Americas business, reinforcing the company’s commitment to building on its strong presence across North and South America."
+     },
+     {
+      "url": "https://www.consulting.us/news/14257/mace-consult-appoints-mario-sawaya-as-president-for-americas",
+      "title": "Mace Consult appoints Mario Sawaya as president for Americas",
+      "published": "2026-11-20",
+      "quote": "Mace Consult, a London-headquartered construction consultancy, has hired Mario Sawaya as president for the Americas."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://meddeviceguide.com/press-releases/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-of-the-board-of-directors-20261215la20405",
+      "title": "Salaera Appoints Adam Drapczuk as Chief Financial Officer and Member of the Board of Directors | MedDeviceGuide",
+      "published": "2026-12-15",
+      "quote": "LAKEWOOD, N.J., Dec. 15, 2026 /PRNewswire/ -- Salaera, a leading innovator and manufacturer of respiratory care, gas delivery and gas analysis technologies, today announced the appointment of Adam Drapczuk as Chief Financial Officer (CFO) and a member of its Board of Directors, effective December 7, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://meddeviceguide.com/press-releases/salaera-appoints-adam-drapczuk-as-chief-financial-officer-and-member-of-the-board-of-directors-20261215la20405",
+      "title": "Salaera Appoints Adam Drapczuk as Chief Financial Officer and Member of the Board of Directors | MedDeviceGuide",
+      "published": "2026-12-15",
+      "quote": "today announced the appointment of Adam Drapczuk as Chief Financial Officer (CFO) and a member of its Board of Directors, effective December 7, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.013906,
+  "linkup": 0.01,
+  "model": 0.003906
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 1,
+  "rounds": 2,
+  "modelCalls": 5,
+  "inputTokens": 24821,
+  "outputTokens": 2847
+ },
+ "seconds": 24.98,
+ "trace": "results/linkup-v2/low/traces/20261220-201252-9bceb1",
+ "error": null
+}

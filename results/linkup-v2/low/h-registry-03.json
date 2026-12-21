@@ -1,0 +1,60 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-registry-03",
+ "status": "completed",
+ "structured": {
+  "siren": "438 791 899",
+  "registered_office_postal_code": "75009",
+  "creation_date": null
+ },
+ "text": "The SIREN number of ITEN is reported as 438 791 899, but this is uncertain: only one unofficial source supports it, so medium confidence. The postal code of its registered office (siège social) is confirmed as 75009. No answer can be given for the creation date, because no page supported a value for it.",
+ "fields": {
+  "siren": {
+   "value": "438 791 899",
+   "confidence": "medium",
+   "citations": [
+    "https://www.pappers.fr/entreprise/iten-438791899"
+   ],
+   "granularity": "field"
+  },
+  "registered_office_postal_code": {
+   "value": "75009",
+   "confidence": "high",
+   "citations": [
+    "https://annuaire-entreprises.data.gouv.fr/entreprise/iten-438791899",
+    "https://www.pappers.fr/entreprise/iten-438791899"
+   ],
+   "granularity": "field"
+  },
+  "creation_date": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  }
+ },
+ "cost": 0.011796,
+ "seconds": 11.1,
+ "raw_path": "results/linkup-v2/low/h-registry-03.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201309-08248d",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 5,
+   "inputTokens": 11082,
+   "outputTokens": 1375
+  },
+  "cost_split": {
+   "total": 0.011796,
+   "linkup": 0.01,
+   "model": 0.001796
+  },
+  "agent_status": "completed"
+ }
+}

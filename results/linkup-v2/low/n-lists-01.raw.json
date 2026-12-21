@@ -1,0 +1,390 @@
+{
+ "id": "20261220-201627-dd1ce7",
+ "query": "List every release of Ruby 4.0 published up to 20 December 2026 (4.0.0 and all of its later patch releases; exclude previews and release candidates), with the release date of each.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Confirmed Ruby 4.0 releases up to 20 December 2026 with release dates: 4.0.1 (2026-01-13), 4.0.2 (2026-03-16), 4.0.3 (2026-04-21), 4.0.4 (2026-05-11), 4.0.5 (2026-05-20), 4.0.6 (2026-07-14), 4.0.7 (2026-09-15), 4.0.8 (2026-10-22), 4.0.9 (2026-10-23), and 4.0.10 (2026-11-18). The 4.0.0 release date could not be confirmed because no page supported a value, so its date is unknown. Whether 4.0.0 meets the task conditions is reported as yes but with medium confidence from one unofficial source. The 4.0.6, 4.0.7, 4.0.8 and 4.0.9 qualifications are also yes with medium confidence from one unofficial source each. For 4.0.11, neither the release date nor whether it meets the conditions could be determined, because no page supported a value, so it is unknown whether it was published by 20 December 2026.",
+  "structured": {
+   "releases": [
+    {
+     "version": "4.0.0",
+     "release_date": null
+    },
+    {
+     "version": "4.0.1",
+     "release_date": "2026-01-13"
+    },
+    {
+     "version": "4.0.2",
+     "release_date": "2026-03-16"
+    },
+    {
+     "version": "4.0.3",
+     "release_date": "2026-04-21"
+    },
+    {
+     "version": "4.0.4",
+     "release_date": "2026-05-11"
+    },
+    {
+     "version": "4.0.5",
+     "release_date": "2026-05-20"
+    },
+    {
+     "version": "4.0.6",
+     "release_date": "2026-07-14"
+    },
+    {
+     "version": "4.0.7",
+     "release_date": "2026-09-15"
+    },
+    {
+     "version": "4.0.8",
+     "release_date": "2026-10-22"
+    },
+    {
+     "version": "4.0.9",
+     "release_date": "2026-10-23"
+    },
+    {
+     "version": "4.0.10",
+     "release_date": "2026-11-18"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "releases[0].version",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/news/2025/12/",
+      "title": "December 2025 Archives | Ruby",
+      "published": "2025-12-25",
+      "quote": "We are pleased to announce the release of Ruby 4.0.0."
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[0].release_date",
+    "citations": [],
+    "confidence": null,
+    "note": "no page supported a value",
+    "checked": []
+   },
+   {
+    "field": "releases[1].version",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/news/2026/",
+      "title": "2026 Archives | Ruby",
+      "published": "2026-12-08",
+      "quote": "### [Ruby 4.0.1 Released](/en/news/2026/01/13/ruby-4-0-1-released/)\n\nRuby 4.0.1 has been released."
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "releases[1].release_date",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/news/2026/",
+      "title": "2026 Archives | Ruby",
+      "published": "2026-12-08",
+      "quote": "### [Ruby 4.0.1 Released](/en/news/2026/01/13/ruby-4-0-1-released/)\n\nRuby 4.0.1 has been released."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "releases[2].version",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/news/2026/",
+      "title": "2026 Archives | Ruby",
+      "published": "2026-12-08",
+      "quote": "### [Ruby 4.0.2 Released](/en/news/2026/03/16/ruby-4-0-2-released/)\n\nRuby 4.0.2 has been released."
+     },
+     {
+      "url": "https://pkgsrc.se/lang/ruby40",
+      "title": "pkgsrc.se | The NetBSD package collection",
+      "published": "2026-05-11",
+      "quote": "4.0.2 (2026-03-16)"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "releases[2].release_date",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/news/2026/",
+      "title": "2026 Archives | Ruby",
+      "published": "2026-12-08",
+      "quote": "### [Ruby 4.0.2 Released](/en/news/2026/03/16/ruby-4-0-2-released/)\n\nRuby 4.0.2 has been released."
+     },
+     {
+      "url": "https://pkgsrc.se/lang/ruby40",
+      "title": "pkgsrc.se | The NetBSD package collection",
+      "published": "2026-05-11",
+      "quote": "4.0.2 (2026-03-16)"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "releases[3].version",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/news/2026/",
+      "title": "2026 Archives | Ruby",
+      "published": "2026-12-08",
+      "quote": "### [Ruby 4.0.3 Released](/en/news/2026/04/21/ruby-4-0-3-released/)\n\nRuby 4.0.3 has been released."
+     },
+     {
+      "url": "https://pkgsrc.se/lang/ruby40",
+      "title": "pkgsrc.se | The NetBSD package collection",
+      "published": "2026-05-11",
+      "quote": "Ruby 4.0.3 will be released in May"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "releases[3].release_date",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/news/2026/",
+      "title": "2026 Archives | Ruby",
+      "published": "2026-12-08",
+      "quote": "### [Ruby 4.0.3 Released](/en/news/2026/04/21/ruby-4-0-3-released/)\n\nRuby 4.0.3 has been released."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "releases[4].version",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/news/2026/",
+      "title": "2026 Archives | Ruby",
+      "published": "2026-12-08",
+      "quote": "### [Ruby 4.0.4 Released](/en/news/2026/05/11/ruby-4-0-4-released/)\n\nRuby 4.0.4 has been released."
+     },
+     {
+      "url": "https://pkgsrc.se/lang/ruby40",
+      "title": "pkgsrc.se | The NetBSD package collection",
+      "published": "2026-05-11",
+      "quote": "Ruby 4.0.4 (2026-05-11)"
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "releases[4].release_date",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/news/2026/",
+      "title": "2026 Archives | Ruby",
+      "published": "2026-12-08",
+      "quote": "### [Ruby 4.0.4 Released](/en/news/2026/05/11/ruby-4-0-4-released/)\n\nRuby 4.0.4 has been released."
+     },
+     {
+      "url": "https://pkgsrc.se/lang/ruby40",
+      "title": "pkgsrc.se | The NetBSD package collection",
+      "published": "2026-05-11",
+      "quote": "Ruby 4.0.4 (2026-05-11)"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "releases[5].version",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/news/2026/",
+      "title": "2026 Archives | Ruby",
+      "published": null,
+      "quote": "Ruby 4.0.5 has been released."
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "releases[5].release_date",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/news/2026/",
+      "title": "2026 Archives | Ruby",
+      "published": "2026-12-08",
+      "quote": "### [Ruby 4.0.5 Released](/en/news/2026/05/20/ruby-4-0-5-released/)\n\nRuby 4.0.5 has been released."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "releases[6].version",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/news/2026/",
+      "title": "2026 Archives | Ruby",
+      "published": null,
+      "quote": "Ruby 4.0.6 has been released."
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[6].release_date",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/news/2026/",
+      "title": "2026 Archives | Ruby",
+      "published": "2026-12-08",
+      "quote": "### [Ruby 4.0.6 Released](/en/news/2026/07/14/ruby-4-0-6-released/)\n\nRuby 4.0.6 has been released."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "releases[7].version",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/news/2026/",
+      "title": "2026 Archives | Ruby",
+      "published": null,
+      "quote": "Ruby 4.0.7 has been released."
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[7].release_date",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/news/2026/",
+      "title": "2026 Archives | Ruby",
+      "published": "2026-12-08",
+      "quote": "### [Ruby 4.0.7 Released](/en/news/2026/09/15/ruby-4-0-7-released/)\n\nRuby 4.0.7 has been released."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "releases[8].version",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/news/2026/",
+      "title": "2026 Archives | Ruby",
+      "published": null,
+      "quote": "Ruby 4.0.8 has been released."
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[8].release_date",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/news/2026/",
+      "title": "2026 Archives | Ruby",
+      "published": "2026-12-08",
+      "quote": "### [Ruby 4.0.8 Released](/en/news/2026/10/22/ruby-4-0-8-released/)\n\nRuby 4.0.8 has been released."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "releases[9].version",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/news/2026/",
+      "title": "2026 Archives | Ruby",
+      "published": null,
+      "quote": "Ruby 4.0.9 has been released."
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[9].release_date",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/news/2026/",
+      "title": "2026 Archives | Ruby",
+      "published": "2026-12-08",
+      "quote": "### [Ruby 4.0.9 Released](/en/news/2026/10/23/ruby-4-0-9-released/)\n\nRuby 4.0.9 has been released."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "releases[10].version",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/news/2026/",
+      "title": "2026 Archives | Ruby",
+      "published": "2026-12-08",
+      "quote": "### [Ruby 4.0.10 Released](/en/news/2026/11/18/ruby-4-0-10-released/)\n\nRuby 4.0.10 has been released."
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "releases[10].release_date",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/news/2026/",
+      "title": "2026 Archives | Ruby",
+      "published": "2026-12-08",
+      "quote": "### [Ruby 4.0.10 Released](/en/news/2026/11/18/ruby-4-0-10-released/)\n\nRuby 4.0.10 has been released."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": [
+   "releases[0].release_date"
+  ]
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.02061,
+  "linkup": 0.012,
+  "model": 0.00861
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 2,
+  "rounds": 2,
+  "modelCalls": 10,
+  "inputTokens": 44007,
+  "outputTokens": 8419
+ },
+ "seconds": 41.27,
+ "trace": "results/linkup-v2/low/traces/20261220-201627-dd1ce7",
+ "error": null
+}

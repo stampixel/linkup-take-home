@@ -1,0 +1,128 @@
+{
+ "id": "agent_run_65a10424615e4507b50a7db6da39fbad",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "The eight AAAS awards announced on 10 February 2026 were won by Gilbert S. Omenn, Lesley-Ann L. Dupigny-Giroux, Linda Lara-Jacobo, Martyn Poliakoff and Richard Catlow, Morteza Mahmoudi, Mary Jo Ondrechen, Elham “Ellie” Fini, and the authors of the Newcomb Cleveland Prize paper: Thomas H. Costello, Gordon Pennycook, and David G. Rand.",
+  "grounding": [
+   {
+    "field": "structured.winners",
+    "citations": [
+     {
+      "url": "https://www.aaas.org/news/aaas-announces-2026-award-winners",
+      "title": "AAAS announces 2026 award winners | American Association for the Advancement of Science (AAAS)"
+     },
+     {
+      "url": "https://www.science.org/doi/pdf/10.1126/science.aeg6310",
+      "title": "AAAS announces 2026 award winners"
+     },
+     {
+      "url": "https://www.aaas.org/awards/newcomb-cleveland-prize/about",
+      "title": "AAAS Newcomb Cleveland Prize | American Association for the Advancement of Science (AAAS)"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "winners": [
+    {
+     "name": "Gilbert S. Omenn",
+     "award": "AAAS Philip Hauge Abelson Prize"
+    },
+    {
+     "name": "Lesley-Ann L. Dupigny-Giroux",
+     "award": "AAAS Mani L. Bhaumik Award for Public Engagement with Science"
+    },
+    {
+     "name": "Linda Lara-Jacobo",
+     "award": "AAAS Early Career Award for Public Engagement with Science"
+    },
+    {
+     "name": "Martyn Poliakoff",
+     "award": "AAAS David and Betty Hamburg Award for Science Diplomacy"
+    },
+    {
+     "name": "Richard Catlow",
+     "award": "AAAS David and Betty Hamburg Award for Science Diplomacy"
+    },
+    {
+     "name": "Morteza Mahmoudi",
+     "award": "AAAS Award for Scientific Freedom and Responsibility"
+    },
+    {
+     "name": "Mary Jo Ondrechen",
+     "award": "AAAS Lifetime Mentor Award"
+    },
+    {
+     "name": "Elham “Ellie” Fini",
+     "award": "AAAS Mentor Award"
+    },
+    {
+     "name": "Thomas H. Costello",
+     "award": "AAAS Newcomb Cleveland Prize"
+    },
+    {
+     "name": "Gordon Pennycook",
+     "award": "AAAS Newcomb Cleveland Prize"
+    },
+    {
+     "name": "David G. Rand",
+     "award": "AAAS Newcomb Cleveland Prize"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "List every winner of the eight 2026 awards announced by the American Association for the Advancement of Science (AAAS) on 10 February 2026, with the award each received. For the prize given to a paper, list each of the paper's authors.",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "winners"
+   ],
+   "properties": {
+    "winners": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "name",
+       "award"
+      ],
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "award": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "Name of the award received"
+       }
+      }
+     },
+     "maxItems": 12
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T01:16:17.926Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T01:16:21.253Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

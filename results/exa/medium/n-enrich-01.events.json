@@ -1,0 +1,1797 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_6154a762134d44fe8638c1a354ea1a7e",
+   "status": "queued",
+   "createdAt": "2026-12-21T01:16:58.938Z"
+  },
+  "t": 0.231
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_6154a762134d44fe8638c1a354ea1a7e",
+   "status": "running"
+  },
+  "t": 0.231
+ },
+ {
+  "event": "agent_run.list_items.schema",
+  "data": {
+   "schema": {
+    "type": "object",
+    "required": [
+     "company"
+    ],
+    "properties": {
+     "company": {
+      "type": "string"
+     },
+     "chief_executive": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "head_office_city": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    },
+    "additionalProperties": false
+   },
+   "arrayPath": [
+    "rows"
+   ],
+   "schemaVersion": 1
+  },
+  "t": 2.947
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_6154a762134d44fe8638c1a354ea1a7e_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "ec51920b-e891-4136-af7d-2b7d79c45de5",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_6154a762134d44fe8638c1a354ea1a7e",
+   "output_index": 0
+  },
+  "t": 10.498
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_6154a762134d44fe8638c1a354ea1a7e_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_6154a762134d44fe8638c1a354ea1a7e",
+   "output_index": 0
+  },
+  "t": 10.498
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/deutsche-telekom-uk-limited",
+    "title": "Deutsche Telekom UK Limited",
+    "callId": "ec51920b-e891-4136-af7d-2b7d79c45de5"
+   }
+  },
+  "t": 10.498
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://myt-systems.sk/",
+    "title": "Deutsche Telekom",
+    "callId": "ec51920b-e891-4136-af7d-2b7d79c45de5"
+   }
+  },
+  "t": 10.498
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/5605c5vxx62",
+    "title": "Telekom Deutschland",
+    "callId": "ec51920b-e891-4136-af7d-2b7d79c45de5"
+   }
+  },
+  "t": 10.498
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://t-mobile.com/",
+    "title": "T-Mobile",
+    "callId": "ec51920b-e891-4136-af7d-2b7d79c45de5"
+   }
+  },
+  "t": 10.501
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://telekom-mobilitysolutions.de/",
+    "title": "Telekom MobilitySolutions",
+    "callId": "ec51920b-e891-4136-af7d-2b7d79c45de5"
+   }
+  },
+  "t": 10.501
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://mercedes-benz.com/",
+    "title": "Mercedes-Benz AG",
+    "callId": "ec51920b-e891-4136-af7d-2b7d79c45de5"
+   }
+  },
+  "t": 10.501
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/mercedes-benz-group-ag",
+    "title": "Mercedes-Benz Group AG",
+    "callId": "ec51920b-e891-4136-af7d-2b7d79c45de5"
+   }
+  },
+  "t": 10.501
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://daimler.de/",
+    "title": "Daimler-Benz AG",
+    "callId": "ec51920b-e891-4136-af7d-2b7d79c45de5"
+   }
+  },
+  "t": 10.501
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/company/mercedes-benz-mobility",
+    "title": "Mercedes-Benz Mobility AG",
+    "callId": "ec51920b-e891-4136-af7d-2b7d79c45de5"
+   }
+  },
+  "t": 10.501
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://group.mercedes-benz.com/karriere/ueber-uns/standorte/standort-detailseite-5088.html",
+    "title": "Mercedes-Benz Insurance Services GmbH",
+    "callId": "ec51920b-e891-4136-af7d-2b7d79c45de5"
+   }
+  },
+  "t": 10.501
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "ec51920b-e891-4136-af7d-2b7d79c45de5"
+  },
+  "t": 10.501
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for German companies’ CEOs and headquarters locations",
+   "tool": "search",
+   "callId": "ec51920b-e891-4136-af7d-2b7d79c45de5"
+  },
+  "t": 10.501
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:deutsche telekom uk limited",
+   "item": {
+    "company": "Deutsche Telekom UK Limited",
+    "chief_executive": "Timotheus Höttges",
+    "head_office_city": "Bonn"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "Deutsche Telekom UK Limited",
+     "workforce": {
+      "total": 37
+     },
+     "description": "Deutsche Telekom (UK) Ltd specializes in the development and support of products and services for telecommunications operators, including mobile commerce. Deutsche Telekom (UK) Ltd combines technical and commercial know-how from all over the world and supports the international activities of Deutsche Telekom Group. As a result, the company ensures that Deutsche Telekom Group customers across the world can continue to provide first-class products and services.",
+     "foundedYear": 1995,
+     "headquarters": {
+      "city": "Kreisfreie Stadt Bonn",
+      "country": "Germany"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://linkedin.com/company/deutsche-telekom-uk-limited",
+     "title": "Deutsche Telekom UK Limited"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 10.501
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 1
+  },
+  "t": 10.501
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:deutsche telekom",
+   "item": {
+    "company": "Deutsche Telekom",
+    "chief_executive": "Timotheus Höttges",
+    "head_office_city": "Bonn"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "Deutsche Telekom",
+     "workforce": {
+      "total": 68051
+     },
+     "financials": {
+      "fundingLatestRound": {
+       "date": "2025-11-01",
+       "name": "POST_IPO_DEBT"
+      }
+     },
+     "description": "Welcome to Deutsche Telekom. As one of the world's most valuable brands, we design innovative solutions and products in the areas of connectivity, networks, digitalization and security. #connectingyourworld\n \nAt Deutsche Telekom, we believe that each and every one of us has the power to move society forward. That's why we're committed to creating a culture of collaboration and innovation that everyone can participate in. We believe that diversity and inclusion are the key to creative solutions.\n\nOur employees work in 34 countries worldwide. As a leading employer, we support them with offers and benefits that enrich their work and private life. These include flexible working hours, hybrid and remote work, learning and development opportunities, health and wellbeing, as well as attractive employee benefits.",
+     "foundedYear": 1995,
+     "headquarters": {
+      "city": "Bonn",
+      "country": "Germany"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://myt-systems.sk/",
+     "title": "Deutsche Telekom"
+    }
+   ],
+   "listItemId": 2,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 10.501
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 2
+  },
+  "t": 10.501
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:telekom deutschland",
+   "item": {
+    "company": "Telekom Deutschland",
+    "chief_executive": null,
+    "head_office_city": "Bonn"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "Telekom Deutschland",
+     "workforce": {
+      "total": 42
+     },
+     "description": "German telecommunications company and subsidiary of Deutsche Telekom AG",
+     "foundedYear": 1992,
+     "headquarters": {
+      "city": "Kreisfreie Stadt Bonn",
+      "country": "Germany"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://exa.ai/library/organization/5605c5vxx62",
+     "title": "Telekom Deutschland"
+    }
+   ],
+   "listItemId": 3,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 10.501
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 3
+  },
+  "t": 10.501
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:t mobile",
+   "item": {
+    "company": "T-Mobile",
+    "chief_executive": "Srini Gopalan",
+    "head_office_city": "Bellevue"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "T-Mobile",
+     "workforce": {
+      "total": 95657
+     },
+     "financials": {
+      "fundingTotal": 32870224311,
+      "revenueAnnual": 88309000000,
+      "fundingLatestRound": {
+       "date": "2026-02-01",
+       "name": "POST_IPO_DEBT",
+       "amount": 2500000000
+      }
+     },
+     "description": "We believe connection should make life easier, more meaningful, and more full of possibility.\n\nAs the supercharged Un-carrier, T-Mobile is reimagining what wireless can do — powered by our award-winning 5G Advanced network, our obsession with customers, and our commitment to delivering the best network, best value, and best experiences.\n\nBut the real magic behind the magenta is our people.\n\nAcross our teams, we’re challenging the status quo, fueling competition, and building the next wave of innovation in wireless and beyond. We move fast, think big, and stay focused on creating better experiences for our customers, communities, and each other.\n\nAnd we’re just getting started.\n\nReady to do work that changes wireless for good? Explore careers at T-Mobile: https://careers.t-mobile.com/\n\nT-Mobile US provides services through its subsidiaries and flagship brands, including T-Mobile, Metro by T-Mobile, and Mint Mobile.",
+     "foundedYear": 1994,
+     "headquarters": {
+      "city": "Bellevue",
+      "country": "United States"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://t-mobile.com/",
+     "title": "T-Mobile"
+    }
+   ],
+   "listItemId": 4,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 10.501
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 4
+  },
+  "t": 10.501
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:telekom mobilitysolutions",
+   "item": {
+    "company": "Telekom MobilitySolutions",
+    "chief_executive": "Dr. Christoph Wagner",
+    "head_office_city": "Bonn"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "Telekom MobilitySolutions",
+     "workforce": {
+      "total": 67
+     },
+     "webTraffic": {
+      "visitsMonthly": 665
+     },
+     "description": "UNSTOPPABLE\n\nTelekom MobilitySolutions (TMS) steht für nachhaltige und garantierte Mobilität für alle Mitarbeiterinnen und Mitarbeiter im Konzern.\n\nTMS ist eine 100-prozentige Tochtergesellschaft der Deutschen Telekom AG. Als exklusiver Anbieter von Mobilitätsdienstleistungen stellen wir den Unternehmen der Deutschen Telekom Gruppe ein umfassendes, auf die Kundenbedürfnisse ausgerichtetes Angebot effizienter, wirtschaftlicher und nachhaltiger Mobilitätsdienste bereit.\n\nWir erbringen Leistungen über die gesamte Prozesskette modernen Flottenmanagements. Das Portfolio reicht von der klassischen Fuhrparklösung mit kundengerechten Fahrzeugen inklusive Ausbauten über einen bundesweiten Carsharing-Dienst, einen On-demand-Shuttle Service bis hin zu Mikro-Mobilitätslösungen wie Fahrrädern und E-Scootern.\n\nUNSERE MISSION\n\nUnsere Vision ist es, nachhaltige und garantierte Mobilität für alle Mitarbeiterinnen und Mitarbeiter im Konzern zu verwirklichen. Bereits heute bieten wir Telekom-Beschäftigten alternative Mobilitätsangebote. Der Anteil umweltfreundlicher Antriebe konnte im vergangenen Jahr deutlich erhöht werden. Wir setzen auf Diversifizierung – in den verschiedenen Flottensegmenten sind Elektro-, Hybrid-, Erdgas- und Wasserstoffantriebe in unterschiedlichen Nutzungsszenarien im Einsatz.\n\nAb diesem Jahr startet die Elektrifizierung der Flotte – bald werden Telekom-Service-Elektrofahrzeuge deutschlandweit zu sehen sein.",
+     "foundedYear": 1995,
+     "headquarters": {
+      "city": "Bonn",
+      "country": "Germany"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://telekom-mobilitysolutions.de/",
+     "title": "Telekom MobilitySolutions"
+    }
+   ],
+   "listItemId": 5,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 10.502
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 5
+  },
+  "t": 10.502
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_6154a762134d44fe8638c1a354ea1a7e_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "2e687525-0b0b-4eae-8915-05f722b34ea7",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_6154a762134d44fe8638c1a354ea1a7e",
+   "output_index": 1
+  },
+  "t": 14.67
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_6154a762134d44fe8638c1a354ea1a7e_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_6154a762134d44fe8638c1a354ea1a7e",
+   "output_index": 1
+  },
+  "t": 14.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.telekom.com/en/about-us/company-profile",
+    "title": "Company Profile | Deutsche Telekom",
+    "callId": "2e687525-0b0b-4eae-8915-05f722b34ea7"
+   }
+  },
+  "t": 14.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.telekom.com/en/general/legal-notice",
+    "title": "Legal Notice | Deutsche Telekom",
+    "callId": "2e687525-0b0b-4eae-8915-05f722b34ea7"
+   }
+  },
+  "t": 14.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.telekom.com/en/sites/dtag-mandatory-disclosures",
+    "title": "DTAG Mandatory Disclosures | Deutsche Telekom",
+    "callId": "2e687525-0b0b-4eae-8915-05f722b34ea7"
+   }
+  },
+  "t": 14.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://business.telekom.com/global/imprint/",
+    "title": "Imprint",
+    "callId": "2e687525-0b0b-4eae-8915-05f722b34ea7"
+   }
+  },
+  "t": 14.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.telekom.com/en/about-us/corporate-governance/reports-and-explanations/declaration-of-conformity",
+    "title": "Declaration of Conformity | Deutsche Telekom",
+    "callId": "2e687525-0b0b-4eae-8915-05f722b34ea7"
+   }
+  },
+  "t": 14.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://group.mercedes-benz.com/company/at-a-glance.html",
+    "title": "Mercedes-Benz Group at a Glance | Mercedes-Benz Group > Company",
+    "callId": "2e687525-0b0b-4eae-8915-05f722b34ea7"
+   }
+  },
+  "t": 14.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://group.mercedes-benz.com/documents/investors/reports/annual-report/mercedes-benz/mercedes-benz-annual-report-2025-incl-combined-management-report-mbg-ag.pdf",
+    "title": "Mercedes-Benz Group Annual Report 2025 incl. combined management report MBG AG",
+    "callId": "2e687525-0b0b-4eae-8915-05f722b34ea7"
+   }
+  },
+  "t": 14.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://group.mercedes-benz.com/careers/about-us/locations/location-detail-page-5135.html",
+    "title": "Mercedes-Benz Group AG Headquarters, Stuttgart | Mercedes-Benz Group > Careers > About us > Locations",
+    "callId": "2e687525-0b0b-4eae-8915-05f722b34ea7"
+   }
+  },
+  "t": 14.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://group.mercedes-benz.com/contact/",
+    "title": "Contact | Mercedes-Benz Group",
+    "callId": "2e687525-0b0b-4eae-8915-05f722b34ea7"
+   }
+  },
+  "t": 14.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://group.mercedes-benz.com/company/corporate-governance/board-of-management/kaellenius/",
+    "title": "Ola Källenius - Biography | Mercedes-Benz Group > Company > Corporate Governance > Board of Management > Ola Källenius",
+    "callId": "2e687525-0b0b-4eae-8915-05f722b34ea7"
+   }
+  },
+  "t": 14.67
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "2e687525-0b0b-4eae-8915-05f722b34ea7"
+  },
+  "t": 14.67
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching official profiles of German corporate leaders and headquarters",
+   "tool": "search",
+   "callId": "2e687525-0b0b-4eae-8915-05f722b34ea7"
+  },
+  "t": 14.67
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_6154a762134d44fe8638c1a354ea1a7e_2",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "38dd2301-5581-4c61-930e-1fb7cfe3675c",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_6154a762134d44fe8638c1a354ea1a7e",
+   "output_index": 2
+  },
+  "t": 20.688
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_6154a762134d44fe8638c1a354ea1a7e_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_6154a762134d44fe8638c1a354ea1a7e",
+   "output_index": 2
+  },
+  "t": 20.688
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_6154a762134d44fe8638c1a354ea1a7e_3",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "d4d839c0-6307-4337-b95d-f0a9bfb17364",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_6154a762134d44fe8638c1a354ea1a7e",
+   "output_index": 3
+  },
+  "t": 20.688
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_6154a762134d44fe8638c1a354ea1a7e_3",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_6154a762134d44fe8638c1a354ea1a7e",
+   "output_index": 3
+  },
+  "t": 20.688
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.telekom.com/en/about-us/company-profile",
+    "title": "Company Profile | Deutsche Telekom",
+    "callId": "d4d839c0-6307-4337-b95d-f0a9bfb17364"
+   }
+  },
+  "t": 20.689
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://group.mercedes-benz.com/company/at-a-glance.html",
+    "title": "Mercedes-Benz Group at a Glance | Mercedes-Benz Group > Company",
+    "callId": "d4d839c0-6307-4337-b95d-f0a9bfb17364"
+   }
+  },
+  "t": 20.689
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.commerzbank.com/corporateclients/imprint/",
+    "title": "Imprint | Corporate Clients - Commerzbank",
+    "callId": "d4d839c0-6307-4337-b95d-f0a9bfb17364"
+   }
+  },
+  "t": 20.689
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.deutsche-boerse.com/dbg-en/meta/imprint",
+    "title": "Imprint",
+    "callId": "d4d839c0-6307-4337-b95d-f0a9bfb17364"
+   }
+  },
+  "t": 20.689
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.allianz.com/en/investor_relations/shareholders/faq.html",
+    "title": "FAQ | Frequently Asked Questions  | Allianz",
+    "callId": "d4d839c0-6307-4337-b95d-f0a9bfb17364"
+   }
+  },
+  "t": 20.689
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bayer.com/en/about-us/leadership/board-of-management/bill-anderson",
+    "title": "Bill Anderson | Bayer Global",
+    "callId": "38dd2301-5581-4c61-930e-1fb7cfe3675c"
+   }
+  },
+  "t": 20.689
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bayer.com/en/about-us/leadership/board-of-management",
+    "title": "Board of Management | Bayer Global",
+    "callId": "38dd2301-5581-4c61-930e-1fb7cfe3675c"
+   }
+  },
+  "t": 20.689
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bayer.com/en/newsroom/visual-assets/board-of-management/bill-anderson",
+    "title": "Media Visual Assets | Bill Anderson",
+    "callId": "38dd2301-5581-4c61-930e-1fb7cfe3675c"
+   }
+  },
+  "t": 20.689
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bayer.com/en/about-us/leadership/board-of-management/offices-held-at-other-companies",
+    "title": "Other Offices Held | Bayer Global",
+    "callId": "38dd2301-5581-4c61-930e-1fb7cfe3675c"
+   }
+  },
+  "t": 20.689
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bayer.com/en/newsroom/visual-assets/board-of-management",
+    "title": "Board of Management - Visual Assets",
+    "callId": "38dd2301-5581-4c61-930e-1fb7cfe3675c"
+   }
+  },
+  "t": 20.689
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bayer.com/media/en-us/supervisory-board-of-bayer-ag-extends-contract-of-ceo-bill-anderson/",
+    "title": "Supervisory Board of Bayer AG extends contract of CEO Bill Anderson",
+    "callId": "38dd2301-5581-4c61-930e-1fb7cfe3675c"
+   }
+  },
+  "t": 20.689
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://reports.bayer.com/annual-report-2025/en/to-our-stockholders/board-of-management.html",
+    "title": "Board of Management - Bayer Annual Report 2025",
+    "callId": "38dd2301-5581-4c61-930e-1fb7cfe3675c"
+   }
+  },
+  "t": 20.69
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://akademie.commerzbank.com/en/legal-notice",
+    "title": "Imprint - Commerzbank Akademie",
+    "callId": "38dd2301-5581-4c61-930e-1fb7cfe3675c"
+   }
+  },
+  "t": 20.69
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://markenportal.extranet.commerzbank.com/en/",
+    "title": "Notice Regarding the Discontinuation of Operations",
+    "callId": "38dd2301-5581-4c61-930e-1fb7cfe3675c"
+   }
+  },
+  "t": 20.69
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://akademie.commerzbank.com/en/conditions",
+    "title": "Conditions of use - Commerzbank Akademie",
+    "callId": "38dd2301-5581-4c61-930e-1fb7cfe3675c"
+   }
+  },
+  "t": 20.69
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "38dd2301-5581-4c61-930e-1fb7cfe3675c"
+  },
+  "t": 20.69
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Bayer, Commerzbank, and Deutsche Börse executives",
+   "tool": "search",
+   "callId": "38dd2301-5581-4c61-930e-1fb7cfe3675c"
+  },
+  "t": 20.69
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:deutsche telekom ag",
+   "item": {
+    "company": "Deutsche Telekom AG",
+    "chief_executive": "Timotheus Höttges",
+    "head_office_city": "Bonn"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.telekom.com/en/about-us/company-profile",
+     "title": "Company Profile | Deutsche Telekom"
+    }
+   ],
+   "listItemId": 6,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 22.86
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 6
+  },
+  "t": 22.86
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:mercedes benz group ag",
+   "item": {
+    "company": "Mercedes-Benz Group AG",
+    "chief_executive": "Ola Källenius",
+    "head_office_city": "Stuttgart"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://group.mercedes-benz.com/company/at-a-glance.html",
+     "title": "Mercedes-Benz Group at a Glance | Mercedes-Benz Group > Company"
+    }
+   ],
+   "listItemId": 7,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 22.86
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 7
+  },
+  "t": 22.86
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:commerzbank ag",
+   "item": {
+    "company": "Commerzbank AG",
+    "chief_executive": "Bettina Orlopp",
+    "head_office_city": "Frankfurt am Main"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.commerzbank.com/corporateclients/imprint/",
+     "title": "Imprint | Corporate Clients - Commerzbank"
+    }
+   ],
+   "listItemId": 8,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 22.86
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 8
+  },
+  "t": 22.86
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:bayer ag",
+   "item": {
+    "company": "Bayer AG",
+    "chief_executive": "Bill Anderson",
+    "head_office_city": null
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.bayer.com/en/about-us/leadership/board-of-management/bill-anderson",
+     "title": "Bill Anderson | Bayer Global"
+    }
+   ],
+   "listItemId": 9,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 22.86
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 9
+  },
+  "t": 22.86
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:deutsche börse ag",
+   "item": {
+    "company": "Deutsche Börse AG",
+    "chief_executive": "Stephan Leithner",
+    "head_office_city": "Eschborn"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.deutsche-boerse.com/dbg-en/about-us/deutsche-boerse-group/location-frankfurt-eschborn",
+     "title": "Frankfurt/Eschborn"
+    },
+    {
+     "url": "https://www.deutsche-boerse.com/dbg-en/investor-relations/corporate-governance/executive-board-overview/executive-board/Stephan-Leithner-31300",
+     "title": "Stephan Leithner"
+    }
+   ],
+   "listItemId": 10,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 22.86
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 10
+  },
+  "t": 22.86
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_6154a762134d44fe8638c1a354ea1a7e_4",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "c38fdecf-5881-4f18-952b-4a70403cc77e",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_6154a762134d44fe8638c1a354ea1a7e",
+   "output_index": 4
+  },
+  "t": 29.378
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_6154a762134d44fe8638c1a354ea1a7e_4",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_6154a762134d44fe8638c1a354ea1a7e",
+   "output_index": 4
+  },
+  "t": 29.378
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting contents on German company leadership and headquarters",
+   "tool": "contents",
+   "callId": "c38fdecf-5881-4f18-952b-4a70403cc77e"
+  },
+  "t": 29.378
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bayer.com/en/about-us/contact",
+    "title": "Contact I Bayer Global",
+    "callId": "c38fdecf-5881-4f18-952b-4a70403cc77e"
+   }
+  },
+  "t": 29.378
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bayer.com/en/about-us/leadership/board-of-management/bill-anderson",
+    "title": "Bill Anderson | Bayer Global",
+    "callId": "c38fdecf-5881-4f18-952b-4a70403cc77e"
+   }
+  },
+  "t": 29.378
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.allianz.com/en/about-us/corporate-management/board-of-management/members.html",
+    "title": "CEO Allianz | Oliver Bäte & Board Members | Allianz",
+    "callId": "c38fdecf-5881-4f18-952b-4a70403cc77e"
+   }
+  },
+  "t": 29.378
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:commerzbank ag",
+   "item": {
+    "company": "Commerzbank AG",
+    "chief_executive": "Bettina Orlopp",
+    "head_office_city": "Frankfurt"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.commerzbank.com/corporateclients/imprint/",
+     "title": "Imprint | Corporate Clients - Commerzbank"
+    }
+   ],
+   "listItemId": 8,
+   "provisional": true,
+   "entityVersion": 2
+  },
+  "t": 44.021
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:bayer ag",
+   "item": {
+    "company": "Bayer AG",
+    "chief_executive": "Bill Anderson",
+    "head_office_city": "Leverkusen"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.bayer.com/en/about-us/leadership/board-of-management/bill-anderson",
+     "title": "Bill Anderson | Bayer Global"
+    },
+    {
+     "url": "https://www.bayer.com/en/about-us/contact",
+     "title": "Contact I Bayer Global"
+    }
+   ],
+   "listItemId": 9,
+   "provisional": true,
+   "entityVersion": 2
+  },
+  "t": 44.021
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:allianz se",
+   "item": {
+    "company": "Allianz SE",
+    "chief_executive": "Oliver Bäte",
+    "head_office_city": null
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.allianz.com/en/about-us/corporate-management/board-of-management/members.html",
+     "title": "CEO Allianz | Oliver Bäte & Board Members | Allianz"
+    }
+   ],
+   "listItemId": 11,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 44.021
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 11
+  },
+  "t": 44.021
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:deutsche börse ag",
+   "item": {
+    "company": "Deutsche Börse AG",
+    "chief_executive": "Stephan Leithner",
+    "head_office_city": "Eschborn"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.deutsche-boerse.com/dbg-en/investor-relations/corporate-governance/executive-board-overview/executive-board/Stephan-Leithner-31300",
+     "title": "Stephan Leithner"
+    },
+    {
+     "url": "https://www.deutsche-boerse.com/dbg-en/about-us/deutsche-boerse-group/location-frankfurt-eschborn",
+     "title": "Frankfurt/Eschborn"
+    }
+   ],
+   "listItemId": 10,
+   "provisional": true,
+   "entityVersion": 2
+  },
+  "t": 44.021
+ },
+ {
+  "event": "agent_run.tool.code_started",
+  "data": {
+   "callId": "26cba346-7006-42e7-aebd-037661b8d79b"
+  },
+  "t": 47.149
+ },
+ {
+  "event": "agent_run.tool.code_finished",
+  "data": {
+   "callId": "26cba346-7006-42e7-aebd-037661b8d79b",
+   "status": "ok",
+   "fetches": 0,
+   "searches": 0,
+   "durationMs": 8,
+   "stdoutBytes": 11
+  },
+  "t": 47.149
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Preparing executive and headquarters details for German companies",
+   "tool": "code",
+   "callId": "26cba346-7006-42e7-aebd-037661b8d79b"
+  },
+  "t": 47.149
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:deutsche telekom",
+   "item": {
+    "company": "Deutsche Telekom",
+    "chief_executive": "Timotheus Höttges",
+    "head_office_city": "Bonn"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.telekom.com/en/about-us/company-profile",
+     "title": "Company Profile | Deutsche Telekom"
+    }
+   ],
+   "listItemId": 2,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:mercedes benz group",
+   "item": {
+    "company": "Mercedes-Benz Group",
+    "chief_executive": "Ola Källenius",
+    "head_office_city": "Stuttgart"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://group.mercedes-benz.com/company/at-a-glance.html",
+     "title": "Mercedes-Benz Group at a Glance"
+    }
+   ],
+   "listItemId": 12,
+   "provisional": false,
+   "entityVersion": 1
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 12
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:commerzbank",
+   "item": {
+    "company": "Commerzbank",
+    "chief_executive": "Bettina Orlopp",
+    "head_office_city": "Frankfurt am Main"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.commerzbank.com/corporateclients/imprint/",
+     "title": "Commerzbank Imprint"
+    }
+   ],
+   "listItemId": 13,
+   "provisional": false,
+   "entityVersion": 1
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 13
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:deutsche börse",
+   "item": {
+    "company": "Deutsche Börse",
+    "chief_executive": "Stephan Leithner",
+    "head_office_city": "Eschborn"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.deutsche-boerse.com/dbg-en/meta/imprint",
+     "title": "Deutsche Börse Imprint"
+    },
+    {
+     "url": "https://www.deutsche-boerse.com/dbg-en/about-us/deutsche-boerse-group/location-frankfurt-eschborn",
+     "title": "Frankfurt/Eschborn | Deutsche Börse Group"
+    }
+   ],
+   "listItemId": 14,
+   "provisional": false,
+   "entityVersion": 1
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 14
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:allianz",
+   "item": {
+    "company": "Allianz",
+    "chief_executive": "Oliver Bäte",
+    "head_office_city": "Munich"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.allianz.com/en/about-us/corporate-management/board-of-management/members.html",
+     "title": "Allianz Board of Management"
+    },
+    {
+     "url": "https://www.allianz.com/en/investor_relations/shareholders/faq.html",
+     "title": "Allianz FAQ"
+    }
+   ],
+   "listItemId": 15,
+   "provisional": false,
+   "entityVersion": 1
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 15
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:bayer",
+   "item": {
+    "company": "Bayer",
+    "chief_executive": "Bill Anderson",
+    "head_office_city": "Leverkusen"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.bayer.com/en/about-us/leadership/board-of-management/bill-anderson",
+     "title": "Bill Anderson | Bayer Global"
+    },
+    {
+     "url": "https://www.bayer.com/en/about-us/contact",
+     "title": "Bayer Contact"
+    }
+   ],
+   "listItemId": 16,
+   "provisional": false,
+   "entityVersion": 1
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 16
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 1,
+   "entityVersion": 2
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 15
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 3,
+   "entityVersion": 2
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 14
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 4,
+   "entityVersion": 2
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 13
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 5,
+   "entityVersion": 2
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 12
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 6,
+   "entityVersion": 2
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 11
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 7,
+   "entityVersion": 2
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 10
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 8,
+   "entityVersion": 3
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 9
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 9,
+   "entityVersion": 3
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 8
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 10,
+   "entityVersion": 3
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 7
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 11,
+   "entityVersion": 2
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 6
+  },
+  "t": 48.215
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_6154a762134d44fe8638c1a354ea1a7e",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "The six companies, their chief executives, and head-office cities are listed in the requested schema.",
+    "grounding": [
+     {
+      "field": "structured.rows[0].chief_executive",
+      "citations": [
+       {
+        "url": "https://www.telekom.com/en/about-us/company-profile",
+        "title": "Company Profile | Deutsche Telekom"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[0].head_office_city",
+      "citations": [
+       {
+        "url": "https://www.telekom.com/en/about-us/company-profile",
+        "title": "Company Profile | Deutsche Telekom"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[1].chief_executive",
+      "citations": [
+       {
+        "url": "https://group.mercedes-benz.com/company/at-a-glance.html",
+        "title": "Mercedes-Benz Group at a Glance"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[1].head_office_city",
+      "citations": [
+       {
+        "url": "https://group.mercedes-benz.com/company/at-a-glance.html",
+        "title": "Mercedes-Benz Group at a Glance"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[2].chief_executive",
+      "citations": [
+       {
+        "url": "https://www.commerzbank.com/corporateclients/imprint/",
+        "title": "Commerzbank Imprint"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[2].head_office_city",
+      "citations": [
+       {
+        "url": "https://www.commerzbank.com/corporateclients/imprint/",
+        "title": "Commerzbank Imprint"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[3].chief_executive",
+      "citations": [
+       {
+        "url": "https://www.deutsche-boerse.com/dbg-en/meta/imprint",
+        "title": "Deutsche Börse Imprint"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[3].head_office_city",
+      "citations": [
+       {
+        "url": "https://www.deutsche-boerse.com/dbg-en/about-us/deutsche-boerse-group/location-frankfurt-eschborn",
+        "title": "Frankfurt/Eschborn | Deutsche Börse Group"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[4].chief_executive",
+      "citations": [
+       {
+        "url": "https://www.allianz.com/en/about-us/corporate-management/board-of-management/members.html",
+        "title": "Allianz Board of Management"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[4].head_office_city",
+      "citations": [
+       {
+        "url": "https://www.allianz.com/en/investor_relations/shareholders/faq.html",
+        "title": "Allianz FAQ"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[5].chief_executive",
+      "citations": [
+       {
+        "url": "https://www.bayer.com/en/about-us/leadership/board-of-management/bill-anderson",
+        "title": "Bill Anderson | Bayer Global"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[5].head_office_city",
+      "citations": [
+       {
+        "url": "https://www.bayer.com/en/about-us/contact",
+        "title": "Bayer Contact"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "rows": [
+      {
+       "company": "Deutsche Telekom",
+       "chief_executive": "Timotheus Höttges",
+       "head_office_city": "Bonn"
+      },
+      {
+       "company": "Mercedes-Benz Group",
+       "chief_executive": "Ola Källenius",
+       "head_office_city": "Stuttgart"
+      },
+      {
+       "company": "Commerzbank",
+       "chief_executive": "Bettina Orlopp",
+       "head_office_city": "Frankfurt am Main"
+      },
+      {
+       "company": "Deutsche Börse",
+       "chief_executive": "Stephan Leithner",
+       "head_office_city": "Eschborn"
+      },
+      {
+       "company": "Allianz",
+       "chief_executive": "Oliver Bäte",
+       "head_office_city": "Munich"
+      },
+      {
+       "company": "Bayer",
+       "chief_executive": "Bill Anderson",
+       "head_office_city": "Leverkusen"
+      }
+     ]
+    }
+   },
+   "status": "completed",
+   "request": {
+    "input": {
+     "data": [
+      {
+       "company": "Deutsche Telekom"
+      },
+      {
+       "company": "Mercedes-Benz Group"
+      },
+      {
+       "company": "Commerzbank"
+      },
+      {
+       "company": "Deutsche Börse"
+      },
+      {
+       "company": "Allianz"
+      },
+      {
+       "company": "Bayer"
+      }
+     ]
+    },
+    "query": "For each company, find the name of its chief executive and the city of its head office.",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "rows"
+     ],
+     "properties": {
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "company",
+         "chief_executive",
+         "head_office_city"
+        ],
+        "properties": {
+         "company": {
+          "type": "string"
+         },
+         "chief_executive": {
+          "type": [
+           "string",
+           "null"
+          ]
+         },
+         "head_office_city": {
+          "type": [
+           "string",
+           "null"
+          ]
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T01:16:58.938Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T01:17:46.533Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 48.215
+ }
+]

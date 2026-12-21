@@ -1,0 +1,206 @@
+{
+ "system": "linkup-v2",
+ "effort": "medium",
+ "task_id": "h-enrich-07",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "L'Oréal",
+    "chief_executive": null,
+    "head_office_city": "Clichy"
+   },
+   {
+    "company": "Carrefour",
+    "chief_executive": "Alexandre Bompard",
+    "head_office_city": "Massy"
+   },
+   {
+    "company": "Pernod Ricard",
+    "chief_executive": "Alexandre Ricard",
+    "head_office_city": "Paris"
+   },
+   {
+    "company": "Axa",
+    "chief_executive": "Thomas Buberl",
+    "head_office_city": "Paris"
+   },
+   {
+    "company": "Stellantis",
+    "chief_executive": "Antonio Filosa",
+    "head_office_city": "Hoofddorp"
+   },
+   {
+    "company": "Michelin",
+    "chief_executive": "Florent Menegaux",
+    "head_office_city": "Clermont-Ferrand"
+   }
+  ]
+ },
+ "text": "Head offices are confirmed for all six companies: L'Oréal in Clichy, Carrefour in Massy, Pernod Ricard in Paris, Axa in Paris, Stellantis in Hoofddorp, and Michelin in Clermont-Ferrand. CEO names have no answer for L'Oréal, since no page supported a value. Carrefour (Alexandre Bompard), Axa (Thomas Buberl), Stellantis (Antonio Filosa) and Michelin (Florent Menegaux) have unconfirmed CEO names: the first three rest on support that is undated or older than 12 months, and Michelin's rests on one unofficial source. Pernod Ricard's CEO, Alexandre Ricard, is confirmed.",
+ "fields": {
+  "rows[0].company": {
+   "value": "L'Oréal",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].head_office_city": {
+   "value": "Clichy",
+   "confidence": "high",
+   "citations": [
+    "https://www.britannica.com/money/LOreal",
+    "https://en.wikipedia.org/wiki/L'Or%C3%A9al"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Carrefour",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Alexandre Bompard",
+   "confidence": "medium",
+   "citations": [
+    "https://www.carrefour.com/en/group/governance"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Massy",
+   "confidence": "high",
+   "citations": [
+    "https://graphiq.ai/dossier/carrefour",
+    "https://en.wikipedia.org/wiki/Carrefour"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Pernod Ricard",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Alexandre Ricard",
+   "confidence": "high",
+   "citations": [
+    "https://www.pernod-ricard.com/en/media/annual-shareholders-meeting-8-november-2024",
+    "https://app.parqet.com/aktien/pernod-ricard-FR0000120693",
+    "https://www.linkedin.com/in/alexricard"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Paris",
+   "confidence": "high",
+   "citations": [
+    "https://www.pernod-ricard.com/en/contact",
+    "https://sustainabilitymag.com/company/pernod-ricard"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "Axa",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Thomas Buberl",
+   "confidence": "medium",
+   "citations": [
+    "https://www.axa.com/en/about-us/executive-management",
+    "https://www.reinsurancene.ws/tag/axa/",
+    "https://www.insurancetimes.co.uk/news/axa-board-intends-to-reappoint-buberl-as-chief-executive/1455051.article"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Paris",
+   "confidence": "high",
+   "citations": [
+    "https://graphiq.ai/dossier/axa",
+    "https://www.insurancebusinessmag.com/us/companies/axa/398311/"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Stellantis",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Antonio Filosa",
+   "confidence": "medium",
+   "citations": [
+    "https://www.stellantis.com/en/company/governance/stellantis-leadership-team/antonio-filosa"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "Hoofddorp",
+   "confidence": "high",
+   "citations": [
+    "https://www.stellantis.com/en/legal-notes",
+    "https://unanswered.io/guide/stellantis-based"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Michelin",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Florent Menegaux",
+   "confidence": "medium",
+   "citations": [
+    "https://www.unifygtm.com/insights/executives/michelin-ceo"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Clermont-Ferrand",
+   "confidence": "high",
+   "citations": [
+    "https://www.zoominfo.com/hq/michelin-office-address/93505925",
+    "https://lightsource.ai/m/suppliers/michelin"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.083681,
+ "seconds": 23.72,
+ "raw_path": "results/linkup-v2/medium/h-enrich-07.raw.json",
+ "error": null,
+ "stop_reason": "budget",
+ "extra": {
+  "trace": "results/linkup-v2/medium/traces/20261220-201626-d430bc",
+  "schema_valid": true,
+  "usage": {
+   "searches": 9,
+   "fetches": 3,
+   "rounds": 2,
+   "modelCalls": 15,
+   "inputTokens": 79557,
+   "outputTokens": 8023
+  },
+  "cost_split": {
+   "total": 0.083681,
+   "linkup": 0.048,
+   "model": 0.035681
+  },
+  "agent_status": "completed"
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "system": "linkup-v2",
+ "effort": "medium",
+ "task_id": "h-enrich-03",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "HSBC",
+    "chief_executive": "Georges Elhedery",
+    "head_office_city": "London"
+   },
+   {
+    "company": "British American Tobacco",
+    "chief_executive": "Tadeu Marroco",
+    "head_office_city": "London"
+   },
+   {
+    "company": "Informa",
+    "chief_executive": "Stephen Carter",
+    "head_office_city": "London"
+   },
+   {
+    "company": "Segro",
+    "chief_executive": "David Sleath",
+    "head_office_city": "London"
+   },
+   {
+    "company": "Anglo American",
+    "chief_executive": "Duncan Wanblad",
+    "head_office_city": "London"
+   },
+   {
+    "company": "National Grid",
+    "chief_executive": "Zoe Yujnovich",
+    "head_office_city": "London"
+   }
+  ]
+ },
+ "text": "HSBC: CEO Georges Elhedery, head office London. Informa: CEO Stephen Carter, head office London. Segro: head office London, but CEO David Sleath is unconfirmed, as the support is undated or older than 12 months, so the current CEO may have changed. Anglo American: head office London, but CEO Duncan Wanblad is unconfirmed for the same reason, as the support is undated or older than 12 months. British American Tobacco: CEO Tadeu Marroco and London head office are both unconfirmed, each resting on a single unofficial source with medium confidence. National Grid: head office London, but the CEO is listed as Zoe Yujnovich, a confirmed fact; no further caveat applies.",
+ "fields": {
+  "rows[0].company": {
+   "value": "HSBC",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Georges Elhedery",
+   "confidence": "high",
+   "citations": [
+    "https://www.hsbc.com/news-and-views/news/hsbc-news-archive/hsbc-group-ceo-georges-elhedery-named-euromoneys-banker-of-the-year",
+    "https://www.americanbankingnews.com/2026/12/06/hsbc-targets-higher-returns-as-wealth-growth-and-digital-finance-fuel-its-next-chapter.html",
+    "https://fintech-intelligence.com/company/hsbc/"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://www.hsbc.com/who-we-are"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "British American Tobacco",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Tadeu Marroco",
+   "confidence": "medium",
+   "citations": [
+    "https://wikimili.com/en/British_American_Tobacco"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "London",
+   "confidence": "medium",
+   "citations": [
+    "https://en.wikipedia.org/wiki/British_American_Tobacco"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Informa",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Stephen Carter",
+   "confidence": "high",
+   "citations": [
+    "https://simplywall.st/stocks/gb/media/bats-chixe-infl/informa-shares/management",
+    "https://www.proactiveinvestors.co.uk/companies/informa-plc/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Informa",
+    "https://www.globaldata.com/company-profile/informa-plc/locations/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "Segro",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "David Sleath",
+   "confidence": "medium",
+   "citations": [
+    "https://www.segro.com/about/leadership/the-board",
+    "https://simplywall.st/stocks/us/real-estate/otc-segx.f/segro/management",
+    "https://www.crunchbase.com/person/david-sleath"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://www.segro.com/contact",
+    "https://www.cbinsights.com/company/segro"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Anglo American",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Duncan Wanblad",
+   "confidence": "medium",
+   "citations": [
+    "https://www.angloamerican.com/about-us/chief-executive",
+    "https://koalagains.com/stocks/LSE/AAL/management-team",
+    "https://everything.explained.today/Anglo_American_plc/"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://www.lse.co.uk/news/anglo-american-executives-to-lead-anglo-teck-after-teck-merger-0f3bfbkr7b3ndih.html",
+    "https://www.pindula.co.zw/Anglo_American?refcheck=1",
+    "https://en.wikipedia.org/wiki/Anglo_American_plc"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "National Grid",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Zoe Yujnovich",
+   "confidence": "high",
+   "citations": [
+    "https://ca.investing.com/equities/national-grid-drc-company-profile",
+    "https://simplywall.st/stocks/us/utilities/nyse-ngg/national-grid/management",
+    "https://financialfilings.com/filings/national-grid-plc/annual-report/2026/49731031/"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://ca.investing.com/equities/national-grid-drc-company-profile",
+    "https://www.globaldata.com/company-profile/national-grid-plc/locations/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.086864,
+ "seconds": 22.56,
+ "raw_path": "results/linkup-v2/medium/h-enrich-03.raw.json",
+ "error": null,
+ "stop_reason": "budget",
+ "extra": {
+  "trace": "results/linkup-v2/medium/traces/20261220-201601-86f464",
+  "schema_valid": true,
+  "usage": {
+   "searches": 10,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 13,
+   "inputTokens": 85522,
+   "outputTokens": 8386
+  },
+  "cost_split": {
+   "total": 0.086864,
+   "linkup": 0.05,
+   "model": 0.036864
+  },
+  "agent_status": "completed"
+ }
+}

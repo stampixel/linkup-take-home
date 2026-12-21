@@ -1,0 +1,98 @@
+{
+ "id": "20261220-201612-ddcd5c",
+ "query": "For the German company Bechtle AG (the listed holding company): which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The commercial register entry of Bechtle AG is kept by the court in Stuttgart, under register number HRB 108581. Its registered seat is in Neckarsulm.",
+  "structured": {
+   "register_court": "Stuttgart",
+   "register_number": "HRB 108581",
+   "seat_city": "Neckarsulm"
+  },
+  "grounding": [
+   {
+    "field": "register_court",
+    "citations": [
+     {
+      "url": "https://www.bechtle.com/de-en/legal-notice",
+      "title": "Legal notice",
+      "published": null,
+      "quote": "Commercial registration:  \nStuttgart, HRB 108581"
+     },
+     {
+      "url": "https://itforum-mitteldeutschland.de/impressum/",
+      "title": "Impressum - IT-Forum Mitteldeutschland",
+      "published": "2023-04-25",
+      "quote": "**HRB-Nr.** (beim Amtsgericht Stuttgart): 108581"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "register_number",
+    "citations": [
+     {
+      "url": "https://www.bechtle.com/de-en/legal-notice",
+      "title": "Legal notice",
+      "published": null,
+      "quote": "Commercial registration:  \nStuttgart, HRB 108581"
+     },
+     {
+      "url": "https://itforum-mitteldeutschland.de/impressum/",
+      "title": "Impressum - IT-Forum Mitteldeutschland",
+      "published": "2023-04-25",
+      "quote": "**HRB-Nr.** (beim Amtsgericht Stuttgart): 108581"
+     },
+     {
+      "url": "https://www.northdata.com/Bechtle+AG,+Neckarsulm/Amtsgericht+Stuttgart+HRB+108581",
+      "title": "Bechtle AG, Neckarsulm, Germany",
+      "published": null,
+      "quote": "Bechtle AG, Neckarsulm, Germany, District Court of Stuttgart HRB 108581: Earnings, Revenue, Public funding, Total assets, Network, Financial information"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "seat_city",
+    "citations": [
+     {
+      "url": "https://registerblick.de/firma/a5463ecf-6e29-4dc4-b8a5-1c1919ce3783",
+      "title": "Bechtle Aktiengesellschaft · Neckarsulm · Registerblick.de",
+      "published": null,
+      "quote": "**Bechtle Aktiengesellschaft** mit Sitz in Neckarsulm ist im Handelsregister unter **HRB 108581** beim Amtsgericht Stuttgart eingetragen."
+     },
+     {
+      "url": "https://www.firmenpresse.de/pressinfo246626-bechtle-ag-verstaerkt-sich-in-oesterreich.html",
+      "title": "Bechtle AG verstärkt sich in Österreich",
+      "published": null,
+      "quote": "Sitz Neckarsulm, Amtsgericht Stuttgart HRB 108581, Ust-Id.Nr. DE143849458"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.006502,
+  "linkup": 0.005,
+  "model": 0.001502
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 8285,
+  "outputTokens": 1347
+ },
+ "seconds": 7.16,
+ "trace": "results/linkup-v2/low/traces/20261220-201612-ddcd5c",
+ "error": null
+}

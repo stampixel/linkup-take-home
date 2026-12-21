@@ -1,0 +1,80 @@
+{
+ "id": "20261220-201420-8b2a1e",
+ "query": "What were Apple's total revenue and GAAP net income for its most recent fiscal quarter reported on or before 30 November 2026? Answer in US dollars.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Apple's total revenue for the fiscal quarter ended 26 September 2026 (fiscal Q4 2026, the most recent quarter reported on or before 30 November 2026) was $114.5 billion, confirmed. Its GAAP net income for that quarter is reported as $30.71 billion, but this is unconfirmed: it comes from only one unofficial source, so it is uncertain and should not be relied on without checking Apple's official filing.",
+  "structured": {
+   "revenue_usd": 114500000000.0,
+   "net_income_usd": 30710000000.0,
+   "fiscal_quarter_end": "2026-09-26"
+  },
+  "grounding": [
+   {
+    "field": "revenue_usd",
+    "citations": [
+     {
+      "url": "https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/",
+      "title": "Apple reports fourth quarter results - Apple",
+      "published": "2026-11-02",
+      "quote": "The Company posted quarterly revenue of $114.5 billion, up 12 percent year over year."
+     },
+     {
+      "url": "https://www.netz-trends.de/uk/apple-best-september-quarter-new-ceo-europe-32-billion/",
+      "title": "Apple Q4 2026 results: $114.5bn record under CEO John Ternus",
+      "published": "2026-11-07",
+      "quote": "According to Apple, revenue for the fourth fiscal quarter of 2026 (28 June to 26 September 2026) was $114.48 billion, compared with $102.47 billion a year earlier."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "net_income_usd",
+    "citations": [
+     {
+      "url": "https://www.andmilo.com/stocks/aapl",
+      "title": "Apple (AAPL) insider trading, Form 4 and 8-K filings · milo",
+      "published": "2026-12-19",
+      "quote": "Yes. Apple reported net income of $30.7B (26.8% of revenue) for the quarter ended 26 Sep 2026 (Q4 FY2026), and net income of $132.2B (27.6% of revenue) for the fiscal year ended 26 Sep 2026 (FY2026)."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "fiscal_quarter_end",
+    "citations": [
+     {
+      "url": "https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/",
+      "title": "Apple reports fourth quarter results - Apple",
+      "published": "2026-11-02",
+      "quote": "Apple today announced financial results for its fiscal 2026 fourth quarter ended September 26, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.038941,
+  "linkup": 0.014,
+  "model": 0.024941
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 4,
+  "rounds": 4,
+  "modelCalls": 11,
+  "inputTokens": 46407,
+  "outputTokens": 2156
+ },
+ "seconds": 18.29,
+ "trace": "results/linkup-v2/medium/traces/20261220-201420-8b2a1e",
+ "error": null
+}

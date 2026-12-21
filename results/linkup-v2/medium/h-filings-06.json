@@ -1,0 +1,63 @@
+{
+ "system": "linkup-v2",
+ "effort": "medium",
+ "task_id": "h-filings-06",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 4370000000.0,
+  "net_income_usd": 1650000000.0,
+  "fiscal_quarter_end": "2026-10-31"
+ },
+ "text": "For Analog Devices' most recent fiscal quarter reported on or before 30 November 2026, which ended 31 October 2026, total revenue was $4.37 billion and GAAP net income was $1.65 billion.",
+ "fields": {
+  "revenue_usd": {
+   "value": 4370000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://www.analog.com/en/newsroom/press-releases/2026/11-24-26-adi-reports-record-4th-qtr-and-fiscal-2026-financial-results.html",
+    "https://www.gurufocus.com/news/9217073/analog-devices-inc-reports-q4-earnings-eps-of-340-and-revenue-of-437-billion-beat-estimates"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 1650000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://investor.analog.com/static-files/f04f2ba1-d992-448a-a3a6-63ca339a8193",
+    "https://www.gurufocus.com/news/9217073/analog-devices-inc-reports-q4-earnings-eps-of-340-and-revenue-of-437-billion-beat-estimates"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-10-31",
+   "confidence": "high",
+   "citations": [
+    "http://nynewsly.com/analog-devices-reports-record-fourth-quarter-and-fiscal-2026-financial-results/68301/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.045538,
+ "seconds": 47.11,
+ "raw_path": "results/linkup-v2/medium/h-filings-06.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-v2/medium/traces/20261220-201407-f181e9",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 6,
+   "rounds": 4,
+   "modelCalls": 13,
+   "inputTokens": 59233,
+   "outputTokens": 3624
+  },
+  "cost_split": {
+   "total": 0.045538,
+   "linkup": 0.016,
+   "model": 0.029538
+  },
+  "agent_status": "completed"
+ }
+}

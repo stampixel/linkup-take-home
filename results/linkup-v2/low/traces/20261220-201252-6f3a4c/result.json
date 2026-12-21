@@ -1,0 +1,216 @@
+{
+ "id": "20261220-201252-6f3a4c",
+ "query": "For each person, find where they work now and their current job title.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Chuck Shehadi now works at unspun as Chief Executive Officer, confirmed. Simon Kendall now works at Rhone (confirmed), but his job title as First president is unconfirmed, based on one unofficial source of medium confidence. Brian Matthews now works at Cisive (confirmed), with the title Chief Executive Officer unconfirmed, based on one unofficial source of medium confidence. Kevin Marcus's new employer is reported as Green Street and his title as CEO, but both are unconfirmed, each resting on one unofficial source of medium confidence.",
+  "structured": {
+   "rows": [
+    {
+     "person": "Chuck Shehadi",
+     "previously_at": "Solugen",
+     "current_employer": "unspun",
+     "current_title": "Chief Executive Officer"
+    },
+    {
+     "person": "Simon Kendall",
+     "previously_at": "TOM FORD FASHION",
+     "current_employer": "Rhone",
+     "current_title": "First president"
+    },
+    {
+     "person": "Brian Matthews",
+     "previously_at": "itel",
+     "current_employer": "Cisive",
+     "current_title": "Chief Executive Officer"
+    },
+    {
+     "person": "Kevin Marcus",
+     "previously_at": "WestCap",
+     "current_employer": "Green Street",
+     "current_title": "CEO"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/unspun-appoints-chuck-shehadi-as-chief-executive-officer-302939995.html",
+      "title": "unspun Appoints Chuck Shehadi as Chief Executive Officer",
+      "published": "2026-11-16",
+      "quote": "unspun, the B Corp behind OneWeave™ 3D weaving, has named Chuck Shehadi as Chief Executive Officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/unspun-appoints-chuck-shehadi-as-chief-executive-officer-302939995.html",
+      "title": "unspun Appoints Chuck Shehadi as Chief Executive Officer",
+      "published": "2026-11-16",
+      "quote": "unspun, the B Corp behind OneWeave™ 3D weaving, has named Chuck Shehadi as Chief Executive Officer."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://www.webull.com/news/16024408258978816",
+      "title": "Rhone Appoints Simon Kendall as Its First-Ever President",
+      "published": "2026-12-02",
+      "quote": "Before joining Rhone, Kendall most recently served as President, Americas at TOM FORD FASHION, where he led the brand's commercial operations, overseeing retail, wholesale, e-commerce, and supporting business functions."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://thefabricbrief.com/articles/rhone-hires-first-president-pulls-tom-ford-americas-chief",
+      "title": "Rhone Names Simon Kendall Its First President — The Fabric Brief",
+      "published": "2026-12-02",
+      "quote": "Rhone has appointed Simon Kendall, most recently president of the Americas at Tom Ford, as its first president, effective Monday at the Stamford, Connecticut-based men's activewear brand."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://finance.yahoo.com/technology/articles/cisive-appoints-brian-matthews-chief-141600257.html",
+      "title": "Cisive Appoints Brian Matthews as Chief Executive Officer",
+      "published": "2026-11-02",
+      "quote": "2, 2026 /PRNewswire/ -- Cisive (\"Cisive\" or the \"Company\"), a leading provider of technology and compliance-driven background screening, workforce risk management, and data services, today announced it has appointed Brian Matthews as Chief Executive Officer."
+     },
+     {
+      "url": "https://www.linkedin.com/in/bdmatthews99",
+      "title": "Brian Matthews",
+      "published": null,
+      "quote": "We’re excited to welcome Brian Matthews as Cisive’s new Chief Executive Officer! 👋"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://techrseries.com/hrtechnology/cisive-appoints-brian-matthews-as-chief-executive-officer/",
+      "title": "Cisive Appoints Brian Matthews as Chief Executive Officer",
+      "published": "2026-11-03",
+      "quote": "…background screening, workforce risk management, and data services, announced it has appointed Brian Matthews as Chief Executive Officer."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://commercialobserver.com/2026/11/westcap-kevin-marcus-ceo-green-street/",
+      "title": "WestCap’s Kevin Marcus Takes Over as CEO of Green Street &#8211; Commercial Observer",
+      "published": "2026-11-18",
+      "quote": "Marcus has been appointed to the role of CEO in Green Street’s New York City office as Stuek ascends to executive chair and a seat on the board of directors, in a move the firm anticipates will facilitate company growth, according to the firm."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://commercialobserver.com/2026/11/westcap-kevin-marcus-ceo-green-street/",
+      "title": "WestCap’s Kevin Marcus Takes Over as CEO of Green Street &#8211; Commercial Observer",
+      "published": "2026-11-18",
+      "quote": "Marcus has been appointed to the role of CEO in Green Street’s New York City office as Stuek ascends to executive chair and a seat on the board of directors, in a move the firm anticipates will facilitate company growth, according to the firm."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.014584,
+  "linkup": 0.011,
+  "model": 0.003584
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 1,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 22349,
+  "outputTokens": 2698
+ },
+ "seconds": 14.39,
+ "trace": "results/linkup-v2/low/traces/20261220-201252-6f3a4c",
+ "error": null
+}

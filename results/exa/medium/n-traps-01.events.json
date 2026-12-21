@@ -1,0 +1,526 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_968018e8bc1e4cf0b0b2c4c71367986e",
+   "status": "queued",
+   "createdAt": "2026-12-21T01:17:27.499Z"
+  },
+  "t": 0.261
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_968018e8bc1e4cf0b0b2c4c71367986e",
+   "status": "running"
+  },
+  "t": 0.261
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_968018e8bc1e4cf0b0b2c4c71367986e_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "a584d4ad-30f4-418f-b1c5-5b89d6fd5438",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_968018e8bc1e4cf0b0b2c4c71367986e",
+   "output_index": 0
+  },
+  "t": 4.684
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_968018e8bc1e4cf0b0b2c4c71367986e_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_968018e8bc1e4cf0b0b2c4c71367986e",
+   "output_index": 0
+  },
+  "t": 4.684
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/global-ordnance-holdings-acquires-ag3-labs-to-bolster-unmanned-system-offerings",
+    "title": "Global Ordnance Holdings acquires AG3 Labs to bolster unmanned system offerings",
+    "callId": "a584d4ad-30f4-418f-b1c5-5b89d6fd5438"
+   }
+  },
+  "t": 4.684
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.army-technology.com/news/global-ordnance-holdings-ag3-labs/",
+    "title": "Global Ordnance Holdings acquires AG3 Labs to expand US drone production",
+    "callId": "a584d4ad-30f4-418f-b1c5-5b89d6fd5438"
+   }
+  },
+  "t": 4.684
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://defenserounds.com/global-ordnance-holdings-buys-michigan-drone-swarm-maker-ag3-labs-price-not-disclosed/",
+    "title": "Global Ordnance Holdings Buys Michigan Drone Swarm Maker AG3 Labs, Price Not Disclosed – Defense Rounds",
+    "callId": "a584d4ad-30f4-418f-b1c5-5b89d6fd5438"
+   }
+  },
+  "t": 4.686
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.prnewswire.com/news-releases/global-ordnance-holdings-acquires-ag3-labs-bringing-attritable-american-drone-manufacturing-in-house-302968009.html",
+    "title": "Global Ordnance Holdings Acquires AG3 Labs, Bringing Attritable American Drone Manufacturing In-House",
+    "callId": "a584d4ad-30f4-418f-b1c5-5b89d6fd5438"
+   }
+  },
+  "t": 4.686
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://dronelife.com/2026/12/16/global-ordnance-holdings-acquires-ag3-labs/",
+    "title": "Global Ordnance Holdings Acquires AG3 Labs - DRONELIFE",
+    "callId": "a584d4ad-30f4-418f-b1c5-5b89d6fd5438"
+   }
+  },
+  "t": 4.686
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/global-ordnance-llc_unmannedsystems-dronedominance-usmanufacturing-activity-7538607266275676160-ccjL",
+    "title": "We're pleased to share that Global Ordnance has acquired AG3 Labs, a Michigan-based aerospace company that develops unmanned aircraft and software. AG3 will continue under its own name as a division of … | Global Ordnance LLC",
+    "callId": "a584d4ad-30f4-418f-b1c5-5b89d6fd5438"
+   }
+  },
+  "t": 4.686
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Global Ordnance’s AG3 Labs acquisition",
+   "tool": "search",
+   "callId": "a584d4ad-30f4-418f-b1c5-5b89d6fd5438"
+  },
+  "t": 4.686
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_968018e8bc1e4cf0b0b2c4c71367986e_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "f4911c9d-47f4-4b2a-ae45-3ee850795643",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_968018e8bc1e4cf0b0b2c4c71367986e",
+   "output_index": 1
+  },
+  "t": 8.264
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_968018e8bc1e4cf0b0b2c4c71367986e_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_968018e8bc1e4cf0b0b2c4c71367986e",
+   "output_index": 1
+  },
+  "t": 8.264
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_968018e8bc1e4cf0b0b2c4c71367986e_2",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "9651bab5-0573-4651-8ba6-4043d3705c41",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_968018e8bc1e4cf0b0b2c4c71367986e",
+   "output_index": 2
+  },
+  "t": 8.264
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_968018e8bc1e4cf0b0b2c4c71367986e_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_968018e8bc1e4cf0b0b2c4c71367986e",
+   "output_index": 2
+  },
+  "t": 8.264
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.prnewswire.com/news-releases/global-ordnance-holdings-acquires-ag3-labs-bringing-attritable-american-drone-manufacturing-in-house-302968009.html",
+    "title": "Global Ordnance Holdings Acquires AG3 Labs, Bringing Attritable American Drone Manufacturing In-House",
+    "callId": "9651bab5-0573-4651-8ba6-4043d3705c41"
+   }
+  },
+  "t": 8.265
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://dealroom.co/news/182033-global-ordnance-buys-drone-maker-ag3-labs-ahead-of-pentagon-push/",
+    "title": "Global Ordnance buys drone maker AG3 Labs ahead of Pentagon push | Dealroom News",
+    "callId": "f4911c9d-47f4-4b2a-ae45-3ee850795643"
+   }
+  },
+  "t": 8.265
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://dealannouncements.com/articles/global-ordnance-holdings-buys-ag3-labs-taking-drone-production-in-house",
+    "title": "Global Ordnance Holdings Acquires AG3 Labs — Deal Announcements",
+    "callId": "f4911c9d-47f4-4b2a-ae45-3ee850795643"
+   }
+  },
+  "t": 8.265
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/global-ordnance-holdings-acquires-ag3-labs-to-bolster-unmanned-system-offerings",
+    "title": "Global Ordnance Holdings acquires AG3 Labs to bolster unmanned system offerings",
+    "callId": "f4911c9d-47f4-4b2a-ae45-3ee850795643"
+   }
+  },
+  "t": 8.265
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://tgos.io/news/2026/12/15/",
+    "title": "The business of defense, December 15, 2026 · TGOs",
+    "callId": "f4911c9d-47f4-4b2a-ae45-3ee850795643"
+   }
+  },
+  "t": 8.265
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://defenserounds.com/global-ordnance-holdings-buys-michigan-drone-swarm-maker-ag3-labs-price-not-disclosed/",
+    "title": "Global Ordnance Holdings Buys Michigan Drone Swarm Maker AG3 Labs, Price Not Disclosed – Defense Rounds",
+    "callId": "f4911c9d-47f4-4b2a-ae45-3ee850795643"
+   }
+  },
+  "t": 8.265
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.army-technology.com/news/global-ordnance-holdings-ag3-labs/",
+    "title": "Global Ordnance Holdings acquires AG3 Labs to expand US drone production",
+    "callId": "f4911c9d-47f4-4b2a-ae45-3ee850795643"
+   }
+  },
+  "t": 8.265
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://dronelife.com/2026/12/16/global-ordnance-holdings-acquires-ag3-labs/",
+    "title": "Global Ordnance Holdings Acquires AG3 Labs - DRONELIFE",
+    "callId": "f4911c9d-47f4-4b2a-ae45-3ee850795643"
+   }
+  },
+  "t": 8.265
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.citybiz.co/article/947326/global-ordnance-holdings-acquires-michigan-based-drone-manufacturer-ag3-labs/?abkw=citybizflorida",
+    "title": "Global Ordnance Holdings Acquires Michigan-Based Drone Manufacturer AG3 Labs | citybiz",
+    "callId": "f4911c9d-47f4-4b2a-ae45-3ee850795643"
+   }
+  },
+  "t": 8.265
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://uasfeed.com/article/global-ordnance-holdings-acquires-ag3-labs-drone-dominance-december-2026",
+    "title": "Global Ordnance Holdings Buys AG3 Labs, Betting on Pentagon Demand for 200,000 Cheap Drones; Price Undisclosed",
+    "callId": "f4911c9d-47f4-4b2a-ae45-3ee850795643"
+   }
+  },
+  "t": 8.265
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.prnewswire.com/news-releases/global-ordnance-holdings-acquires-ag3-labs-bringing-attritable-american-drone-manufacturing-in-house-302968009.html",
+    "title": "Global Ordnance Holdings Acquires AG3 Labs, Bringing Attritable American Drone Manufacturing In-House",
+    "callId": "f4911c9d-47f4-4b2a-ae45-3ee850795643"
+   }
+  },
+  "t": 8.265
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for AG3 Labs acquisition terms",
+   "tool": "search",
+   "callId": "f4911c9d-47f4-4b2a-ae45-3ee850795643"
+  },
+  "t": 8.265
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_968018e8bc1e4cf0b0b2c4c71367986e_3",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "8af4e8b8-c0ad-41f8-8ab1-6fd3417dcd32",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_968018e8bc1e4cf0b0b2c4c71367986e",
+   "output_index": 3
+  },
+  "t": 12.579
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_968018e8bc1e4cf0b0b2c4c71367986e_3",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_968018e8bc1e4cf0b0b2c4c71367986e",
+   "output_index": 3
+  },
+  "t": 12.579
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1786286/000149315225017623/ex99-1.htm",
+    "callId": "8af4e8b8-c0ad-41f8-8ab1-6fd3417dcd32"
+   }
+  },
+  "t": 12.579
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1748405/000174841218000002/0001748412-18-000002.txt",
+    "callId": "8af4e8b8-c0ad-41f8-8ab1-6fd3417dcd32"
+   }
+  },
+  "t": 12.579
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1748405/000174841218000002/0001748412-18-000002-index.htm",
+    "title": "EDGAR Filing Documents for 0001748412-18-000002",
+    "callId": "8af4e8b8-c0ad-41f8-8ab1-6fd3417dcd32"
+   }
+  },
+  "t": 12.579
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?CIK=0001748405&action=getcompany&count=40&owner=include",
+    "title": "EDGAR Search Results",
+    "callId": "8af4e8b8-c0ad-41f8-8ab1-6fd3417dcd32"
+   }
+  },
+  "t": 12.579
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1748405/000174841218000002/0001748412-18-000002-index-headers.html",
+    "title": "SEC EDGAR Submission 0001748412-18-000002",
+    "callId": "8af4e8b8-c0ad-41f8-8ab1-6fd3417dcd32"
+   }
+  },
+  "t": 12.579
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/global-ordnance-holdings-acquires-ag3-labs-to-bolster-unmanned-system-offerings",
+    "title": "Global Ordnance Holdings acquires AG3 Labs to bolster unmanned system offerings",
+    "callId": "8af4e8b8-c0ad-41f8-8ab1-6fd3417dcd32"
+   }
+  },
+  "t": 12.579
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.army-technology.com/news/global-ordnance-holdings-ag3-labs/",
+    "title": "Global Ordnance Holdings acquires AG3 Labs to expand US drone production",
+    "callId": "8af4e8b8-c0ad-41f8-8ab1-6fd3417dcd32"
+   }
+  },
+  "t": 12.579
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://defenserounds.com/global-ordnance-holdings-buys-michigan-drone-swarm-maker-ag3-labs-price-not-disclosed/",
+    "title": "Global Ordnance Holdings Buys Michigan Drone Swarm Maker AG3 Labs, Price Not Disclosed – Defense Rounds",
+    "callId": "8af4e8b8-c0ad-41f8-8ab1-6fd3417dcd32"
+   }
+  },
+  "t": 12.579
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.prnewswire.com/news-releases/global-ordnance-holdings-acquires-ag3-labs-bringing-attritable-american-drone-manufacturing-in-house-302968009.html",
+    "title": "Global Ordnance Holdings Acquires AG3 Labs, Bringing Attritable American Drone Manufacturing In-House",
+    "callId": "8af4e8b8-c0ad-41f8-8ab1-6fd3417dcd32"
+   }
+  },
+  "t": 12.58
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://dronelife.com/2026/12/16/global-ordnance-holdings-acquires-ag3-labs/",
+    "title": "Global Ordnance Holdings Acquires AG3 Labs - DRONELIFE",
+    "callId": "8af4e8b8-c0ad-41f8-8ab1-6fd3417dcd32"
+   }
+  },
+  "t": 12.58
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "8af4e8b8-c0ad-41f8-8ab1-6fd3417dcd32"
+  },
+  "t": 12.58
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for AG3 Labs acquisition disclosures",
+   "tool": "search",
+   "callId": "8af4e8b8-c0ad-41f8-8ab1-6fd3417dcd32"
+  },
+  "t": 12.58
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_968018e8bc1e4cf0b0b2c4c71367986e",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "The acquisition price was not disclosed by the parties. Contemporary reporting states that the spokesperson declined to provide the value and that financial terms were not disclosed.",
+    "grounding": [
+     {
+      "field": "structured.purchase_price",
+      "citations": [
+       {
+        "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/global-ordnance-holdings-acquires-ag3-labs-to-bolster-unmanned-system-offerings",
+        "title": "Global Ordnance Holdings acquires AG3 Labs to bolster unmanned system offerings"
+       },
+       {
+        "url": "https://www.prnewswire.com/news-releases/global-ordnance-holdings-acquires-ag3-labs-bringing-attritable-american-drone-manufacturing-in-house-302968009.html",
+        "title": "Global Ordnance Holdings Acquires AG3 Labs, Bringing Attritable American Drone Manufacturing In-House"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "purchase_price": "Not disclosed"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "How much did Global Ordnance Holdings pay to acquire AG3 Labs?",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "purchase_price"
+     ],
+     "properties": {
+      "purchase_price": {
+       "type": [
+        "string",
+        "null"
+       ]
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T01:17:27.499Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T01:17:41.275Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 14.17
+ }
+]

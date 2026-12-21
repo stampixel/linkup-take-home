@@ -1,0 +1,158 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-lists-03",
+ "status": "completed",
+ "structured": {
+  "releases": [
+   {
+    "version": "go1.27.0",
+    "release_date": "2026-08-19"
+   },
+   {
+    "version": "go1.27.1",
+    "release_date": "2026-09-01"
+   },
+   {
+    "version": "go1.27.2",
+    "release_date": "2026-10-08"
+   },
+   {
+    "version": "go1.27.3",
+    "release_date": "2026-10-19"
+   },
+   {
+    "version": "go1.27.4",
+    "release_date": "2026-11-10"
+   },
+   {
+    "version": "go1.27.5",
+    "release_date": "2026-12-08"
+   }
+  ]
+ },
+ "text": "Confirmed: go1.27.4, released 2026-11-10, is a Go 1.27 release published by 20 December 2026. The checks found only one unofficial source each for go1.27.0 (2026-08-19), go1.27.1 (2026-09-01), go1.27.2 (2026-10-08), go1.27.3 (2026-10-19), and go1.27.5 (2026-12-08), so these dates are medium confidence and not confirmed. The list is therefore complete only if those unofficial dates are accurate.",
+ "fields": {
+  "releases[0].version": {
+   "value": "go1.27.0",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[0].release_date": {
+   "value": "2026-08-19",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[1].version": {
+   "value": "go1.27.1",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[1].release_date": {
+   "value": "2026-09-01",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[2].version": {
+   "value": "go1.27.2",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[2].release_date": {
+   "value": "2026-10-08",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[3].version": {
+   "value": "go1.27.3",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[3].release_date": {
+   "value": "2026-10-19",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[4].version": {
+   "value": "go1.27.4",
+   "confidence": "high",
+   "citations": [
+    "https://go.dev/doc/devel/release",
+    "https://stevenpg.com/references/go-version-guide/"
+   ],
+   "granularity": "field"
+  },
+  "releases[4].release_date": {
+   "value": "2026-11-10",
+   "confidence": "high",
+   "citations": [
+    "https://go.dev/doc/devel/release",
+    "https://stevenpg.com/references/go-version-guide/"
+   ],
+   "granularity": "field"
+  },
+  "releases[5].version": {
+   "value": "go1.27.5",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  },
+  "releases[5].release_date": {
+   "value": "2026-12-08",
+   "confidence": "medium",
+   "citations": [
+    "https://go.dev/doc/devel/release"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.01171,
+ "seconds": 21.87,
+ "raw_path": "results/linkup-v2/low/h-lists-03.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201356-03d7f1",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 1,
+   "rounds": 1,
+   "modelCalls": 6,
+   "inputTokens": 33510,
+   "outputTokens": 4718
+  },
+  "cost_split": {
+   "total": 0.01171,
+   "linkup": 0.006,
+   "model": 0.00571
+  },
+  "agent_status": "completed"
+ }
+}

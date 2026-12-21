@@ -1,0 +1,64 @@
+{
+ "system": "linkup-v2",
+ "effort": "medium",
+ "task_id": "h-filings-02",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 8900000000.0,
+  "net_income_usd": 2717000000.0,
+  "fiscal_quarter_end": "September 30, 2026"
+ },
+ "text": "Booking Holdings's most recent fiscal quarter reported on or before 30 November 2026 ended September 30, 2026 (Q3 2026). Its total revenue for that quarter was $8.9 billion, and its GAAP net income was US$2.717 billion.",
+ "fields": {
+  "revenue_usd": {
+   "value": 8900000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://s25.q4cdn.com/383369491/files/content_files/BKNG-Q3-2026-Earnings-Release.pdf",
+    "https://centrifax.com/markets/nasdaq/bkng"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 2717000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://stockhub.kr/en/insights/view_1793748313594_dk100ea8d",
+    "https://centrifax.com/markets/nasdaq/bkng"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "September 30, 2026",
+   "confidence": "high",
+   "citations": [
+    "https://s25.q4cdn.com/383369491/files/content_files/BKNG-Q3-2026-Earnings-Release.pdf",
+    "https://www.geminiq.com/blog/booking-holdings-earnings-q3-2026"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.028147,
+ "seconds": 12.3,
+ "raw_path": "results/linkup-v2/medium/h-filings-02.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-v2/medium/traces/20261220-201355-4e1198",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 2,
+   "rounds": 2,
+   "modelCalls": 7,
+   "inputTokens": 32522,
+   "outputTokens": 1679
+  },
+  "cost_split": {
+   "total": 0.028147,
+   "linkup": 0.012,
+   "model": 0.016147
+  },
+  "agent_status": "completed"
+ }
+}

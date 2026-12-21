@@ -1,0 +1,120 @@
+{
+ "id": "agent_run_3bf8011a3c064aaf86989dbf093eaa14",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Ruby's official releases page lists these 11 stable Ruby 4.0 releases through 20 December 2026; previews and release candidates are excluded.",
+  "grounding": [
+   {
+    "field": "structured.releases",
+    "citations": [
+     {
+      "url": "https://www.ruby-lang.org/en/downloads/releases/",
+      "title": "Ruby Releases"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "releases": [
+    {
+     "version": "4.0.0",
+     "release_date": "2025-12-25"
+    },
+    {
+     "version": "4.0.1",
+     "release_date": "2026-01-13"
+    },
+    {
+     "version": "4.0.2",
+     "release_date": "2026-03-16"
+    },
+    {
+     "version": "4.0.3",
+     "release_date": "2026-04-21"
+    },
+    {
+     "version": "4.0.4",
+     "release_date": "2026-05-11"
+    },
+    {
+     "version": "4.0.5",
+     "release_date": "2026-05-20"
+    },
+    {
+     "version": "4.0.6",
+     "release_date": "2026-07-14"
+    },
+    {
+     "version": "4.0.7",
+     "release_date": "2026-09-15"
+    },
+    {
+     "version": "4.0.8",
+     "release_date": "2026-10-22"
+    },
+    {
+     "version": "4.0.9",
+     "release_date": "2026-10-23"
+    },
+    {
+     "version": "4.0.10",
+     "release_date": "2026-11-18"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "List every release of Ruby 4.0 published up to 20 December 2026 (4.0.0 and all of its later patch releases; exclude previews and release candidates), with the release date of each.",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "releases"
+   ],
+   "properties": {
+    "releases": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "version",
+       "release_date"
+      ],
+      "properties": {
+       "version": {
+        "type": "string"
+       },
+       "release_date": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "Release date, YYYY-MM-DD"
+       }
+      }
+     },
+     "maxItems": 12
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T01:16:57.468Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T01:17:26.940Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

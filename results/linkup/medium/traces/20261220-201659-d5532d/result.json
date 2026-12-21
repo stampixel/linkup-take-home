@@ -1,0 +1,104 @@
+{
+ "id": "20261220-201659-d5532d",
+ "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company Agicap (the Lyon-based cash-management software company)?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "The SIREN number of Agicap is 823248703, and the postal code of its registered office is 69009. The creation date is unconfirmed: the value found was 2016-10-13, but the sources disagree and neither the date nor its official status could be settled, so this date should not be relied on.",
+  "structured": {
+   "siren": "823248703",
+   "registered_office_postal_code": "69009",
+   "creation_date": "2016-10-13"
+  },
+  "grounding": [
+   {
+    "field": "siren",
+    "citations": [
+     {
+      "url": "https://www.societe.com/societe/agicap-823248703.html",
+      "title": "Société AGICAP à LYON (69009). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 823248703",
+      "published": "2016-10-20",
+      "quote": "SIREN\n\n823 248 703"
+     },
+     {
+      "url": "https://facturoscope.fr/plateformes-agreees/agicap/",
+      "title": "Agicap — Plateforme Agréée facturation électronique",
+      "published": "2016-10-13",
+      "quote": "SIREN: 823248703 · Date de création: 2016-10-13 · Forme juridique: SAS (Société par Actions Simplifiée)"
+     },
+     {
+      "url": "https://www.lejournaldesentreprises.com/entreprise/agicap",
+      "title": "AGICAP",
+      "published": "2016-10-13",
+      "quote": "Date de création : 13 octobre 2016 · SIREN 823248703 Code APE 5829C"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "registered_office_postal_code",
+    "citations": [
+     {
+      "url": "https://rubypayeur.com/societe/agicap-823248703",
+      "title": "Société AGICAP à LYON - SIREN : 823248703",
+      "published": null,
+      "quote": "L'adresse officielle de la société AGICAP est 57 RUE DE SAINT-CYR 69009 LYON."
+     },
+     {
+      "url": "https://www.petitesaffiches.fr/vie-des-societes/annonces-legales/agicap-1016262814.html",
+      "title": "Modification de l'adresse du Siège social AGICAP,",
+      "published": null,
+      "quote": "En date du 06 juin 2022, l'assemblé a décidé de transférer le siège social de la société à l'immeuble « Lyon Vaise Saint Cyr » Bâtiment 2, 57-59 Rue Saint Cyr 69009 Lyon."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "creation_date",
+    "citations": [
+     {
+      "url": "https://entreprises.lefigaro.fr/agicap-69/entreprise-823248703",
+      "title": "Agicap (69009) : siret, siren, TVA, adresse...",
+      "published": "2026-03-16",
+      "quote": "Date d'immatriculation : 13/10/2016"
+     },
+     {
+      "url": "https://facturoscope.fr/plateformes-agreees/agicap/",
+      "title": "Agicap — Plateforme Agréée facturation électronique",
+      "published": "2016-10-13",
+      "quote": "SIREN: 823248703 · Date de création: 2016-10-13 · Forme juridique: SAS (Société par Actions Simplifiée)"
+     },
+     {
+      "url": "https://travail-industrie.com/employeurs/agicap-823248703",
+      "title": "AGICAP : convention collective, effectif, index égalité — LYON",
+      "published": null,
+      "quote": "| Date de création | 13/10/2016 |"
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: 2016-10-20, 2017-02-27, 13/10/2016"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.061073,
+  "linkup": 0.027,
+  "model": 0.034073
+ },
+ "usage": {
+  "searches": 4,
+  "fetches": 8,
+  "rounds": 4,
+  "modelCalls": 16,
+  "inputTokens": 84092,
+  "outputTokens": 7080
+ },
+ "seconds": 37.7,
+ "trace": "/Users/bourrasque/Documents/linkup-take-home/results/linkup/medium/traces/20261220-201659-d5532d",
+ "error": null
+}

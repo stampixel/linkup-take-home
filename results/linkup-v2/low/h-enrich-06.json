@@ -1,0 +1,189 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-enrich-06",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "MTU Aero Engines",
+    "chief_executive": "Dr. Johannes Bussmann",
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Symrise",
+    "chief_executive": null,
+    "head_office_city": null
+   },
+   {
+    "company": "RWE",
+    "chief_executive": null,
+    "head_office_city": null
+   },
+   {
+    "company": "Fresenius",
+    "chief_executive": "Michael Sen",
+    "head_office_city": null
+   },
+   {
+    "company": "Siemens",
+    "chief_executive": "Roland Busch",
+    "head_office_city": "Berlin and Munich"
+   },
+   {
+    "company": "Airbus",
+    "chief_executive": "Guillaume Faury",
+    "head_office_city": null
+   }
+  ]
+ },
+ "text": "MTU Aero Engines AG: CEO reported as Dr. Johannes Bussmann, but support is undated or older than 12 months, so it is uncertain whether he is still in the role; head office reported as Munich, based on one unofficial source, so this is uncertain. Symrise AG and RWE AG: no answer for either CEO or head office city, as no page supported a value. Fresenius SE & Co. KGaA: CEO is confirmed as Michael Sen, but no head office city was found. Siemens AG: CEO reported as Roland Busch, but support is undated or older than 12 months, so this is uncertain; head office cities are confirmed as Berlin and Munich. Airbus SE: CEO is confirmed as Guillaume Faury, but no head office city was found.",
+ "fields": {
+  "rows[0].company": {
+   "value": "MTU Aero Engines",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Dr. Johannes Bussmann",
+   "confidence": "medium",
+   "citations": [
+    "https://www.mtu.de/about-us/corporate-governance/executive-board/"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Munich",
+   "confidence": "medium",
+   "citations": [
+    "https://stockanalysis.com/quote/etr/MTX/company/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Symrise",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].head_office_city": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].company": {
+   "value": "RWE",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].head_office_city": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].company": {
+   "value": "Fresenius",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Michael Sen",
+   "confidence": "high",
+   "citations": [
+    "https://www.fresenius.com/overview"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].company": {
+   "value": "Siemens",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Roland Busch",
+   "confidence": "medium",
+   "citations": [
+    "https://press.siemens.com/global/en/pressrelease/supervisory-board-endorses-strategic-direction-and-leadership-team-siemens-ag-and",
+    "https://www.unifygtm.com/insights/executives/siemens-ceo"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "Berlin and Munich",
+   "confidence": "high",
+   "citations": [
+    "https://press.siemens.com/global/en/pressrelease/supervisory-board-endorses-strategic-direction-and-leadership-team-siemens-ag-and",
+    "https://www.unifygtm.com/insights/executives/siemens-ceo"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Airbus",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Guillaume Faury",
+   "confidence": "high",
+   "citations": [
+    "https://corpdigest.com/company/airbus",
+    "https://simplywall.st/stocks/us/capital-goods/otc-eads.y/airbus/management"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  }
+ },
+ "cost": 0.020489,
+ "seconds": 18.93,
+ "raw_path": "results/linkup-v2/low/h-enrich-06.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201519-bfb2d3",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 33113,
+   "outputTokens": 4355
+  },
+  "cost_split": {
+   "total": 0.020489,
+   "linkup": 0.015,
+   "model": 0.005489
+  },
+  "agent_status": "completed"
+ }
+}

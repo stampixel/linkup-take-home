@@ -1,0 +1,86 @@
+{
+ "id": "20261220-201307-947865",
+ "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company Chapsvision?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The postal code of Chapsvision's registered office is 92150 and its creation date is 2019-05-16, both confirmed. The SIREN number 851035329 was found in only one unofficial source, so it is unconfirmed and should be treated with caution until checked against an official register such as INPI or INSEE.",
+  "structured": {
+   "siren": "851035329",
+   "registered_office_postal_code": "92150",
+   "creation_date": "2019-05-16"
+  },
+  "grounding": [
+   {
+    "field": "siren",
+    "citations": [
+     {
+      "url": "https://www.societe.com/societe/chapsvision-851035329.html",
+      "title": "Société CHAPSVISION à SURESNES (92150). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 851035329",
+      "published": null,
+      "quote": "Dénomination : CHAPSVISION. Siren : 851035329."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "registered_office_postal_code",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/chapsvision-851035329",
+      "title": "Société CHAPSVISION à 92150 SURESNES - SIREN 851 035 329 | L’Annuaire des Entreprises",
+      "published": null,
+      "quote": "Son siège social est domicilié au 4 RUE DU PORT AUX VINS 92150 SURESNES."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "creation_date",
+    "citations": [
+     {
+      "url": "https://www.decidento.com/societe/information-sur-la-societe-entreprise-chapsvision-851035329",
+      "title": "CHAPSVISION – Decidento | la solution Data B2B qui facilite votre prospection",
+      "published": null,
+      "quote": "SIREN : 851035329 · SIRET du siège : 85103532900016 · Date de création : 16/05/2019 · Forme juridique : Société par actions simplifiée à associé unique ou société par actions simplifiée unipersonnelle · Capital social : 15000000 € · Résumé d’activité : édition de logiciels d’analyse de données pour fin tech et retail tech ·"
+     },
+     {
+      "url": "https://polesocietes.com/entreprises/851035329/chapsvision",
+      "title": "CHAPSVISION | Chiffre d&#x27;affaires, résultat, bilans",
+      "published": null,
+      "quote": "**CHAPSVISION** a été établie le **16/05/2019** et existe depuis **7 ans**."
+     },
+     {
+      "url": "https://indexa.fr/entreprise/chapsvision/informatique-ssii",
+      "title": "CHAPSVISION - Informatique / SSII à Suresnes - Hauts-de-Seine, Ile-de-France en FRANCE | INDEXA",
+      "published": null,
+      "quote": "Date Création : 16/05/2019*(7 ans)*"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.014795,
+  "linkup": 0.011,
+  "model": 0.003795
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 1,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 23091,
+  "outputTokens": 2972
+ },
+ "seconds": 15.55,
+ "trace": "results/linkup-v2/low/traces/20261220-201307-947865",
+ "error": null
+}

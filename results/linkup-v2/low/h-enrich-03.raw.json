@@ -1,0 +1,310 @@
+{
+ "id": "20261220-201459-67c600",
+ "query": "For each company, find the name of its chief executive and the city of its head office.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Confirmed: HSBC Holdings plc is led by Group Chief Executive Georges Elhedery, and its head office is in London. British American Tobacco p.l.c.'s chief executive is Tadeu Marroco, but its head office city (London) is only supported by one unofficial source, so it is uncertain. Informa plc's head office is confirmed in London, but its chief executive Stephen Carter rests on one unofficial source, so that is uncertain. SEGRO plc is led by David Sleath with its head office in London, and Anglo American plc is led by Duncan Wanblad with its head office in London. For National Grid plc, the head office is confirmed in London, but the chief executive Zoë Yujnovich is uncertain because the support is undated or older than 12 months, so it may no longer be current.",
+  "structured": {
+   "rows": [
+    {
+     "company": "HSBC",
+     "chief_executive": "Georges Elhedery",
+     "head_office_city": "London"
+    },
+    {
+     "company": "British American Tobacco",
+     "chief_executive": "Tadeu Marroco",
+     "head_office_city": "London"
+    },
+    {
+     "company": "Informa",
+     "chief_executive": "Stephen Carter",
+     "head_office_city": "London"
+    },
+    {
+     "company": "Segro",
+     "chief_executive": "David Sleath",
+     "head_office_city": "London"
+    },
+    {
+     "company": "Anglo American",
+     "chief_executive": "Duncan Wanblad",
+     "head_office_city": "London"
+    },
+    {
+     "company": "National Grid",
+     "chief_executive": "Zoë Yujnovich",
+     "head_office_city": "London"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[4].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[5].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].chief_executive",
+    "citations": [
+     {
+      "url": "https://en.wikipedia.org/wiki/HSBC",
+      "title": "HSBC - Wikipedia",
+      "published": "2026-03-12",
+      "quote": "Group Chief Executive: Georges Elhedery (September 2024 to present)"
+     },
+     {
+      "url": "https://stockanalysis.com/stocks/hsbc/company/",
+      "title": "HSBC Holdings (HSBC) Company Profile &amp; Description",
+      "published": null,
+      "quote": "| CEO | Georges Bahjat Elhedery |"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[0].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.hsbc.com/contact-us",
+      "title": "Contact us and FAQs | Who we are| HSBC Holdings plc",
+      "published": null,
+      "quote": "London E14 5HQ"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].chief_executive",
+    "citations": [
+     {
+      "url": "https://tickervision.com/stocks/BTI",
+      "title": "BTI Stock Price, Key Metrics and Analysis — British American Tobacco p.l.c.",
+      "published": "2026-12-16",
+      "quote": "Tadeu Marroco serves as Chief Executive, a role he took up in May 2023 after joining the group in 1992 and holding several regional and finance leadership positions."
+     },
+     {
+      "url": "https://www.ticker.app/lse/BATS/rns/2026-12-03/DirectorPDMR-Shareholding/7918F",
+      "title": "Director/PDMR Shareholding - British American Tobacco plc | Ticker",
+      "published": "2026-12-03",
+      "quote": "On 2 December 2026, seven persons discharging managerial responsibilities (PDMRs) at British American Tobacco p.l.c.—including Chief Executive Tadeu Marroco and Chief Operating Officer Johan Vandermeulen—purchased ordinary 25p shares through the company's Partnership Share Scheme on the London Stock Exchange."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].head_office_city",
+    "citations": [
+     {
+      "url": "https://graphiq.ai/dossier/british-american-tobacco",
+      "title": "British American Tobacco Headquarters &amp; Office Locations | GraphIQ.ai",
+      "published": "2026-11-28",
+      "quote": "British American Tobacco's main headquarters office is in London, England, United Kingdom."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[2].chief_executive",
+    "citations": [
+     {
+      "url": "https://simplywall.st/stocks/gb/media/lse-inf/informa-shares/management",
+      "title": "Informa plc (INF) Leadership & Management Team Analysis - Simply Wall St",
+      "published": "2026-10-01",
+      "quote": "Informa's CEO is Stephen Carter, appointed in Sep 2013, has a tenure of 13.17 years."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[2].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.zoominfo.com/hq/informa-plc-office-address/48204092",
+      "title": "Where is Informa Headquarters? Main Office Address and Global Locations",
+      "published": null,
+      "quote": "The headquarters of Informa PLC is located at 5 Howick Pl, London, Greater London, United Kingdom."
+     },
+     {
+      "url": "https://stockanalysis.com/quote/lon/INF/company/",
+      "title": "Informa (LON:INF) Company Profile &amp; Description",
+      "published": null,
+      "quote": "Informa plc was founded in 1998 and is headquartered in London, the United Kingdom."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].chief_executive",
+    "citations": [
+     {
+      "url": "https://au.marketscreener.com/news/segro-ceo-defends-growth-plan-amid-prologis-takeover-bid-ce7f5edfdc88f023",
+      "title": "Segro CEO defends growth plan amid ProLogis takeover bid | MarketScreener Australia",
+      "published": "2026-07-12",
+      "quote": "Segro PLC Chief Executive David Sleath has vowed to remain at the helm of the warehouse and data centre developer as he fights off a GBP12.6 billion hostile takeover approach from US rival ProLogis Inc, according to an interview with The Sunday Times."
+     },
+     {
+      "url": "https://de.marketscreener.com/kurs/aktie/SEGRO-PLC-4007239/",
+      "title": "SEGRO plc Aktie (A0N9B0) - Kurs London S.E. - MarketScreener Deutschland",
+      "published": null,
+      "quote": "| [David Sleath](/insider/DAVID-SLEATH-A03YC1/ \"David Sleath CEO SEGRO plc\") CEO | Vorstandsvorsitzender | 65 | 28.04.2011 |"
+     },
+     {
+      "url": "https://stockanalysis.com/quote/lon/SGRO/company/",
+      "title": "SEGRO (LON:SGRO) Company Profile &amp; Description",
+      "published": null,
+      "quote": "| CEO | David John Sleath |"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].head_office_city",
+    "citations": [
+     {
+      "url": "https://grokipedia.com/page/Segro",
+      "title": "Segro — Grokipedia",
+      "published": null,
+      "quote": "The company is headquartered at 1 New Burlington Place in London, England, United Kingdom.[12]"
+     },
+     {
+      "url": "https://www.globaldata.com/company-profile/segro-plc/locations/",
+      "title": "SEGRO Plc Locations - Headquarters &amp; Offices &#x2013; GlobalData - GlobalData",
+      "published": null,
+      "quote": "1 New Burlington Place, London, England, W1S2HR"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[4].chief_executive",
+    "citations": [
+     {
+      "url": "https://kalkine.co.uk/news/announcements/anglo-american-plc-directors-and-pdmrs-acquire-shares-at-3380-under-hmrc-approved-share-incentive-plan",
+      "title": "Anglo American PLC Directors and PDMRs Acquire Shares at £33.80 Under HMRC-Approved Share Incentive Plan",
+      "published": "2026-12-15",
+      "quote": "The disclosure covers senior figures including Chief Executive Officer Duncan Wanblad and Chief Financial Officer John Heasley, alongside six other named PDMRs across the group."
+     },
+     {
+      "url": "https://www.globaldata.com/company-profile/anglo-american-plc/executives/",
+      "title": "Anglo American Plc Executive & Employee Information - GlobalData",
+      "published": null,
+      "quote": "Mr. Duncan Wanblad has been the Chief Executive Officer and a Director of the company since 2022."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[4].head_office_city",
+    "citations": [
+     {
+      "url": "https://contactsdetails.co.uk/mining/anglo-american-plc-contact-details/",
+      "title": "Anglo American plc Headquarters Address, Phone Number, Email Address",
+      "published": "2025-11-16",
+      "quote": "Head Office Anglo American plc 17 Charterhouse Street London EC1N 6RA United Kingdom Telephone: +44 (0) 20 7968 8888"
+     },
+     {
+      "url": "https://www.otcmarkets.com/stock/AAUKF/profile",
+      "title": "AAUKF - Anglo American plc | Company Profile | OTC Markets",
+      "published": null,
+      "quote": "Anglo American PLC corporate headquarters is located at 17 Charterhouse Street, London, EC1N 6RA"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[5].chief_executive",
+    "citations": [
+     {
+      "url": "https://ceoinsider.com/company/national-grid-plc",
+      "title": "National Grid plc (NGG) · CEOInsider",
+      "published": null,
+      "quote": "Recent coverage has focused on National Grid's leadership transition, with John Pettigrew stepping down as chief executive to be replaced by Zoë Yujnovich, a former Shell executive"
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months; other values seen: Zoë Yujnovich"
+   },
+   {
+    "field": "rows[5].head_office_city",
+    "citations": [
+     {
+      "url": "https://uk.investing.com/equities/national-grid",
+      "title": "National Grid Share Price | LON: NG. - Investing.com UK",
+      "published": null,
+      "quote": "National Grid plc's corporate head office is at 1-3 Strand, London, England, with major operational offices in Warwick, UK, and Waltham, Massachusetts."
+     },
+     {
+      "url": "https://www.globaldata.com/company-profile/national-grid-plc/locations/",
+      "title": "National Grid Plc Locations - Headquarters &amp; Offices &#x2013; GlobalData - GlobalData",
+      "published": null,
+      "quote": "1-3 Strand, London, England, WC2N5EH"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.020468,
+  "linkup": 0.015,
+  "model": 0.005468
+ },
+ "usage": {
+  "searches": 3,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 26487,
+  "outputTokens": 5638
+ },
+ "seconds": 21.93,
+ "trace": "results/linkup-v2/low/traces/20261220-201459-67c600",
+ "error": null
+}

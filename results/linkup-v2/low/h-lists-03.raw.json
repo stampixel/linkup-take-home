@@ -1,0 +1,226 @@
+{
+ "id": "20261220-201356-03d7f1",
+ "query": "List every release of Go 1.27 published up to 20 December 2026 (go1.27.0 and all of its minor revisions; exclude betas and release candidates), with the release date of each.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Confirmed: go1.27.4, released 2026-11-10, is a Go 1.27 release published by 20 December 2026. The checks found only one unofficial source each for go1.27.0 (2026-08-19), go1.27.1 (2026-09-01), go1.27.2 (2026-10-08), go1.27.3 (2026-10-19), and go1.27.5 (2026-12-08), so these dates are medium confidence and not confirmed. The list is therefore complete only if those unofficial dates are accurate.",
+  "structured": {
+   "releases": [
+    {
+     "version": "go1.27.0",
+     "release_date": "2026-08-19"
+    },
+    {
+     "version": "go1.27.1",
+     "release_date": "2026-09-01"
+    },
+    {
+     "version": "go1.27.2",
+     "release_date": "2026-10-08"
+    },
+    {
+     "version": "go1.27.3",
+     "release_date": "2026-10-19"
+    },
+    {
+     "version": "go1.27.4",
+     "release_date": "2026-11-10"
+    },
+    {
+     "version": "go1.27.5",
+     "release_date": "2026-12-08"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "releases[0].version",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language",
+      "published": "2026-08-19",
+      "quote": "## go1.27.0 (released 2026-08-19)"
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[0].release_date",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language",
+      "published": "2026-08-19",
+      "quote": "## go1.27.0 (released 2026-08-19)"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[1].version",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language",
+      "published": "2026-09-01",
+      "quote": "go1.27.1 (released 2026-09-01) includes fixes to cgo, the compiler, the runtime, the go fix command, and the database/sql, debug/elf, encoding/json…"
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[1].release_date",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language",
+      "published": "2026-09-01",
+      "quote": "go1.27.1 (released 2026-09-01) includes fixes to cgo, the compiler, the runtime, the go fix command, and the database/sql, debug/elf, encoding/json…"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[2].version",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language",
+      "published": "2026-09-01",
+      "quote": "go1.27.2 (released 2026-10-08) includes security fixes to the go command, and the crypto/tls, html/template, net/http, net/textproto, and os packages, as well as bug fixes to the compiler, the linker, the runtime, the cover tool, the go fix command, vet, and the compress/flate, crypto/mlkem, encoding/json, encoding/json/v2, net/http, and os packages."
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[2].release_date",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language",
+      "published": "2026-09-01",
+      "quote": "go1.27.2 (released 2026-10-08) includes security fixes to the go command, and the crypto/tls, html/template, net/http, net/textproto, and os packages, as well as bug fixes to the compiler, the linker, the runtime, the cover tool, the go fix command, vet, and the compress/flate, crypto/mlkem, encoding/json, encoding/json/v2, net/http, and os packages."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[3].version",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language",
+      "published": "2026-09-01",
+      "quote": "go1.27.3 (released 2026-10-19) includes security fixes to the crypto/x509 package."
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[3].release_date",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language",
+      "published": "2026-09-01",
+      "quote": "go1.27.3 (released 2026-10-19) includes security fixes to the crypto/x509 package."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "releases[4].version",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language",
+      "published": "2026-08-19",
+      "quote": "go1.27.4 (released 2026-11-10)"
+     },
+     {
+      "url": "https://stevenpg.com/references/go-version-guide/",
+      "title": "Go Version Guide | Coding Steve",
+      "published": "2026-06-26",
+      "quote": "A larger security batch followed:**go1.27.4**and**go1.26.11**(November 10, 2026) together fix 12 vulnerabilities, including an HTTP/1 server crash reachable through`MaxBytesReader`(CVE-2026-97054) and a cluster of`cgo`build-flag issues that can lead to arbitrary code execution or file writes at build or link time (CVE-2026-97033 through CVE-2026-97036)."
+     }
+    ],
+    "confidence": "high",
+    "note": "found by discovery; qualifies: yes (high)"
+   },
+   {
+    "field": "releases[4].release_date",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language",
+      "published": "2026-08-19",
+      "quote": "go1.27.4 (released 2026-11-10)"
+     },
+     {
+      "url": "https://stevenpg.com/references/go-version-guide/",
+      "title": "Go Version Guide | Coding Steve",
+      "published": "2026-06-26",
+      "quote": "A larger security batch followed:**go1.27.4**and**go1.26.11**(November 10, 2026) together fix 12 vulnerabilities, including an HTTP/1 server crash reachable through`MaxBytesReader`(CVE-2026-97054) and a cluster of`cgo`build-flag issues that can lead to arbitrary code execution or file writes at build or link time (CVE-2026-97033 through CVE-2026-97036)."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "releases[5].version",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language",
+      "published": "2026-09-01",
+      "quote": "go1.27.5 (released 2026-12-08) includes security fixes to the encoding/json, encoding/json/v2, mime, mime/multipart, and net/http packages, as well as bug fixes to cgo, the go command, the compiler, the runtime, and the crypto/fips140, crypto/tls, encoding/json, net, net/http, and time packages."
+     }
+    ],
+    "confidence": "medium",
+    "note": "found by discovery; qualifies: yes (medium)"
+   },
+   {
+    "field": "releases[5].release_date",
+    "citations": [
+     {
+      "url": "https://go.dev/doc/devel/release",
+      "title": "Release History - The Go Programming Language",
+      "published": "2026-09-01",
+      "quote": "go1.27.5 (released 2026-12-08) includes security fixes to the encoding/json, encoding/json/v2, mime, mime/multipart, and net/http packages, as well as bug fixes to cgo, the go command, the compiler, the runtime, and the crypto/fips140, crypto/tls, encoding/json, net, net/http, and time packages."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.01171,
+  "linkup": 0.006,
+  "model": 0.00571
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 1,
+  "rounds": 1,
+  "modelCalls": 6,
+  "inputTokens": 33510,
+  "outputTokens": 4718
+ },
+ "seconds": 21.87,
+ "trace": "results/linkup-v2/low/traces/20261220-201356-03d7f1",
+ "error": null
+}

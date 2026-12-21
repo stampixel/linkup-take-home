@@ -1,0 +1,95 @@
+{
+ "id": "agent_run_e4b3e0bc66014d0d99e9de3e736ce7b4",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Bechtle AG is registered with the Amtsgericht Stuttgart under HRB 108581, with its registered seat in Neckarsulm.",
+  "grounding": [
+   {
+    "field": "structured.register_court",
+    "citations": [
+     {
+      "url": "https://reports.bechtle.com/geschaeftsbericht/2025/konzernabschluss/konzern-anhang/allgemeine-angaben.html",
+      "title": "I. Allgemeine Angaben – Bechtle Geschäftsbericht 2025"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.register_number",
+    "citations": [
+     {
+      "url": "https://reports.bechtle.com/geschaeftsbericht/2025/konzernabschluss/konzern-anhang/allgemeine-angaben.html",
+      "title": "I. Allgemeine Angaben – Bechtle Geschäftsbericht 2025"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.seat_city",
+    "citations": [
+     {
+      "url": "https://www.bechtle.com/dam/jcr:542dbd6d-ae35-4cec-bfa0-66c64f3e901b/bechtle-ag-einzelabschluss-ohne-anteilsbesitz.pdf",
+      "title": "Bechtle AG Jahresabschluss 2025"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "seat_city": "Neckarsulm",
+   "register_court": "Amtsgericht Stuttgart",
+   "register_number": "HRB 108581"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "For the German company Bechtle AG (the listed holding company): which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "register_court",
+    "register_number",
+    "seat_city"
+   ],
+   "properties": {
+    "seat_city": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "register_court": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "register_number": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "for example HRB 12345"
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T01:16:24.745Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T01:16:41.299Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

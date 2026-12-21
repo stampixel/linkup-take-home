@@ -1,0 +1,63 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-filings-03",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 4130000000.0,
+  "net_income_usd": 1790000000.0,
+  "fiscal_quarter_end": "2026-09-30"
+ },
+ "text": "Kimberly-Clark's total net sales (revenue) for its most recent quarter reported on or before 30 November 2026 were $4.13 billion, and its GAAP net income attributable to the company was $1.79 billion. The quarter's end date is unconfirmed: the only source found gives 2026-09-30, but it is unofficial and medium confidence, so the quarter identification itself is uncertain.",
+ "fields": {
+  "revenue_usd": {
+   "value": 4130000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://kalkine.com/news/consumer/breaking-down-the-third-quarter-2026-results-of-kimberly-clark-nasdaqkmb-an-undervalued-growth-stock",
+    "https://www.rttnews.com/3710638/kimberly-clark-q3-profit-surges-reaffirms-fy26-outlook.aspx"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 1790000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://www.rttnews.com/3710638/kimberly-clark-q3-profit-surges-reaffirms-fy26-outlook.aspx",
+    "https://quartr.com/events/kimberly-clark-corporation-kmb-q3-2026_3sF7u4A9"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-09-30",
+   "confidence": "medium",
+   "citations": [
+    "https://walnutinvest.com/stocks/kmb/earnings"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.006932,
+ "seconds": 7.32,
+ "raw_path": "results/linkup-v2/low/h-filings-03.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201336-497c82",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 13591,
+   "outputTokens": 1145
+  },
+  "cost_split": {
+   "total": 0.006932,
+   "linkup": 0.005,
+   "model": 0.001932
+  },
+  "agent_status": "completed"
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-lists-08",
+ "status": "completed",
+ "structured": {
+  "laureates": [
+   {
+    "name": "Tsutomu Miyasaka",
+    "field": "Advanced Technology, Electronics"
+   },
+   {
+    "name": "Farooq Azam",
+    "field": "Basic Sciences"
+   },
+   {
+    "name": "Laurie Anderson",
+    "field": "Arts and Philosophy (Music)"
+   }
+  ]
+ },
+ "text": "Three 2026 Kyoto Prize laureates are confirmed by the checks: Tsutomu Miyasaka, Farooq Azam, and Laurie Anderson. Their fields are not confirmed: Miyasaka's field was reported as Advanced Technology, Electronics, Azam's as Basic Sciences, and Anderson's as Arts and Philosophy (Music), each from one unofficial source with medium confidence. The list may not be complete, since the facts provided do not establish every laureate of the 2026 prize.",
+ "fields": {
+  "laureates[0].name": {
+   "value": "Tsutomu Miyasaka",
+   "confidence": "high",
+   "citations": [
+    "https://www.kyotoprize.org/en/260619"
+   ],
+   "granularity": "field"
+  },
+  "laureates[0].field": {
+   "value": "Advanced Technology, Electronics",
+   "confidence": "medium",
+   "citations": [
+    "https://www.kyotoprize.org/en/laureates-yearly"
+   ],
+   "granularity": "field"
+  },
+  "laureates[1].name": {
+   "value": "Farooq Azam",
+   "confidence": "high",
+   "citations": [
+    "https://www.kyotoprize.org/en/laureates/",
+    "https://www.kyotoprize.ox.ac.uk/"
+   ],
+   "granularity": "field"
+  },
+  "laureates[1].field": {
+   "value": "Basic Sciences",
+   "confidence": "medium",
+   "citations": [
+    "https://www.kyotoprize.ox.ac.uk/"
+   ],
+   "granularity": "field"
+  },
+  "laureates[2].name": {
+   "value": "Laurie Anderson",
+   "confidence": "high",
+   "citations": [
+    "https://www.kyotoprize.org/en/260619",
+    "https://www.kyotoprize.ox.ac.uk/"
+   ],
+   "granularity": "field"
+  },
+  "laureates[2].field": {
+   "value": "Arts and Philosophy (Music)",
+   "confidence": "medium",
+   "citations": [
+    "https://www.europesays.com/japan/43693/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.018293,
+ "seconds": 29.01,
+ "raw_path": "results/linkup-v2/low/h-lists-08.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201431-8ad74b",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 2,
+   "rounds": 2,
+   "modelCalls": 8,
+   "inputTokens": 47189,
+   "outputTokens": 3148
+  },
+  "cost_split": {
+   "total": 0.018293,
+   "linkup": 0.012,
+   "model": 0.006293
+  },
+  "agent_status": "completed"
+ }
+}

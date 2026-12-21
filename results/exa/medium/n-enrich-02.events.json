@@ -1,0 +1,1866 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_acee754b94dd495a8e5b8360e2a34239",
+   "status": "queued",
+   "createdAt": "2026-12-21T01:17:13.261Z"
+  },
+  "t": 0.264
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_acee754b94dd495a8e5b8360e2a34239",
+   "status": "running"
+  },
+  "t": 0.264
+ },
+ {
+  "event": "agent_run.list_items.schema",
+  "data": {
+   "schema": {
+    "type": "object",
+    "required": [
+     "company"
+    ],
+    "properties": {
+     "company": {
+      "type": "string"
+     },
+     "chief_executive": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "head_office_city": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    },
+    "additionalProperties": false
+   },
+   "arrayPath": [
+    "rows"
+   ],
+   "schemaVersion": 1
+  },
+  "t": 2.883
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_acee754b94dd495a8e5b8360e2a34239_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "bdf0e707-f74d-43d1-bc5d-bc98afde9b92",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_acee754b94dd495a8e5b8360e2a34239",
+   "output_index": 0
+  },
+  "t": 8.861
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_acee754b94dd495a8e5b8360e2a34239_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_acee754b94dd495a8e5b8360e2a34239",
+   "output_index": 0
+  },
+  "t": 8.861
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://croda.com/",
+    "title": "Croda",
+    "callId": "bdf0e707-f74d-43d1-bc5d-bc98afde9b92"
+   }
+  },
+  "t": 8.861
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://exa.ai/library/organization/y6nkpjwxfb8",
+    "title": "Croda International Public Limited Company",
+    "callId": "bdf0e707-f74d-43d1-bc5d-bc98afde9b92"
+   }
+  },
+  "t": 8.861
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://celanese.com/",
+    "title": "Celanese",
+    "callId": "bdf0e707-f74d-43d1-bc5d-bc98afde9b92"
+   }
+  },
+  "t": 8.861
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://clarins.co.uk/",
+    "title": "Groupe Clarins",
+    "callId": "bdf0e707-f74d-43d1-bc5d-bc98afde9b92"
+   }
+  },
+  "t": 8.861
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://imcdgroup.com/",
+    "title": "IMCD Group",
+    "callId": "bdf0e707-f74d-43d1-bc5d-bc98afde9b92"
+   }
+  },
+  "t": 8.861
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://ihgplc.com/",
+    "title": "IHG Hotels & Resorts",
+    "callId": "bdf0e707-f74d-43d1-bc5d-bc98afde9b92"
+   }
+  },
+  "t": 8.861
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://ichotelsgroup.com/",
+    "title": "Crowne Plaza Shanghai Pudong",
+    "callId": "bdf0e707-f74d-43d1-bc5d-bc98afde9b92"
+   }
+  },
+  "t": 8.861
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://iberostar.com/",
+    "title": "Iberostar Hotels & Resorts",
+    "callId": "bdf0e707-f74d-43d1-bc5d-bc98afde9b92"
+   }
+  },
+  "t": 8.861
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://ihg.com/london-united-kingdom",
+    "title": "Crowne Plaza London - Shoreditch",
+    "callId": "bdf0e707-f74d-43d1-bc5d-bc98afde9b92"
+   }
+  },
+  "t": 8.861
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://anaihghotels.co.jp/",
+    "title": "Intercontinental Strings Hotel Tokyo",
+    "callId": "bdf0e707-f74d-43d1-bc5d-bc98afde9b92"
+   }
+  },
+  "t": 8.861
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "bdf0e707-f74d-43d1-bc5d-bc98afde9b92"
+  },
+  "t": 8.861
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for six UK companies’ leadership and headquarters",
+   "tool": "search",
+   "callId": "bdf0e707-f74d-43d1-bc5d-bc98afde9b92"
+  },
+  "t": 8.861
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:croda",
+   "item": {
+    "company": "Croda",
+    "chief_executive": "Steve Foots",
+    "head_office_city": "Snaith"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "Croda",
+     "workforce": {
+      "total": 3138
+     },
+     "financials": {
+      "fundingTotal": 20900427,
+      "fundingLatestRound": {
+       "date": "2022-03-31",
+       "name": "GRANT",
+       "amount": 20900427
+      }
+     },
+     "webTraffic": {
+      "countryRank": 178120,
+      "visitsMonthly": 29848
+     },
+     "description": "Since 1925 we have been the name behind sustainable, high-performance ingredients and technologies in some of the world’s most successful brands: creating, making and selling speciality chemicals that are relied on by industries and consumers everywhere. \n\nWe are a FTSE 100 company with over 5,900 passionate and innovative employees, working across manufacturing sites and offices around the world with a shared Purpose to use Smart science to improve lives™. As part of this Purpose, and with around two thirds of our organic raw materials already from bio-based sources, we have committed to be the most sustainable supplier of innovative ingredients, becoming Climate, Nature and People Positive by 2030.",
+     "foundedYear": 1925,
+     "headquarters": {
+      "city": "Snaith",
+      "country": "United Kingdom"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://croda.com/",
+     "title": "Croda"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 8.861
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 1
+  },
+  "t": 8.861
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:celanese",
+   "item": {
+    "company": "Celanese",
+    "chief_executive": null,
+    "head_office_city": "Irving"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "Celanese",
+     "workforce": {
+      "total": 6981
+     },
+     "financials": {
+      "fundingTotal": 13650235904,
+      "revenueAnnual": 9544000000,
+      "fundingLatestRound": {
+       "date": "2025-12-01",
+       "name": "POST_IPO_DEBT",
+       "amount": 1400000000
+      }
+     },
+     "webTraffic": {
+      "countryRank": 117060,
+      "visitsMonthly": 67486
+     },
+     "description": "Celanese is a global leader in chemistry, producing specialty material solutions used across most major industries and consumer applications. Our businesses use our chemistry, technology and commercial expertise to create value for our customers, employees and shareholders. We are committed to sustainability by responsibly managing the materials we create for their entire lifecycle and are growing our portfolio of sustainable products to meet increasing customer and societal demand. We strive to make a positive impact in our communities and to foster inclusivity across our teams. Celanese is a Fortune 500 company that employs more than 11,000 employees worldwide with 2025 net sales of $9.5 billion.\n\nFor more information, visit www.celanese.com.\n\nFor Celanese product news about our Engineered Materials offerings, follow @CelaneseEngineeredMaterials on LinkedIn.",
+     "foundedYear": 1912,
+     "headquarters": {
+      "city": "Irving",
+      "country": "United States"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://celanese.com/",
+     "title": "Celanese"
+    }
+   ],
+   "listItemId": 2,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 8.861
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 2
+  },
+  "t": 8.861
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:groupe clarins",
+   "item": {
+    "company": "Groupe Clarins",
+    "chief_executive": null,
+    "head_office_city": null
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "Groupe Clarins",
+     "workforce": {
+      "total": 6454
+     },
+     "financials": {
+      "revenueAnnual": 193400000
+     },
+     "webTraffic": {
+      "visitsMonthly": 23333
+     },
+     "description": "Groupe Clarins is a trusted family owned beauty company. We are proud of our culture, which combines an entrepreneurial spirit, agility and curiosity. We value the contribution of our talented employees all around the world and anticipate the long-term impact of our decisions to promote responsible beauty. With strong brands offering distinctive high-quality products and services, our purpose is “making life more beautiful, passing on a more beautiful planet”. We are proudly B Corp Certified.",
+     "foundedYear": 1954,
+     "headquarters": {
+      "city": "Paris",
+      "country": "France"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://clarins.co.uk/",
+     "title": "Groupe Clarins"
+    }
+   ],
+   "listItemId": 3,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 8.861
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 3
+  },
+  "t": 8.861
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:imcd group",
+   "item": {
+    "company": "IMCD Group",
+    "chief_executive": null,
+    "head_office_city": "Rotterdam"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "IMCD Group",
+     "workforce": {
+      "total": 4143
+     },
+     "financials": {
+      "fundingTotal": 870986838,
+      "fundingLatestRound": {
+       "date": "2024-11-13",
+       "name": "POST_IPO_EQUITY",
+       "amount": 316976970
+      }
+     },
+     "webTraffic": {
+      "countryRank": 774836,
+      "visitsMonthly": 24042
+     },
+     "description": "IMCD is a global leader in the distribution and formulation of speciality chemicals and ingredients, providing solutions to its partners. \n\nAcross eight Business Groups*, its market specialists collaborate with suppliers and customers to help co-formulate solutions that embrace industry trends. With a global presence across EMEA, Asia-Pacific and the Americas, IMCD offers a range of comprehensive product portfolios. \n\nListed at Euronext, Amsterdam (IMCD), IMCD realised revenues of EUR 4,779 million in 2025 with over 5,246 professionals in over 60 countries on six continents. IMCD's dedicated technical and commercial experts work in close partnership to tailor best-in-class solutions for around 60,000 customers and a diverse range of world-class suppliers. \n\nFor you, and for us, we are creating a world of opportunity. \n\n*Our business groups are Home Care I&I, Beauty & Personal Care, Food & Nutrition, Advanced Materials, Coatings & Construction, Pharmaceuticals, Lubricants & Energy and Industrial Solutions.",
+     "foundedYear": 1995,
+     "headquarters": {
+      "city": "Rotterdam",
+      "country": "Netherlands"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://imcdgroup.com/",
+     "title": "IMCD Group"
+    }
+   ],
+   "listItemId": 4,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 8.861
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 4
+  },
+  "t": 8.861
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:ihg hotels resorts",
+   "item": {
+    "company": "IHG Hotels & Resorts",
+    "chief_executive": "Elie W. Maalouf",
+    "head_office_city": "Windsor"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "IHG Hotels & Resorts",
+     "workforce": {
+      "total": 27849
+     },
+     "financials": {
+      "revenueAnnual": 5189000000,
+      "fundingLatestRound": {
+       "date": "2026-09-01",
+       "name": "POST_IPO_DEBT"
+      }
+     },
+     "webTraffic": {
+      "countryRank": 381447,
+      "visitsMonthly": 112722
+     },
+     "description": "IHG Hotels & Resorts [LON:IHG, NYSE:IHG (ADRs)] is a global hospitality company, with a purpose to provide True Hospitality for Good.\n\nWith a family of 21 hotel brands and IHG One Rewards, one of the world's largest hotel loyalty programmes with over 160 million members, IHG has more than one million rooms across 7,000 hotels in over 100 countries, and a development pipeline of a further 2,400 properties.\n\nLuxury & Lifestyle: Six Senses, Regent, InterContinental, Vignette Collection, Kimpton, Hotel Indigo\nPremium: Noted Collection, voco, Ruby HUALUXE, Crowne Plaza, EVEN\nEssentials: Holiday Inn Express, Holiday Inn, Garner, avid \nSuites: Atwell Suites, Staybridge Suites, Holiday Inn Club Vacations, Candlewood Suites\nExclusive Partners: Iberostar Beachfront Resorts\n\nInterContinental Hotels Group PLC is the Group's holding company and is incorporated and registered in England and Wales. Approximately 400,000 people work across IHG's hotels and corporate offices globally.\n\nVisit us online for more about our hotels and reservations and IHG One Rewards. To download the IHG One Rewards app, visit the Apple App or Google Play stores.",
+     "foundedYear": 2003,
+     "headquarters": {
+      "city": "Windsor",
+      "country": "United Kingdom"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://ihgplc.com/",
+     "title": "IHG Hotels & Resorts"
+    }
+   ],
+   "listItemId": 5,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 8.862
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 5
+  },
+  "t": 8.862
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:iberostar hotels resorts",
+   "item": {
+    "company": "Iberostar Hotels & Resorts",
+    "chief_executive": "Sabina Fluxà",
+    "head_office_city": "Palma de Mallorca"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "company",
+    "properties": {
+     "name": "Iberostar Hotels & Resorts",
+     "workforce": {
+      "total": 8542
+     },
+     "financials": {
+      "revenueAnnual": 17000000
+     },
+     "description": "For over 70 years, we have redefined the art of all-inclusive hospitality, setting the benchmark for quality and responsible tourism. With 80 hotels across 13 countries, we are more than a collection of resorts—we are a gateway to some of the world’s most stunning beachfront destinations.\nEvery detail, from the thoughtfully designed spaces to our honest cuisine and exceptional service, is crafted with one purpose: to create happy and memorable vacation experiences for our guests.\nBut what truly sets us apart is our deep-rooted commitment to promoting a responsible tourism model. We believe that taking care of our guests goes hand in hand with taking care of the environment, local communities and our people.\nWith over 36,000 passionate team members, we bring hospitality to life through the values that define us: a love for what we do, an unwavering dedication to excellence, and a promise to protect the destinations we call home.\nAt Iberostar, every stay is more than a getaway—it’s an invitation to experience the world with care, with purpose, and with heart.\nCheck our Life at Iberostar page and our career site and start your career journey with us!\n\n\n*Iberostar Beachfront Resorts brand excludes Iberostar’s interests in Cuba",
+     "foundedYear": 1956,
+     "headquarters": {
+      "city": "Palma de Mallorca",
+      "country": "Spain"
+     }
+    }
+   },
+   "sources": [
+    {
+     "url": "https://iberostar.com/",
+     "title": "Iberostar Hotels & Resorts"
+    }
+   ],
+   "listItemId": 6,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 8.862
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 6
+  },
+  "t": 8.862
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_acee754b94dd495a8e5b8360e2a34239_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "d0dd5caf-725b-4477-a36c-cf5b60b94109",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_acee754b94dd495a8e5b8360e2a34239",
+   "output_index": 1
+  },
+  "t": 13.67
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_acee754b94dd495a8e5b8360e2a34239_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_acee754b94dd495a8e5b8360e2a34239",
+   "output_index": 1
+  },
+  "t": 13.67
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_acee754b94dd495a8e5b8360e2a34239_2",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "a417ff64-b065-4719-bf51-dbff3466141c",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_acee754b94dd495a8e5b8360e2a34239",
+   "output_index": 2
+  },
+  "t": 13.67
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_acee754b94dd495a8e5b8360e2a34239_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_acee754b94dd495a8e5b8360e2a34239",
+   "output_index": 2
+  },
+  "t": 13.671
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_acee754b94dd495a8e5b8360e2a34239_3",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "cdfd797c-a7e5-43c6-be97-b832d7c26d79",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_acee754b94dd495a8e5b8360e2a34239",
+   "output_index": 3
+  },
+  "t": 13.671
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_acee754b94dd495a8e5b8360e2a34239_3",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_acee754b94dd495a8e5b8360e2a34239",
+   "output_index": 3
+  },
+  "t": 13.671
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.croda.com/en-gb/about-us/where-we-operate/emea/united-kingdom",
+    "title": "United Kingdom | Croda",
+    "callId": "d0dd5caf-725b-4477-a36c-cf5b60b94109"
+   }
+  },
+  "t": 13.671
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.croda.com/en-gb/about-us/leadership",
+    "title": "Leadership | Croda",
+    "callId": "d0dd5caf-725b-4477-a36c-cf5b60b94109"
+   }
+  },
+  "t": 13.671
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.croda.com/mediaassets/files/corporate/annual-report-2025/cro054-sustainability-progress-statement.pdf?hash=55ECDB4CE739BBCECF957B624190064C&la=en-GB",
+    "title": "Black Sun Template",
+    "callId": "d0dd5caf-725b-4477-a36c-cf5b60b94109"
+   }
+  },
+  "t": 13.671
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.croda.com/en-gb/terms-and-conditions",
+    "title": "Terms and conditions | Croda",
+    "callId": "d0dd5caf-725b-4477-a36c-cf5b60b94109"
+   }
+  },
+  "t": 13.671
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.croda.com/mediaassets/files/corporate/reporting-hub-2024/annual-report/cro047-nom-final.pdf?hash=0239B24A4961F852897DD4DD1AE40777&la=en-GB",
+    "title": "Black Sun Template",
+    "callId": "d0dd5caf-725b-4477-a36c-cf5b60b94109"
+   }
+  },
+  "t": 13.671
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ihgplc.com/contact-us/regional-headquarters",
+    "title": "Regional headquarters - InterContinental Hotels Group PLC",
+    "callId": "d0dd5caf-725b-4477-a36c-cf5b60b94109"
+   }
+  },
+  "t": 13.671
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/pdf/Regional%20HQ/european-office-information%202024.pdf",
+    "title": "Europe",
+    "callId": "d0dd5caf-725b-4477-a36c-cf5b60b94109"
+   }
+  },
+  "t": 13.671
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2023/ihg-hotels-and-resorts-opens-global-headquarters-in-windsor",
+    "title": "IHG Hotels & Resorts opens global headquarters in Windsor - InterContinental Hotels Group PLC",
+    "callId": "d0dd5caf-725b-4477-a36c-cf5b60b94109"
+   }
+  },
+  "t": 13.671
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ihgplc.com/en/contact-us/company-secretariat",
+    "title": "Company Secretariat - InterContinental Hotels Group PLC",
+    "callId": "d0dd5caf-725b-4477-a36c-cf5b60b94109"
+   }
+  },
+  "t": 13.671
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/corporate-governance/uk-subsidiary-statements/2023/UKSUBS/IHG-Hotels-Ltd-2023.pdf",
+    "title": "IHG Hotels Limited",
+    "callId": "d0dd5caf-725b-4477-a36c-cf5b60b94109"
+   }
+  },
+  "t": 13.671
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.imiplc.com/media/akkbpub3/03_imi_nom_2026_v31.pdf",
+    "title": "Chair’s Letter to",
+    "callId": "a417ff64-b065-4719-bf51-dbff3466141c"
+   }
+  },
+  "t": 13.671
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.imiplc.com/media/1i2ddtki/imi_ar_2025.pdf",
+    "title": "A global leader in fluid and motion control",
+    "callId": "a417ff64-b065-4719-bf51-dbff3466141c"
+   }
+  },
+  "t": 13.671
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.imiplc.com/media/xwxh0o31/imi-ara-notice-of-agm-2025.pdf",
+    "title": "Chair’s Letter to",
+    "callId": "a417ff64-b065-4719-bf51-dbff3466141c"
+   }
+  },
+  "t": 13.671
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.imiplc.com/media/q1yp0rcu/imi-ara-notice-of-agm-2024.pdf",
+    "title": "Chair’s Letter to",
+    "callId": "a417ff64-b065-4719-bf51-dbff3466141c"
+   }
+  },
+  "t": 13.671
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.imiplc.com/media/m5imnyvu/imi-ara-notice-of-agm-2023.pdf",
+    "title": "Chair’s Letter to Shareholders",
+    "callId": "a417ff64-b065-4719-bf51-dbff3466141c"
+   }
+  },
+  "t": 13.671
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.balfourbeatty.com/about-us/leadership/",
+    "title": "Leadership",
+    "callId": "a417ff64-b065-4719-bf51-dbff3466141c"
+   }
+  },
+  "t": 13.671
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.balfourbeatty.com/contacts/corporate-contacts/",
+    "title": "Corporate Contacts",
+    "callId": "a417ff64-b065-4719-bf51-dbff3466141c"
+   }
+  },
+  "t": 13.671
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.balfourbeatty.com/media/mbpdohql/balfour-beatty-annual-general-meeting-2026.pdf",
+    "title": "Annual General",
+    "callId": "a417ff64-b065-4719-bf51-dbff3466141c"
+   }
+  },
+  "t": 13.671
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.balfourbeatty.com/media/0xpoapfo/260325_bby_ar24_nom.pdf",
+    "title": "Annual General",
+    "callId": "a417ff64-b065-4719-bf51-dbff3466141c"
+   }
+  },
+  "t": 13.671
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.balfourbeatty.com/media-centre/latest/balfour-beatty-2026-trading-update/",
+    "title": "Balfour Beatty 2026 Trading Update",
+    "callId": "a417ff64-b065-4719-bf51-dbff3466141c"
+   }
+  },
+  "t": 13.671
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.cocacolaep.com/assets/Global/Governance/Shareholder-Meetings/2026/Notice-of-2026-AGM.pdf",
+    "title": "NOTICE OF ANNUAL GENERAL MEETING 2026",
+    "callId": "cdfd797c-a7e5-43c6-be97-b832d7c26d79"
+   }
+  },
+  "t": 13.672
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.cocacolaep.com/contact/",
+    "title": "Contact Us - Coca-Cola Europacific Partners",
+    "callId": "cdfd797c-a7e5-43c6-be97-b832d7c26d79"
+   }
+  },
+  "t": 13.672
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://ir.cocacolaep.com/static-files/c395530b-571e-4560-927d-d671d53d2a51",
+    "callId": "cdfd797c-a7e5-43c6-be97-b832d7c26d79"
+   }
+  },
+  "t": 13.672
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://ir.cocacolaep.com/static-files/04dc7432-4424-42a7-8d3e-01f5c80481f0",
+    "callId": "cdfd797c-a7e5-43c6-be97-b832d7c26d79"
+   }
+  },
+  "t": 13.672
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://ir.cocacolaep.com/static-files/c6bd9711-b59b-4608-a146-3396b2431f03",
+    "callId": "cdfd797c-a7e5-43c6-be97-b832d7c26d79"
+   }
+  },
+  "t": 13.672
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sc.com/uk/about/",
+    "title": "About Us: Here for good | Standard Chartered",
+    "callId": "cdfd797c-a7e5-43c6-be97-b832d7c26d79"
+   }
+  },
+  "t": 13.672
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sc.com/en/uploads/sites/66/content/docs/standard-chartered-plc-q3-2026-results.pdf",
+    "title": "Q3 2026 Results Standard Chartered",
+    "callId": "cdfd797c-a7e5-43c6-be97-b832d7c26d79"
+   }
+  },
+  "t": 13.672
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sc.com/en/uploads/sites/66/content/docs/standard-chartered-plc-q1-2026-press-release.pdf",
+    "title": "Q1 2026 Press Release Standard Chartered",
+    "callId": "cdfd797c-a7e5-43c6-be97-b832d7c26d79"
+   }
+  },
+  "t": 13.672
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sc.com/en/people/bill-winters/",
+    "title": "Bill Winters, CBE | Standard Chartered",
+    "callId": "cdfd797c-a7e5-43c6-be97-b832d7c26d79"
+   }
+  },
+  "t": 13.672
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sc.com/en/press-release/our-principal-office-address-has-changed/",
+    "title": "Our principal office address has changed | Standard Chartered",
+    "callId": "cdfd797c-a7e5-43c6-be97-b832d7c26d79"
+   }
+  },
+  "t": 13.672
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching Croda and IHG leadership and offices",
+   "tool": "search",
+   "callId": "d0dd5caf-725b-4477-a36c-cf5b60b94109"
+  },
+  "t": 13.672
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_acee754b94dd495a8e5b8360e2a34239_4",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "000f845b-df0f-434c-b33d-c9613049fc72",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_acee754b94dd495a8e5b8360e2a34239",
+   "output_index": 4
+  },
+  "t": 19.093
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_acee754b94dd495a8e5b8360e2a34239_4",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_acee754b94dd495a8e5b8360e2a34239",
+   "output_index": 4
+  },
+  "t": 19.093
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ihgplc.com/en/about-us/our-leadership/executive-committee/elie-maalouf",
+    "title": "Elie Maalouf, Group CEO - InterContinental Hotels Group PLC",
+    "callId": "000f845b-df0f-434c-b33d-c9613049fc72"
+   }
+  },
+  "t": 19.093
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ihgplc.com/en/about-us/our-leadership/executive-committee",
+    "title": "Executive Committee - InterContinental Hotels Group PLC",
+    "callId": "000f845b-df0f-434c-b33d-c9613049fc72"
+   }
+  },
+  "t": 19.093
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ihgplc.com/en/about-us",
+    "title": "About us - InterContinental Hotels Group PLC",
+    "callId": "000f845b-df0f-434c-b33d-c9613049fc72"
+   }
+  },
+  "t": 19.094
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ihgplc.com/about-us/our-leadership/our-board",
+    "title": "Our Board - InterContinental Hotels Group PLC",
+    "callId": "000f845b-df0f-434c-b33d-c9613049fc72"
+   }
+  },
+  "t": 19.094
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ihgplc.com/en/about-us/our-leadership/our-board/elie-maalouf",
+    "title": "Elie Maalouf, Board Director - InterContinental Hotels Group PLC",
+    "callId": "000f845b-df0f-434c-b33d-c9613049fc72"
+   }
+  },
+  "t": 19.094
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2023/keith-barr-group-ceo-to-step-down-and-to-be-succeeded-by-elie-maalouf-americas-ceo",
+    "title": "Keith Barr, Group CEO to step down and to be succeeded by Elie Maalouf, Americas CEO - InterContinental Hotels Group PLC",
+    "callId": "000f845b-df0f-434c-b33d-c9613049fc72"
+   }
+  },
+  "t": 19.094
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ihgplc.com/about-us/our-leadership/executive-committee/elie-maalouf",
+    "title": "Elie Maalouf - InterContinental Hotels Group PLC",
+    "callId": "000f845b-df0f-434c-b33d-c9613049fc72"
+   }
+  },
+  "t": 19.094
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/results/2026/q1-trading-update/transcript-ihg-q1-trading-update.pdf",
+    "title": "Transcript - IHG Q1 Trading Update Live QA",
+    "callId": "000f845b-df0f-434c-b33d-c9613049fc72"
+   }
+  },
+  "t": 19.094
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.ihgplc.com/~/media/Files/I/Ihg-Plc/investors/corporate-governance/2023-board-of-directors-roles-and-responsibilities.pdf",
+    "title": "Roles and Responsabilities",
+    "callId": "000f845b-df0f-434c-b33d-c9613049fc72"
+   }
+  },
+  "t": 19.094
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Elie Maalouf’s IHG leadership role",
+   "tool": "search",
+   "callId": "000f845b-df0f-434c-b33d-c9613049fc72"
+  },
+  "t": 19.094
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:croda",
+   "item": {
+    "company": "Croda",
+    "chief_executive": "Steve Foots",
+    "head_office_city": "Snaith"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.croda.com/en-gb/about-us/leadership",
+     "title": "Leadership | Croda"
+    },
+    {
+     "url": "https://www.croda.com/en-gb/about-us/where-we-operate/emea/united-kingdom",
+     "title": "United Kingdom | Croda"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": true,
+   "entityVersion": 2
+  },
+  "t": 22.36
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:ihg hotels resorts",
+   "item": {
+    "company": "IHG Hotels & Resorts",
+    "chief_executive": "Elie W. Maalouf",
+    "head_office_city": "Windsor"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.ihgplc.com/contact-us/regional-headquarters",
+     "title": "Regional headquarters - InterContinental Hotels Group PLC"
+    }
+   ],
+   "listItemId": 5,
+   "provisional": true,
+   "entityVersion": 2
+  },
+  "t": 22.36
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:imi plc",
+   "item": {
+    "company": "IMI plc",
+    "chief_executive": "Roy Twite",
+    "head_office_city": "Birmingham"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.imiplc.com/media/1i2ddtki/imi_ar_2025.pdf",
+     "title": "A global leader in fluid and motion control"
+    }
+   ],
+   "listItemId": 7,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 22.36
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 7
+  },
+  "t": 22.36
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:balfour beatty",
+   "item": {
+    "company": "Balfour Beatty",
+    "chief_executive": "Philip Hoare",
+    "head_office_city": "London"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.balfourbeatty.com/about-us/leadership/",
+     "title": "Leadership"
+    },
+    {
+     "url": "https://www.balfourbeatty.com/contacts/corporate-contacts/",
+     "title": "Corporate Contacts"
+    }
+   ],
+   "listItemId": 8,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 22.361
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 8
+  },
+  "t": 22.361
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:coca cola europacific partners",
+   "item": {
+    "company": "Coca-Cola Europacific Partners",
+    "chief_executive": "Damian Gammell",
+    "head_office_city": "Uxbridge"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.cocacolaep.com/assets/Global/Governance/Shareholder-Meetings/2026/Notice-of-2026-AGM.pdf",
+     "title": "NOTICE OF ANNUAL GENERAL MEETING 2026"
+    },
+    {
+     "url": "https://www.cocacolaep.com/contact/",
+     "title": "Contact Us - Coca-Cola Europacific Partners"
+    }
+   ],
+   "listItemId": 9,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 22.361
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 9
+  },
+  "t": 22.361
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:standard chartered",
+   "item": {
+    "company": "Standard Chartered",
+    "chief_executive": "Bill Winters",
+    "head_office_city": "London"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.sc.com/en/people/bill-winters/",
+     "title": "Bill Winters, CBE | Standard Chartered"
+    },
+    {
+     "url": "https://www.sc.com/uk/about/",
+     "title": "About Us: Here for good | Standard Chartered"
+    }
+   ],
+   "listItemId": 10,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 22.361
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 10
+  },
+  "t": 22.361
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_acee754b94dd495a8e5b8360e2a34239_5",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "f1f7ac83-8074-4538-b4e2-30eaf700aff5",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_acee754b94dd495a8e5b8360e2a34239",
+   "output_index": 5
+  },
+  "t": 22.361
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_acee754b94dd495a8e5b8360e2a34239_5",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_acee754b94dd495a8e5b8360e2a34239",
+   "output_index": 5
+  },
+  "t": 22.361
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.croda.com/en-gb/about-us/where-we-operate/emea/united-kingdom",
+    "title": "United Kingdom | Croda",
+    "callId": "f1f7ac83-8074-4538-b4e2-30eaf700aff5"
+   }
+  },
+  "t": 22.361
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Croda International’s headquarters location",
+   "tool": "search",
+   "callId": "f1f7ac83-8074-4538-b4e2-30eaf700aff5"
+  },
+  "t": 24.53
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_acee754b94dd495a8e5b8360e2a34239_6",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "11880014-6aed-486a-b1e6-4b77a091c308",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_acee754b94dd495a8e5b8360e2a34239",
+   "output_index": 6
+  },
+  "t": 35.755
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_acee754b94dd495a8e5b8360e2a34239_6",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_acee754b94dd495a8e5b8360e2a34239",
+   "output_index": 6
+  },
+  "t": 35.755
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for six companies’ current chief executives",
+   "tool": "search",
+   "callId": "11880014-6aed-486a-b1e6-4b77a091c308"
+  },
+  "t": 35.755
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:ihg hotels resorts",
+   "item": {
+    "company": "IHG Hotels & Resorts",
+    "chief_executive": "Elie Maalouf",
+    "head_office_city": "Windsor"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.ihgplc.com/en/about-us/our-leadership/executive-committee/elie-maalouf",
+     "title": "Elie Maalouf, Group CEO - InterContinental Hotels Group PLC"
+    },
+    {
+     "url": "https://www.ihgplc.com/contact-us/regional-headquarters",
+     "title": "Regional headquarters - InterContinental Hotels Group PLC"
+    }
+   ],
+   "listItemId": 5,
+   "provisional": true,
+   "entityVersion": 3
+  },
+  "t": 43.087
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:croda international",
+   "item": {
+    "company": "Croda International",
+    "chief_executive": "Steve Foots",
+    "head_office_city": "Snaith"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.croda.com/en-gb/about-us/leadership",
+     "title": "Leadership | Croda"
+    },
+    {
+     "url": "https://www.croda.com/en-gb/about-us/where-we-operate/emea/united-kingdom",
+     "title": "United Kingdom | Croda"
+    }
+   ],
+   "listItemId": 11,
+   "provisional": false,
+   "entityVersion": 1
+  },
+  "t": 43.087
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 11
+  },
+  "t": 43.087
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:ihg hotels resorts",
+   "item": {
+    "company": "IHG Hotels & Resorts",
+    "chief_executive": "Elie Maalouf",
+    "head_office_city": "Windsor"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.ihgplc.com/en/about-us/our-leadership/executive-committee/elie-maalouf",
+     "title": "Elie Maalouf, Group CEO - InterContinental Hotels Group PLC"
+    },
+    {
+     "url": "https://www.ihgplc.com/contact-us/regional-headquarters",
+     "title": "Regional headquarters - InterContinental Hotels Group PLC"
+    }
+   ],
+   "listItemId": 5,
+   "provisional": false,
+   "entityVersion": 4
+  },
+  "t": 43.088
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:imi",
+   "item": {
+    "company": "IMI",
+    "chief_executive": "Roy Twite",
+    "head_office_city": "Birmingham"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.imiplc.com/en/about-us/leadership/?category=executivecommittee",
+     "title": "Leadership | IMI"
+    },
+    {
+     "url": "https://www.imiplc.com/media/1i2ddtki/imi_ar_2025.pdf",
+     "title": "IMI Annual Report 2025"
+    }
+   ],
+   "listItemId": 12,
+   "provisional": false,
+   "entityVersion": 1
+  },
+  "t": 43.088
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 12
+  },
+  "t": 43.088
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:balfour beatty",
+   "item": {
+    "company": "Balfour Beatty",
+    "chief_executive": "Philip Hoare",
+    "head_office_city": "London"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.balfourbeatty.com/about-us/leadership/",
+     "title": "Leadership | Balfour Beatty"
+    }
+   ],
+   "listItemId": 8,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 43.088
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:coca cola europacific partners",
+   "item": {
+    "company": "Coca-Cola Europacific Partners",
+    "chief_executive": "Damian Gammell",
+    "head_office_city": "Uxbridge"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.cocacolaep.com/who-we-are/our-people/leadership-team/view/damian-gammell-0/",
+     "title": "Damian Gammell - Chief Executive Officer | Leadership Team"
+    },
+    {
+     "url": "https://www.cocacolaep.com/contact/",
+     "title": "Contact Us - Coca-Cola Europacific Partners"
+    }
+   ],
+   "listItemId": 9,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 43.088
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:standard chartered",
+   "item": {
+    "company": "Standard Chartered",
+    "chief_executive": "Bill Winters",
+    "head_office_city": "London"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.sc.com/en/people/bill-winters/",
+     "title": "Bill Winters, CBE | Standard Chartered"
+    },
+    {
+     "url": "https://www.sc.com/en/uploads/sites/66/content/docs/standard-chartered-plc-q3-2026-results.pdf",
+     "title": "Q3 2026 Results - Standard Chartered"
+    }
+   ],
+   "listItemId": 10,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 43.088
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 1,
+   "entityVersion": 3
+  },
+  "t": 43.088
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 11
+  },
+  "t": 43.088
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 2,
+   "entityVersion": 2
+  },
+  "t": 43.088
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 10
+  },
+  "t": 43.088
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 3,
+   "entityVersion": 2
+  },
+  "t": 43.088
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 9
+  },
+  "t": 43.088
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 4,
+   "entityVersion": 2
+  },
+  "t": 43.088
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 8
+  },
+  "t": 43.088
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 6,
+   "entityVersion": 2
+  },
+  "t": 43.088
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 7
+  },
+  "t": 43.088
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 7,
+   "entityVersion": 2
+  },
+  "t": 43.088
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 6
+  },
+  "t": 43.088
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_acee754b94dd495a8e5b8360e2a34239",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Current chief executives and head-office cities identified from company leadership and headquarters information.",
+    "grounding": [
+     {
+      "field": "structured.rows[0]",
+      "citations": [
+       {
+        "url": "https://www.croda.com/en-gb/about-us/leadership",
+        "title": "Leadership | Croda"
+       },
+       {
+        "url": "https://www.croda.com/en-gb/about-us/where-we-operate/emea/united-kingdom",
+        "title": "United Kingdom | Croda"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[1]",
+      "citations": [
+       {
+        "url": "https://www.ihgplc.com/en/about-us/our-leadership/executive-committee/elie-maalouf",
+        "title": "Elie Maalouf, Group CEO - InterContinental Hotels Group PLC"
+       },
+       {
+        "url": "https://www.ihgplc.com/contact-us/regional-headquarters",
+        "title": "Regional headquarters - InterContinental Hotels Group PLC"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[2]",
+      "citations": [
+       {
+        "url": "https://www.imiplc.com/en/about-us/leadership/?category=executivecommittee",
+        "title": "Leadership | IMI"
+       },
+       {
+        "url": "https://www.imiplc.com/media/1i2ddtki/imi_ar_2025.pdf",
+        "title": "IMI Annual Report 2025"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[3]",
+      "citations": [
+       {
+        "url": "https://www.balfourbeatty.com/about-us/leadership/",
+        "title": "Leadership | Balfour Beatty"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[4]",
+      "citations": [
+       {
+        "url": "https://www.cocacolaep.com/who-we-are/our-people/leadership-team/view/damian-gammell-0/",
+        "title": "Damian Gammell - Chief Executive Officer | Leadership Team"
+       },
+       {
+        "url": "https://www.cocacolaep.com/contact/",
+        "title": "Contact Us - Coca-Cola Europacific Partners"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[5]",
+      "citations": [
+       {
+        "url": "https://www.sc.com/en/people/bill-winters/",
+        "title": "Bill Winters, CBE | Standard Chartered"
+       },
+       {
+        "url": "https://www.sc.com/en/uploads/sites/66/content/docs/standard-chartered-plc-q3-2026-results.pdf",
+        "title": "Q3 2026 Results - Standard Chartered"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "rows": [
+      {
+       "company": "Croda International",
+       "chief_executive": "Steve Foots",
+       "head_office_city": "Snaith"
+      },
+      {
+       "company": "IHG Hotels & Resorts",
+       "chief_executive": "Elie Maalouf",
+       "head_office_city": "Windsor"
+      },
+      {
+       "company": "IMI",
+       "chief_executive": "Roy Twite",
+       "head_office_city": "Birmingham"
+      },
+      {
+       "company": "Balfour Beatty",
+       "chief_executive": "Philip Hoare",
+       "head_office_city": "London"
+      },
+      {
+       "company": "Coca-Cola Europacific Partners",
+       "chief_executive": "Damian Gammell",
+       "head_office_city": "Uxbridge"
+      },
+      {
+       "company": "Standard Chartered",
+       "chief_executive": "Bill Winters",
+       "head_office_city": "London"
+      }
+     ]
+    }
+   },
+   "status": "completed",
+   "request": {
+    "input": {
+     "data": [
+      {
+       "company": "Croda International"
+      },
+      {
+       "company": "IHG Hotels & Resorts"
+      },
+      {
+       "company": "IMI"
+      },
+      {
+       "company": "Balfour Beatty"
+      },
+      {
+       "company": "Coca-Cola Europacific Partners"
+      },
+      {
+       "company": "Standard Chartered"
+      }
+     ]
+    },
+    "query": "For each company, find the name of its chief executive and the city of its head office.",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "rows"
+     ],
+     "properties": {
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "company",
+         "chief_executive",
+         "head_office_city"
+        ],
+        "properties": {
+         "company": {
+          "type": "string"
+         },
+         "chief_executive": {
+          "type": [
+           "string",
+           "null"
+          ]
+         },
+         "head_office_city": {
+          "type": [
+           "string",
+           "null"
+          ]
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T01:17:13.261Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T01:17:55.724Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 43.089
+ }
+]

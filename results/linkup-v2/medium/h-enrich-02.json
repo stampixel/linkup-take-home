@@ -1,0 +1,210 @@
+{
+ "system": "linkup-v2",
+ "effort": "medium",
+ "task_id": "h-enrich-02",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Steel Dynamics",
+    "chief_executive": "Mark D. Millett",
+    "head_office_city": "Fort Wayne"
+   },
+   {
+    "company": "Kinder Morgan",
+    "chief_executive": "Kimberly Allen Dang",
+    "head_office_city": "Houston"
+   },
+   {
+    "company": "Atmos Energy",
+    "chief_executive": "J. Kevin Akers",
+    "head_office_city": "Dallas"
+   },
+   {
+    "company": "FedEx",
+    "chief_executive": "Raj Subramaniam",
+    "head_office_city": "Memphis"
+   },
+   {
+    "company": "Marsh McLennan",
+    "chief_executive": "John Q. Doyle",
+    "head_office_city": "New York City"
+   },
+   {
+    "company": "Veralto",
+    "chief_executive": "Jennifer L. Honeycutt",
+    "head_office_city": "Waltham, Massachusetts"
+   }
+  ]
+ },
+ "text": "Steel Dynamics is headquartered in Fort Wayne, but its CEO is unconfirmed: Mark D. Millett was found in support that is undated or older than 12 months, so it is medium confidence. Kinder Morgan is headquartered in Houston, but its CEO is unconfirmed: Kimberly Allen Dang was found in support that is undated or older than 12 months, so it is medium confidence. Atmos Energy's CEO is J. Kevin Akers and it is headquartered in Dallas; FedEx's CEO is Raj Subramaniam and it is headquartered in Memphis; Marsh McLennan is headquartered in New York City. Marsh McLennan's CEO is unconfirmed: John Q. Doyle was found in one unofficial source, so it is medium confidence. Veralto is headquartered in Waltham, Massachusetts, but its CEO is unconfirmed: Jennifer L. Honeycutt was found in support that is undated or older than 12 months, so it is medium confidence.",
+ "fields": {
+  "rows[0].company": {
+   "value": "Steel Dynamics",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Mark D. Millett",
+   "confidence": "medium",
+   "citations": [
+    "https://www.steeldynamics.com/mark-d-millett/"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Fort Wayne",
+   "confidence": "high",
+   "citations": [
+    "https://ir.steeldynamics.com/steel-dynamics-names-millett-president-and-chief-operating-officer/",
+    "https://www.steeldynamics.com/contact-us/",
+    "https://fwnbc.marketminute.com/quote/NQ:STLD/faq"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Kinder Morgan",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Kimberly Allen Dang",
+   "confidence": "medium",
+   "citations": [
+    "https://ir.kindermorgan.com/news/news-details/2026/Kinder-Morgan-Announces-2027-Financial-Outlook/default.aspx",
+    "https://bullfincher.io/companies/kinder-morgan/news"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Houston",
+   "confidence": "high",
+   "citations": [
+    "https://careers.kindermorgan.com/careers-home/jobs",
+    "https://ir.kindermorgan.com/resources/investor-contacts/default.aspx",
+    "https://mergr.com/company/kinder-morgan"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Atmos Energy",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "J. Kevin Akers",
+   "confidence": "high",
+   "citations": [
+    "https://www.investors.atmosenergy.com/news/news-details/2026/Atmos-Energy-Corporation-Announces-Retirement-of-Kim-R--Cocklin-and-Appointment-of-J--Kevin-Akers-as-Chairman-of-the-Board-of-Directors/default.aspx"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Dallas",
+   "confidence": "high",
+   "citations": [
+    "https://www.investors.atmosenergy.com/news/news-details/2026/Atmos-Energy-Corporation-Reports-Earnings-for-Fiscal-2026-Initiates-Fiscal-2027-Guidance/default.aspx",
+    "https://www.atmosenergy.com/sites/default/files/ato_s120315.htm",
+    "https://pitchbook.com/profiles/company/41068-09"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "FedEx",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Raj Subramaniam",
+   "confidence": "high",
+   "citations": [
+    "https://newsroom.fedex.com/newsroom/global-english/fedex-names-jamere-jackson-as-executive-vice-president-and-chief-financial-officer",
+    "https://www.fedex.com/en-us/about/leadership/raj-subramaniam.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Memphis",
+   "confidence": "high",
+   "citations": [
+    "https://www.fedex.com/en-us/about/company-structure.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Marsh McLennan",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "John Q. Doyle",
+   "confidence": "medium",
+   "citations": [
+    "https://news.ambest.com/newscontent.aspx?refnum=244703&altsrc=140"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "New York City",
+   "confidence": "high",
+   "citations": [
+    "https://corpdigest.com/company/marsh-mclennan",
+    "https://newikis.com/en/Marsh_McLennan"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Veralto",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Jennifer L. Honeycutt",
+   "confidence": "medium",
+   "citations": [
+    "https://investors.veralto.com/board-of-directors",
+    "https://www.veralto.com/leadership/",
+    "https://ceotracker.co.uk/company/VLTO"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Waltham, Massachusetts",
+   "confidence": "high",
+   "citations": [
+    "https://www.veralto.com/contact/",
+    "https://newikis.com/en/Veralto"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.08731,
+ "seconds": 24.29,
+ "raw_path": "results/linkup-v2/medium/h-enrich-02.raw.json",
+ "error": null,
+ "stop_reason": "budget",
+ "extra": {
+  "trace": "results/linkup-v2/medium/traces/20261220-201552-6704ac",
+  "schema_valid": true,
+  "usage": {
+   "searches": 10,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 12,
+   "inputTokens": 69009,
+   "outputTokens": 8150
+  },
+  "cost_split": {
+   "total": 0.08731,
+   "linkup": 0.05,
+   "model": 0.03731
+  },
+  "agent_status": "completed"
+ }
+}

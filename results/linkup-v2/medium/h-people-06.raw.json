@@ -1,0 +1,216 @@
+{
+ "id": "20261220-201249-b0bdd9",
+ "query": "For each person, find where they work now and their current job title.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Dana Worth now works at UPSIDE Foods as President, having previously been at Plenty. Zach Gates now works at OTAVA as Vice President of Engineering, having previously been at Bevel Work. Suroor Raheemullah now works at Inventus Power as Chief Human Resources Officer, having previously been at Univar Solutions. Ken Torre now works at Cornerstone Capital Bank as Executive Vice President of Capital Markets, having previously been at Planet Home Lending.",
+  "structured": {
+   "rows": [
+    {
+     "person": "Dana Worth",
+     "previously_at": "Plenty",
+     "current_employer": "UPSIDE Foods",
+     "current_title": "President"
+    },
+    {
+     "person": "Zach Gates",
+     "previously_at": "Bevel Work",
+     "current_employer": "OTAVA",
+     "current_title": "Vice President of Engineering"
+    },
+    {
+     "person": "Suroor Raheemullah",
+     "previously_at": "Univar Solutions",
+     "current_employer": "Inventus Power",
+     "current_title": "Chief Human Resources Officer"
+    },
+    {
+     "person": "Ken Torre",
+     "previously_at": "Planet Home Lending",
+     "current_employer": "Cornerstone Capital Bank",
+     "current_title": "Executive Vice President of Capital Markets"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/upside-foods-appoints-food-tech-veteran-dana-worth-as-president-to-lead-commercial-expansion-302967437.html",
+      "title": "UPSIDE Foods Appoints Food Tech Veteran Dana Worth as President to Lead Commercial Expansion",
+      "published": "2026-12-15",
+      "quote": "UPSIDE Foods, the leading cultivated meat company, today announced the appointment of Dana Worth as President."
+     },
+     {
+      "url": "https://vegconomist.com/company-news/upside-foods-names-impossible-burgers-first-sales-chief-president-cultivated-chicken-rollout/",
+      "title": "UPSIDE Foods Names Impossible Burger&#039;s First Sales Chief as President for Cultivated Chicken Rollout - vegconomist - the vegan business magazine",
+      "published": "2026-12-16",
+      "quote": "[UPSIDE Foods](https://upsidefoods.com/) has made [Dana Worth](https://www.linkedin.com/in/danaworth1/) its president."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/upside-foods-appoints-food-tech-veteran-dana-worth-as-president-to-lead-commercial-expansion-302967437.html",
+      "title": "UPSIDE Foods Appoints Food Tech Veteran Dana Worth as President to Lead Commercial Expansion",
+      "published": "2026-12-15",
+      "quote": "UPSIDE Foods, the leading cultivated meat company, today announced the appointment of Dana Worth as President."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://portland.newsnetmedia.com/story/623233/otava-appoints-zach-gates-as-vice-president-of-engineering/",
+      "title": "OTAVA Appoints Zach Gates as Vice President of Engineering &#8211; NEWSnet Portland",
+      "published": "2026-12-08",
+      "quote": "today announced the appointment ofZach Gates as Vice President of Engineering."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://portland.newsnetmedia.com/story/623233/otava-appoints-zach-gates-as-vice-president-of-engineering/",
+      "title": "OTAVA Appoints Zach Gates as Vice President of Engineering &#8211; NEWSnet Portland",
+      "published": "2026-12-08",
+      "quote": "today announced the appointment ofZach Gates as Vice President of Engineering."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://www.tmcnet.com/usubmit/-inventus-power-expands-executive-team-with-suroor-raheemullah-/2026/12/16/10497370.htm",
+      "title": "Inventus Power Expands Executive Team with Suroor Raheemullah as Chief Human Resources Officer and Miller Joyce as Chief of Staff, Building on H.I.G. Capital Investment",
+      "published": "2026-12-16",
+      "quote": "WOODRIDGE, Ill., Dec. 16, 2026 /PRNewswire/ -- Inventus Power, a global leader in advanced battery and power systems, today announced the appointment of Suroor Raheemullah as Chief Human Resources Officer, effective December 1, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://www.tmcnet.com/usubmit/-inventus-power-expands-executive-team-with-suroor-raheemullah-/2026/12/16/10497370.htm",
+      "title": "Inventus Power Expands Executive Team with Suroor Raheemullah as Chief Human Resources Officer and Miller Joyce as Chief of Staff, Building on H.I.G. Capital Investment",
+      "published": "2026-12-16",
+      "quote": "today announced the appointment of Suroor Raheemullah as Chief Human Resources Officer, effective December 1, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://www.webull.com/news/16024172046590976",
+      "title": "Cornerstone Capital Bank Names Ken Torre EVP, Capital Markets",
+      "published": "2026-12-02",
+      "quote": "Cornerstone Capital Bank announced that Ken Torre has joined the company as Executive Vice President of Capital Markets, effective December 1."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://www.webull.com/news/16024172046590976",
+      "title": "Cornerstone Capital Bank Names Ken Torre EVP, Capital Markets",
+      "published": "2026-12-02",
+      "quote": "Cornerstone Capital Bank announced that Ken Torre has joined the company as Executive Vice President of Capital Markets, effective December 1."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.038561,
+  "linkup": 0.02,
+  "model": 0.018561
+ },
+ "usage": {
+  "searches": 4,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 6,
+  "inputTokens": 46667,
+  "outputTokens": 3378
+ },
+ "seconds": 13.43,
+ "trace": "results/linkup-v2/medium/traces/20261220-201249-b0bdd9",
+ "error": null
+}

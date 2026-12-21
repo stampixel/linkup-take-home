@@ -1,0 +1,92 @@
+{
+ "id": "20261220-201355-4e1198",
+ "query": "What were Booking Holdings's total revenue and GAAP net income for its most recent fiscal quarter reported on or before 30 November 2026? Answer in US dollars.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Booking Holdings's most recent fiscal quarter reported on or before 30 November 2026 ended September 30, 2026 (Q3 2026). Its total revenue for that quarter was $8.9 billion, and its GAAP net income was US$2.717 billion.",
+  "structured": {
+   "revenue_usd": 8900000000.0,
+   "net_income_usd": 2717000000.0,
+   "fiscal_quarter_end": "September 30, 2026"
+  },
+  "grounding": [
+   {
+    "field": "revenue_usd",
+    "citations": [
+     {
+      "url": "https://s25.q4cdn.com/383369491/files/content_files/BKNG-Q3-2026-Earnings-Release.pdf",
+      "title": "Booking Holdings Reports Third Quarter 2026 Financial Results",
+      "published": "2026-11-03",
+      "quote": "Revenue $8.9B (1%) Adjusted Revenue $9.8B 9% GAAP Net Income $2.7B (1%)"
+     },
+     {
+      "url": "https://centrifax.com/markets/nasdaq/bkng",
+      "title": "BKNG | BOOKING HOLDINGS INC. | Centrifax",
+      "published": "2026-09-30",
+      "quote": "Revenue fell 1% to US$8.893 billion and GAAP net income declined 1% to US$2.717 billion."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "net_income_usd",
+    "citations": [
+     {
+      "url": "https://stockhub.kr/en/insights/view_1793748313594_dk100ea8d",
+      "title": "[Earnings] Booking Holdings Q3 2026 Gross Bookings Reach $54.5B and Non-GAAP EPS Rises 17%, Projects Moderated Q4 Growth | StockHub Insights",
+      "published": "2026-11-03",
+      "quote": "GAAP net income totaled $2,717 million, while a lower share count lifted GAAP diluted EPS to $3.61."
+     },
+     {
+      "url": "https://centrifax.com/markets/nasdaq/bkng",
+      "title": "BKNG | BOOKING HOLDINGS INC. | Centrifax",
+      "published": "2026-09-30",
+      "quote": "Revenue fell 1% to US$8.893 billion and GAAP net income declined 1% to US$2.717 billion."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "fiscal_quarter_end",
+    "citations": [
+     {
+      "url": "https://s25.q4cdn.com/383369491/files/content_files/BKNG-Q3-2026-Earnings-Release.pdf",
+      "title": "Booking Holdings Reports Third Quarter 2026 Financial Results",
+      "published": "2026-11-03",
+      "quote": "We repurchased $2.1 billion (excluding excise taxes) of our common stock in the quarter ended September 30, 2026 with a total remaining authorization of $12.4 billion as of September 30, 2026."
+     },
+     {
+      "url": "https://www.geminiq.com/blog/booking-holdings-earnings-q3-2026",
+      "title": "Booking Holdings (BKNG) Q3 2026 Earnings: EPS Up 7%",
+      "published": "2026-09-30",
+      "quote": "diluted EPS of $3.61, up 6.8%, for the quarter ended September 30, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.028147,
+  "linkup": 0.012,
+  "model": 0.016147
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 2,
+  "rounds": 2,
+  "modelCalls": 7,
+  "inputTokens": 32522,
+  "outputTokens": 1679
+ },
+ "seconds": 12.3,
+ "trace": "results/linkup-v2/medium/traces/20261220-201355-4e1198",
+ "error": null
+}

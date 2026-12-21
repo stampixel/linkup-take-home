@@ -1,0 +1,62 @@
+{
+ "id": "agent_run_968018e8bc1e4cf0b0b2c4c71367986e",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "The acquisition price was not disclosed by the parties. Contemporary reporting states that the spokesperson declined to provide the value and that financial terms were not disclosed.",
+  "grounding": [
+   {
+    "field": "structured.purchase_price",
+    "citations": [
+     {
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/global-ordnance-holdings-acquires-ag3-labs-to-bolster-unmanned-system-offerings",
+      "title": "Global Ordnance Holdings acquires AG3 Labs to bolster unmanned system offerings"
+     },
+     {
+      "url": "https://www.prnewswire.com/news-releases/global-ordnance-holdings-acquires-ag3-labs-bringing-attritable-american-drone-manufacturing-in-house-302968009.html",
+      "title": "Global Ordnance Holdings Acquires AG3 Labs, Bringing Attritable American Drone Manufacturing In-House"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "purchase_price": "Not disclosed"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "How much did Global Ordnance Holdings pay to acquire AG3 Labs?",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "purchase_price"
+   ],
+   "properties": {
+    "purchase_price": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T01:17:27.499Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T01:17:41.275Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

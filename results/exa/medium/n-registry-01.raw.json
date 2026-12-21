@@ -1,0 +1,100 @@
+{
+ "id": "agent_run_2ad85c2eeb2745dc8f5bea33cdc3ebf2",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "AGICAP’s SIREN is 823248703; its registered office is in postal code 69009; its creation date is 2016-10-13.",
+  "grounding": [
+   {
+    "field": "structured.siren",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/823248703",
+      "title": "AGICAP — Annuaire des Entreprises"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.registered_office_postal_code",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/823248703",
+      "title": "AGICAP — Annuaire des Entreprises"
+     },
+     {
+      "url": "https://agicap.com/fr/mentions-legales/",
+      "title": "Mentions légales — Agicap"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.creation_date",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/823248703",
+      "title": "AGICAP — Annuaire des Entreprises"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "siren": "823248703",
+   "creation_date": "2016-10-13",
+   "registered_office_postal_code": "69009"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company Agicap (the Lyon-based cash-management software company)?",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "siren",
+    "registered_office_postal_code",
+    "creation_date"
+   ],
+   "properties": {
+    "siren": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "9 digits"
+    },
+    "creation_date": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "YYYY-MM-DD"
+    },
+    "registered_office_postal_code": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T01:16:24.708Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T01:16:56.366Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

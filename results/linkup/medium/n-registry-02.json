@@ -1,0 +1,65 @@
+{
+ "system": "linkup",
+ "effort": "medium",
+ "task_id": "n-registry-02",
+ "status": "completed",
+ "structured": {
+  "register_court": "Amtsgericht Stuttgart",
+  "register_number": "HRB 108581",
+  "seat_city": "Neckarsulm"
+ },
+ "text": "The commercial register entry of Bechtle AG, the listed holding company, is kept by the Amtsgericht Stuttgart. Its register number is HRB 108581. Its registered seat is in Neckarsulm.",
+ "fields": {
+  "register_court": {
+   "value": "Amtsgericht Stuttgart",
+   "confidence": "high",
+   "citations": [
+    "https://www.bechtle.com/at/impressum",
+    "https://www.online-handelsregister.de/handelsregisterauszug/bw/Stuttgart/HRB/108581/Bechtle-Aktiengesellschaft"
+   ],
+   "granularity": "field"
+  },
+  "register_number": {
+   "value": "HRB 108581",
+   "confidence": "high",
+   "citations": [
+    "https://www.bechtle.com/at/impressum",
+    "https://reports.bechtle.com/geschaeftsbericht/2025/konzernabschluss/konzern-anhang/allgemeine-angaben.html",
+    "https://www.online-handelsregister.de/handelsregisterauszug/bw/Stuttgart/HRB/108581/Bechtle-Aktiengesellschaft"
+   ],
+   "granularity": "field"
+  },
+  "seat_city": {
+   "value": "Neckarsulm",
+   "confidence": "high",
+   "citations": [
+    "https://www.northdata.de/Bechtle%20AG,%20Neckarsulm/Amtsgericht%20Stuttgart%20HRB%20108581",
+    "https://www.databyte.de/loesungen/firmensuche/firmenprofil/DE+DB60029070134+Stuttgart-HRB-108581"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.03307,
+ "seconds": 18.73,
+ "raw_path": "/Users/bourrasque/Documents/linkup-take-home/results/linkup/medium/n-registry-02.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "/Users/bourrasque/Documents/linkup-take-home/results/linkup/medium/traces/20261220-201659-ad3de2",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 4,
+   "rounds": 3,
+   "modelCalls": 10,
+   "inputTokens": 30533,
+   "outputTokens": 2454
+  },
+  "cost_split": {
+   "total": 0.03307,
+   "linkup": 0.014,
+   "model": 0.01907
+  },
+  "agent_status": "completed"
+ }
+}

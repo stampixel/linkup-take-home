@@ -1,0 +1,207 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-enrich-03",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "HSBC",
+    "chief_executive": "Georges Elhedery",
+    "head_office_city": "London"
+   },
+   {
+    "company": "British American Tobacco",
+    "chief_executive": "Tadeu Marroco",
+    "head_office_city": "London"
+   },
+   {
+    "company": "Informa",
+    "chief_executive": "Stephen Carter",
+    "head_office_city": "London"
+   },
+   {
+    "company": "Segro",
+    "chief_executive": "David Sleath",
+    "head_office_city": "London"
+   },
+   {
+    "company": "Anglo American",
+    "chief_executive": "Duncan Wanblad",
+    "head_office_city": "London"
+   },
+   {
+    "company": "National Grid",
+    "chief_executive": "Zoë Yujnovich",
+    "head_office_city": "London"
+   }
+  ]
+ },
+ "text": "Confirmed: HSBC Holdings plc is led by Group Chief Executive Georges Elhedery, and its head office is in London. British American Tobacco p.l.c.'s chief executive is Tadeu Marroco, but its head office city (London) is only supported by one unofficial source, so it is uncertain. Informa plc's head office is confirmed in London, but its chief executive Stephen Carter rests on one unofficial source, so that is uncertain. SEGRO plc is led by David Sleath with its head office in London, and Anglo American plc is led by Duncan Wanblad with its head office in London. For National Grid plc, the head office is confirmed in London, but the chief executive Zoë Yujnovich is uncertain because the support is undated or older than 12 months, so it may no longer be current.",
+ "fields": {
+  "rows[0].company": {
+   "value": "HSBC",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Georges Elhedery",
+   "confidence": "high",
+   "citations": [
+    "https://en.wikipedia.org/wiki/HSBC",
+    "https://stockanalysis.com/stocks/hsbc/company/"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://www.hsbc.com/contact-us"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "British American Tobacco",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Tadeu Marroco",
+   "confidence": "high",
+   "citations": [
+    "https://tickervision.com/stocks/BTI",
+    "https://www.ticker.app/lse/BATS/rns/2026-12-03/DirectorPDMR-Shareholding/7918F"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "London",
+   "confidence": "medium",
+   "citations": [
+    "https://graphiq.ai/dossier/british-american-tobacco"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Informa",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Stephen Carter",
+   "confidence": "medium",
+   "citations": [
+    "https://simplywall.st/stocks/gb/media/lse-inf/informa-shares/management"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://www.zoominfo.com/hq/informa-plc-office-address/48204092",
+    "https://stockanalysis.com/quote/lon/INF/company/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "Segro",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "David Sleath",
+   "confidence": "high",
+   "citations": [
+    "https://au.marketscreener.com/news/segro-ceo-defends-growth-plan-amid-prologis-takeover-bid-ce7f5edfdc88f023",
+    "https://de.marketscreener.com/kurs/aktie/SEGRO-PLC-4007239/",
+    "https://stockanalysis.com/quote/lon/SGRO/company/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://grokipedia.com/page/Segro",
+    "https://www.globaldata.com/company-profile/segro-plc/locations/"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Anglo American",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Duncan Wanblad",
+   "confidence": "high",
+   "citations": [
+    "https://kalkine.co.uk/news/announcements/anglo-american-plc-directors-and-pdmrs-acquire-shares-at-3380-under-hmrc-approved-share-incentive-plan",
+    "https://www.globaldata.com/company-profile/anglo-american-plc/executives/"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://contactsdetails.co.uk/mining/anglo-american-plc-contact-details/",
+    "https://www.otcmarkets.com/stock/AAUKF/profile"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "National Grid",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Zoë Yujnovich",
+   "confidence": "medium",
+   "citations": [
+    "https://ceoinsider.com/company/national-grid-plc"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "London",
+   "confidence": "high",
+   "citations": [
+    "https://uk.investing.com/equities/national-grid",
+    "https://www.globaldata.com/company-profile/national-grid-plc/locations/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.020468,
+ "seconds": 21.93,
+ "raw_path": "results/linkup-v2/low/h-enrich-03.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201459-67c600",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 26487,
+   "outputTokens": 5638
+  },
+  "cost_split": {
+   "total": 0.020468,
+   "linkup": 0.015,
+   "model": 0.005468
+  },
+  "agent_status": "completed"
+ }
+}

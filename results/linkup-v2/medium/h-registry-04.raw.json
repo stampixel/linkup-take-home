@@ -1,0 +1,104 @@
+{
+ "id": "20261220-201324-3cf664",
+ "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company Qonto?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "The SIREN number of Qonto (Olinda SAS) is 819489626, and the postal code of its registered office is 75010. The creation date is unconfirmed: the figure found is 2016-04-04, but sources disagree and the checks could not settle whether it is correct, so it should not be relied on without verification from an official register.",
+  "structured": {
+   "siren": "819489626",
+   "registered_office_postal_code": "75010",
+   "creation_date": "2016-04-04"
+  },
+  "grounding": [
+   {
+    "field": "siren",
+    "citations": [
+     {
+      "url": "https://actulegales.fr/recherche/siren/819489626",
+      "title": "Annonce légale QONTO : 26 annonces légales trouvées",
+      "published": "2026-11-19",
+      "quote": "Adresse de l'entreprise QONTO : Impasse BONNE NOUVELLE 75010 PARIS 10E ARRONDISSEMENT. SIREN : 819489626."
+     },
+     {
+      "url": "https://wiki.private.law/en/qonto",
+      "title": "Qonto: Business Bank, Accounts and Deposit Protection",
+      "published": "2026-08-11",
+      "quote": "The contracting entity is Qonto SA (named Olinda SAS until 29January 2026), RCS Paris, SIREN 819489626, with ORIAS intermediary registration 18004091 ([company announcement of the renaming](https://qonto.com/fr/blog/tendances/nouveautes/olinda))."
+     },
+     {
+      "url": "https://www.societe.com/societe/qonto-819489626.html",
+      "title": "Société QONTO à PARIS (75010). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 819489626",
+      "published": "2024-11-15",
+      "quote": "SIREN\n\n819 489 626"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "registered_office_postal_code",
+    "citations": [
+     {
+      "url": "https://www.societe.com/societe/qonto-819489626.html",
+      "title": "Société QONTO à PARIS (75010). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 819489626",
+      "published": "2026-01-30",
+      "quote": "Aux termes des décisions du Directeur Général en date du 21 juillet 2026, Il a été constaté le transfert du siège social de la société du 18, rue de Navarin - 75009 Paris au 6, Impasse Bonne Nouvelle - 75010 Paris, à compter du 1er juillet 2026."
+     },
+     {
+      "url": "https://elucidate.co/directory/qonto-qntofrp1",
+      "title": "Qonto SWIFT/BIC code QNTOFRP1XXX · France | Elucidate",
+      "published": "2026-01-29",
+      "quote": "It moved its registered head office to 6 impasse Bonne Nouvelle, 75010 Paris, from 1 July 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "creation_date",
+    "citations": [
+     {
+      "url": "https://entreprises.lefigaro.fr/olinda-75/entreprise-819489626",
+      "title": "Olinda (75009) : siret, siren, TVA, bilan gratuit...",
+      "published": null,
+      "quote": "Informations sur Olinda: Date d'immatriculation :: 04/04/2016 · Taille d'entreprise :: Entreprise de taille intermédiaire (ETI)"
+     },
+     {
+      "url": "https://entreprises.lagazettefrance.fr/entreprise/qonto-819489626",
+      "title": "Société QONTO à PARIS (75009)",
+      "published": null,
+      "quote": "Date de création  \n04/04/2016"
+     },
+     {
+      "url": "https://polesocietes.com/entreprises/819489626/olinda",
+      "title": "OLINDA | Chiffre d'affaires, résultat, bilans",
+      "published": null,
+      "quote": "OLINDA a été établie le 4/04/2016 et existe depuis 10 ans."
+     }
+    ],
+    "confidence": "low",
+    "note": "sources disagree and neither date nor officialness settles it; other values seen: 2025-07-01, 2016-04-20, 2026-07-01"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "rounds",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.062494,
+  "linkup": 0.028,
+  "model": 0.034494
+ },
+ "usage": {
+  "searches": 4,
+  "fetches": 8,
+  "rounds": 4,
+  "modelCalls": 17,
+  "inputTokens": 95801,
+  "outputTokens": 6868
+ },
+ "seconds": 41.63,
+ "trace": "results/linkup-v2/medium/traces/20261220-201324-3cf664",
+ "error": null
+}

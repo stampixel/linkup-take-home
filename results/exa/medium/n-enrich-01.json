@@ -1,0 +1,190 @@
+{
+ "system": "exa",
+ "effort": "medium",
+ "task_id": "n-enrich-01",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Deutsche Telekom",
+    "chief_executive": "Timotheus Höttges",
+    "head_office_city": "Bonn"
+   },
+   {
+    "company": "Mercedes-Benz Group",
+    "chief_executive": "Ola Källenius",
+    "head_office_city": "Stuttgart"
+   },
+   {
+    "company": "Commerzbank",
+    "chief_executive": "Bettina Orlopp",
+    "head_office_city": "Frankfurt am Main"
+   },
+   {
+    "company": "Deutsche Börse",
+    "chief_executive": "Stephan Leithner",
+    "head_office_city": "Eschborn"
+   },
+   {
+    "company": "Allianz",
+    "chief_executive": "Oliver Bäte",
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Bayer",
+    "chief_executive": "Bill Anderson",
+    "head_office_city": "Leverkusen"
+   }
+  ]
+ },
+ "text": "The six companies, their chief executives, and head-office cities are listed in the requested schema.",
+ "fields": {
+  "rows[0].company": {
+   "value": "Deutsche Telekom",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Timotheus Höttges",
+   "confidence": "high",
+   "citations": [
+    "https://www.telekom.com/en/about-us/company-profile"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Bonn",
+   "confidence": "high",
+   "citations": [
+    "https://www.telekom.com/en/about-us/company-profile"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Mercedes-Benz Group",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Ola Källenius",
+   "confidence": "high",
+   "citations": [
+    "https://group.mercedes-benz.com/company/at-a-glance.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Stuttgart",
+   "confidence": "high",
+   "citations": [
+    "https://group.mercedes-benz.com/company/at-a-glance.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Commerzbank",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Bettina Orlopp",
+   "confidence": "high",
+   "citations": [
+    "https://www.commerzbank.com/corporateclients/imprint/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Frankfurt am Main",
+   "confidence": "high",
+   "citations": [
+    "https://www.commerzbank.com/corporateclients/imprint/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "Deutsche Börse",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Stephan Leithner",
+   "confidence": "high",
+   "citations": [
+    "https://www.deutsche-boerse.com/dbg-en/meta/imprint"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Eschborn",
+   "confidence": "high",
+   "citations": [
+    "https://www.deutsche-boerse.com/dbg-en/about-us/deutsche-boerse-group/location-frankfurt-eschborn"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Allianz",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Oliver Bäte",
+   "confidence": "high",
+   "citations": [
+    "https://www.allianz.com/en/about-us/corporate-management/board-of-management/members.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "Munich",
+   "confidence": "high",
+   "citations": [
+    "https://www.allianz.com/en/investor_relations/shareholders/faq.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Bayer",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Bill Anderson",
+   "confidence": "high",
+   "citations": [
+    "https://www.bayer.com/en/about-us/leadership/board-of-management/bill-anderson"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Leverkusen",
+   "confidence": "high",
+   "citations": [
+    "https://www.bayer.com/en/about-us/contact"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.1,
+ "seconds": 48.21633070893586,
+ "raw_path": "results/exa/medium/n-enrich-01.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_6154a762134d44fe8638c1a354ea1a7e",
+  "usage": {
+   "emails": 0,
+   "searches": 12,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.4
+  },
+  "events_path": "results/exa/medium/n-enrich-01.events.json"
+ }
+}

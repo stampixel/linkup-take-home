@@ -1,0 +1,202 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-enrich-05",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Heidelberg Materials",
+    "chief_executive": "Dr Dominik von Achten",
+    "head_office_city": "Heidelberg"
+   },
+   {
+    "company": "Continental",
+    "chief_executive": "Christian Kötz",
+    "head_office_city": "Hanover"
+   },
+   {
+    "company": "BASF",
+    "chief_executive": "Dr. Markus Kamieth",
+    "head_office_city": "Ludwigshafen"
+   },
+   {
+    "company": "BMW",
+    "chief_executive": "Milan Nedeljković",
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Siemens Energy",
+    "chief_executive": "Christian Bruch",
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Beiersdorf",
+    "chief_executive": "Vincent Warnery",
+    "head_office_city": "Hamburg"
+   }
+  ]
+ },
+ "text": "Heidelberg Materials has its head office in Heidelberg (confirmed), and Dr Dominik von Achten is listed as its chief executive, but that name is unconfirmed because the support is undated or older than 12 months. Continental AG's chief executive is Christian Kötz and its head office is in Hanover (both confirmed). BASF SE's chief executive is listed as Dr. Markus Kamieth (unconfirmed, support undated or older than 12 months) and its head office as Ludwigshafen (unconfirmed, based on one unofficial source). BMW AG's chief executive is listed as Milan Nedeljković and its head office as Munich, both unconfirmed, each resting on one unofficial source. Siemens Energy AG's chief executive is listed as Christian Bruch and its head office as Munich, both unconfirmed, each resting on one unofficial source. Beiersdorf AG's head office is in Hamburg (confirmed), but its chief executive is listed as Vincent Warnery, which is unconfirmed because the support is undated or older than 12 months.",
+ "fields": {
+  "rows[0].company": {
+   "value": "Heidelberg Materials",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Dr Dominik von Achten",
+   "confidence": "medium",
+   "citations": [
+    "https://www.heidelbergmaterials.com/de/pi-2024-03-21-2",
+    "https://www.clay.com/dossier/heidelberg-materials-email-format",
+    "https://tvinvestment.ch/koepfe/dominik-von-achten.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Heidelberg",
+   "confidence": "high",
+   "citations": [
+    "https://www.heidelbergmaterials.com/en/imprint"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Continental",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Christian Kötz",
+   "confidence": "high",
+   "citations": [
+    "https://www.continental.com/en/press/press-releases/20251217-supervisory-board-meeting/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Hanover",
+   "confidence": "high",
+   "citations": [
+    "https://www.continental.com/en/press/press-releases/20251217-supervisory-board-meeting/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "BASF",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Dr. Markus Kamieth",
+   "confidence": "medium",
+   "citations": [
+    "https://www.nzz.ch/wirtschaft/markus-kamieth-uebernimmt-bei-basf-wie-der-neue-konzernchef-tickt-ld.1827682",
+    "https://chemanager-online.com/de/news/basf-kamieth-wird-neuer-ceo-maas-brunner-geht",
+    "https://exa.ai/exapedia/basf"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Ludwigshafen",
+   "confidence": "medium",
+   "citations": [
+    "https://en.wikipedia.org/wiki/BASF"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "BMW",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Milan Nedeljković",
+   "confidence": "medium",
+   "citations": [
+    "https://www.unifygtm.com/insights/executives/bmw-ceo"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Munich",
+   "confidence": "medium",
+   "citations": [
+    "https://en.wikipedia.org/wiki/BMW"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Siemens Energy",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Christian Bruch",
+   "confidence": "medium",
+   "citations": [
+    "https://techjacksolutions.com/vendor/siemens-energy/"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "Munich",
+   "confidence": "medium",
+   "citations": [
+    "https://techjacksolutions.com/vendor/siemens-energy/"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Beiersdorf",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Vincent Warnery",
+   "confidence": "medium",
+   "citations": [
+    "https://reports.beiersdorf.com/annual-report/2025/to-our-shareholders/management-team.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Hamburg",
+   "confidence": "high",
+   "citations": [
+    "https://www.beiersdorf.com/newsroom/press-information/all-press-releases/2026/12/03-florian-wolfram-appointed-as-general-manager-germany-and-switzerland"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.019585,
+ "seconds": 19.44,
+ "raw_path": "results/linkup-v2/low/h-enrich-05.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201502-10c71d",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 24026,
+   "outputTokens": 4365
+  },
+  "cost_split": {
+   "total": 0.019585,
+   "linkup": 0.015,
+   "model": 0.004585
+  },
+  "agent_status": "completed"
+ }
+}

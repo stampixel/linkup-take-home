@@ -1,0 +1,203 @@
+{
+ "id": "agent_run_acee754b94dd495a8e5b8360e2a34239",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 12,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.4
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Current chief executives and head-office cities identified from company leadership and headquarters information.",
+  "grounding": [
+   {
+    "field": "structured.rows[0]",
+    "citations": [
+     {
+      "url": "https://www.croda.com/en-gb/about-us/leadership",
+      "title": "Leadership | Croda"
+     },
+     {
+      "url": "https://www.croda.com/en-gb/about-us/where-we-operate/emea/united-kingdom",
+      "title": "United Kingdom | Croda"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[1]",
+    "citations": [
+     {
+      "url": "https://www.ihgplc.com/en/about-us/our-leadership/executive-committee/elie-maalouf",
+      "title": "Elie Maalouf, Group CEO - InterContinental Hotels Group PLC"
+     },
+     {
+      "url": "https://www.ihgplc.com/contact-us/regional-headquarters",
+      "title": "Regional headquarters - InterContinental Hotels Group PLC"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[2]",
+    "citations": [
+     {
+      "url": "https://www.imiplc.com/en/about-us/leadership/?category=executivecommittee",
+      "title": "Leadership | IMI"
+     },
+     {
+      "url": "https://www.imiplc.com/media/1i2ddtki/imi_ar_2025.pdf",
+      "title": "IMI Annual Report 2025"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[3]",
+    "citations": [
+     {
+      "url": "https://www.balfourbeatty.com/about-us/leadership/",
+      "title": "Leadership | Balfour Beatty"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[4]",
+    "citations": [
+     {
+      "url": "https://www.cocacolaep.com/who-we-are/our-people/leadership-team/view/damian-gammell-0/",
+      "title": "Damian Gammell - Chief Executive Officer | Leadership Team"
+     },
+     {
+      "url": "https://www.cocacolaep.com/contact/",
+      "title": "Contact Us - Coca-Cola Europacific Partners"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.rows[5]",
+    "citations": [
+     {
+      "url": "https://www.sc.com/en/people/bill-winters/",
+      "title": "Bill Winters, CBE | Standard Chartered"
+     },
+     {
+      "url": "https://www.sc.com/en/uploads/sites/66/content/docs/standard-chartered-plc-q3-2026-results.pdf",
+      "title": "Q3 2026 Results - Standard Chartered"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "rows": [
+    {
+     "company": "Croda International",
+     "chief_executive": "Steve Foots",
+     "head_office_city": "Snaith"
+    },
+    {
+     "company": "IHG Hotels & Resorts",
+     "chief_executive": "Elie Maalouf",
+     "head_office_city": "Windsor"
+    },
+    {
+     "company": "IMI",
+     "chief_executive": "Roy Twite",
+     "head_office_city": "Birmingham"
+    },
+    {
+     "company": "Balfour Beatty",
+     "chief_executive": "Philip Hoare",
+     "head_office_city": "London"
+    },
+    {
+     "company": "Coca-Cola Europacific Partners",
+     "chief_executive": "Damian Gammell",
+     "head_office_city": "Uxbridge"
+    },
+    {
+     "company": "Standard Chartered",
+     "chief_executive": "Bill Winters",
+     "head_office_city": "London"
+    }
+   ]
+  }
+ },
+ "status": "completed",
+ "request": {
+  "input": {
+   "data": [
+    {
+     "company": "Croda International"
+    },
+    {
+     "company": "IHG Hotels & Resorts"
+    },
+    {
+     "company": "IMI"
+    },
+    {
+     "company": "Balfour Beatty"
+    },
+    {
+     "company": "Coca-Cola Europacific Partners"
+    },
+    {
+     "company": "Standard Chartered"
+    }
+   ]
+  },
+  "query": "For each company, find the name of its chief executive and the city of its head office.",
+  "effort": "medium",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "rows"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "company",
+       "chief_executive",
+       "head_office_city"
+      ],
+      "properties": {
+       "company": {
+        "type": "string"
+       },
+       "chief_executive": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "head_office_city": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T01:17:13.261Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T01:17:55.724Z",
+ "costDollars": {
+  "total": 0.1,
+  "emails": 0,
+  "search": 0.06,
+  "agentCompute": 0.04,
+  "phoneNumbers": 0
+ }
+}

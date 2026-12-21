@@ -1,0 +1,86 @@
+{
+ "id": "20261220-201314-3ae071",
+ "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company Qonto?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The SIREN number of Qonto SAS is 819489626, the postal code of its registered office is 75010, and its creation date is 2016-04-20. All three facts were confirmed against their sources.",
+  "structured": {
+   "siren": "819489626",
+   "registered_office_postal_code": "75010",
+   "creation_date": "2016-04-20"
+  },
+  "grounding": [
+   {
+    "field": "siren",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/qonto-qonto-819489626",
+      "title": "Société QONTO (QONTO) à 75010 PARIS - SIREN 819 489 626 | L’Annuaire des Entreprises",
+      "published": null,
+      "quote": "SIRET: SIRET : 819 489 626 00054; Activité (NAF/APE): Activité (NAF/APE) : Autres intermédiations monétaires (64.19Z)…"
+     },
+     {
+      "url": "https://data.inpi.fr/marques/FR4922102",
+      "title": "Finpal (Marques) - Data INPI",
+      "published": null,
+      "quote": "QONTO, SA à conseil d’administration - 18 RUE DE NAVARIN, 75009 PARIS, FRANCE - Siren : 819489626"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "registered_office_postal_code",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/etablissement/81948962600054",
+      "title": "Siège social - QONTO à 75010 PARIS - SIRET 819 489 626 00054 | L’Annuaire des Entreprises",
+      "published": null,
+      "quote": "…QONTO, 6 IMPASSE BONNE NOUVELLE 75010 PARIS : SIREN, SIRET, TVA Intracommunautaire, Code APE/NAF, dirigeant, adresse, justificatif…"
+     },
+     {
+      "url": "https://data.inpi.fr/export/companies?format=pdf&amp=&ids=%5B%22819489626%22%5D",
+      "title": "ATTESTATION D'IMMATRICULATION AU REGISTRE NATIONAL DES ENTREPRISES",
+      "published": null,
+      "quote": "Code APE :: Adresse du siège :; 6419Z - Autres intermédiations monétaires: 6 IMPASSE Bonne Nouvelle 75010 Paris FRANCE"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "creation_date",
+    "citations": [
+     {
+      "url": "https://www.infogreffe.fr/entreprise/2a12318e-1174-406e-8b7b-7c7687e01356",
+      "title": "Qonto (819489626) à Paris - SACAh | Infogreffe",
+      "published": null,
+      "quote": "Première immatriculation le 20/04/2016 · Retrouvez toutes les données officielles de l&#x27;entreprise Qonto enregistrée au RCS."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.014795,
+  "linkup": 0.011,
+  "model": 0.003795
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 1,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 19222,
+  "outputTokens": 3746
+ },
+ "seconds": 20.7,
+ "trace": "results/linkup-v2/low/traces/20261220-201314-3ae071",
+ "error": null
+}

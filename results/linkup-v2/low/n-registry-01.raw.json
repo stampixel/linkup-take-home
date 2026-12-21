@@ -1,0 +1,74 @@
+{
+ "id": "20261220-201612-58eb5b",
+ "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company Agicap (the Lyon-based cash-management software company)?",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "The creation date of Agicap is confirmed as 2016-10-13. The SIREN number 823248703 is unconfirmed, found in only one unofficial source with medium confidence, so it should be verified against the official INPI or Infogreffe register. The postal code of the registered office, 69009, is likewise unconfirmed, based on one unofficial source with medium confidence.",
+  "structured": {
+   "siren": "823248703",
+   "registered_office_postal_code": "69009",
+   "creation_date": "2016-10-13"
+  },
+  "grounding": [
+   {
+    "field": "siren",
+    "citations": [
+     {
+      "url": "https://www.societe.com/societe/agicap-823248703.html",
+      "title": "Société AGICAP à LYON (69009). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 823248703",
+      "published": "2026-03-16",
+      "quote": "SIREN: 823 248 703 SIRET DU SIEGE SOCIAL: 823 248 703 00063 · Dénomination : AGICAP. Siren : 823248703."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "registered_office_postal_code",
+    "citations": [
+     {
+      "url": "https://www.societe.com/societe/agicap-823248703.html",
+      "title": "Société AGICAP à LYON (69009). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 823248703",
+      "published": null,
+      "quote": "AGICAP Societé par actions simplifiée au capital de 23.872,70 EUR Siège social : Immeuble Lyon Vaise Saint Cyr, Bâtiment 2 57-59 Rue de Saint-Cyr 69009 LYON 823 248 703 R.C.S."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "creation_date",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/agicap-823248703",
+      "title": "Société AGICAP à 69009 LYON - SIREN 823 248 703 | L’Annuaire des Entreprises",
+      "published": "2016-10-13",
+      "quote": "La société AGICAP a été créée le 13 octobre 2016, il y a 10 ans."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: 2016-10-20"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.007221,
+  "linkup": 0.005,
+  "model": 0.002221
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 11317,
+  "outputTokens": 2178
+ },
+ "seconds": 11.64,
+ "trace": "results/linkup-v2/low/traces/20261220-201612-58eb5b",
+ "error": null
+}

@@ -1,0 +1,98 @@
+{
+ "id": "20261220-201332-96c58c",
+ "query": "For the German company Hensoldt: which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "The commercial register entry of Hensoldt AG is kept by the district court (Amtsgericht) of Munich. Its register number is HRB 258711. The registered seat of the company is in Taufkirchen.",
+  "structured": {
+   "register_court": "District court of Munich",
+   "register_number": "HRB 258711",
+   "seat_city": "Taufkirchen"
+  },
+  "grounding": [
+   {
+    "field": "register_court",
+    "citations": [
+     {
+      "url": "https://investors.hensoldt.net/legal-notice",
+      "title": "Legal Notice | HENSOLDT AG",
+      "published": null,
+      "quote": "Registration Court: District court of Munich, HRB 258711 VAT identification number: DE 332 900 063 State of registration: Germany"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Amtsgericht München"
+   },
+   {
+    "field": "register_number",
+    "citations": [
+     {
+      "url": "https://investors.hensoldt.net/legal-notice",
+      "title": "Legal Notice | HENSOLDT AG",
+      "published": null,
+      "quote": "Registration Court: District court of Munich, HRB 258711 VAT identification number: DE 332 900 063 State of registration: Germany"
+     },
+     {
+      "url": "https://www.creditsafe.com/business-index/de-de/company/hensoldt-ag-de30719262",
+      "title": "Hensoldt AG | Creditsafe",
+      "published": null,
+      "quote": "Die Registernummer für Hensoldt AG lautet HRB 258711 beim Amtsgericht 80333 München und die Safe-Nummer DE30719262."
+     },
+     {
+      "url": "https://www.start-it.de/author/hensoldt/",
+      "title": "HENSOLDT, Author at STARTit",
+      "published": null,
+      "quote": "**Registergericht:**Amtsgericht München, HRB 258711"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "seat_city",
+    "citations": [
+     {
+      "url": "https://de.advfn.com/borse/TG/HAG/nachrichten/98242603/hensoldt-ag-bekanntmachung-der-einberufung-zur-ha",
+      "title": "HENSOLDT AG: Bekanntmachung der Einberufung zur Hauptversammlung am 22.05.2026 in hensoldt.net/hv mit dem Ziel der europaweiten Verbreitung gemäß §121 AktG",
+      "published": "2026-04-08",
+      "quote": "Sitz der Gesellschaft: Taufkirchen"
+     },
+     {
+      "url": "https://de.wikipedia.org/wiki/Hensoldt_(Unternehmensgruppe)",
+      "title": "Hensoldt (Unternehmensgruppe)",
+      "published": null,
+      "quote": "Die Hensoldt AG ist ein börsennotierter Rüstungskonzern mit Sitz in Taufkirchen im Landkreis München."
+     },
+     {
+      "url": "https://www.targikielce.pl/en/mspo-2026/list-of-exhibitors/hensoldt-ag,3811700",
+      "title": "Hensoldt AG &lsaquo; MSPO &lsaquo; List of exhibitors &lsaquo; Hensoldt AG &lsaquo; Expo Kielce",
+      "published": null,
+      "quote": "HENSOLDT is a leading European technology company in the defence and security sector, headquartered in Taufkirchen near Munich."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.012532,
+  "linkup": 0.005,
+  "model": 0.007532
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 8987,
+  "outputTokens": 1707
+ },
+ "seconds": 10.35,
+ "trace": "results/linkup-v2/medium/traces/20261220-201332-96c58c",
+ "error": null
+}

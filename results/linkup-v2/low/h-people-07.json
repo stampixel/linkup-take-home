@@ -1,0 +1,173 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-people-07",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "person": "Chuck Shehadi",
+    "previously_at": "Solugen",
+    "current_employer": "unspun",
+    "current_title": "Chief Executive Officer"
+   },
+   {
+    "person": "Simon Kendall",
+    "previously_at": "TOM FORD FASHION",
+    "current_employer": "Rhone",
+    "current_title": "First president"
+   },
+   {
+    "person": "Brian Matthews",
+    "previously_at": "itel",
+    "current_employer": "Cisive",
+    "current_title": "Chief Executive Officer"
+   },
+   {
+    "person": "Kevin Marcus",
+    "previously_at": "WestCap",
+    "current_employer": "Green Street",
+    "current_title": "CEO"
+   }
+  ]
+ },
+ "text": "Chuck Shehadi now works at unspun as Chief Executive Officer, confirmed. Simon Kendall now works at Rhone (confirmed), but his job title as First president is unconfirmed, based on one unofficial source of medium confidence. Brian Matthews now works at Cisive (confirmed), with the title Chief Executive Officer unconfirmed, based on one unofficial source of medium confidence. Kevin Marcus's new employer is reported as Green Street and his title as CEO, but both are unconfirmed, each resting on one unofficial source of medium confidence.",
+ "fields": {
+  "rows[0].person": {
+   "value": "Chuck Shehadi",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].previously_at": {
+   "value": "Solugen",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].current_employer": {
+   "value": "unspun",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/unspun-appoints-chuck-shehadi-as-chief-executive-officer-302939995.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].current_title": {
+   "value": "Chief Executive Officer",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/unspun-appoints-chuck-shehadi-as-chief-executive-officer-302939995.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].person": {
+   "value": "Simon Kendall",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].previously_at": {
+   "value": "TOM FORD FASHION",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].current_employer": {
+   "value": "Rhone",
+   "confidence": "high",
+   "citations": [
+    "https://www.webull.com/news/16024408258978816"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].current_title": {
+   "value": "First president",
+   "confidence": "medium",
+   "citations": [
+    "https://thefabricbrief.com/articles/rhone-hires-first-president-pulls-tom-ford-americas-chief"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].person": {
+   "value": "Brian Matthews",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].previously_at": {
+   "value": "itel",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].current_employer": {
+   "value": "Cisive",
+   "confidence": "high",
+   "citations": [
+    "https://finance.yahoo.com/technology/articles/cisive-appoints-brian-matthews-chief-141600257.html",
+    "https://www.linkedin.com/in/bdmatthews99"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].current_title": {
+   "value": "Chief Executive Officer",
+   "confidence": "medium",
+   "citations": [
+    "https://techrseries.com/hrtechnology/cisive-appoints-brian-matthews-as-chief-executive-officer/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].person": {
+   "value": "Kevin Marcus",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].previously_at": {
+   "value": "WestCap",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].current_employer": {
+   "value": "Green Street",
+   "confidence": "medium",
+   "citations": [
+    "https://commercialobserver.com/2026/11/westcap-kevin-marcus-ceo-green-street/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].current_title": {
+   "value": "CEO",
+   "confidence": "medium",
+   "citations": [
+    "https://commercialobserver.com/2026/11/westcap-kevin-marcus-ceo-green-street/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.014584,
+ "seconds": 14.39,
+ "raw_path": "results/linkup-v2/low/h-people-07.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201252-6f3a4c",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 22349,
+   "outputTokens": 2698
+  },
+  "cost_split": {
+   "total": 0.014584,
+   "linkup": 0.011,
+   "model": 0.003584
+  },
+  "agent_status": "completed"
+ }
+}

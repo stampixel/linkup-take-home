@@ -1,0 +1,98 @@
+{
+ "id": "20261220-201321-1ce7e5",
+ "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company ITEN?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "The French company ITEN has SIREN number 438 791 899, its registered office (siège social) has postal code 75009, and its creation date (date d'immatriculation or date de création) is 2001-08-01.",
+  "structured": {
+   "siren": "438 791 899",
+   "registered_office_postal_code": "75009",
+   "creation_date": "2001-08-01"
+  },
+  "grounding": [
+   {
+    "field": "siren",
+    "citations": [
+     {
+      "url": "https://www.societe.com/societe/iten-438791899.html",
+      "title": "Société ITEN à PARIS (75009). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 438791899",
+      "published": null,
+      "quote": "SIREN: 438 791 899 SIRET DU SIEGE SOCIAL: 438 791 899 00026 · Stephane AUGER assume maintenant la fonction de gérant."
+     },
+     {
+      "url": "https://app.dataprospects.fr/entreprises/ITEN/438791899",
+      "title": "Entreprise ITEN à PARIS (75009) - SIREN 438791899",
+      "published": null,
+      "quote": "Le numéro SIREN de ITEN est le 438791899."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "registered_office_postal_code",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/iten-438791899",
+      "title": "Société ITEN à 75009 PARIS - SIREN 438 791 899 | L’Annuaire des Entreprises",
+      "published": null,
+      "quote": "Son [siège social](/etablissement/43879189900026) est domicilié au [15 RUE TAITBOUT 75009 PARIS](/etablissement/43879189900026)."
+     },
+     {
+      "url": "https://www.societe.com/societe/iten-438791899.html",
+      "title": "Société ITEN à PARIS (75009). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 438791899",
+      "published": "2005-01-19",
+      "quote": "ADRESSE\n\n[15 RUE TAITBOUT, 75009 PARIS](/entreprises/15_RUE%20TAITBOUT/75009_PARIS.html)"
+     },
+     {
+      "url": "https://app.dataprospects.fr/entreprises/ITEN/438791899",
+      "title": "Entreprise ITEN à PARIS (75009) - SIREN 438791899",
+      "published": null,
+      "quote": "Le siège social de ITEN est situé à l'adresse suivante : 15 RUE TAITBOUT 75009 PARIS."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "creation_date",
+    "citations": [
+     {
+      "url": "https://www.infogreffe.fr/entreprise/c07767d9-e4eb-4f4f-9ec7-02f7d85e1c28",
+      "title": "ITEN (438791899) à paris - SARLh | Infogreffe",
+      "published": "2022-11-22",
+      "quote": "Première immatriculation le 01/08/2001"
+     },
+     {
+      "url": "https://www.verif.com/en/company/ITEN-68d9d0c212992303388e6e82/",
+      "title": "ITEN (43879189900026) , PARIS, Verif",
+      "published": null,
+      "quote": "The company ITEN, created in 01/08/2001, is currently registered as Limited liability company (with no further details)."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: 2001-07-20"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.036425,
+  "linkup": 0.015,
+  "model": 0.021425
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 5,
+  "rounds": 3,
+  "modelCalls": 11,
+  "inputTokens": 50659,
+  "outputTokens": 2416
+ },
+ "seconds": 20.52,
+ "trace": "results/linkup-v2/medium/traces/20261220-201321-1ce7e5",
+ "error": null
+}

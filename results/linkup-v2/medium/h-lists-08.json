@@ -1,0 +1,103 @@
+{
+ "system": "linkup-v2",
+ "effort": "medium",
+ "task_id": "h-lists-08",
+ "status": "completed",
+ "structured": {
+  "laureates": [
+   {
+    "name": "Tsutomu Miyasaka",
+    "field": "Electronics (Advanced Technology)"
+   },
+   {
+    "name": "Farooq Azam",
+    "field": "Biological Sciences (Basic Sciences)"
+   },
+   {
+    "name": "Laurie Anderson",
+    "field": "Music (Arts and Philosophy)"
+   }
+  ]
+ },
+ "text": "Three 2026 Kyoto Prize laureates are confirmed: Tsutomu Miyasaka in Electronics (Advanced Technology), Farooq Azam in Biological Sciences (Basic Sciences), and Laurie Anderson in Music (Arts and Philosophy). The facts checked do not establish whether this is the complete list of 2026 laureates, so the full list remains unverified.",
+ "fields": {
+  "laureates[0].name": {
+   "value": "Tsutomu Miyasaka",
+   "confidence": "high",
+   "citations": [
+    "https://www.kyotoprize.org/en/laureates/",
+    "https://www.kyotoprize.ox.ac.uk/"
+   ],
+   "granularity": "field"
+  },
+  "laureates[0].field": {
+   "value": "Electronics (Advanced Technology)",
+   "confidence": "high",
+   "citations": [
+    "https://kyotoprize-us.org/news/2026-kyoto-prize-laureates-pwkxg",
+    "https://www.kyotoprize.org/en/laureates-yearly",
+    "https://uk.kyocera.com/news/2026/06/19120334.html"
+   ],
+   "granularity": "field"
+  },
+  "laureates[1].name": {
+   "value": "Farooq Azam",
+   "confidence": "high",
+   "citations": [
+    "https://www.kyotoprize.org/en/laureates/",
+    "https://www.kyotoprize.ox.ac.uk/"
+   ],
+   "granularity": "field"
+  },
+  "laureates[1].field": {
+   "value": "Biological Sciences (Basic Sciences)",
+   "confidence": "high",
+   "citations": [
+    "https://kyotoprize-us.org/news/2026-kyoto-prize-laureates-pwkxg",
+    "https://www.kyotoprize.org/en/laureates-yearly",
+    "https://uk.kyocera.com/news/2026/06/19120334.html"
+   ],
+   "granularity": "field"
+  },
+  "laureates[2].name": {
+   "value": "Laurie Anderson",
+   "confidence": "high",
+   "citations": [
+    "https://www.kyotoprize.org/en/laureates/"
+   ],
+   "granularity": "field"
+  },
+  "laureates[2].field": {
+   "value": "Music (Arts and Philosophy)",
+   "confidence": "high",
+   "citations": [
+    "https://kyotoprize-us.org/news/2026-kyoto-prize-laureates-pwkxg",
+    "https://uk.kyocera.com/news/2026/06/19120334.html"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.045346,
+ "seconds": 25.33,
+ "raw_path": "results/linkup-v2/medium/h-lists-08.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-v2/medium/traces/20261220-201527-97a254",
+  "schema_valid": true,
+  "usage": {
+   "searches": 4,
+   "fetches": 5,
+   "rounds": 2,
+   "modelCalls": 14,
+   "inputTokens": 77708,
+   "outputTokens": 4019
+  },
+  "cost_split": {
+   "total": 0.045346,
+   "linkup": 0.025,
+   "model": 0.020346
+  },
+  "agent_status": "completed"
+ }
+}

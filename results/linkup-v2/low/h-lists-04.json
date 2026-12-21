@@ -1,0 +1,176 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-lists-04",
+ "status": "completed",
+ "structured": {
+  "releases": [
+   {
+    "version": "8.24.0",
+    "release_date": "2026-12-09"
+   },
+   {
+    "version": "8.23.0",
+    "release_date": "2026-10-14"
+   },
+   {
+    "version": "8.22.0",
+    "release_date": "2026-09-02"
+   },
+   {
+    "version": "8.21.0",
+    "release_date": "2026-06-24"
+   },
+   {
+    "version": "8.20.0",
+    "release_date": "2026-04-29"
+   },
+   {
+    "version": "8.19.0",
+    "release_date": "2026-03-11"
+   },
+   {
+    "version": "8.18.0",
+    "release_date": "2026-01-07"
+   }
+  ]
+ },
+ "text": "Confirmed: curl 8.24.0 was released on 2026-12-09 and meets the task conditions. Unofficial sources (one each, medium confidence) give 8.23.0 on 2026-10-14, 8.22.0 on 2026-09-02, 8.21.0 on 2026-06-24, 8.20.0 on 2026-04-29, 8.19.0 on 2026-03-11, and 8.18.0 on 2026-01-07, all judged to meet the conditions but not officially verified. The release date and qualification of 8.20.3 could not be determined because no page supported a value, so it has no answer.",
+ "fields": {
+  "releases[0].version": {
+   "value": "8.24.0",
+   "confidence": "high",
+   "citations": [
+    "https://curl.se/docs/CVE-2026-111951.html"
+   ],
+   "granularity": "field"
+  },
+  "releases[0].release_date": {
+   "value": "2026-12-09",
+   "confidence": "high",
+   "citations": [
+    "https://curl.se/changes.html"
+   ],
+   "granularity": "field"
+  },
+  "releases[1].version": {
+   "value": "8.23.0",
+   "confidence": "high",
+   "citations": [
+    "https://curl.se/docs/versions.html"
+   ],
+   "granularity": "field"
+  },
+  "releases[1].release_date": {
+   "value": "2026-10-14",
+   "confidence": "medium",
+   "citations": [
+    "https://curl.se/docs/versions.html"
+   ],
+   "granularity": "field"
+  },
+  "releases[2].version": {
+   "value": "8.22.0",
+   "confidence": "high",
+   "citations": [
+    "https://curl.se/docs/versions.html"
+   ],
+   "granularity": "field"
+  },
+  "releases[2].release_date": {
+   "value": "2026-09-02",
+   "confidence": "medium",
+   "citations": [
+    "https://curl.se/docs/versions.html"
+   ],
+   "granularity": "field"
+  },
+  "releases[3].version": {
+   "value": "8.21.0",
+   "confidence": "high",
+   "citations": [
+    "https://curl.se/docs/versions.html"
+   ],
+   "granularity": "field"
+  },
+  "releases[3].release_date": {
+   "value": "2026-06-24",
+   "confidence": "medium",
+   "citations": [
+    "https://curl.se/docs/versions.html"
+   ],
+   "granularity": "field"
+  },
+  "releases[4].version": {
+   "value": "8.20.0",
+   "confidence": "high",
+   "citations": [
+    "https://curl.se/docs/versions.html"
+   ],
+   "granularity": "field"
+  },
+  "releases[4].release_date": {
+   "value": "2026-04-29",
+   "confidence": "medium",
+   "citations": [
+    "https://curl.se/docs/versions.html"
+   ],
+   "granularity": "field"
+  },
+  "releases[5].version": {
+   "value": "8.19.0",
+   "confidence": "high",
+   "citations": [
+    "https://curl.se/docs/versions.html"
+   ],
+   "granularity": "field"
+  },
+  "releases[5].release_date": {
+   "value": "2026-03-11",
+   "confidence": "medium",
+   "citations": [
+    "https://curl.se/docs/versions.html"
+   ],
+   "granularity": "field"
+  },
+  "releases[6].version": {
+   "value": "8.18.0",
+   "confidence": "high",
+   "citations": [
+    "https://curl.se/docs/versions.html"
+   ],
+   "granularity": "field"
+  },
+  "releases[6].release_date": {
+   "value": "2026-01-07",
+   "confidence": "medium",
+   "citations": [
+    "https://curl.se/docs/versions.html"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.019129,
+ "seconds": 29.83,
+ "raw_path": "results/linkup-v2/low/h-lists-04.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201357-02d93c",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 2,
+   "rounds": 2,
+   "modelCalls": 9,
+   "inputTokens": 47114,
+   "outputTokens": 4835
+  },
+  "cost_split": {
+   "total": 0.019129,
+   "linkup": 0.012,
+   "model": 0.007129
+  },
+  "agent_status": "completed"
+ }
+}

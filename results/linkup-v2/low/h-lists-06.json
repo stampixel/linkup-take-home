@@ -1,0 +1,176 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-lists-06",
+ "status": "completed",
+ "structured": {
+  "members": [
+   {
+    "name": "Kevin Warsh",
+    "role": "Chair"
+   },
+   {
+    "name": "Philip N. Jefferson",
+    "role": "Vice Chair"
+   },
+   {
+    "name": "Michelle W. Bowman",
+    "role": "Vice Chair for Supervision"
+   },
+   {
+    "name": "Michael S. Barr",
+    "role": "Governor"
+   },
+   {
+    "name": "Lisa D. Cook",
+    "role": "Governor"
+   },
+   {
+    "name": "Jerome H. Powell",
+    "role": "Governor"
+   },
+   {
+    "name": "Christopher J. Waller",
+    "role": "Governor"
+   }
+  ]
+ },
+ "text": "Confirmed for 20 December 2026: Kevin Warsh is Chair, Philip N. Jefferson is Vice Chair, Michelle W. Bowman is Vice Chair for Supervision, Jerome H. Powell is a Governor, and Christopher J. Waller is a Governor. Michael S. Barr and Lisa D. Cook are both listed as Governors, but that role is unconfirmed: it rests on one unofficial source, so confidence is medium.",
+ "fields": {
+  "members[0].name": {
+   "value": "Kevin Warsh",
+   "confidence": "high",
+   "citations": [
+    "https://www.federalreserve.gov/aboutthefed/bios/board/default.htm"
+   ],
+   "granularity": "field"
+  },
+  "members[0].role": {
+   "value": "Chair",
+   "confidence": "high",
+   "citations": [
+    "https://www.federalreserve.gov/aboutthefed/bios/board/default.htm"
+   ],
+   "granularity": "field"
+  },
+  "members[1].name": {
+   "value": "Philip N. Jefferson",
+   "confidence": "high",
+   "citations": [
+    "https://www.federalreserve.gov/aboutthefed/bios/board/default.htm"
+   ],
+   "granularity": "field"
+  },
+  "members[1].role": {
+   "value": "Vice Chair",
+   "confidence": "high",
+   "citations": [
+    "https://www.federalreserve.gov/aboutthefed/bios/board/default.htm"
+   ],
+   "granularity": "field"
+  },
+  "members[2].name": {
+   "value": "Michelle W. Bowman",
+   "confidence": "high",
+   "citations": [
+    "https://www.federalreserve.gov/aboutthefed/bios/board/default.htm"
+   ],
+   "granularity": "field"
+  },
+  "members[2].role": {
+   "value": "Vice Chair for Supervision",
+   "confidence": "high",
+   "citations": [
+    "https://www.federalreserve.gov/aboutthefed/bios/board/default.htm"
+   ],
+   "granularity": "field"
+  },
+  "members[3].name": {
+   "value": "Michael S. Barr",
+   "confidence": "high",
+   "citations": [
+    "https://www.federalreserve.gov/aboutthefed/bios/board/default.htm"
+   ],
+   "granularity": "field"
+  },
+  "members[3].role": {
+   "value": "Governor",
+   "confidence": "medium",
+   "citations": [
+    "https://www.lexology.com/library/detail.aspx?g=4e37617e-c5fe-4e0a-83e5-1b97f841960a"
+   ],
+   "granularity": "field"
+  },
+  "members[4].name": {
+   "value": "Lisa D. Cook",
+   "confidence": "high",
+   "citations": [
+    "https://www.federalreserve.gov/aboutthefed/bios/board/default.htm"
+   ],
+   "granularity": "field"
+  },
+  "members[4].role": {
+   "value": "Governor",
+   "confidence": "medium",
+   "citations": [
+    "https://www.lexology.com/library/detail.aspx?g=4e37617e-c5fe-4e0a-83e5-1b97f841960a"
+   ],
+   "granularity": "field"
+  },
+  "members[5].name": {
+   "value": "Jerome H. Powell",
+   "confidence": "high",
+   "citations": [
+    "https://www.federalreserve.gov/aboutthefed/bios/board/default.htm"
+   ],
+   "granularity": "field"
+  },
+  "members[5].role": {
+   "value": "Governor",
+   "confidence": "high",
+   "citations": [
+    "https://www.federalreserve.gov/aboutthefed/boardmeetings/20261208closed.htm"
+   ],
+   "granularity": "field"
+  },
+  "members[6].name": {
+   "value": "Christopher J. Waller",
+   "confidence": "high",
+   "citations": [
+    "https://www.federalreserve.gov/aboutthefed/bios/board/default.htm"
+   ],
+   "granularity": "field"
+  },
+  "members[6].role": {
+   "value": "Governor",
+   "confidence": "high",
+   "citations": [
+    "https://www.federalreserve.gov/aboutthefed/boardmeetings/20261208closed.htm"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.019082,
+ "seconds": 24.76,
+ "raw_path": "results/linkup-v2/low/h-lists-06.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201418-fdef50",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 2,
+   "rounds": 2,
+   "modelCalls": 9,
+   "inputTokens": 46085,
+   "outputTokens": 4948
+  },
+  "cost_split": {
+   "total": 0.019082,
+   "linkup": 0.012,
+   "model": 0.007082
+  },
+  "agent_status": "completed"
+ }
+}

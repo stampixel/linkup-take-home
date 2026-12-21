@@ -1,0 +1,289 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_8134b5a628024a8d97422c83b397d0d9",
+   "status": "queued",
+   "createdAt": "2026-12-21T01:16:11.129Z"
+  },
+  "t": 0.53
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_8134b5a628024a8d97422c83b397d0d9",
+   "status": "running"
+  },
+  "t": 0.53
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_8134b5a628024a8d97422c83b397d0d9_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "700abbd6-37a3-4cf5-8b63-523900f76c97",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_8134b5a628024a8d97422c83b397d0d9",
+   "output_index": 0
+  },
+  "t": 2.67
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_8134b5a628024a8d97422c83b397d0d9_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_8134b5a628024a8d97422c83b397d0d9",
+   "output_index": 0
+  },
+  "t": 2.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.online-handelsregister.de/handelsregisterauszug/bw/Stuttgart/HRB/108581/Bechtle-Aktiengesellschaft",
+    "title": "Handelsregisterauszug von Bechtle Aktiengesellschaft aus Neckarsulm (HRB 108581)",
+    "callId": "700abbd6-37a3-4cf5-8b63-523900f76c97"
+   }
+  },
+  "t": 2.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.northdata.de/Bechtle%20AG,%20Neckarsulm/Amtsgericht%20Stuttgart%20HRB%20108581",
+    "title": "Bechtle AG, Neckarsulm, Amtsgericht Stuttgart HRB 108581: Netzwerk, Wirtschaftsinfos",
+    "callId": "700abbd6-37a3-4cf5-8b63-523900f76c97"
+   }
+  },
+  "t": 2.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://klarregister.de/firma/bechtle-aktiengesellschaft-neckarsulm-de-hrb-b8534-108581",
+    "title": "Bechtle Aktiengesellschaft, Neckarsulm – Handelsregister",
+    "callId": "700abbd6-37a3-4cf5-8b63-523900f76c97"
+   }
+  },
+  "t": 2.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bechtle-comsoft.de/dam/jcr:2a5aa4a6-e766-4aff-a331-dc3dbeeb95ec/einzelabschlussbechtleag2018.pdf",
+    "title": "Bechtle AG Neckarsulm",
+    "callId": "700abbd6-37a3-4cf5-8b63-523900f76c97"
+   }
+  },
+  "t": 2.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.webvalid.de/company/Bechtle+Aktiengesellschaft,+Neckarsulm/HRB+108581",
+    "title": "Bechtle Aktiengesellschaft, Neckarsulm",
+    "callId": "700abbd6-37a3-4cf5-8b63-523900f76c97"
+   }
+  },
+  "t": 2.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://firmendata.com/en/company/stuttgart/HRB108581/bechtle-aktiengesellschaft",
+    "title": "Bechtle Aktiengesellschaft: Register & Financials | FirmenData",
+    "callId": "700abbd6-37a3-4cf5-8b63-523900f76c97"
+   }
+  },
+  "t": 2.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bechtle.com/dam/jcr:16362afd-8c3f-4064-a280-b1ee0a47f2b2/gemeinsamer_bericht_Bechtle_AM.pdf",
+    "title": "Beherrschungs- und Gewinnabfiihrungsvertrag zwischen der Bechtle Aktiengesellschaft und der Bechtle Additive Manufacturing Deutschland GmbH nach § 293a AktG vom 07. Mirz 2024",
+    "callId": "700abbd6-37a3-4cf5-8b63-523900f76c97"
+   }
+  },
+  "t": 2.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.bechtle.com/dam/jcr:5c7a5c3d-2a0a-4b96-92ff-08bd31206002/gemeinsamer_bericht_Bechtle_PLM.pdf",
+    "title": "Beherrschungs- und Gewinnabfiihrungsvertrag zwischen der Bechtle Aktiengesellschaft und der Bechtle PLM Deutschland GmbH nach § 293a AktG vom 19. September 2023",
+    "callId": "700abbd6-37a3-4cf5-8b63-523900f76c97"
+   }
+  },
+  "t": 2.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://app.implisense.com/en/companies/bechtle-ag-neckarsulm--DE50VMQZPR41",
+    "title": "Bechtle AG — AG (Stock Corporation), Neckarsulm | Implisense",
+    "callId": "700abbd6-37a3-4cf5-8b63-523900f76c97"
+   }
+  },
+  "t": 2.67
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://handelsregister.ai/de/organizations/neckarsulm/beteiligungsgesellschaften/bechtle-aktiengesellschaft-5ff7468b3571d7731eb64c9bda760929",
+    "title": "OneBechtle. Dieser Begriff wird immer greifbarer und steht nicht nur für das",
+    "callId": "700abbd6-37a3-4cf5-8b63-523900f76c97"
+   }
+  },
+  "t": 2.67
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Bechtle’s registered seat and number",
+   "tool": "search",
+   "callId": "700abbd6-37a3-4cf5-8b63-523900f76c97"
+  },
+  "t": 2.67
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_8134b5a628024a8d97422c83b397d0d9",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Bechtle AG is registered at the Amtsgericht Stuttgart (local court) under number HRB 108581, with its registered seat in Neckarsulm.",
+    "grounding": [
+     {
+      "field": "structured.register_court",
+      "citations": [
+       {
+        "url": "https://www.online-handelsregister.de/handelsregisterauszug/bw/Stuttgart/HRB/108581/Bechtle-Aktiengesellschaft",
+        "title": "Handelsregisterauszug von Bechtle Aktiengesellschaft aus Neckarsulm (HRB 108581)"
+       },
+       {
+        "url": "https://www.bechtle-comsoft.de/dam/jcr:2a5aa4a6-e766-4aff-a331-dc3dbeeb95ec/einzelabschlussbechtleag2018.pdf",
+        "title": "Bechtle AG Neckarsulm"
+       },
+       {
+        "url": "https://www.bechtle.com/dam/jcr:16362afd-8c3f-4064-a280-b1ee0a47f2b2/gemeinsamer_bericht_Bechtle_AM.pdf",
+        "title": "Beherrschungs- und Gewinnabfiihrungsvertrag zwischen der Bechtle Aktiengesellschaft und der Bechtle Additive Manufacturing Deutschland GmbH nach § 293a AktG vom 07. Mirz 2024"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.register_number",
+      "citations": [
+       {
+        "url": "https://www.online-handelsregister.de/handelsregisterauszug/bw/Stuttgart/HRB/108581/Bechtle-Aktiengesellschaft",
+        "title": "Handelsregisterauszug von Bechtle Aktiengesellschaft aus Neckarsulm (HRB 108581)"
+       },
+       {
+        "url": "https://www.bechtle-comsoft.de/dam/jcr:2a5aa4a6-e766-4aff-a331-dc3dbeeb95ec/einzelabschlussbechtleag2018.pdf",
+        "title": "Bechtle AG Neckarsulm"
+       },
+       {
+        "url": "https://www.bechtle.com/dam/jcr:16362afd-8c3f-4064-a280-b1ee0a47f2b2/gemeinsamer_bericht_Bechtle_AM.pdf",
+        "title": "Beherrschungs- und Gewinnabfiihrungsvertrag zwischen der Bechtle Aktiengesellschaft und der Bechtle Additive Manufacturing Deutschland GmbH nach § 293a AktG vom 07. Mirz 2024"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.seat_city",
+      "citations": [
+       {
+        "url": "https://www.online-handelsregister.de/handelsregisterauszug/bw/Stuttgart/HRB/108581/Bechtle-Aktiengesellschaft",
+        "title": "Handelsregisterauszug von Bechtle Aktiengesellschaft aus Neckarsulm (HRB 108581)"
+       },
+       {
+        "url": "https://www.bechtle-comsoft.de/dam/jcr:2a5aa4a6-e766-4aff-a331-dc3dbeeb95ec/einzelabschlussbechtleag2018.pdf",
+        "title": "Bechtle AG Neckarsulm"
+       },
+       {
+        "url": "https://www.bechtle.com/dam/jcr:16362afd-8c3f-4064-a280-b1ee0a47f2b2/gemeinsamer_bericht_Bechtle_AM.pdf",
+        "title": "Beherrschungs- und Gewinnabfiihrungsvertrag zwischen der Bechtle Aktiengesellschaft und der Bechtle Additive Manufacturing Deutschland GmbH nach § 293a AktG vom 07. Mirz 2024"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "seat_city": "Neckarsulm",
+     "register_court": "Amtsgericht Stuttgart",
+     "register_number": "HRB 108581"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "For the German company Bechtle AG (the listed holding company): which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "register_court",
+      "register_number",
+      "seat_city"
+     ],
+     "properties": {
+      "seat_city": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "register_court": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "register_number": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "for example HRB 12345"
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T01:16:11.129Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T01:16:13.321Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 2.815
+ }
+]

@@ -1,0 +1,209 @@
+{
+ "system": "linkup-v2",
+ "effort": "medium",
+ "task_id": "h-enrich-08",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "TotalEnergies",
+    "chief_executive": "Patrick Pouyanné",
+    "head_office_city": "Paris La Défense"
+   },
+   {
+    "company": "Safran",
+    "chief_executive": "Olivier Andriès",
+    "head_office_city": "Paris"
+   },
+   {
+    "company": "Société Générale",
+    "chief_executive": "Slawomir Krupa",
+    "head_office_city": "Paris"
+   },
+   {
+    "company": "Air Liquide",
+    "chief_executive": "François Jackow",
+    "head_office_city": "Paris"
+   },
+   {
+    "company": "Airbus",
+    "chief_executive": "Guillaume Faury",
+    "head_office_city": "Toulouse"
+   },
+   {
+    "company": "Bureau Veritas",
+    "chief_executive": "Hinda Gharbi",
+    "head_office_city": "Neuilly-sur-Seine"
+   }
+  ]
+ },
+ "text": "Confirmed: TotalEnergies is led by CEO Patrick Pouyanné, with its head office in Paris La Défense; Safran is led by Olivier Andriès, headquartered in Paris; Société Générale is led by Slawomir Krupa, headquartered in Paris; Air Liquide is headquartered in Paris. Airbus is headquartered in Toulouse. Air Liquide's CEO is reported as François Jackow, but this rests on one unofficial source, so it is uncertain. Airbus's CEO is reported as Guillaume Faury, but the supporting source is undated or more than 12 months old, so it is uncertain. Bureau Veritas's CEO is reported as Hinda Gharbi, but the supporting source is undated or more than 12 months old, so it is uncertain. Bureau Veritas's head office is reported as Neuilly-sur-Seine, but sources disagree and neither date nor officialness settles it, so it is low confidence and uncertain.",
+ "fields": {
+  "rows[0].company": {
+   "value": "TotalEnergies",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Patrick Pouyanné",
+   "confidence": "high",
+   "citations": [
+    "https://totalenergies.com/newsroom/le-conseil-dadministration-de-totalenergies-reaffirme-la-pertinence-de-la-strategie-de-la-compagnie-et-sa-confiance-dans-la-gouvernance-et-le-management-pour-poursuivre-sa-mise-en-oeuvre-500851/?lang=eng",
+    "https://www.rigzone.com/news/totalenergies_backs_pouyanne_to_remain_chair_and_ceo-25-sep-2026-184703-article/",
+    "https://energies.newstank.fr/article/view/454860/totalenergies-patrick-pouyanne-propose-comme-pdg-assemblee-generale-21-05.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Paris La Défense",
+   "confidence": "high",
+   "citations": [
+    "https://fondation.totalenergies.com/en/legal"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Safran",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Olivier Andriès",
+   "confidence": "high",
+   "citations": [
+    "https://www.morningstar.com/news/dow-jones/202612025949/safran-renews-ceo-chairman-mandates",
+    "https://www.bfmtv.com/economie/entreprises/industries/safran-prolonge-jusqu-en-2030-le-mandat-de-son-directeur-general-olivier-andries-il-atteindra-alors-la-limite-d-age_AD-202612020828.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Paris",
+   "confidence": "high",
+   "citations": [
+    "https://graphiq.ai/dossier/safran",
+    "https://energydigital.com/company/safran"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Société Générale",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Slawomir Krupa",
+   "confidence": "high",
+   "citations": [
+    "https://investors.societegenerale.com/fr/sg_gouvernance_member/slawomir-krupa",
+    "https://www.societegenerale.com/en/societe-generale-group/governance/general-management"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Paris",
+   "confidence": "high",
+   "citations": [
+    "https://www.societegenerale.com/en/legal-information"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "Air Liquide",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "François Jackow",
+   "confidence": "medium",
+   "citations": [
+    "https://grokipedia.com/page/Air_Liquide"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Paris",
+   "confidence": "high",
+   "citations": [
+    "https://www.airliquide.com/about-air-liquide"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Airbus",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Guillaume Faury",
+   "confidence": "medium",
+   "citations": [
+    "https://www.airbus.com/en/about-us/our-governance/guillaume-faury",
+    "https://tvinvestment.ch/koepfe/guillaume-faury.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "Toulouse",
+   "confidence": "high",
+   "citations": [
+    "https://www.airbus.com/en/about-us/our-worldwide-presence/airbus-in-europe/airbus-in-france",
+    "https://www.militaryperiscope.com/defense-companies/airbus/"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Bureau Veritas",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Hinda Gharbi",
+   "confidence": "medium",
+   "citations": [
+    "https://group.bureauveritas.com/newsroom/changes-bureau-veritas-corporate-governance",
+    "https://www.financialcontent.com/article/bizwire-2026-12-16-bureau-veritas-acquires-a-leading-technical-due-diligence-and-advisory-platform-strengthening-the-renewables-stronghold",
+    "https://hk.marketscreener.com/insider/HINDA-GHARBI-A17EA0/"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Neuilly-sur-Seine",
+   "confidence": "low",
+   "citations": [
+    "https://en.wikipedia.org/wiki/Bureau_Veritas",
+    "https://www.forbes.com/companies/bureau-veritas/",
+    "https://stockanalysis.com/quote/epa/BVI/company/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.085779,
+ "seconds": 21.45,
+ "raw_path": "results/linkup-v2/medium/h-enrich-08.raw.json",
+ "error": null,
+ "stop_reason": "budget",
+ "extra": {
+  "trace": "results/linkup-v2/medium/traces/20261220-201633-59b662",
+  "schema_valid": true,
+  "usage": {
+   "searches": 10,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 13,
+   "inputTokens": 72865,
+   "outputTokens": 8159
+  },
+  "cost_split": {
+   "total": 0.085779,
+   "linkup": 0.05,
+   "model": 0.035779
+  },
+  "agent_status": "completed"
+ }
+}

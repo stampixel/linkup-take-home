@@ -1,0 +1,86 @@
+{
+ "id": "20261220-201713-176ddc",
+ "query": "For the German company Bechtle AG (the listed holding company): which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "The commercial register entry of Bechtle AG, the listed holding company, is kept by the Amtsgericht Stuttgart, under register number HRB 108581. Its registered seat is in Neckarsulm.",
+  "structured": {
+   "register_court": "Amtsgericht Stuttgart",
+   "register_number": "HRB 108581",
+   "seat_city": "Neckarsulm"
+  },
+  "grounding": [
+   {
+    "field": "register_court",
+    "citations": [
+     {
+      "url": "https://www.bechtle.com/impressum",
+      "title": "Impressum",
+      "published": null,
+      "quote": "HRB-Nr. (beim Amtsgericht Stuttgart):"
+     },
+     {
+      "url": "https://reports.bechtle.com/geschaeftsbericht/2025/konzernabschluss/konzern-anhang/allgemeine-angaben.html",
+      "title": "I. Allgemeine Angaben - Bechtle Geschäftsbericht 2025",
+      "published": null,
+      "quote": "Die Bechtle AG (Amtsgericht Stuttgart, HRB 108581), Bechtle Platz 1, 74172 Neckarsulm, ist eine Aktiengesellschaft deutschen Rechts."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "register_number",
+    "citations": [
+     {
+      "url": "https://www.bechtle.com/impressum",
+      "title": "Impressum",
+      "published": null,
+      "quote": "HRB-Nr. (beim Amtsgericht Stuttgart): 108581"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "seat_city",
+    "citations": [
+     {
+      "url": "https://www.firmenpresse.de/pressinfo246626-bechtle-ag-verstaerkt-sich-in-oesterreich.html",
+      "title": "Bechtle AG verstärkt sich in Österreich",
+      "published": null,
+      "quote": "Das 1983 gegründete Unternehmen mit Hauptsitz in Neckarsulm beschäftigt derzeit rund 4.400 Mitarbeiter."
+     },
+     {
+      "url": "https://www.online-handelsregister.de/handelsregisterauszug/bw/Stuttgart/HRB/108581/Bechtle-Aktiengesellschaft",
+      "title": "Handelsregisterauszug von Bechtle Aktiengesellschaft aus Neckarsulm (HRB 108581)",
+      "published": null,
+      "quote": "Bechtle Aktiengesellschaft hat seinen eingetragenen Geschäftssitz unter der Adresse Bechtle Platz 1, 74172 Neckarsulm."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.01223,
+  "linkup": 0.005,
+  "model": 0.00723
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 8355,
+  "outputTokens": 1217
+ },
+ "seconds": 8.32,
+ "trace": "results/linkup-v2/medium/traces/20261220-201713-176ddc",
+ "error": null
+}

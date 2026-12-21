@@ -1,0 +1,86 @@
+{
+ "id": "20261220-201412-7bd0c2",
+ "query": "What were Netflix's total revenue and GAAP net income for its most recent fiscal quarter reported on or before 30 November 2026? Answer in US dollars.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Netflix's total revenue for its most recent quarter reported on or before 30 November 2026 was $12,874 million, and its GAAP net income was $3,664 million. That quarter is Q3 2026, with results released on October 20, 2026.",
+  "structured": {
+   "revenue_usd": 12874000000.0,
+   "net_income_usd": 3664000000.0,
+   "fiscal_quarter_end": "Q3 2026 results released Oct 20, 2026"
+  },
+  "grounding": [
+   {
+    "field": "revenue_usd",
+    "citations": [
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm",
+      "title": "Document",
+      "published": "2026-10-20",
+      "quote": "Q3'25 Q4'25 Q1'26 Q2'26 Q3'26 Q4'26 Forecast Revenue $ 11,510 $ 12,051 $ 12,250 $ 12,560 $ 12,874 $ 13,442"
+     },
+     {
+      "url": "https://walnutinvest.com/stocks/nflx/earnings",
+      "title": "Netflix (NFLX) Earnings: Q3 2026 Results and Next Report Date - Walnut AI Investing App",
+      "published": "2026-11-08",
+      "quote": "Revenue | $12,874 million | $11,510 million | up 12% |"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "net_income_usd",
+    "citations": [
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm",
+      "title": "Document",
+      "published": "2026-10-20",
+      "quote": "Net Income $ 2,547 $ 2,419 $ 5,283 $ 3,401 $ 3,664 $ 2,787"
+     },
+     {
+      "url": "https://walnutinvest.com/stocks/nflx/earnings",
+      "title": "Netflix (NFLX) Earnings: Q3 2026 Results and Next Report Date - Walnut AI Investing App",
+      "published": "2026-11-08",
+      "quote": "Net income | $3,664 million | $2,547 million | up 44% |"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "fiscal_quarter_end",
+    "citations": [
+     {
+      "url": "https://ir.netflix.net/ir-overview/profile/default.aspx?amp=&amp=",
+      "title": "Netflix - Overview - Profile",
+      "published": "2026-10-20",
+      "quote": "Netflix Third Quarter 2026 Earnings Interview · Oct 20, 202601:45 PST · Video Interview Oct 20, 2026 (opens in new window) Letter to Shareholders Oct 20, 2026 (opens in new window) Financial Statements Oct 20, 2026 (opens in new window) Transcript Oct 20, 2026 (opens in new window)"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: 2026-09-30"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.057651,
+  "linkup": 0.021,
+  "model": 0.036651
+ },
+ "usage": {
+  "searches": 3,
+  "fetches": 7,
+  "rounds": 4,
+  "modelCalls": 14,
+  "inputTokens": 71349,
+  "outputTokens": 3381
+ },
+ "seconds": 25.5,
+ "trace": "results/linkup-v2/medium/traces/20261220-201412-7bd0c2",
+ "error": null
+}

@@ -1,0 +1,64 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-filings-04",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 11031000000.0,
+  "net_income_usd": 8101000000.000001,
+  "fiscal_quarter_end": "2026-10-02"
+ },
+ "text": "Sandisk's most recent fiscal quarter reported on or before 30 November 2026 ended 2026-10-02. Its total revenue for that quarter was $11.031 billion, and its GAAP net income was $8.101 billion. All three facts were confirmed against their sources.",
+ "fields": {
+  "revenue_usd": {
+   "value": 11031000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://www.stocktitan.net/sec-filings/SNDK/8-k-sandisk-corp-reports-material-event-bae926a30b62.html",
+    "https://bakerseld.marketminute.com/article/bizwire-2026-10-29-sandisk-reports-fiscal-first-quarter-2027-financial-results"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 8101000000.000001,
+   "confidence": "high",
+   "citations": [
+    "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-10-29-sandisk-reports-fiscal-first-quarter-2027-financial-results",
+    "https://www.stocktitan.net/sec-filings/SNDK/8-k-sandisk-corp-reports-material-event-bae926a30b62.html"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-10-02",
+   "confidence": "high",
+   "citations": [
+    "https://investor.sandisk.com/news-releases/news-release-details/sandisk-reports-fiscal-first-quarter-2027-financial-results",
+    "https://www.stocktitan.net/sec-filings/SNDK/8-k-sandisk-corp-reports-material-event-bae926a30b62.html"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.007337,
+ "seconds": 9.44,
+ "raw_path": "results/linkup-v2/low/h-filings-04.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201342-86889d",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 15018,
+   "outputTokens": 1671
+  },
+  "cost_split": {
+   "total": 0.007337,
+   "linkup": 0.005,
+   "model": 0.002337
+  },
+  "agent_status": "completed"
+ }
+}

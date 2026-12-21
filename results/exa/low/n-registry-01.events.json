@@ -1,0 +1,297 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_a39b851ba9b545e1987a7a024fa951f7",
+   "status": "queued",
+   "createdAt": "2026-12-21T01:16:11.148Z"
+  },
+  "t": 0.559
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_a39b851ba9b545e1987a7a024fa951f7",
+   "status": "running"
+  },
+  "t": 0.559
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_a39b851ba9b545e1987a7a024fa951f7_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "5cd990bd-4e0d-45cb-a216-ae8bdb969d76",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_a39b851ba9b545e1987a7a024fa951f7",
+   "output_index": 0
+  },
+  "t": 3.531
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_a39b851ba9b545e1987a7a024fa951f7_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_a39b851ba9b545e1987a7a024fa951f7",
+   "output_index": 0
+  },
+  "t": 3.531
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/823248703",
+    "title": "AGICAP",
+    "callId": "5cd990bd-4e0d-45cb-a216-ae8bdb969d76"
+   }
+  },
+  "t": 3.531
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://agicap.com/fr/mentions-legales/",
+    "title": "Mentions Légales | Agicap",
+    "callId": "5cd990bd-4e0d-45cb-a216-ae8bdb969d76"
+   }
+  },
+  "t": 3.531
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://entreprises.lefigaro.fr/agicap-69/entreprise-823248703",
+    "title": "Agicap (69009) : siret, siren, TVA, adresse...",
+    "callId": "5cd990bd-4e0d-45cb-a216-ae8bdb969d76"
+   }
+  },
+  "t": 3.531
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.lejournaldesentreprises.com/entreprise/agicap",
+    "title": "AGICAP",
+    "callId": "5cd990bd-4e0d-45cb-a216-ae8bdb969d76"
+   }
+  },
+  "t": 3.532
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.societe.com/societe/agicap-823248703.html",
+    "title": "Société AGICAP à LYON (69009). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 823248703",
+    "callId": "5cd990bd-4e0d-45cb-a216-ae8bdb969d76"
+   }
+  },
+  "t": 3.532
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.registrius.com/entreprise/agicap-823248703",
+    "title": "AGICAP à Lyon – SIREN 823 248 703 | Registrius",
+    "callId": "5cd990bd-4e0d-45cb-a216-ae8bdb969d76"
+   }
+  },
+  "t": 3.532
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://agicap.com/en-us/legal-notice/",
+    "title": "Legal Notice | Agicap",
+    "callId": "5cd990bd-4e0d-45cb-a216-ae8bdb969d76"
+   }
+  },
+  "t": 3.532
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://app.dataprospects.fr/entreprises/AGICAP/823248703",
+    "title": "Entreprise AGICAP à LYON (69009) - SIREN 823248703",
+    "callId": "5cd990bd-4e0d-45cb-a216-ae8bdb969d76"
+   }
+  },
+  "t": 3.532
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://agicap.com/fr/cguv/",
+    "title": "Conditions Générales d’Utilisation de l’Application « AGICAP » | Agicap",
+    "callId": "5cd990bd-4e0d-45cb-a216-ae8bdb969d76"
+   }
+  },
+  "t": 3.532
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://societeco.com/entreprises/agicap-823248703",
+    "title": "AGICAP - SAS à Lyon (823248703) | SocieteCo",
+    "callId": "5cd990bd-4e0d-45cb-a216-ae8bdb969d76"
+   }
+  },
+  "t": 3.532
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "5cd990bd-4e0d-45cb-a216-ae8bdb969d76"
+  },
+  "t": 3.532
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Agicap’s French company registration details",
+   "tool": "search",
+   "callId": "5cd990bd-4e0d-45cb-a216-ae8bdb969d76"
+  },
+  "t": 3.532
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_a39b851ba9b545e1987a7a024fa951f7",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 3,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.1
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Agicap's SIREN is 823248703, its registered office postal code is 69009 Lyon, and its creation date is 2016-10-13.",
+    "grounding": [
+     {
+      "field": "structured.siren",
+      "citations": [
+       {
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/823248703",
+        "title": "AGICAP"
+       },
+       {
+        "url": "https://agicap.com/fr/mentions-legales/",
+        "title": "Mentions Légales | Agicap"
+       },
+       {
+        "url": "https://www.pappers.fr/entreprise/agicap-823248703",
+        "title": "Société AGICAP (823248703) : Chiffre d'affaires, statuts, extrait d'immatriculation"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.registered_office_postal_code",
+      "citations": [
+       {
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/823248703",
+        "title": "AGICAP"
+       },
+       {
+        "url": "https://agicap.com/fr/mentions-legales/",
+        "title": "Mentions Légales | Agicap"
+       },
+       {
+        "url": "https://www.pappers.fr/entreprise/agicap-823248703",
+        "title": "Société AGICAP (823248703) : Chiffre d'affaires, statuts, extrait d'immatriculation"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.creation_date",
+      "citations": [
+       {
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/823248703",
+        "title": "AGICAP"
+       },
+       {
+        "url": "https://app.dataprospects.fr/entreprises/AGICAP/823248703",
+        "title": "Entreprise AGICAP à LYON (69009) - SIREN 823248703"
+       },
+       {
+        "url": "https://www.pappers.fr/entreprise/agicap-823248703",
+        "title": "Société AGICAP (823248703) : Chiffre d'affaires, statuts, extrait d'immatriculation"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "siren": "823248703",
+     "creation_date": "2016-10-13",
+     "registered_office_postal_code": "69009"
+    }
+   },
+   "status": "completed",
+   "request": {
+    "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company Agicap (the Lyon-based cash-management software company)?",
+    "effort": "low",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "siren",
+      "registered_office_postal_code",
+      "creation_date"
+     ],
+     "properties": {
+      "siren": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "9 digits"
+      },
+      "creation_date": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "description": "YYYY-MM-DD"
+      },
+      "registered_office_postal_code": {
+       "type": [
+        "string",
+        "null"
+       ]
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T01:16:11.148Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T01:16:14.160Z",
+   "costDollars": {
+    "total": 0.025,
+    "emails": 0,
+    "search": 0.015,
+    "agentCompute": 0.01,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 3.671
+ }
+]

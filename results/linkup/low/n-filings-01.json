@@ -1,0 +1,62 @@
+{
+ "system": "linkup",
+ "effort": "low",
+ "task_id": "n-filings-01",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 4354000000.0,
+  "net_income_usd": 695000000.0,
+  "fiscal_quarter_end": "2026-10-31"
+ },
+ "text": "Intuit's total revenue for its most recent fiscal quarter reported on or before 30 November 2026, which ended 31 October 2026, was $4,354 million (confirmed). Its GAAP net income for that quarter is reported as $695 million, but this is unconfirmed: it rests on only one unofficial source with medium confidence, so it should be verified against Intuit's official earnings release before being relied on.",
+ "fields": {
+  "revenue_usd": {
+   "value": 4354000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://investors.intuit.com/news-events/press-releases/detail/1331/intuit-reports-first-quarter-results-and-enters-agreement-to-sell-mailchimp-to-bending-spoons",
+    "https://tickeron.com/blogs/intuit-intu-delivers-12-revenue-growth-in-fiscal-q1-41257/"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 695000000.0,
+   "confidence": "medium",
+   "citations": [
+    "https://tickersage.com/stocks/intu/earnings/q1-fy2027/"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-10-31",
+   "confidence": "high",
+   "citations": [
+    "https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000045/intu-20261031.htm"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.007174,
+ "seconds": 7.85,
+ "raw_path": "/Users/bourrasque/Documents/linkup-take-home/results/linkup/low/n-filings-01.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "/Users/bourrasque/Documents/linkup-take-home/results/linkup/low/traces/20261220-201623-b4e390",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 16035,
+   "outputTokens": 1140
+  },
+  "cost_split": {
+   "total": 0.007174,
+   "linkup": 0.005,
+   "model": 0.002174
+  },
+  "agent_status": "completed"
+ }
+}

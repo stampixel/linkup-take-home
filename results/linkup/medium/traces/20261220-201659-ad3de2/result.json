@@ -1,0 +1,98 @@
+{
+ "id": "20261220-201659-ad3de2",
+ "query": "For the German company Bechtle AG (the listed holding company): which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "The commercial register entry of Bechtle AG, the listed holding company, is kept by the Amtsgericht Stuttgart. Its register number is HRB 108581. Its registered seat is in Neckarsulm.",
+  "structured": {
+   "register_court": "Amtsgericht Stuttgart",
+   "register_number": "HRB 108581",
+   "seat_city": "Neckarsulm"
+  },
+  "grounding": [
+   {
+    "field": "register_court",
+    "citations": [
+     {
+      "url": "https://www.bechtle.com/at/impressum",
+      "title": "Impressum",
+      "published": null,
+      "quote": "## HRB-Nr. (beim Amtsgericht Stuttgart):"
+     },
+     {
+      "url": "https://www.online-handelsregister.de/handelsregisterauszug/bw/Stuttgart/HRB/108581/Bechtle-Aktiengesellschaft",
+      "title": "Handelsregisterauszug von Bechtle Aktiengesellschaft aus Neckarsulm (HRB 108581)",
+      "published": null,
+      "quote": "Die Firma Bechtle Aktiengesellschaft wird im Handelsregister beim Amtsgericht Stuttgart in Baden-Württemberg unter der Handelsregister-Nummer HRB 108581 geführt."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "register_number",
+    "citations": [
+     {
+      "url": "https://www.bechtle.com/at/impressum",
+      "title": "Impressum",
+      "published": null,
+      "quote": "Stuttgart, HRB 108581"
+     },
+     {
+      "url": "https://reports.bechtle.com/geschaeftsbericht/2025/konzernabschluss/konzern-anhang/allgemeine-angaben.html",
+      "title": "I. Allgemeine Angaben - Bechtle Geschäftsbericht 2025",
+      "published": null,
+      "quote": "Die Bechtle AG (Amtsgericht Stuttgart, HRB 108581), Bechtle Platz 1, 74172 Neckarsulm, ist eine Aktiengesellschaft deutschen Rechts."
+     },
+     {
+      "url": "https://www.online-handelsregister.de/handelsregisterauszug/bw/Stuttgart/HRB/108581/Bechtle-Aktiengesellschaft",
+      "title": "Handelsregisterauszug von Bechtle Aktiengesellschaft aus Neckarsulm (HRB 108581)",
+      "published": null,
+      "quote": "Die Firma Bechtle Aktiengesellschaft wird im Handelsregister beim Amtsgericht Stuttgart in Baden-Württemberg unter der Handelsregister-Nummer HRB 108581 geführt."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "seat_city",
+    "citations": [
+     {
+      "url": "https://www.northdata.de/Bechtle%20AG,%20Neckarsulm/Amtsgericht%20Stuttgart%20HRB%20108581",
+      "title": "Bechtle AG, Neckarsulm, Amtsgericht Stuttgart HRB 108581: Netzwerk, Wirtschaftsinfos",
+      "published": null,
+      "quote": "Kapital: 21,2 Mio. € · Firmensitz: Neckarsulm · Rechtsform: AG · Name: Bechtle AG ·…"
+     },
+     {
+      "url": "https://www.databyte.de/loesungen/firmensuche/firmenprofil/DE+DB60029070134+Stuttgart-HRB-108581",
+      "title": "Bechtle Aktiengesellschaft - Firmendaten | databyte",
+      "published": null,
+      "quote": "Die Bechtle Aktiengesellschaft mit Sitz in Neckarsulm (Landkreis Heilbronn) ist im Handelsregister Stuttgart unter der Registerblattnummer HRB 108581 als Aktiengesellschaft eingetragen."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.03307,
+  "linkup": 0.014,
+  "model": 0.01907
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 4,
+  "rounds": 3,
+  "modelCalls": 10,
+  "inputTokens": 30533,
+  "outputTokens": 2454
+ },
+ "seconds": 18.73,
+ "trace": "/Users/bourrasque/Documents/linkup-take-home/results/linkup/medium/traces/20261220-201659-ad3de2",
+ "error": null
+}

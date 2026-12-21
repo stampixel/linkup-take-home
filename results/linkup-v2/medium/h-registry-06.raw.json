@@ -1,0 +1,74 @@
+{
+ "id": "20261220-201338-a08af9",
+ "query": "For the German company Deutsche Telekom: which court keeps its commercial register entry, what is its register number, and in which city is its registered seat?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "Deutsche Telekom AG's commercial register entry is kept by the Amtsgericht Bonn, under register number HRB 6794. Its registered seat is in Bonn.",
+  "structured": {
+   "register_court": "Amtsgericht Bonn",
+   "register_number": "HRB 6794",
+   "seat_city": "Bonn"
+  },
+  "grounding": [
+   {
+    "field": "register_court",
+    "citations": [
+     {
+      "url": "https://bericht.telekom.com/geschaeftsbericht-2018/anhang/grundlagen-und-methoden/allgemeine-angaben.html",
+      "title": "Allgemeine Angaben - Deutsche Telekom AG Geschäftsbericht 2018",
+      "published": null,
+      "quote": "Die Gesellschaft wurde am 2. Januar 1995 unter der Firma Deutsche Telekom AG in das Handelsregister beim Amtsgericht Bonn (HRB 6794) eingetragen."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "register_number",
+    "citations": [
+     {
+      "url": "https://www.telekom.com/de/telekom/impressum-1812",
+      "title": "Impressum | Deutsche Telekom",
+      "published": null,
+      "quote": "Amtsgericht Bonn HRB 6794,"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: HRB 15241"
+   },
+   {
+    "field": "seat_city",
+    "citations": [
+     {
+      "url": "https://bericht.telekom.com/geschaeftsbericht-2018/anhang/grundlagen-und-methoden/allgemeine-angaben.html",
+      "title": "Allgemeine Angaben - Deutsche Telekom AG Geschäftsbericht 2018",
+      "published": null,
+      "quote": "Sitz der Gesellschaft ist Bonn, Deutschland."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.012069,
+  "linkup": 0.005,
+  "model": 0.007069
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 7789,
+  "outputTokens": 1428
+ },
+ "seconds": 9.97,
+ "trace": "results/linkup-v2/medium/traces/20261220-201338-a08af9",
+ "error": null
+}

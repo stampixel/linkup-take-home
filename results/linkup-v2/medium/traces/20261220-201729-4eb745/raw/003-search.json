@@ -1,0 +1,77 @@
+{
+ "results": [
+  {
+   "name": "ruby/NEWS.md at master · ruby/ruby · GitHub",
+   "url": "https://github.com/ruby/ruby/blob/master/NEWS.md",
+   "content": "This document is a list of user-visible feature changes since the 4.0.0 release, except for bug fixes.\n4.0.3 to v4.0.4, v4.0.5, v4.0.6, v4.0.7, v4.0.8, v4.0.9, v4.0.10, v4.0.11, v4.0.12, v4.0.13, v4.0.14, v4.0.15, v4.0.16, v4.0.17, v4.0.18, v4.0.19, v4.0.20, v4.0.21, v4.0.22, v4.0.23, v4.0.24, v4.1.0.beta1, v4.1.0.beta2, v4.1.0.beta3, v4.1.0\n2.18.0 to v2.18.1, v2.18.2, v2.18.3, v2.19.0, v2.19.1, v2.19.2, v2.19.3, v2.19.4, v2.19.5, v2.19.6, v2.19.7, v2.19.8, v2.19.9, v2.20.0, v2.21.0, v2.21.2, v3.0.0.rc1, v3.0.0, v3.0.1, v3.0.2, v3.1.0\nRB_NOGVL_PENDING_INTR_FAIL is added as a flag for rb_nogvl. rb_nogvl does not enter the blocking region (and does not call the given function), returning 0, if the current thread has pending interrupts, including interrupts masked by Thread.handle_interrupt.\nRactor::Port#receive, Ractor.receive and Ractor.select accept a timeout: keyword argument (in seconds) and return nil once it passes. timeout: 0 never blocks: it takes a message if one is already queued and returns nil otherwise.",
+   "favicon": "https://favicons.linkup.so?domain=github.com",
+   "type": "text"
+  },
+  {
+   "name": "Ruby 4.0.3 Released | Ruby",
+   "url": "https://www.ruby-lang.org/en/news/2026/04/21/ruby-4-0-3-released/",
+   "content": "Ruby 4.0.3 has been released. This release only contains ERB 6.0.1.1, which fixes CVE-2026-41316.\nSIZE: 17878572 SHA1: faf1f3df171d2160116d190ca32b6b00e0338bfa SHA256: 22cf6005d25bbe496b5ebe9224d63a1aaabfbfe02591bb5d612517c5a7836f29 SHA512: 5816fb264ce76df59f4bfe0cadceb45025fada2e61f2c14024d6b03f63d304820cddf94afcf82a4951fd12f3b0d9148683f856f3f2245d56042fc8407b6cbff5",
+   "favicon": "https://favicons.linkup.so?domain=www.ruby-lang.org",
+   "type": "text"
+  },
+  {
+   "name": "Release 4.0.4 · ruby/ruby · GitHub",
+   "url": "https://github.com/ruby/ruby/releases/tag/v4.0.4",
+   "content": "The Ruby Programming Language. Contribute to ruby/ruby development by creating an account on GitHub.\nWhat's Changed Bug #21955: Fiber#transfer: machine stack not released when fiber terminates, causing FiberError: can't set a guard page - Ruby - Ruby Issue Tracking System Bug #21964: Fiber stack ...",
+   "favicon": "https://favicons.linkup.so?domain=github.com",
+   "type": "text"
+  },
+  {
+   "name": "Releases · ruby/ruby · GitHub",
+   "url": "https://github.com/ruby/ruby/releases",
+   "content": "Bug #21812: Kernel#sleep without arguments returns immediately when subprocess exits in another thread (regression in Ruby 4.0)\nBug #21824: performance regression in regexp matching after update to 4.0\nBug #21838: Rails seeing degradation (20% slowdown) related to Revision 079ef92b \"Implement global allocatable slots and empty pages\" (from Sep 5 2024)\nFix kqueue timeout for 0-valued timespec by luke-gruber ·",
+   "favicon": "https://favicons.linkup.so?domain=github.com",
+   "type": "text"
+  },
+  {
+   "name": "Ruby 4.0.4 Released | Ruby",
+   "url": "https://www.ruby-lang.org/en/news/2026/05/11/ruby-4-0-4-released/",
+   "content": "Ruby 4.0.4 has been released. This is a routine update that includes bugfixes. Please see the GitHub Releases for further details.\nRuby 3.3.13 has been released.\nRuby 3.4.12 has been released.\nWe have released Ruby 4.0.9, 3.4.12 and 3.3.13.\nSIZE: 23816838 SHA1: 3633db75e6b4848b509ecccc64704d8f4467f068 SHA256: f35f6edfa3dabb3f723f9d0cf1906c6512ae77f4e412ab1e68cc6e91d230fa80 SHA512: b0cc9af75ee25628483a32ecd5ea6477d637ee3c75795f411bc4ebde7d86ab754fddf96385cfc5955b9dbd016418cbd7178c82dad7876b2b7119238f5159ed3a",
+   "favicon": "https://favicons.linkup.so?domain=www.ruby-lang.org",
+   "type": "text"
+  },
+  {
+   "name": "Ruby 4.0 changes - Ruby Changes",
+   "url": "https://rubyreferences.github.io/rubychanges/4.0.html",
+   "content": "While working on the changelog during December of each year, I usually notice areas where new (or updated) behavior is slightly unclear, or where the documentation is lacking.\nRuby 4.0 full and annotated changelog\ncalculator = Ractor.new { loop do *arguments, client_port = Ractor.receive result = \"Some calculation with #{arguments}\" client_port << result end } port1 = Ractor::Port.new calculator << [1, 2, 3, port1] port2 = Ractor::Port.new calculator << [\"something else\", port2] port1.receive #=> \"Some calculation with [1, 2, 3]\" port2.receive #=> 'Some calculation with [\"something else\"]' # Like any shareable value, the port reference can be shared # with a ractor by send (as demonstrated above) or as # argument on its creation: monitoring_port = Ractor::Port.new Ractor.new(monitoring_port) { |p| p <<",
+   "favicon": "https://favicons.linkup.so?domain=rubyreferences.github.io",
+   "type": "text"
+  },
+  {
+   "name": "State of Ruby 2026 | The Dev Newsletter",
+   "url": "https://devnewsletter.com/p/state-of-ruby-2026/",
+   "content": "Hanami 2.3 \"Racked and Ready\" shipped with full Rack 3 support, resource routes, and dozens of quality-of-life improvements, the biggest Hanami release yet, with 32 contributors. ... Ruby 4.0.0-preview2 released November 17 with updated Unicode 17.0 support, followed by Ruby 4.0.0-preview3 on December 18 showcasing Ruby::Box and ZJIT as headline features.\nRuby 4.0.1 shipped as the first patch release for the 4.0 series, with the core team announcing a new 2-month patch cadence. On the same day, TruffleRuby 33.0 adopted a simplified versioning scheme (dropping the \"graal-\" prefix) and eliminated system dependency requirements for installation. ... Ruby 3.2.10 shipped with OpenSSL 3.6.0 compatibility fixes. The core team confirmed Ruby 3.2 reaches end-of-life in March 2026.\nWhen: Late 2026 (timing TBD) Context: ZJIT in Ruby 4.0 is experimental, faster than the interpreter but not yet as fast as YJIT. It targets larger compilation units and SSA-style IR, aiming for a higher long-term performance ceiling than YJIT's basic-block approach. Ruby 4.0.1 shipped January 13 as the first patch, with the core team confirming a 2-month release cadence.",
+   "favicon": "https://favicons.linkup.so?domain=devnewsletter.com",
+   "publishedAt": "2026-02-09",
+   "type": "text"
+  },
+  {
+   "name": "Ruby: nyeste versjon og changelog — patchletter",
+   "url": "https://patchletter.com/nb/software/ruby",
+   "content": "Ruby is a widely used programming language, notably behind Ruby on Rails and much tooling and automation.\nPatchletter surfaces new Ruby releases.\n## Versjonshistorikk og endringslogg · slik patchletter har oppdaget den  \n| Versjon | Kanal | Dato | Merknader |\n| 4.0.10 | STABLE | 18.11.2026 | [Versjonsmerknader →](https://github.com/ruby/ruby/releases/tag/v__LATEST__) |\n| 4.0.9 | STABLE | 22.10.2026 | [Versjonsmerknader →](https://github.com/ruby/ruby/releases/tag/v__LATEST__) |\n| 4.0.8 | STABLE | 21.10.2026 | [Versjonsmerknader →](https://github.com/ruby/ruby/releases/tag/v__LATEST__) |\n| 4.0.7 | STABLE | 14.09.2026 | [Versjonsmerknader →](https://github.com/ruby/ruby/releases/tag/v__LATEST__) |\n| 4.0.6 | STABLE | 13.07.2026 | [Versjonsmerknader →](https://www.ruby-lang.org/en/news/2025/12/25/ruby-4-0-0-released/) |\n| 4.0.5 | STABLE | 19.05.2026 | [Versjonsmerknader →](https://www.ruby-lang.org/en/news/2025/12/25/ruby-4-0-0-released/) |",
+   "favicon": "https://favicons.linkup.so?domain=patchletter.com",
+   "publishedAt": "2026-12-09",
+   "type": "text"
+  },
+  {
+   "name": "Ruby: najnowsza wersja i changelog — patchletter",
+   "url": "https://patchletter.com/pl/software/ruby",
+   "content": "# Ruby: aktualizacje i wersje\nNajnowsza wersja Ruby to 4.0.10 (stan na 18.11.2026). Lista poniżej zawiera wersje Ruby wraz z datami (łącznie: 27); co dokładnie zmieniają aktualizacje, opisuje changelog producenta, o ile go publikuje. patchletter codziennie sprawdza oficjalne źródło i wysyła ci e-mailem nowe wydania.\n## Historia wersji i changelog · według wykrycia przez patchletter  \n| Wersja | Kanał | Data | Uwagi |\n|---|---|---|---|\n| 4.0.10 | STABLE | 18.11.2026 | [Informacje o wydaniu →](https://github.com/ruby/ruby/releases/tag/v__LATEST__) |\n| 4.0.9 | STABLE | 22.10.2026 | [Informacje o wydaniu →](https://github.com/ruby/ruby/releases/tag/v__LATEST__) |\n| 4.0.8 | STABLE | 21.10.2026 | [Informacje o wydaniu →](https://github.com/ruby/ruby/releases/tag/v__LATEST__) |\n| 4.0.7 | STABLE | 14.09.2026 | [Informacje o wydaniu →](https://github.com/ruby/ruby/releases/tag/v__LATEST__) |\n| 4.0.6 | STABLE | 13.07.2026 | [Informacje o wydaniu →](https://www.ruby-lang.org/en/news/2025/12/25/ruby-4-0-0-released/) |\n| 4.0.5 | STABLE | 19.05.2026 | [Informacje o wydaniu →](https://www.ruby-lang.org/en/news/2025/12/25/ruby-4-0-0-released/) |",
+   "favicon": "https://favicons.linkup.so?domain=patchletter.com",
+   "publishedAt": "2026-12-09",
+   "type": "text"
+  },
+  {
+   "name": "Ruby 4.0.1 Released | Ruby",
+   "url": "https://www.ruby-lang.org/en/news/2026/01/13/ruby-4-0-1-released/",
+   "content": "Posted by k0kubun on 13 Jan 2026 · Ruby 4.0.1 has been released. This release includes a bugfix for spurious wakeup from Kernel#sleep…\nWe intend to release the latest stable Ruby version (currently Ruby 4.0) every two months following the most recent release. Ruby 4.0.2 will be released in March, 4.0.3 in May, 4.0.4 in July, 4.0.5 in September, and 4.0.6 in November.\nRuby 3.3.13 has been released.\nRuby 3.4.12 has been released.\nWe have released Ruby 4.0.9, 3.4.12 and 3.3.13.",
+   "favicon": "https://favicons.linkup.so?domain=www.ruby-lang.org",
+   "type": "text"
+  }
+ ]
+}

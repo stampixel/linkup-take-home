@@ -1,0 +1,64 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-registry-08",
+ "status": "completed",
+ "structured": {
+  "register_court": "Amtsgericht München",
+  "register_number": "HRB 293304",
+  "seat_city": "München"
+ },
+ "text": "The commercial register entry of ATOSS Software AG is kept by the Amtsgericht München, and its register number is HRB 293304. For the registered seat, the city given is München, but this is unconfirmed: the sources disagree, and neither their date nor their official status settles which is correct.",
+ "fields": {
+  "register_court": {
+   "value": "Amtsgericht München",
+   "confidence": "high",
+   "citations": [
+    "https://www.atoss.com/de/impressum",
+    "https://www.atoss.fr/imprint"
+   ],
+   "granularity": "field"
+  },
+  "register_number": {
+   "value": "HRB 293304",
+   "confidence": "high",
+   "citations": [
+    "https://www.atoss.com/de/impressum"
+   ],
+   "granularity": "field"
+  },
+  "seat_city": {
+   "value": "München",
+   "confidence": "low",
+   "citations": [
+    "https://backend.atoss.com/sites/default/files/2024-03/atoss-beleg-bundesanzeiger-einberufung-am-20032024-zur-atoss-hv-2024.pdf",
+    "https://www.atoss.com/de/impressum",
+    "https://www.northdata.de/?id=5367584965001216"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.015127,
+ "seconds": 19.1,
+ "raw_path": "results/linkup-v2/low/h-registry-08.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201324-40a401",
+  "schema_valid": true,
+  "usage": {
+   "searches": 2,
+   "fetches": 1,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 23444,
+   "outputTokens": 3566
+  },
+  "cost_split": {
+   "total": 0.015127,
+   "linkup": 0.011,
+   "model": 0.004127
+  },
+  "agent_status": "completed"
+ }
+}

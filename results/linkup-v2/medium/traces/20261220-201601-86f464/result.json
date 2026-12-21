@@ -1,0 +1,340 @@
+{
+ "id": "20261220-201601-86f464",
+ "query": "For each company, find the name of its chief executive and the city of its head office.",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "HSBC: CEO Georges Elhedery, head office London. Informa: CEO Stephen Carter, head office London. Segro: head office London, but CEO David Sleath is unconfirmed, as the support is undated or older than 12 months, so the current CEO may have changed. Anglo American: head office London, but CEO Duncan Wanblad is unconfirmed for the same reason, as the support is undated or older than 12 months. British American Tobacco: CEO Tadeu Marroco and London head office are both unconfirmed, each resting on a single unofficial source with medium confidence. National Grid: head office London, but the CEO is listed as Zoe Yujnovich, a confirmed fact; no further caveat applies.",
+  "structured": {
+   "rows": [
+    {
+     "company": "HSBC",
+     "chief_executive": "Georges Elhedery",
+     "head_office_city": "London"
+    },
+    {
+     "company": "British American Tobacco",
+     "chief_executive": "Tadeu Marroco",
+     "head_office_city": "London"
+    },
+    {
+     "company": "Informa",
+     "chief_executive": "Stephen Carter",
+     "head_office_city": "London"
+    },
+    {
+     "company": "Segro",
+     "chief_executive": "David Sleath",
+     "head_office_city": "London"
+    },
+    {
+     "company": "Anglo American",
+     "chief_executive": "Duncan Wanblad",
+     "head_office_city": "London"
+    },
+    {
+     "company": "National Grid",
+     "chief_executive": "Zoe Yujnovich",
+     "head_office_city": "London"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[4].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[5].company",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.hsbc.com/news-and-views/news/hsbc-news-archive/hsbc-group-ceo-georges-elhedery-named-euromoneys-banker-of-the-year",
+      "title": "HSBC Group CEO Georges Elhedery named Euromoney’s Banker of the Year | HSBC news | HSBC Holdings plc",
+      "published": "2026-07-17",
+      "quote": "Our Group CEO, Georges Elhedery, has been named Banker of the Year in the Euromoney Awards for Excellence 2026."
+     },
+     {
+      "url": "https://www.americanbankingnews.com/2026/12/06/hsbc-targets-higher-returns-as-wealth-growth-and-digital-finance-fuel-its-next-chapter.html",
+      "title": "HSBC Targets Higher Returns as Wealth Growth and Digital Finance Fuel Its Next Chapter - American Market News",
+      "published": "2026-12-06",
+      "quote": "HSBC (NYSE:HSBC) is investing in wealth management, international banking and digital finance after simplifying its operations and achieving higher returns, Group Chief Executive Georges Elhedery said at the Rothschild & Co CEO Conference."
+     },
+     {
+      "url": "https://fintech-intelligence.com/company/hsbc/",
+      "title": "HSBC Profile: Business, Regulation &amp; Ownership (2026) | Fintech Intelligence",
+      "published": "2026-11-03",
+      "quote": "Georges Elhedery has been group chief executive of HSBC since September 2024."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Group Chief Executive Officer, HSBC Holdings plc"
+   },
+   {
+    "field": "rows[0].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.hsbc.com/who-we-are",
+      "title": "Who we are: Our purpose and strategy | HSBC Holdings plc",
+      "published": null,
+      "quote": "Headquartered in London, HSBC is one of the largest banking and financial services organisations in the world."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].chief_executive",
+    "citations": [
+     {
+      "url": "https://wikimili.com/en/British_American_Tobacco",
+      "title": "British American Tobacco - WikiMili, The Best Wikipedia Reader",
+      "published": "2026-01-23",
+      "quote": "He was replaced by Tadeu Marroco, who had been finance director for four years."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[1].head_office_city",
+    "citations": [
+     {
+      "url": "https://en.wikipedia.org/wiki/British_American_Tobacco",
+      "title": "British American Tobacco",
+      "published": null,
+      "quote": "British American Tobacco p.l.c. (BAT) is a British-American multinational company that manufactures and sells cigarettes, tobacco and other nicotine products including electronic cigarettes. The company, established in 1902, is headquartered in London, England."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[2].chief_executive",
+    "citations": [
+     {
+      "url": "https://simplywall.st/stocks/gb/media/bats-chixe-infl/informa-shares/management",
+      "title": "Informa plc (INFL) Leadership & Management Team Analysis - Simply Wall St",
+      "published": "2026-05-04",
+      "quote": "Informa's CEO is Stephen Carter, appointed in Sep 2013, has a tenure of 13.17 years."
+     },
+     {
+      "url": "https://www.proactiveinvestors.co.uk/companies/informa-plc/",
+      "title": "Informa PLC — news &amp; analysis | The Markets",
+      "published": null,
+      "quote": "\"At Informa, we remain focused on delivering improving growth and returns, whilst effectively combining UBM into the Informa Group to create brands and platforms for future growth and scale,\" said Stephen Carter, the group chief executive o"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Tom Glocer"
+   },
+   {
+    "field": "rows[2].head_office_city",
+    "citations": [
+     {
+      "url": "https://en.wikipedia.org/wiki/Informa",
+      "title": "Informa - Wikipedia",
+      "published": null,
+      "quote": "Informa plc, sometimes styled informa, is a British publishing, business intelligence, and exhibitions group with headquarters in London, England."
+     },
+     {
+      "url": "https://www.globaldata.com/company-profile/informa-plc/locations/",
+      "title": "Informa PLC Locations - Headquarters &amp; Offices - GlobalData",
+      "published": null,
+      "quote": "5 Howick Place, London, Greater London, SW1P1WG"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.segro.com/about/leadership/the-board",
+      "title": "The board | SEGRO",
+      "published": "2006-01-01",
+      "quote": "David Sleath OBE Chief Executive · Appointed: 1 January 2006 · (Chief Executive from 28 April 2011; Group Finance Director from 1 January 2006 to 28 April 2011) Skills and experience ·…"
+     },
+     {
+      "url": "https://simplywall.st/stocks/us/real-estate/otc-segx.f/segro/management",
+      "title": "SEGRO Plc (SEGX.F) Leadership & Management Team Analysis - Simply Wall St",
+      "published": "2011-04-28",
+      "quote": "Mr. David John Rivers Sleath, OBE, has been the Chief Executive Officer at SEGRO Plc since April 28, 2011."
+     },
+     {
+      "url": "https://www.crunchbase.com/person/david-sleath",
+      "title": "David Sleath - Crunchbase Person Profile",
+      "published": null,
+      "quote": "David Sleath is the chief executive officer at SEGRO plc."
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months"
+   },
+   {
+    "field": "rows[3].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.segro.com/contact",
+      "title": "Contact Us | SEGRO",
+      "published": null,
+      "quote": "Head office UK: 79 Wells St, London W1T 3QN UK Registered No. 167591 in England and Wales london.reception@segro.com +44 (0)20 7451 9100"
+     },
+     {
+      "url": "https://www.cbinsights.com/company/segro",
+      "title": "Segro - Products, Competitors, Financials, Employees, Headquarters Locations",
+      "published": null,
+      "quote": "Segro's headquarters is located at 1 New Burlington Place, London."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[4].chief_executive",
+    "citations": [
+     {
+      "url": "https://www.angloamerican.com/about-us/chief-executive",
+      "title": "Chief Executive | Anglo American",
+      "published": null,
+      "quote": "Meet Duncan Wanblad, our new Chief Executive."
+     },
+     {
+      "url": "https://koalagains.com/stocks/LSE/AAL/management-team",
+      "title": "Anglo American plc (AAL) Management Team Experience & Alignment (2026)",
+      "published": null,
+      "quote": "Anglo American plc (LSE: AAL) is led by CEO Duncan Wanblad, who took the helm in April 2022 after the retirement of long-serving predecessor Mark Cutifani."
+     },
+     {
+      "url": "https://everything.explained.today/Anglo_American_plc/",
+      "title": "Anglo American plc explained",
+      "published": null,
+      "quote": "Duncan Wanblad (chief executive)[\\[3\\]](#Ref-3)"
+     }
+    ],
+    "confidence": "medium",
+    "note": "support is undated or older than 12 months"
+   },
+   {
+    "field": "rows[4].head_office_city",
+    "citations": [
+     {
+      "url": "https://www.lse.co.uk/news/anglo-american-executives-to-lead-anglo-teck-after-teck-merger-0f3bfbkr7b3ndih.html",
+      "title": "Anglo American executives to lead Anglo Teck after Teck merger | Financial News",
+      "published": "2026-07-30",
+      "quote": "The London-based diversified miner said on Thursday its Chief Executive Officer Duncan Wanblad will keep the same role at the merged entity Anglo Teck."
+     },
+     {
+      "url": "https://www.pindula.co.zw/Anglo_American?refcheck=1",
+      "title": "Anglo American plc: History, BHP Bid, Teck Merger and Zimbabwe Links",
+      "published": "2026-06-04",
+      "quote": "Anglo American plc is a British multinational mining company with its head office in London, United Kingdom."
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Anglo_American_plc",
+      "title": "Anglo American plc",
+      "published": null,
+      "quote": "Anglo American plc is a British multinational mining company with headquarters in London, England."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[5].chief_executive",
+    "citations": [
+     {
+      "url": "https://ca.investing.com/equities/national-grid-drc-company-profile",
+      "title": "About National Grid PLC DRC (N1GG34) - Investing.com Canada",
+      "published": "2026-12-07",
+      "quote": "Zoe Alexandra Yujnovich | CEO & Director | 2025 | 51"
+     },
+     {
+      "url": "https://simplywall.st/stocks/us/utilities/nyse-ngg/national-grid/management",
+      "title": "National Grid plc (NGG) Leadership & Management Team Analysis - Simply Wall St",
+      "published": "2026-09-01",
+      "quote": "National Grid's CEO is Zoe Yujnovich, appointed in Nov 2025, has a tenure of 1.08 years."
+     },
+     {
+      "url": "https://financialfilings.com/filings/national-grid-plc/annual-report/2026/49731031/",
+      "title": "National Grid PLC - Annual Report 2026 | FinancialFilings",
+      "published": "2026-07-27",
+      "quote": "To this end, in November 2025, National Grid welcomed a new Chief Executive, Zoë Yujnovich, who succeeded our long-serving leader, John Pettigrew."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree; other values seen: Zoë Yujnovich"
+   },
+   {
+    "field": "rows[5].head_office_city",
+    "citations": [
+     {
+      "url": "https://ca.investing.com/equities/national-grid-drc-company-profile",
+      "title": "About National Grid PLC DRC (N1GG34) - Investing.com Canada",
+      "published": "2026-12-07",
+      "quote": "The company was founded in 1990 and is headquartered in London, the United Kingdom."
+     },
+     {
+      "url": "https://www.globaldata.com/company-profile/national-grid-plc/locations/",
+      "title": "National Grid Plc Locations - Headquarters &amp; Offices &#x2013; GlobalData - GlobalData",
+      "published": null,
+      "quote": "1-3 Strand, London, England, WC2N5EH"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "budget",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.086864,
+  "linkup": 0.05,
+  "model": 0.036864
+ },
+ "usage": {
+  "searches": 10,
+  "fetches": 0,
+  "rounds": 2,
+  "modelCalls": 13,
+  "inputTokens": 85522,
+  "outputTokens": 8386
+ },
+ "seconds": 22.56,
+ "trace": "results/linkup-v2/medium/traces/20261220-201601-86f464",
+ "error": null
+}

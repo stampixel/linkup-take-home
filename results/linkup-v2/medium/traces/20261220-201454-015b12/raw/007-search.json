@@ -1,0 +1,44 @@
+{
+ "results": [
+  {
+   "name": "cURL and libcurl | daniel.haxx.se",
+   "url": "https://daniel.haxx.se/blog/2026/12/09/",
+   "content": "the 278th release\n56 days (total: 10,985)\n448 bugfixes (total: 15,220)\n19 security fixes (total: 258)\nThis time we announce *nineteen* fixed vulnerabilities. Go check them on [the curl security page](https://curl.se/docs/security.html).\n- We removed NTLM support in curl\n- No more Common Name (CN) fallback when verifying names in TLS server certificates when curl is built to use OpenSSL (and forks)\n- No more local crypto implementations. Make sure to build with a TLS library if you want crypto algorithms supported.",
+   "favicon": "https://favicons.linkup.so?domain=daniel.haxx.se",
+   "publishedAt": "2026-12-09",
+   "type": "text"
+  },
+  {
+   "name": "30 years of Internet transfers with curl | daniel.haxx.se",
+   "url": "https://daniel.haxx.se/blog/2026/11/11/",
+   "content": "curl 4.0 was released on March 20, 1998. By then it had grown to 3,300 lines of code and it featured 24 command line options and it spoke three protocols.",
+   "favicon": "https://favicons.linkup.so?domain=daniel.haxx.se",
+   "publishedAt": "2026-11-10",
+   "type": "text"
+  },
+  {
+   "name": "Technology | daniel.haxx.se",
+   "url": "https://daniel.haxx.se/blog/tag/cve/",
+   "content": "Confirmed vulnerabilities get a CVE and a dedicated security advisory that we work on separately from the issue and its fix [in the curl-www repository](https://github.com/curl/curl-www/pulls). The CVE and its advisory get published in sync with the pending curl release.\nWe do however not *publish* the issue and all relevant metadata to the CVE database until the publication date, which is the same date as the curl release date when we ship the first release that contains the fix for the vulnerability.",
+   "favicon": "https://favicons.linkup.so?domain=daniel.haxx.se",
+   "publishedAt": "2026-11-03",
+   "type": "text"
+  },
+  {
+   "name": "18 | November | 2026 | daniel.haxx.se",
+   "url": "https://daniel.haxx.se/blog/2026/11/",
+   "content": "You can [view all the issues yourself](https://github.com/curl/curl/issues?q=is%3Aissue%20ANT-2026).\nIn the curl project we have decided to gradually raise the requirements for severity LOW vulnerabilities.",
+   "favicon": "https://favicons.linkup.so?domain=daniel.haxx.se",
+   "publishedAt": "2026-11-18",
+   "type": "text"
+  },
+  {
+   "name": "Actual curl rewrites in rust | daniel.haxx.se",
+   "url": "https://daniel.haxx.se/blog/2026/11/17/",
+   "content": "This fall seems to be the time of the curl-in-rust takes as we first saw [urlx](https://github.com/jonwiggins/urlx) appear a few months ago, claimed to be *a memory-safe, from-scratch reimplementation of curl and libcurl* and now in November [curl, rewritten in Rust](https://github.com/kov/curl) – *a rewrite of curl and libcurl in Rust*.",
+   "favicon": "https://favicons.linkup.so?domain=daniel.haxx.se",
+   "publishedAt": "2026-11-16",
+   "type": "text"
+  }
+ ]
+}

@@ -1,0 +1,1719 @@
+[
+ {
+  "event": "agent_run.created",
+  "data": {
+   "id": "agent_run_56640b37103a4aedaeab6a396d666524",
+   "status": "queued",
+   "createdAt": "2026-12-21T01:16:24.070Z"
+  },
+  "t": 0.239
+ },
+ {
+  "event": "agent_run.started",
+  "data": {
+   "id": "agent_run_56640b37103a4aedaeab6a396d666524",
+   "status": "running"
+  },
+  "t": 0.239
+ },
+ {
+  "event": "agent_run.list_items.schema",
+  "data": {
+   "schema": {
+    "type": "object",
+    "required": [
+     "person"
+    ],
+    "properties": {
+     "person": {
+      "type": "string"
+     },
+     "current_title": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "previously_at": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "current_employer": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    },
+    "additionalProperties": false
+   },
+   "arrayPath": [
+    "rows"
+   ],
+   "schemaVersion": 1
+  },
+  "t": 2.681
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_56640b37103a4aedaeab6a396d666524_0",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "82e658d9-d1df-460a-b4d0-8e1caf8852a8",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_56640b37103a4aedaeab6a396d666524",
+   "output_index": 0
+  },
+  "t": 8.138
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_56640b37103a4aedaeab6a396d666524_0",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_56640b37103a4aedaeab6a396d666524",
+   "output_index": 0
+  },
+  "t": 8.138
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_56640b37103a4aedaeab6a396d666524_1",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "d1660f09-aaa7-490f-8b1a-31affb0eb948",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_56640b37103a4aedaeab6a396d666524",
+   "output_index": 1
+  },
+  "t": 8.138
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_56640b37103a4aedaeab6a396d666524_1",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_56640b37103a4aedaeab6a396d666524",
+   "output_index": 1
+  },
+  "t": 8.138
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/terranovaann",
+    "title": "Ann Terranova, PMP, CFM",
+    "callId": "d1660f09-aaa7-490f-8b1a-31affb0eb948"
+   }
+  },
+  "t": 8.138
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/matthewfrankriggs",
+    "title": "Matt Riggs, P.",
+    "callId": "d1660f09-aaa7-490f-8b1a-31affb0eb948"
+   }
+  },
+  "t": 8.138
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/patrick-reily-b3455198",
+    "title": "Patrick Reily",
+    "callId": "d1660f09-aaa7-490f-8b1a-31affb0eb948"
+   }
+  },
+  "t": 8.138
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/chris-zambito-cfm-42906410",
+    "title": "Chris Zambito, CFM",
+    "callId": "d1660f09-aaa7-490f-8b1a-31affb0eb948"
+   }
+  },
+  "t": 8.138
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/matt-talley-pe-76177756",
+    "title": "Matt Talley, PE",
+    "callId": "d1660f09-aaa7-490f-8b1a-31affb0eb948"
+   }
+  },
+  "t": 8.138
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/jayantsonsurkar",
+    "title": "Jayant Sonsurkar",
+    "callId": "d1660f09-aaa7-490f-8b1a-31affb0eb948"
+   }
+  },
+  "t": 8.138
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/melissa-jones-6235821",
+    "title": "Melissa Jones",
+    "callId": "d1660f09-aaa7-490f-8b1a-31affb0eb948"
+   }
+  },
+  "t": 8.138
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/jma12hiat43566",
+    "title": "Jorge Martinez A.",
+    "callId": "d1660f09-aaa7-490f-8b1a-31affb0eb948"
+   }
+  },
+  "t": 8.138
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/ronpascuzzi",
+    "title": "Ron Pascuzzi",
+    "callId": "d1660f09-aaa7-490f-8b1a-31affb0eb948"
+   }
+  },
+  "t": 8.138
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/flaviobustillos",
+    "title": "Flavio Bustillos",
+    "callId": "d1660f09-aaa7-490f-8b1a-31affb0eb948"
+   }
+  },
+  "t": 8.138
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "d1660f09-aaa7-490f-8b1a-31affb0eb948"
+  },
+  "t": 8.138
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://mbakerintl.com/news-insights/news-release/michael-baker-international-names-matt-talley-president-of-federal-government-services/",
+    "title": "Michael Baker International Names Matt Talley President of Federal & Government Services - Michael Baker International",
+    "callId": "82e658d9-d1df-460a-b4d0-8e1caf8852a8"
+   }
+  },
+  "t": 8.138
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://mbakerintl.com/about-us/who-we-are/matt-talley-jd-pmp/",
+    "title": "Matt Talley, JD, PMP - Michael Baker International",
+    "callId": "82e658d9-d1df-460a-b4d0-8e1caf8852a8"
+   }
+  },
+  "t": 8.138
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.atkinsrealis.com/en/media/trade-releases/2025/2025-12-10-na",
+    "title": "AtkinsRéalis Hires Matt Talley to Lead Resilience and Emergency Management in the U.S. and Latin America – AtkinsRéalis",
+    "callId": "82e658d9-d1df-460a-b4d0-8e1caf8852a8"
+   }
+  },
+  "t": 8.138
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://executivechanges.com/articles/25-year-government-contractor-matt-talley-takes-top-federal-role-at-michael-bake",
+    "title": "Matt Talley Joins Michael Baker as President, Federal & Government Services — Executive Changes",
+    "callId": "82e658d9-d1df-460a-b4d0-8e1caf8852a8"
+   }
+  },
+  "t": 8.138
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.theofficialboard.com/news/atkinsrealis",
+    "title": "AtkinsRéalis updates: news & description",
+    "callId": "82e658d9-d1df-460a-b4d0-8e1caf8852a8"
+   }
+  },
+  "t": 8.138
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://foundationsource.com/team/jayant-sonsurkar/",
+    "title": "Jayant Sonsurkar - Foundation Source",
+    "callId": "82e658d9-d1df-460a-b4d0-8e1caf8852a8"
+   }
+  },
+  "t": 8.138
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://foundationsource.com/newsroom/press-releases/foundation-source-names-jayant-sonsurkar-chief-information-security-officer/",
+    "title": "Foundation Source Names Jayant Sonsurkar Chief Information Security Officer - Foundation Source",
+    "callId": "82e658d9-d1df-460a-b4d0-8e1caf8852a8"
+   }
+  },
+  "t": 8.138
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://foundationsource.com/team/",
+    "title": "Team - Foundation Source",
+    "callId": "82e658d9-d1df-460a-b4d0-8e1caf8852a8"
+   }
+  },
+  "t": 8.138
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.cisotribune.com/people/jayant-sonsurkar",
+    "title": "Jayant Sonsurkar, CISO of Foundation Source — CISO Tribune",
+    "callId": "82e658d9-d1df-460a-b4d0-8e1caf8852a8"
+   }
+  },
+  "t": 8.139
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.cisotribune.com/moves/foundation-source-jayant-sonsurkar",
+    "title": "Jayant Sonsurkar named CISO of Foundation Source (Dec 2026)",
+    "callId": "82e658d9-d1df-460a-b4d0-8e1caf8852a8"
+   }
+  },
+  "t": 8.139
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "82e658d9-d1df-460a-b4d0-8e1caf8852a8"
+  },
+  "t": 8.139
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for current titles of company executives",
+   "tool": "search",
+   "callId": "82e658d9-d1df-460a-b4d0-8e1caf8852a8"
+  },
+  "t": 8.139
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:ann terranova",
+   "item": {
+    "person": "Ann Terranova",
+    "current_title": "Senior Project Director/Resilience & Emergency Management/Strategy and Growth Federal Lead",
+    "previously_at": "SNC-Lavalin/Atkins",
+    "current_employer": "AtkinsRéalis"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "person",
+    "properties": {
+     "name": "Ann Terranova, PMP, CFM",
+     "location": "Baltimore, Maryland, United States",
+     "education": [
+      {
+       "to": "1983",
+       "from": "1979",
+       "degree": "BS Man-Environment Relations/Urban and Regional Planning Emphasis",
+       "institution": "Penn State University"
+      }
+     ],
+     "workHistory": [
+      {
+       "from": "2026-01-01",
+       "title": "Senior Project Director/Resilience & Emergency Management/Strategy and Growth Federal Lead",
+       "company": "AtkinsRéalis"
+      },
+      {
+       "to": "2025-12-01",
+       "from": "2020-04-01",
+       "title": "Project Director",
+       "company": "AtkinsRéalis"
+      },
+      {
+       "to": "2020-04-01",
+       "from": "2016-01-01",
+       "title": "DC Metro Plus Resource Director",
+       "company": "AECOM"
+      },
+      {
+       "to": "2016-01-01",
+       "from": "2008-01-01",
+       "title": "Senior Program Development Manager",
+       "company": "AECOM"
+      },
+      {
+       "to": "2009-01-01",
+       "from": "2006-01-01",
+       "title": "Environmental Resources Management Group Leader",
+       "company": "URS Corporation, An AECOM Company"
+      }
+     ]
+    }
+   },
+   "sources": [
+    {
+     "url": "https://linkedin.com/in/terranovaann",
+     "title": "Ann Terranova, PMP, CFM"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 10.574
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 1
+  },
+  "t": 10.575
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:matt riggs",
+   "item": {
+    "person": "Matt Riggs",
+    "current_title": "Principal",
+    "previously_at": null,
+    "current_employer": "AECOM"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "person",
+    "properties": {
+     "name": "Matt Riggs, P.",
+     "location": "Greater Colorado Springs Area",
+     "education": [
+      {
+       "degree": "Bachelor of Science (B.S.) Civil Engineering",
+       "institution": "United States Military Academy at West Point"
+      }
+     ],
+     "workHistory": [
+      {
+       "from": "2026-10-01",
+       "title": "Principal",
+       "company": "AECOM"
+      },
+      {
+       "to": "2026-10-01",
+       "from": "2022-01-01",
+       "title": "Senior Associate, Sr Project Manager",
+       "company": "AECOM"
+      },
+      {
+       "to": "2022-01-01",
+       "from": "2020-08-01",
+       "title": "Civil Engineer Project Manager",
+       "company": "United States Air Force Academy"
+      },
+      {
+       "to": "2020-08-01",
+       "from": "2019-07-01",
+       "title": "Construction Program Manager",
+       "company": "US Army"
+      },
+      {
+       "to": "2019-06-01",
+       "from": "2018-02-01",
+       "title": "Deputy Group Engineer",
+       "company": "US Army"
+      }
+     ]
+    }
+   },
+   "sources": [
+    {
+     "url": "https://linkedin.com/in/matthewfrankriggs",
+     "title": "Matt Riggs, P."
+    }
+   ],
+   "listItemId": 2,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 10.575
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 2
+  },
+  "t": 10.575
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:patrick reily",
+   "item": {
+    "person": "Patrick Reily",
+    "current_title": null,
+    "previously_at": "AECOM",
+    "current_employer": null
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "person",
+    "properties": {
+     "name": "Patrick Reily",
+     "location": "Kennesaw, Georgia, United States",
+     "education": [
+      {
+       "to": "1994",
+       "from": "1993",
+       "degree": "Master's Degree, Constructio Engineering and Project Management",
+       "institution": "The University of Texas at Austin"
+      },
+      {
+       "to": "1983",
+       "from": "1979",
+       "degree": "Bachelor's Degree, Civil Engineering",
+       "institution": "United States Military Academy at West Point"
+      }
+     ],
+     "workHistory": [
+      {
+       "from": "2015-03-01",
+       "title": "Vice President Global Integrated Delivery Manager",
+       "company": "AECOM"
+      },
+      {
+       "to": "2014-08-01",
+       "from": "2013-01-01",
+       "title": "Command Engineer",
+       "company": "U.S. Army Cyber Command"
+      },
+      {
+       "to": "2012-01-01",
+       "from": "2011-01-01",
+       "title": "Command Enginneer",
+       "company": "US SOCCENT"
+      }
+     ]
+    }
+   },
+   "sources": [
+    {
+     "url": "https://linkedin.com/in/patrick-reily-b3455198",
+     "title": "Patrick Reily"
+    }
+   ],
+   "listItemId": 3,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 10.575
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 3
+  },
+  "t": 10.575
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:chris zambito",
+   "item": {
+    "person": "Chris Zambito",
+    "current_title": "Project Director",
+    "previously_at": null,
+    "current_employer": "AtkinsRéalis"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "person",
+    "properties": {
+     "name": "Chris Zambito, CFM",
+     "location": "Greater Tampa Bay Area",
+     "education": [
+      {
+       "to": "2000",
+       "from": "1998",
+       "degree": "BS, Management Information Systems and Marketing",
+       "institution": "University of South Florida"
+      },
+      {
+       "to": "1997",
+       "from": "1992",
+       "institution": "Florida State University"
+      },
+      {
+       "institution": "Gaither High School"
+      }
+     ],
+     "workHistory": [
+      {
+       "from": "2024-11-01",
+       "title": "Project Director",
+       "company": "AtkinsRéalis"
+      },
+      {
+       "to": "2024-12-01",
+       "from": "2018-06-01",
+       "title": "Senior Project Manager",
+       "company": "SNC-Lavalin Atkins"
+      },
+      {
+       "to": "2018-06-01",
+       "from": "2008-06-01",
+       "title": "Senior Planner",
+       "company": "Dewberry"
+      },
+      {
+       "to": "2008-05-01",
+       "from": "1998-06-01",
+       "title": "Senior Planner",
+       "company": "Hillsborough County"
+      }
+     ]
+    }
+   },
+   "sources": [
+    {
+     "url": "https://linkedin.com/in/chris-zambito-cfm-42906410",
+     "title": "Chris Zambito, CFM"
+    }
+   ],
+   "listItemId": 4,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 10.575
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 4
+  },
+  "t": 10.575
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:matt talley",
+   "item": {
+    "person": "Matt Talley",
+    "current_title": "Manager, Electric Transmission Engineering",
+    "previously_at": null,
+    "current_employer": "SCANA Corporation"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "person",
+    "properties": {
+     "name": "Matt Talley, PE",
+     "location": "Lexington County, South Carolina, United States",
+     "education": [
+      {
+       "to": "2011",
+       "from": "2007",
+       "degree": "Bachelor of Science (B.S.), Civil and Environmental Engineering, 3.70 Magna Cum Laude",
+       "institution": "The Citadel"
+      }
+     ],
+     "workHistory": [
+      {
+       "from": "2017-05-01",
+       "title": "Manager, Electric Transmission Engineering",
+       "company": "SCANA Corporation"
+      },
+      {
+       "to": "2017-05-01",
+       "from": "2015-01-01",
+       "title": "Engineer, Electric Transmission Operations",
+       "company": "SCANA Corporation"
+      },
+      {
+       "to": "2015-01-01",
+       "from": "2013-03-01",
+       "title": "Engineer, Electric Transmission Design",
+       "company": "SCANA Corporation"
+      },
+      {
+       "to": "2013-02-01",
+       "from": "2012-08-01",
+       "title": "Pitcher",
+       "company": "Chicago White Sox"
+      },
+      {
+       "to": "2012-07-01",
+       "from": "2011-06-01",
+       "title": "Pitcher",
+       "company": "Atlanta Braves"
+      }
+     ]
+    }
+   },
+   "sources": [
+    {
+     "url": "https://linkedin.com/in/matt-talley-pe-76177756",
+     "title": "Matt Talley, PE"
+    }
+   ],
+   "listItemId": 5,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 10.575
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 5
+  },
+  "t": 10.575
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:jayant sonsurkar",
+   "item": {
+    "person": "Jayant Sonsurkar",
+    "current_title": "Chief Information Security Officer",
+    "previously_at": null,
+    "current_employer": "Foundation Source"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "person",
+    "properties": {
+     "name": "Jayant Sonsurkar",
+     "location": "New York City Metropolitan Area",
+     "education": [
+      {
+       "degree": "Bachelor's Degree, Information Technology / Information Security, Summa Cum Laude",
+       "institution": "Capella University"
+      }
+     ]
+    }
+   },
+   "sources": [
+    {
+     "url": "https://linkedin.com/in/jayantsonsurkar",
+     "title": "Jayant Sonsurkar"
+    },
+    {
+     "url": "https://pulse2.com/foundation-source-names-jayant-sonsurkar-chief-information-security-officer/",
+     "title": "Foundation Source Names Jayant Sonsurkar As Chief Information Security Officer"
+    }
+   ],
+   "listItemId": 6,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 10.575
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 6
+  },
+  "t": 10.575
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_56640b37103a4aedaeab6a396d666524_2",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "7c131d9b-4fc3-4a61-962a-08be9650f1bc",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_56640b37103a4aedaeab6a396d666524",
+   "output_index": 2
+  },
+  "t": 13.593
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_56640b37103a4aedaeab6a396d666524_2",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_56640b37103a4aedaeab6a396d666524",
+   "output_index": 2
+  },
+  "t": 13.593
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_56640b37103a4aedaeab6a396d666524_3",
+    "name": "search",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "2415e1f9-2b81-4e37-8ece-1bd943bbf8a9",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_56640b37103a4aedaeab6a396d666524",
+   "output_index": 3
+  },
+  "t": 13.593
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_56640b37103a4aedaeab6a396d666524_3",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_56640b37103a4aedaeab6a396d666524",
+   "output_index": 3
+  },
+  "t": 13.593
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/melissa-jones-9b03841a",
+    "title": "Melissa Jones",
+    "callId": "2415e1f9-2b81-4e37-8ece-1bd943bbf8a9"
+   }
+  },
+  "t": 13.593
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/melissa-jones-714ba945",
+    "title": "Melissa Jones",
+    "callId": "2415e1f9-2b81-4e37-8ece-1bd943bbf8a9"
+   }
+  },
+  "t": 13.593
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/melissa-jones-6235821",
+    "title": "Melissa Jones",
+    "callId": "2415e1f9-2b81-4e37-8ece-1bd943bbf8a9"
+   }
+  },
+  "t": 13.593
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/melissa-jones-00274732",
+    "title": "Melissa Jones",
+    "callId": "2415e1f9-2b81-4e37-8ece-1bd943bbf8a9"
+   }
+  },
+  "t": 13.593
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/melissa-jones-561156158",
+    "title": "Melissa Jones",
+    "callId": "2415e1f9-2b81-4e37-8ece-1bd943bbf8a9"
+   }
+  },
+  "t": 13.593
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/melissa-jones-8b4956135",
+    "title": "Melissa Jones",
+    "callId": "2415e1f9-2b81-4e37-8ece-1bd943bbf8a9"
+   }
+  },
+  "t": 13.593
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/melissa-jones-860b4925",
+    "title": "melissa jones",
+    "callId": "2415e1f9-2b81-4e37-8ece-1bd943bbf8a9"
+   }
+  },
+  "t": 13.593
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/melissa-jones-25382511a",
+    "title": "Melissa Jones",
+    "callId": "2415e1f9-2b81-4e37-8ece-1bd943bbf8a9"
+   }
+  },
+  "t": 13.593
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/melissa-harness-703bb245",
+    "title": "Melissa Harness",
+    "callId": "2415e1f9-2b81-4e37-8ece-1bd943bbf8a9"
+   }
+  },
+  "t": 13.593
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://linkedin.com/in/melissa-jones-02999779",
+    "title": "Melissa Jones",
+    "callId": "2415e1f9-2b81-4e37-8ece-1bd943bbf8a9"
+   }
+  },
+  "t": 13.593
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "2415e1f9-2b81-4e37-8ece-1bd943bbf8a9"
+  },
+  "t": 13.593
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/883902/000088390226000029/cnr-20261016.htm",
+    "title": "Cornerstone Building Brands, Inc. Form 8-K filed October 22, 2026",
+    "callId": "7c131d9b-4fc3-4a61-962a-08be9650f1bc"
+   }
+  },
+  "t": 13.593
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.prnewswire.com/news-releases/meteor-education-appoints-melissa-jones-as-chief-executive-officer-302969721.html",
+    "title": "Meteor Education Appoints Melissa Jones as Chief Executive Officer",
+    "callId": "7c131d9b-4fc3-4a61-962a-08be9650f1bc"
+   }
+  },
+  "t": 13.593
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://sectracker.app/en/CIK883902/filing/0000883902-26-000029",
+    "title": "Cornerstone Building Brands filed an 8-K: Cornerstone Building Brands fires President | SEC Tracker",
+    "callId": "7c131d9b-4fc3-4a61-962a-08be9650f1bc"
+   }
+  },
+  "t": 13.593
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://app.fundz.net/sec-filings/cornerstone-building-brands-inc-8k-executive-change-56845",
+    "title": "Cornerstone Building Brands, Inc. - 8-K Executive Change | MEDIUM Risk | Filed October 22, 2026 | Fundz",
+    "callId": "7c131d9b-4fc3-4a61-962a-08be9650f1bc"
+   }
+  },
+  "t": 13.593
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.formdsignal.com/exec-moves/0000883902-26-000029",
+    "title": "Cornerstone Building Brands, Inc.: President Melissa Jones terminated without cause — 8-K 2026-10-22 | FormDSignal",
+    "callId": "7c131d9b-4fc3-4a61-962a-08be9650f1bc"
+   }
+  },
+  "t": 13.593
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.gunpowderalerts.com/blog/us-executive-officer-management-changes-sec-2026-10-22",
+    "title": "US Executive Officer Management Changes SEC — October 22, 2026",
+    "callId": "7c131d9b-4fc3-4a61-962a-08be9650f1bc"
+   }
+  },
+  "t": 13.593
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.cornerstonebuildingbrands.com/news/cornerstone-building-brands-appoints-melissa-jones-president-u-s-siding",
+    "title": "Cornerstone Building Brands Appoints Melissa Jones President, U.S. Siding | Cornerstone Building Brands",
+    "callId": "7c131d9b-4fc3-4a61-962a-08be9650f1bc"
+   }
+  },
+  "t": 13.593
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.cornerstonebuildingbrands.ca/leadership_team/melissa-jones/",
+    "title": "Melissa Jones - Cornerstone Building Brands",
+    "callId": "7c131d9b-4fc3-4a61-962a-08be9650f1bc"
+   }
+  },
+  "t": 13.593
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://people.equilar.com/bio/person/melissa-jones-cornerstone-building-brands-inc/49026522",
+    "title": "Melissa Jones - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+    "callId": "7c131d9b-4fc3-4a61-962a-08be9650f1bc"
+   }
+  },
+  "t": 13.593
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.linkedin.com/posts/melissa-jones-6235821_i-am-excited-to-join-the-team-at-cornerstone-activity-6948685236109004800-_eDA",
+    "title": "I am excited to join the team at Cornerstone Building Brands! Looking forward to new opportunities and growing the business with a great team. | Melissa Jones",
+    "callId": "7c131d9b-4fc3-4a61-962a-08be9650f1bc"
+   }
+  },
+  "t": 13.593
+ },
+ {
+  "event": "agent_run.source.truncated",
+  "data": {
+   "callId": "7c131d9b-4fc3-4a61-962a-08be9650f1bc"
+  },
+  "t": 13.593
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Searching for Melissa Jones’s Cornerstone Building Brands leadership updates",
+   "tool": "search",
+   "callId": "7c131d9b-4fc3-4a61-962a-08be9650f1bc"
+  },
+  "t": 13.593
+ },
+ {
+  "event": "agent_run.output_item.added",
+  "data": {
+   "item": {
+    "id": "fc_agent_run_56640b37103a4aedaeab6a396d666524_4",
+    "name": "contents",
+    "type": "function_call",
+    "status": "in_progress",
+    "call_id": "f5c202c3-0408-40e6-8ef7-2b69fb944276",
+    "arguments": "{\"redacted\":true}"
+   },
+   "type": "agent_run.output_item.added",
+   "response_id": "agent_run_56640b37103a4aedaeab6a396d666524",
+   "output_index": 4
+  },
+  "t": 19.129
+ },
+ {
+  "event": "agent_run.function_call_arguments.done",
+  "data": {
+   "type": "agent_run.function_call_arguments.done",
+   "item_id": "fc_agent_run_56640b37103a4aedaeab6a396d666524_4",
+   "arguments": "{\"redacted\":true}",
+   "response_id": "agent_run_56640b37103a4aedaeab6a396d666524",
+   "output_index": 4
+  },
+  "t": 19.129
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Getting current leadership titles and appointments",
+   "tool": "contents",
+   "callId": "f5c202c3-0408-40e6-8ef7-2b69fb944276"
+  },
+  "t": 19.129
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://mbakerintl.com/about-us/who-we-are/matt-talley-jd-pmp/",
+    "title": "Matt Talley, JD, PMP - Michael Baker International",
+    "callId": "f5c202c3-0408-40e6-8ef7-2b69fb944276"
+   }
+  },
+  "t": 19.129
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://foundationsource.com/team/jayant-sonsurkar/",
+    "title": "Jayant Sonsurkar - Foundation Source",
+    "callId": "f5c202c3-0408-40e6-8ef7-2b69fb944276"
+   }
+  },
+  "t": 19.129
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.syspro.com/press_release/syspro-appoints-ron-pascuzzi-to-lead-outcome-driven-services-for-industrial-ai/",
+    "title": "Syspro Appoints Ron Pascuzzi to Lead Outcome-Driven Services for Industrial AI - Syspro",
+    "callId": "f5c202c3-0408-40e6-8ef7-2b69fb944276"
+   }
+  },
+  "t": 19.129
+ },
+ {
+  "event": "agent_run.source.added",
+  "data": {
+   "source": {
+    "url": "https://www.prnewswire.com/news-releases/meteor-education-appoints-melissa-jones-as-chief-executive-officer-302969721.html",
+    "title": "Meteor Education Appoints Melissa Jones as Chief Executive Officer",
+    "callId": "f5c202c3-0408-40e6-8ef7-2b69fb944276"
+   }
+  },
+  "t": 19.129
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:ann terranova",
+   "item": {
+    "person": "Ann Terranova",
+    "current_title": "Senior Project Director/Resilience & Emergency Management/Strategy and Growth Federal Lead",
+    "previously_at": null,
+    "current_employer": "AtkinsRéalis"
+   },
+   "final": false,
+   "grade": null,
+   "entity": {
+    "type": "person",
+    "properties": {
+     "name": "Ann Terranova, PMP, CFM",
+     "location": "Baltimore, Maryland, United States",
+     "education": [
+      {
+       "to": "1983",
+       "from": "1979",
+       "degree": "BS Man-Environment Relations/Urban and Regional Planning Emphasis",
+       "institution": "Penn State University"
+      }
+     ],
+     "workHistory": [
+      {
+       "from": "2026-01-01",
+       "title": "Senior Project Director/Resilience & Emergency Management/Strategy and Growth Federal Lead",
+       "company": "AtkinsRéalis"
+      },
+      {
+       "to": "2025-12-01",
+       "from": "2020-04-01",
+       "title": "Project Director",
+       "company": "AtkinsRéalis"
+      },
+      {
+       "to": "2020-04-01",
+       "from": "2016-01-01",
+       "title": "DC Metro Plus Resource Director",
+       "company": "AECOM"
+      },
+      {
+       "to": "2016-01-01",
+       "from": "2008-01-01",
+       "title": "Senior Program Development Manager",
+       "company": "AECOM"
+      },
+      {
+       "to": "2009-01-01",
+       "from": "2006-01-01",
+       "title": "Environmental Resources Management Group Leader",
+       "company": "URS Corporation, An AECOM Company"
+      }
+     ]
+    }
+   },
+   "sources": [
+    {
+     "url": "https://linkedin.com/in/terranovaann",
+     "title": "Ann Terranova, PMP, CFM"
+    }
+   ],
+   "listItemId": 1,
+   "provisional": true,
+   "entityVersion": 2
+  },
+  "t": 21.852
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:matt talley",
+   "item": {
+    "person": "Matt Talley",
+    "current_title": "President, Federal & Government Services",
+    "previously_at": "AtkinsRéalis",
+    "current_employer": "Michael Baker International"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://mbakerintl.com/about-us/who-we-are/matt-talley-jd-pmp/",
+     "title": "Matt Talley, JD, PMP - Michael Baker International"
+    }
+   ],
+   "listItemId": 5,
+   "provisional": true,
+   "entityVersion": 2
+  },
+  "t": 21.853
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:jayant sonsurkar",
+   "item": {
+    "person": "Jayant Sonsurkar",
+    "current_title": "Chief Information Security Officer",
+    "previously_at": "Liquidity.io",
+    "current_employer": "Foundation Source"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://foundationsource.com/team/jayant-sonsurkar/",
+     "title": "Jayant Sonsurkar - Foundation Source"
+    },
+    {
+     "url": "https://foundationsource.com/newsroom/press-releases/foundation-source-names-jayant-sonsurkar-chief-information-security-officer/",
+     "title": "Foundation Source Names Jayant Sonsurkar Chief Information Security Officer"
+    }
+   ],
+   "listItemId": 6,
+   "provisional": true,
+   "entityVersion": 2
+  },
+  "t": 21.853
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:melissa jones",
+   "item": {
+    "person": "Melissa Jones",
+    "current_title": "Chief Executive Officer",
+    "previously_at": "Cornerstone Building Brands",
+    "current_employer": "Meteor Education"
+   },
+   "final": false,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/meteor-education-appoints-melissa-jones-as-chief-executive-officer-302969721.html",
+     "title": "Meteor Education Appoints Melissa Jones as Chief Executive Officer"
+    }
+   ],
+   "listItemId": 7,
+   "provisional": true,
+   "entityVersion": 1
+  },
+  "t": 21.853
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 7
+  },
+  "t": 21.853
+ },
+ {
+  "event": "agent_run.tool.code_started",
+  "data": {
+   "callId": "747c5af9-0cae-4890-893e-1ab8130fb075"
+  },
+  "t": 24.028
+ },
+ {
+  "event": "agent_run.tool.code_finished",
+  "data": {
+   "callId": "747c5af9-0cae-4890-893e-1ab8130fb075",
+   "status": "ok",
+   "fetches": 0,
+   "searches": 0,
+   "durationMs": 6,
+   "stdoutBytes": 4710
+  },
+  "t": 24.028
+ },
+ {
+  "event": "agent_run.search_trace",
+  "data": {
+   "text": "Comparing leadership titles and appointment details",
+   "tool": "code",
+   "callId": "747c5af9-0cae-4890-893e-1ab8130fb075"
+  },
+  "t": 24.028
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:matt talley",
+   "item": {
+    "person": "Matt Talley",
+    "current_title": "President, Federal & Government Services",
+    "previously_at": "AtkinsRéalis",
+    "current_employer": "Michael Baker International"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://mbakerintl.com/about-us/who-we-are/matt-talley-jd-pmp/",
+     "title": "Matt Talley, JD, PMP - Michael Baker International"
+    }
+   ],
+   "listItemId": 5,
+   "provisional": false,
+   "entityVersion": 3
+  },
+  "t": 34.756
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:jayant sonsurkar",
+   "item": {
+    "person": "Jayant Sonsurkar",
+    "current_title": "Chief Information Security Officer (CISO)",
+    "previously_at": "Liquidity.io",
+    "current_employer": "Foundation Source"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://foundationsource.com/team/jayant-sonsurkar/",
+     "title": "Jayant Sonsurkar - Foundation Source"
+    }
+   ],
+   "listItemId": 6,
+   "provisional": false,
+   "entityVersion": 3
+  },
+  "t": 34.756
+ },
+ {
+  "event": "agent_run.list_item.updated",
+  "data": {
+   "key": "o:melissa jones",
+   "item": {
+    "person": "Melissa Jones",
+    "current_title": "Chief Executive Officer",
+    "previously_at": "Cornerstone Building Brands",
+    "current_employer": "Meteor Education"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/meteor-education-appoints-melissa-jones-as-chief-executive-officer-302969721.html",
+     "title": "Meteor Education Appoints Melissa Jones as Chief Executive Officer"
+    }
+   ],
+   "listItemId": 7,
+   "provisional": false,
+   "entityVersion": 2
+  },
+  "t": 34.756
+ },
+ {
+  "event": "agent_run.list_item.added",
+  "data": {
+   "key": "o:ron pascuzzi",
+   "item": {
+    "person": "Ron Pascuzzi",
+    "current_title": "Chief Customer Advisory Services Officer",
+    "previously_at": "Zycus",
+    "current_employer": "Syspro"
+   },
+   "final": true,
+   "grade": null,
+   "entity": null,
+   "sources": [
+    {
+     "url": "https://www.syspro.com/press_release/syspro-appoints-ron-pascuzzi-to-lead-outcome-driven-services-for-industrial-ai/",
+     "title": "Syspro Appoints Ron Pascuzzi to Lead Outcome-Driven Services for Industrial AI"
+    }
+   ],
+   "listItemId": 8,
+   "provisional": false,
+   "entityVersion": 1
+  },
+  "t": 34.756
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 8
+  },
+  "t": 34.756
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 1,
+   "entityVersion": 3
+  },
+  "t": 34.756
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 7
+  },
+  "t": 34.756
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 2,
+   "entityVersion": 2
+  },
+  "t": 34.756
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 6
+  },
+  "t": 34.756
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 3,
+   "entityVersion": 2
+  },
+  "t": 34.756
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 5
+  },
+  "t": 34.756
+ },
+ {
+  "event": "agent_run.list_item.removed",
+  "data": {
+   "listItemId": 4,
+   "entityVersion": 2
+  },
+  "t": 34.756
+ },
+ {
+  "event": "agent_run.list_items.count",
+  "data": {
+   "count": 4
+  },
+  "t": 34.756
+ },
+ {
+  "event": "agent_run.completed",
+  "data": {
+   "id": "agent_run_56640b37103a4aedaeab6a396d666524",
+   "error": null,
+   "usage": {
+    "emails": 0,
+    "searches": 12,
+    "phoneNumbers": 0,
+    "agentComputeUnits": 0.4
+   },
+   "object": "agent_run",
+   "output": {
+    "text": "Current roles were verified against recent employer announcements and leadership pages dated December 2026.",
+    "grounding": [
+     {
+      "field": "structured.rows[0].current_employer",
+      "citations": [
+       {
+        "url": "https://mbakerintl.com/about-us/who-we-are/matt-talley-jd-pmp/",
+        "title": "Matt Talley, JD, PMP - Michael Baker International"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[0].current_title",
+      "citations": [
+       {
+        "url": "https://mbakerintl.com/about-us/who-we-are/matt-talley-jd-pmp/",
+        "title": "Matt Talley, JD, PMP - Michael Baker International"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[1].current_employer",
+      "citations": [
+       {
+        "url": "https://foundationsource.com/team/jayant-sonsurkar/",
+        "title": "Jayant Sonsurkar - Foundation Source"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[1].current_title",
+      "citations": [
+       {
+        "url": "https://foundationsource.com/team/jayant-sonsurkar/",
+        "title": "Jayant Sonsurkar - Foundation Source"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[2].current_employer",
+      "citations": [
+       {
+        "url": "https://www.prnewswire.com/news-releases/meteor-education-appoints-melissa-jones-as-chief-executive-officer-302969721.html",
+        "title": "Meteor Education Appoints Melissa Jones as Chief Executive Officer"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[2].current_title",
+      "citations": [
+       {
+        "url": "https://www.prnewswire.com/news-releases/meteor-education-appoints-melissa-jones-as-chief-executive-officer-302969721.html",
+        "title": "Meteor Education Appoints Melissa Jones as Chief Executive Officer"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[3].current_employer",
+      "citations": [
+       {
+        "url": "https://www.syspro.com/press_release/syspro-appoints-ron-pascuzzi-to-lead-outcome-driven-services-for-industrial-ai/",
+        "title": "Syspro Appoints Ron Pascuzzi to Lead Outcome-Driven Services for Industrial AI"
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "field": "structured.rows[3].current_title",
+      "citations": [
+       {
+        "url": "https://www.syspro.com/press_release/syspro-appoints-ron-pascuzzi-to-lead-outcome-driven-services-for-industrial-ai/",
+        "title": "Syspro Appoints Ron Pascuzzi to Lead Outcome-Driven Services for Industrial AI"
+       }
+      ],
+      "confidence": "high"
+     }
+    ],
+    "structured": {
+     "rows": [
+      {
+       "person": "Matt Talley",
+       "current_title": "President, Federal & Government Services",
+       "previously_at": "AtkinsRéalis",
+       "current_employer": "Michael Baker International"
+      },
+      {
+       "person": "Jayant Sonsurkar",
+       "current_title": "Chief Information Security Officer (CISO)",
+       "previously_at": "Liquidity.io",
+       "current_employer": "Foundation Source"
+      },
+      {
+       "person": "Melissa Jones",
+       "current_title": "Chief Executive Officer",
+       "previously_at": "Cornerstone Building Brands",
+       "current_employer": "Meteor Education"
+      },
+      {
+       "person": "Ron Pascuzzi",
+       "current_title": "Chief Customer Advisory Services Officer",
+       "previously_at": "Zycus",
+       "current_employer": "Syspro"
+      }
+     ]
+    }
+   },
+   "status": "completed",
+   "request": {
+    "input": {
+     "data": [
+      {
+       "person": "Matt Talley",
+       "previously_at": "AtkinsRéalis"
+      },
+      {
+       "person": "Jayant Sonsurkar",
+       "previously_at": "Liquidity.io"
+      },
+      {
+       "person": "Melissa Jones",
+       "previously_at": "Cornerstone Building Brands"
+      },
+      {
+       "person": "Ron Pascuzzi",
+       "previously_at": "Zycus"
+      }
+     ]
+    },
+    "query": "For each person, find where they work now and their current job title.",
+    "effort": "medium",
+    "outputSchema": {
+     "type": "object",
+     "required": [
+      "rows"
+     ],
+     "properties": {
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "person",
+         "previously_at",
+         "current_employer",
+         "current_title"
+        ],
+        "properties": {
+         "person": {
+          "type": "string"
+         },
+         "current_title": {
+          "type": [
+           "string",
+           "null"
+          ]
+         },
+         "previously_at": {
+          "type": "string"
+         },
+         "current_employer": {
+          "type": [
+           "string",
+           "null"
+          ]
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "createdAt": "2026-12-21T01:16:24.070Z",
+   "stopReason": "schema_satisfied",
+   "completedAt": "2026-12-21T01:16:58.320Z",
+   "costDollars": {
+    "total": 0.1,
+    "emails": 0,
+    "search": 0.06,
+    "agentCompute": 0.04,
+    "phoneNumbers": 0
+   }
+  },
+  "t": 34.757
+ }
+]

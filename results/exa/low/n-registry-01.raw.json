@@ -1,0 +1,120 @@
+{
+ "id": "agent_run_a39b851ba9b545e1987a7a024fa951f7",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Agicap's SIREN is 823248703, its registered office postal code is 69009 Lyon, and its creation date is 2016-10-13.",
+  "grounding": [
+   {
+    "field": "structured.siren",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/823248703",
+      "title": "AGICAP"
+     },
+     {
+      "url": "https://agicap.com/fr/mentions-legales/",
+      "title": "Mentions Légales | Agicap"
+     },
+     {
+      "url": "https://www.pappers.fr/entreprise/agicap-823248703",
+      "title": "Société AGICAP (823248703) : Chiffre d'affaires, statuts, extrait d'immatriculation"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.registered_office_postal_code",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/823248703",
+      "title": "AGICAP"
+     },
+     {
+      "url": "https://agicap.com/fr/mentions-legales/",
+      "title": "Mentions Légales | Agicap"
+     },
+     {
+      "url": "https://www.pappers.fr/entreprise/agicap-823248703",
+      "title": "Société AGICAP (823248703) : Chiffre d'affaires, statuts, extrait d'immatriculation"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "field": "structured.creation_date",
+    "citations": [
+     {
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/823248703",
+      "title": "AGICAP"
+     },
+     {
+      "url": "https://app.dataprospects.fr/entreprises/AGICAP/823248703",
+      "title": "Entreprise AGICAP à LYON (69009) - SIREN 823248703"
+     },
+     {
+      "url": "https://www.pappers.fr/entreprise/agicap-823248703",
+      "title": "Société AGICAP (823248703) : Chiffre d'affaires, statuts, extrait d'immatriculation"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "siren": "823248703",
+   "creation_date": "2016-10-13",
+   "registered_office_postal_code": "69009"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "What are the SIREN number, the postal code of the registered office and the creation date of the French company Agicap (the Lyon-based cash-management software company)?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "siren",
+    "registered_office_postal_code",
+    "creation_date"
+   ],
+   "properties": {
+    "siren": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "9 digits"
+    },
+    "creation_date": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "YYYY-MM-DD"
+    },
+    "registered_office_postal_code": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T01:16:11.148Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T01:16:14.160Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

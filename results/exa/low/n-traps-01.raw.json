@@ -1,0 +1,66 @@
+{
+ "id": "agent_run_bdda15be501e45928bae78385b483cba",
+ "error": null,
+ "usage": {
+  "emails": 0,
+  "searches": 3,
+  "phoneNumbers": 0,
+  "agentComputeUnits": 0.1
+ },
+ "object": "agent_run",
+ "output": {
+  "text": "Global Ordnance Holdings did not disclose the purchase price for its acquisition of AG3 Labs. The deal was announced on December 15, 2026, with financial terms kept confidential.",
+  "grounding": [
+   {
+    "field": "structured.purchase_price",
+    "citations": [
+     {
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/global-ordnance-holdings-acquires-ag3-labs-to-bolster-unmanned-system-offerings",
+      "title": "Global Ordnance Holdings acquires AG3 Labs to bolster unmanned system offerings"
+     },
+     {
+      "url": "https://www.army-technology.com/news/global-ordnance-holdings-ag3-labs/",
+      "title": "Global Ordnance Holdings acquires AG3 Labs to expand US drone production"
+     },
+     {
+      "url": "https://defenserounds.com/global-ordnance-holdings-buys-michigan-drone-swarm-maker-ag3-labs-price-not-disclosed/",
+      "title": "Global Ordnance Holdings Buys Michigan Drone Swarm Maker AG3 Labs, Price Not Disclosed – Defense Rounds"
+     }
+    ],
+    "confidence": "high"
+   }
+  ],
+  "structured": {
+   "purchase_price": "Not disclosed"
+  }
+ },
+ "status": "completed",
+ "request": {
+  "query": "How much did Global Ordnance Holdings pay to acquire AG3 Labs?",
+  "effort": "low",
+  "outputSchema": {
+   "type": "object",
+   "required": [
+    "purchase_price"
+   ],
+   "properties": {
+    "purchase_price": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ },
+ "createdAt": "2026-12-21T01:16:21.666Z",
+ "stopReason": "schema_satisfied",
+ "completedAt": "2026-12-21T01:16:23.638Z",
+ "costDollars": {
+  "total": 0.025,
+  "emails": 0,
+  "search": 0.015,
+  "agentCompute": 0.01,
+  "phoneNumbers": 0
+ }
+}

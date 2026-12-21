@@ -1,0 +1,75 @@
+{
+ "results": [
+  {
+   "name": "curl - curl -OJ truncate without filename - CVE-2026-111951",
+   "url": "https://curl.se/docs/CVE-2026-111951.html",
+   "content": "# curl -OJ truncate without filename  \nProject curl Security Advisory, December 9 2026 [Permalink](https://curl.se/docs/CVE-2026-111951.html)\n## AFFECTED VERSIONS  \n- Affected versions: curl [7.61.1](vuln-7.61.1.html)to and including[8.23.0](vuln-8.23.0.html)\n- Not affected versions: curl &lt; [7.61.1](vuln-7.61.1.html)and &gt;=[8.24.0](vuln-8.24.0.html)\n- Not affected versions: curl &gt;= 8.14.4 in the 8.14.X branch\n- Not affected versions: curl &gt;= 8.16.3 in the 8.16.X branch\n- Not affected versions: curl &gt;= 8.20.3 in the 8.20.X branch\n- Introduced-in: [https://github.com/curl/curl/commit/e78f2cfe56c39a6c3](https://github.com/curl/curl/commit/e78f2cfe56c39a6c3)  \nlibcurl is used by many applications, but not always advertised as such!  \nThis flaw only affects the curl command line tool.\nThis issue was reported to the curl project on October 18, 2026.  \ncurl [8.24.0](vuln-8.24.0.html) was released on December 9, 2026, coordinated with the publication of this advisory.",
+   "favicon": "https://favicons.linkup.so?domain=curl.se",
+   "type": "text"
+  },
+  {
+   "name": "curl for Windows",
+   "url": "https://curl.se/windows/",
+   "content": "# curl 8.24.0 for Windows  \nThese are the latest and most up to date **official** curl binary builds for Microsoft Windows.  \n**curl version**: 8.24.0\n**Build**: 8.24.0\\_2\n**Date**: 2026-12-09\n**Changes**: [8.24.0 changelog](/ch/8.24.0.html)\n**Supported Windows versions**: Vista, 7, 8, 10, 11  \n[curl for x64](dl-8.24.0_2/curl-8.24.0_2-win64-mingw.zip)\n[curl for ARM64](dl-8.24.0_2/curl-8.24.0_2-win64a-mingw.zip)\n- [curl 8.24.0](https://curl.se/download/curl-8.24.0.tar.xz)",
+   "favicon": "https://favicons.linkup.so?domain=curl.se",
+   "type": "text"
+  },
+  {
+   "name": "Releases - everything curl",
+   "url": "https://everything.curl.dev/project/releases.html",
+   "content": "As of several years back, we make an effort to do our releases on an eight week cycle and unless some really serious and urgent problem shows up we stick to this schedule. We release on a Wednesday, and then again a Wednesday eight weeks later and so it continues. Non-stop. For every release we tag the source code in the repository with the curl version number and we update the changelog.\nThe entire release history and changelog is available in our curl release log. Since March 2025, we have been shipping release candidates for upcoming releases. Release candidates are tagged with the version number followed by -rc and a number. Before every release, we ship three release candidates to allow for testing and verification by the community and distributions. The release candidates are available for download from curl.se/rc.\nEvery single change to the source code is committed and pushed to the source code repository. This repository is hosted on github.com and is using git these days (but has not always been this way). When building curl off the repository, there are a few things you need to generate and set up that sometimes cause people problems or friction.",
+   "favicon": "https://favicons.linkup.so?domain=everything.curl.dev",
+   "type": "text"
+  },
+  {
+   "name": "curl 8.24.0",
+   "url": "https://buaq.net/go-460163.html",
+   "content": "## Release presentation  \nAs by our tradition, there will be a live-streamed release presentation [on Twitch](https://www.twitch.tv/curlhacker) December 9 at 10:00 CET ([find your time zone](https://www.timeanddate.com/worldclock/fixedtime.html?msg=curl%20release%20presentation&iso=20261209T10&p1=239)). Made available on YouTube later.\n## Security  \nThis time we announce *nineteen* fixed vulnerabilities. Go check them on [the curl security page](https://curl.se/docs/security.html). It could also be noted that we have changed our vulnerability reporting policy since the previous release and [we now handle LOW and MEDIUM reports completely in the public](https://daniel.haxx.se/blog/2026/10/20/do-minor-curl-vulnerabilities-in-the-open/).\n## Bugfixes  \nMore than *four hundred* bugs were fixed in this cycle. We improved performance, hardened behavior and we removed lots of tiny frictions. See the [full changelog](https://curl.se/changes.html).",
+   "favicon": "https://favicons.linkup.so?domain=buaq.net",
+   "type": "text"
+  },
+  {
+   "name": "curl 8.24.0",
+   "url": "https://unsafe.sh/go-460163.html",
+   "content": "## Release presentation  \nAs by our tradition, there will be a live-streamed release presentation [on Twitch](https://www.twitch.tv/curlhacker) December 9 at 10:00 CET ([find your time zone](https://www.timeanddate.com/worldclock/fixedtime.html?msg=curl%20release%20presentation&iso=20261209T10&p1=239)). Made available on YouTube later.\n## Security  \nThis time we announce *nineteen* fixed vulnerabilities. Go check them on [the curl security page](https://curl.se/docs/security.html). It could also be noted that we have changed our vulnerability reporting policy since the previous release and [we now handle LOW and MEDIUM reports completely in the public](https://daniel.haxx.se/blog/2026/10/20/do-minor-curl-vulnerabilities-in-the-open/).\n## Bugfixes  \nMore than *four hundred* bugs were fixed in this cycle. We improved performance, hardened behavior and we removed lots of tiny frictions. See the [full changelog](https://curl.se/changes.html).",
+   "favicon": "https://favicons.linkup.so?domain=unsafe.sh",
+   "type": "text"
+  },
+  {
+   "name": "curl 8.24.0 | daniel.haxx.se",
+   "url": "https://daniel.haxx.se/blog/2026/12/09/curl-8-24-0/",
+   "content": "December 9, 2026 Daniel Stenberg Leave a comment · the 278th release 3 changes 56 days (total: 10,985) 448 bugfixes (total: 15,220) 642…\nDecember 9, 2026 Daniel Stenberg Leave a comment · the 278th release 3 changes 56 days (total: 10,985) 448 bugfixes (total: 15,220) 642 commits (total: 40,729) 0 new public libcurl function (total: 100) 0 new curl_easy_setopt() option (total: 312) 0 new curl command line option (total: 278) 150 contributors, 109 new (total: 3,953) 93 authors, 67 new (total: 1,614) 19 security fixes (total: 258) This time we announce nineteen fixed vulnerabilities.\nRelease presentation https://www.youtube.com/watch?v=pTLmxFLyE8c Numbers the 278th release3 changes56 days (total: 10,985)448 bugfixes (total: 15,220)642 commits (total: 40,729)0 new public libcurl function (total: 100)0 new curl_easy_setopt() option (total: 312)0 new curl command line option (total: 278)150 contributors, 109 new (total: 3,953)93 authors, 67 new (total: 1,614)19 security fixes (total: 258) Security This time we announce nineteen …",
+   "favicon": "https://favicons.linkup.so?domain=daniel.haxx.se",
+   "type": "text"
+  },
+  {
+   "name": "09 | December | 2026 | daniel.haxx.se",
+   "url": "https://daniel.haxx.se/blog/2026/12/09/",
+   "content": "…642 commits (total: 40,729) 0 new public libcurl function (total: 100) 0 new curl_easy_setopt() option (total: 312) 0 new curl command line…\nDecember 9, 2026 Daniel Stenberg Leave a comment · the 278th release 3 changes 56 days (total: 10,985) 448 bugfixes (total: 15,220) 642 commits (total: 40,729) 0 new public libcurl function (total: 100) 0 new curl_easy_setopt() option (total: 312) 0 new curl command line option (total: 278) 150 contributors, 109 new (total: 3,953) 93 authors, 67 new (total: 1,614) 19 security fixes (total: 258) This time we announce nineteen fixed vulnerabilities.\ncurl, open source and networking",
+   "favicon": "https://favicons.linkup.so?domain=daniel.haxx.se",
+   "type": "text"
+  },
+  {
+   "name": "Curl: Release scheduling",
+   "url": "https://curl.se/mail/lib-2025-05/0004.html",
+   "content": "Continuing on 8-week cycles from ... date (December 31), so we will instead prolong that cycle with one week and do the first release of 2026 on January 7. Phew.\nContinuing on 8-week cycles from then makes the coming release dates September 10, November 5 and then... another slightly uncomfortable date (December 31), so we will instead prolong that cycle with one week and do the first release of 2026 on January 7. Phew. All coming dates are kept up-to-date here: https://github.com/curl/curl/blob/master/docs/RELEASE-PROCEDURE.md#coming-dates and in the google calendar: https://calendar.google.com/calendar/u/0?cid=Yzl1NWQ2NG9kb3A5anM1NW9sdGZhcmprNmdAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ · -- / daniel.haxx.se || https://rock-solid.curl.dev -- Unsubscribe: https://lists.haxx.se/mailman/listinfo/curl-library Etiquette: https://curl.se/mail/etiquette.html Received on 2025-05-07\nBuy commercial curl support. We help you work out your issues, debug your libcurl applications, use the API, port to new platforms, add new features and more. With a team lead by the curl founder Daniel himself.",
+   "favicon": "https://favicons.linkup.so?domain=curl.se",
+   "type": "text"
+  },
+  {
+   "name": "curl 8.24.0",
+   "url": "https://buaq.net/go-460163.html",
+   "content": "## Release presentation  \nAs by our tradition, there will be a live-streamed release presentation [on Twitch](https://www.twitch.tv/curlhacker) December 9 at 10:00 CET ([find your time zone](https://www.timeanddate.com/worldclock/fixedtime.html?msg=curl%20release%20presentation&iso=20261209T10&p1=239)). Made available on YouTube later.\n## Numbers  \nthe 278th release\n3 changes\n56 days (total: 10,985)\n448 bugfixes (total: 15,220)\n642 commits (total: 40,729)\n0 new public libcurl function (total: 100)\n0 new curl\\_easy\\_setopt() option (total: 312)\n0 new curl command line option (total: 278)\n150 contributors, 109 new (total: 3,953)\n93 authors, 67 new (total: 1,614)\n19 security fixes (total: 258)\n## Security  \nThis time we announce *nineteen* fixed vulnerabilities. Go check them on [the curl security page](https://curl.se/docs/security.html). It could also be noted that we have changed our vulnerability reporting policy since the previous release and [we now handle LOW and MEDIUM reports completely in the public](https://daniel.haxx.se/blog/2026/10/20/do-minor-curl-vulnerabilities-in-the-open/).",
+   "favicon": "https://favicons.linkup.so?domain=buaq.net",
+   "type": "text"
+  },
+  {
+   "name": "Say hi to curl 7.56.0 | daniel.haxx.se",
+   "url": "https://daniel.haxx.se/blog/2017/10/04/",
+   "content": "Another curl version has been released into the world. curl 7.56.0 is available for [download from the usual place](https://curl.haxx.se/download.html).\n## New MIME API\nNow, we finally introduce a replacement API to accomplish basically the same features but also with a few additional ones, using a new API that is supposed to be easier to use and easier to wrap for bindings etc.  \nIntroducing the mime API: [curl\\_mime\\_init](https://curl.haxx.se/libcurl/c/curl_mime_init.html), [curl\\_mime\\_addpart](https://curl.haxx.se/libcurl/c/curl_mime_addpart.html), [curl\\_mime\\_name](https://curl.haxx.se/libcurl/c/curl_mime_name.html) and more. See the [postit2.c](https://curl.haxx.se/libcurl/c/postit2.html) and [multi-post.c](https://curl.haxx.se/libcurl/c/multi-post.html) examples for some easy to grasp examples.  \nThis work was done by Patrick Monnerat.\n## SSH compression  \nThe SSH protocol allows clients and servers to negotiate to use of compression when communicating, and now curl can too. curl has the new [–compressed-ssh](https://curl.haxx.se/docs/manpage.html#--compressed-ssh) option and libcurl has a new setopt called [CURLOPT\\_SSH\\_COMPRESSION](https://curl.haxx.se/libcurl/c/CURLOPT_SSH_COMPRESSION.html) using the familiar style.  \nFeature worked on by Viktor Szakats.",
+   "favicon": "https://favicons.linkup.so?domain=daniel.haxx.se",
+   "publishedAt": "2017-10-04",
+   "type": "text"
+  }
+ ]
+}

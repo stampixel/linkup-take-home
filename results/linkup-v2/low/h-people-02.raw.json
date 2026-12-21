@@ -1,0 +1,210 @@
+{
+ "id": "20261220-201236-c320a0",
+ "query": "For each person, find where they work now and their current job title.",
+ "effort": "low",
+ "status": "completed",
+ "output": {
+  "text": "Michael Bettini (formerly of RedSail Technologies) is confirmed to work at Aventria Health Group as Chief Commercial Officer, and David Vanuch (formerly of C3.ai) is confirmed to work at VIA Science, Inc.; however, his current job title was found only in one unofficial source, Senior Vice President of Contracts and Government Affairs, so it is uncertain. Anand Iqbal Gulati's current employer (GomSpace) and job title (Vice President Sales, APAC) were each found in only one unofficial source with medium confidence, so they are uncertain. Carnell Elliott's current employer (TriNetX) and job title (Chief Commercial Officer) were also each found in only one unofficial source with medium confidence, so they are uncertain.",
+  "structured": {
+   "rows": [
+    {
+     "person": "Anand Iqbal Gulati",
+     "previously_at": "Rheinmetall",
+     "current_employer": "GomSpace",
+     "current_title": "Vice President Sales, APAC"
+    },
+    {
+     "person": "Michael Bettini",
+     "previously_at": "RedSail Technologies",
+     "current_employer": "Aventria Health Group",
+     "current_title": "Chief Commercial Officer"
+    },
+    {
+     "person": "Carnell Elliott",
+     "previously_at": "Henry Schein One",
+     "current_employer": "TriNetX",
+     "current_title": "Chief Commercial Officer"
+    },
+    {
+     "person": "David Vanuch",
+     "previously_at": "C3.ai",
+     "current_employer": "VIA Science, Inc.",
+     "current_title": "Senior Vice President of Contracts and Government Affairs"
+    }
+   ]
+  },
+  "grounding": [
+   {
+    "field": "rows[0].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[1].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[2].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].person",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[3].previously_at",
+    "citations": [],
+    "confidence": null,
+    "note": "from input"
+   },
+   {
+    "field": "rows[0].current_employer",
+    "citations": [
+     {
+      "url": "https://news.cision.com/gomspace-a-s/r/gomspace-strengthens-global-commercial-organization-with-appointment-of-new-vice-presidents-of-sales,c4419755",
+      "title": "GomSpace Strengthens Global Commercial Organization with Appointment of New Vice Presidents of Sales for APAC and EMEA - GomSpace A/S",
+      "published": "2026-11-04",
+      "quote": "GomSpace, announces the appointment of **Anand Iqbal Gulati** as Vice President Sales, APAC **and Benjamin Hamel** as Vice President Sales, EMEA."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[0].current_title",
+    "citations": [
+     {
+      "url": "https://news.cision.com/gomspace-a-s/r/gomspace-strengthens-global-commercial-organization-with-appointment-of-new-vice-presidents-of-sales,c4419755",
+      "title": "GomSpace Strengthens Global Commercial Organization with Appointment of New Vice Presidents of Sales for APAC and EMEA - GomSpace A/S",
+      "published": "2026-11-04",
+      "quote": "**Anand Iqbal Gulati** joins GomSpace as Vice President Sales, APAC, bringing extensive experience in sales, business development, and strategic market expansion across Asia."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[1].current_employer",
+    "citations": [
+     {
+      "url": "https://pharmadossier.com/press-releases/aventria-health-group-names-michael-bettini-as-chief-commercial-officer-20261210ny17174",
+      "title": "Aventria Health Group Names Michael Bettini as Chief Commercial Officer · PharmaDossier",
+      "published": "2026-12-10",
+      "quote": "JERSEY CITY,N.J., Dec. 10, 2026 /PRNewswire/ -- Aventria Health Group today announced the appointment of **Michael Bettini**as **Chief Commercial Officer, effective December 7, 2026.**"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[1].current_title",
+    "citations": [
+     {
+      "url": "https://pharmadossier.com/press-releases/aventria-health-group-names-michael-bettini-as-chief-commercial-officer-20261210ny17174",
+      "title": "Aventria Health Group Names Michael Bettini as Chief Commercial Officer · PharmaDossier",
+      "published": "2026-12-10",
+      "quote": "JERSEY CITY,N.J., Dec. 10, 2026 /PRNewswire/ -- Aventria Health Group today announced the appointment of **Michael Bettini**as **Chief Commercial Officer, effective December 7, 2026.**"
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[2].current_employer",
+    "citations": [
+     {
+      "url": "https://trinetx.com/press-releases/trinetx-names-carnell-elliott-chief-commercial-officer/",
+      "title": "TriNetX Names Carnell Elliott Chief Commercial Officer - TriNetX",
+      "published": "2026-03-17",
+      "quote": "TriNetX®, the world’s leading federated health data network, today announced the appointment of Carnell Elliott as Chief Commercial Officer to lead its sales, global healthcare partnerships, and marketing teams as the company enters its next chapter of growth."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[2].current_title",
+    "citations": [
+     {
+      "url": "https://trinetx.com/press-releases/trinetx-names-carnell-elliott-chief-commercial-officer/",
+      "title": "TriNetX Names Carnell Elliott Chief Commercial Officer - TriNetX",
+      "published": "2026-03-17",
+      "quote": "today announced the appointment of Carnell Elliott as Chief Commercial Officer to lead its sales, global healthcare partnerships, and marketing teams"
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   },
+   {
+    "field": "rows[3].current_employer",
+    "citations": [
+     {
+      "url": "https://uk.advfn.com/stock-market/share-news/VIA-Taps-David-Vanuch-to-Lead-Government-Affairs/99618443",
+      "title": "VIA Taps David Vanuch to Lead Government Affairs",
+      "published": "2026-11-03",
+      "quote": "VIA Science, Inc. (VIA), a leading software provider to defense, law enforcement, and humanitarian organizations, today announced the appointment of David Vanuch as Senior Vice President of Contracts and Government Affairs."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "rows[3].current_title",
+    "citations": [
+     {
+      "url": "https://uk.advfn.com/stock-market/share-news/VIA-Taps-David-Vanuch-to-Lead-Government-Affairs/99618443",
+      "title": "VIA Taps David Vanuch to Lead Government Affairs",
+      "published": "2026-11-03",
+      "quote": "…to defense, law enforcement, and humanitarian organizations, today announced the appointment of David Vanuch as Senior Vice President of Contracts and Government Affairs."
+     }
+    ],
+    "confidence": "medium",
+    "note": "one unofficial source"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.015278,
+  "linkup": 0.011,
+  "model": 0.004278
+ },
+ "usage": {
+  "searches": 2,
+  "fetches": 1,
+  "rounds": 2,
+  "modelCalls": 6,
+  "inputTokens": 28639,
+  "outputTokens": 2828
+ },
+ "seconds": 15.75,
+ "trace": "results/linkup-v2/low/traces/20261220-201236-c320a0",
+ "error": null
+}

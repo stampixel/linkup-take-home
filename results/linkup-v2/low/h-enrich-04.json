@@ -1,0 +1,199 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-enrich-04",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "ICG",
+    "chief_executive": "Benoît Durteste",
+    "head_office_city": "London"
+   },
+   {
+    "company": "RELX",
+    "chief_executive": "Erik Engstrom",
+    "head_office_city": "London"
+   },
+   {
+    "company": "Marks & Spencer",
+    "chief_executive": "Stuart Machin",
+    "head_office_city": "London"
+   },
+   {
+    "company": "Aviva",
+    "chief_executive": "Dame Amanda Blanc",
+    "head_office_city": null
+   },
+   {
+    "company": "JD Sports",
+    "chief_executive": "Regis Schultz",
+    "head_office_city": null
+   },
+   {
+    "company": "Associated British Foods",
+    "chief_executive": "George Garfield Weston",
+    "head_office_city": "London"
+   }
+  ]
+ },
+ "text": "ICG's chief executive is Benoît Durteste, confirmed. ICG plc's head office is reported as London, but this rests on one unofficial source with medium confidence. RELX's chief executive is reported as Erik Engstrom, Marks & Spencer's as Stuart Machin, Aviva's as Dame Amanda Blanc, JD Sports' as Regis Schultz, and Associated British Foods' as George Garfield Weston; these are unconfirmed because the supporting sources are undated or older than 12 months, or rest on one unofficial source. RELX, Marks & Spencer and Associated British Foods have head offices reported as London, again from one unofficial source each. Aviva's head office city and JD Sports' head office city have no answer because no page supported a value.",
+ "fields": {
+  "rows[0].company": {
+   "value": "ICG",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Benoît Durteste",
+   "confidence": "high",
+   "citations": [
+    "https://executive-moves.com/company/intermediate-capital-group-plc-icg-plc/",
+    "https://siliconvalleyinvestclub.com/investors/icg/team/benoit-durteste/"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "London",
+   "confidence": "medium",
+   "citations": [
+    "https://executive-moves.com/company/intermediate-capital-group-plc-icg-plc/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "RELX",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Erik Engstrom",
+   "confidence": "medium",
+   "citations": [
+    "https://tickervision.com/stocks/RELX",
+    "https://ch.zonebourse.com/cours/action/RELX-PLC-22837336/",
+    "https://ae.marketscreener.com/quote/stock/RELX-PLC-9590187/company/"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "London",
+   "confidence": "medium",
+   "citations": [
+    "https://stockanalysis.com/quote/lon/REL/company/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "Marks & Spencer",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Stuart Machin",
+   "confidence": "medium",
+   "citations": [
+    "https://finance.yahoo.com/news/marks-spencer-makes-changes-people-092409970.html",
+    "https://en.wikipedia.org/wiki/Stuart_Machin",
+    "https://www.drapersonline.com/tag/fashion-news/page/50"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "London",
+   "confidence": "medium",
+   "citations": [
+    "https://wwd.com/tag/marks-spencer/page/5/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "Aviva",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Dame Amanda Blanc",
+   "confidence": "medium",
+   "citations": [
+    "https://www.aviva.com/about-us/leader-profiles/amanda-blanc/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].company": {
+   "value": "JD Sports",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Regis Schultz",
+   "confidence": "medium",
+   "citations": [
+    "https://www.ajbell.co.uk/news/articles/press-jd-sports-chair-left-after-failed-attempt-oust-ceo-schulz"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": null,
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].company": {
+   "value": "Associated British Foods",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "George Garfield Weston",
+   "confidence": "medium",
+   "citations": [
+    "https://au.investing.com/equities/assoc.br.foods-company-profile"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "London",
+   "confidence": "medium",
+   "citations": [
+    "https://au.investing.com/equities/assoc.br.foods-company-profile"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.019279,
+ "seconds": 20.18,
+ "raw_path": "results/linkup-v2/low/h-enrich-04.raw.json",
+ "error": null,
+ "stop_reason": "rounds",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201500-477873",
+  "schema_valid": true,
+  "usage": {
+   "searches": 3,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 6,
+   "inputTokens": 22241,
+   "outputTokens": 4109
+  },
+  "cost_split": {
+   "total": 0.019279,
+   "linkup": 0.015,
+   "model": 0.004279
+  },
+  "agent_status": "completed"
+ }
+}

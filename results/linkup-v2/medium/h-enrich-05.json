@@ -1,0 +1,208 @@
+{
+ "system": "linkup-v2",
+ "effort": "medium",
+ "task_id": "h-enrich-05",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Heidelberg Materials",
+    "chief_executive": "Dr Dominik von Achten",
+    "head_office_city": "Heidelberg"
+   },
+   {
+    "company": "Continental",
+    "chief_executive": "Christian Kötz",
+    "head_office_city": "Hanover"
+   },
+   {
+    "company": "BASF",
+    "chief_executive": "Markus Kamieth",
+    "head_office_city": "Ludwigshafen"
+   },
+   {
+    "company": "BMW",
+    "chief_executive": "Milan Nedeljkovic",
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Siemens Energy",
+    "chief_executive": "Christian Bruch",
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Beiersdorf",
+    "chief_executive": "Vincent Warnery",
+    "head_office_city": "Hamburg"
+   }
+  ]
+ },
+ "text": "Heidelberg Materials: CEO Dr Dominik von Achten, head office in Heidelberg. Continental AG: CEO Christian Kötz, head office in Hanover. BASF: head office in Ludwigshafen, but its CEO Markus Kamieth is unconfirmed because the support is undated or older than 12 months, so treat it as medium confidence. BMW: CEO Milan Nedeljkovic and head office Munich are both unconfirmed, resting on one unofficial source each (medium confidence). Siemens Energy: CEO Christian Bruch is confirmed, but the head office city Munich is unconfirmed because sources disagree and neither date nor officialness settles it (low confidence). Beiersdorf: head office in Hamburg is confirmed, but CEO Vincent Warnery is unconfirmed because the support is undated or older than 12 months (medium confidence).",
+ "fields": {
+  "rows[0].company": {
+   "value": "Heidelberg Materials",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].chief_executive": {
+   "value": "Dr Dominik von Achten",
+   "confidence": "high",
+   "citations": [
+    "https://www.heidelbergmaterials.com/en/pr-2026-05-06",
+    "https://www.aktien.news/deutschlands-energieverbrauch-sinkt-2026-deutlich-heidelberg-materials-wachst",
+    "https://za.investing.com/news/stock-market-news/earnings-call-transcript-heidelberg-materials-q3-2026-stock-jumps-on-growth-93CH-4549880"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].head_office_city": {
+   "value": "Heidelberg",
+   "confidence": "high",
+   "citations": [
+    "https://www.heidelbergmaterials.com/en/imprint",
+    "https://www.cbinsights.com/investor/heidelberg-materials"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].company": {
+   "value": "Continental",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].chief_executive": {
+   "value": "Christian Kötz",
+   "confidence": "high",
+   "citations": [
+    "https://www.continental.com/en/press/press-releases/20251217-supervisory-board-meeting/",
+    "https://tyre.media/article/continental-ag-appoints-christian-kotz-as-ceo"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].head_office_city": {
+   "value": "Hanover",
+   "confidence": "high",
+   "citations": [
+    "https://www.continental.com/en/press/media-library/continental-headquarter/"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].company": {
+   "value": "BASF",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].chief_executive": {
+   "value": "Markus Kamieth",
+   "confidence": "medium",
+   "citations": [
+    "https://www.basf.com/gr/el/who-we-are/organization/management/board-of-executive-directors/dr-markus-kamieth",
+    "https://geo.sig.ai/brands/basf"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].head_office_city": {
+   "value": "Ludwigshafen",
+   "confidence": "high",
+   "citations": [
+    "https://www.basf.com/eg/en/careers/why-join-basf/basf-at-a-glance/basf-headquarters",
+    "https://www.zoominfo.com/hq/basf-se-office-address/5670215"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].company": {
+   "value": "BMW",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].chief_executive": {
+   "value": "Milan Nedeljkovic",
+   "confidence": "medium",
+   "citations": [
+    "https://www.b92.net/biz/fokus/ko-je-ko/233714/srbin-zvanicno-na-celu-bmw-a-ko-je-milan-nedeljkovic/vest"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].head_office_city": {
+   "value": "Munich",
+   "confidence": "medium",
+   "citations": [
+    "https://www.bmwgroup.jobs/au/en.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].company": {
+   "value": "Siemens Energy",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[4].chief_executive": {
+   "value": "Christian Bruch",
+   "confidence": "high",
+   "citations": [
+    "https://businesschief.com/leadership-and-strategy/articles/siemens-merges-energy-businesses-to-establish-omterra-brand",
+    "https://en.wikipedia.org/wiki/Siemens_Energy"
+   ],
+   "granularity": "field"
+  },
+  "rows[4].head_office_city": {
+   "value": "Munich",
+   "confidence": "low",
+   "citations": [
+    "https://www.siemens-energy.com/us/en/home/general/corporate-information-se.html",
+    "https://assets.siemens-energy.com/dam/f565f233-c510-4004-a59c-b24b00adf570/HV2025_Satzung_6-_Maerz_2024_FINAL_EN-pdf_Original%20file.pdf",
+    "https://www.zoominfo.com/hq/siemens-energy-ag-office-address/553570229"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].company": {
+   "value": "Beiersdorf",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[5].chief_executive": {
+   "value": "Vincent Warnery",
+   "confidence": "medium",
+   "citations": [
+    "https://reports.beiersdorf.com/annual-report/2025/to-our-shareholders/management-team.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[5].head_office_city": {
+   "value": "Hamburg",
+   "confidence": "high",
+   "citations": [
+    "https://www.beiersdorf.com/career/locations/headquarters",
+    "https://newikis.com/en/Beiersdorf"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.085505,
+ "seconds": 21.75,
+ "raw_path": "results/linkup-v2/medium/h-enrich-05.raw.json",
+ "error": null,
+ "stop_reason": "budget",
+ "extra": {
+  "trace": "results/linkup-v2/medium/traces/20261220-201617-69b973",
+  "schema_valid": true,
+  "usage": {
+   "searches": 10,
+   "fetches": 0,
+   "rounds": 2,
+   "modelCalls": 13,
+   "inputTokens": 65891,
+   "outputTokens": 8227
+  },
+  "cost_split": {
+   "total": 0.085505,
+   "linkup": 0.05,
+   "model": 0.035505
+  },
+  "agent_status": "completed"
+ }
+}

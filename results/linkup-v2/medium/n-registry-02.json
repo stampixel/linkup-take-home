@@ -1,0 +1,63 @@
+{
+ "system": "linkup-v2",
+ "effort": "medium",
+ "task_id": "n-registry-02",
+ "status": "completed",
+ "structured": {
+  "register_court": "Amtsgericht Stuttgart",
+  "register_number": "HRB 108581",
+  "seat_city": "Neckarsulm"
+ },
+ "text": "The commercial register entry of Bechtle AG, the listed holding company, is kept by the Amtsgericht Stuttgart, under register number HRB 108581. Its registered seat is in Neckarsulm.",
+ "fields": {
+  "register_court": {
+   "value": "Amtsgericht Stuttgart",
+   "confidence": "high",
+   "citations": [
+    "https://www.bechtle.com/impressum",
+    "https://reports.bechtle.com/geschaeftsbericht/2025/konzernabschluss/konzern-anhang/allgemeine-angaben.html"
+   ],
+   "granularity": "field"
+  },
+  "register_number": {
+   "value": "HRB 108581",
+   "confidence": "high",
+   "citations": [
+    "https://www.bechtle.com/impressum"
+   ],
+   "granularity": "field"
+  },
+  "seat_city": {
+   "value": "Neckarsulm",
+   "confidence": "high",
+   "citations": [
+    "https://www.firmenpresse.de/pressinfo246626-bechtle-ag-verstaerkt-sich-in-oesterreich.html",
+    "https://www.online-handelsregister.de/handelsregisterauszug/bw/Stuttgart/HRB/108581/Bechtle-Aktiengesellschaft"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.01223,
+ "seconds": 8.32,
+ "raw_path": "results/linkup-v2/medium/n-registry-02.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-v2/medium/traces/20261220-201713-176ddc",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 8355,
+   "outputTokens": 1217
+  },
+  "cost_split": {
+   "total": 0.01223,
+   "linkup": 0.005,
+   "model": 0.00723
+  },
+  "agent_status": "completed"
+ }
+}

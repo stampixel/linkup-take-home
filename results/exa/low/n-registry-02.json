@@ -1,0 +1,59 @@
+{
+ "system": "exa",
+ "effort": "low",
+ "task_id": "n-registry-02",
+ "status": "completed",
+ "structured": {
+  "seat_city": "Neckarsulm",
+  "register_court": "Amtsgericht Stuttgart",
+  "register_number": "HRB 108581"
+ },
+ "text": "Bechtle AG is registered at the Amtsgericht Stuttgart (local court) under number HRB 108581, with its registered seat in Neckarsulm.",
+ "fields": {
+  "seat_city": {
+   "value": "Neckarsulm",
+   "confidence": "high",
+   "citations": [
+    "https://www.online-handelsregister.de/handelsregisterauszug/bw/Stuttgart/HRB/108581/Bechtle-Aktiengesellschaft",
+    "https://www.bechtle-comsoft.de/dam/jcr:2a5aa4a6-e766-4aff-a331-dc3dbeeb95ec/einzelabschlussbechtleag2018.pdf",
+    "https://www.bechtle.com/dam/jcr:16362afd-8c3f-4064-a280-b1ee0a47f2b2/gemeinsamer_bericht_Bechtle_AM.pdf"
+   ],
+   "granularity": "field"
+  },
+  "register_court": {
+   "value": "Amtsgericht Stuttgart",
+   "confidence": "high",
+   "citations": [
+    "https://www.online-handelsregister.de/handelsregisterauszug/bw/Stuttgart/HRB/108581/Bechtle-Aktiengesellschaft",
+    "https://www.bechtle-comsoft.de/dam/jcr:2a5aa4a6-e766-4aff-a331-dc3dbeeb95ec/einzelabschlussbechtleag2018.pdf",
+    "https://www.bechtle.com/dam/jcr:16362afd-8c3f-4064-a280-b1ee0a47f2b2/gemeinsamer_bericht_Bechtle_AM.pdf"
+   ],
+   "granularity": "field"
+  },
+  "register_number": {
+   "value": "HRB 108581",
+   "confidence": "high",
+   "citations": [
+    "https://www.online-handelsregister.de/handelsregisterauszug/bw/Stuttgart/HRB/108581/Bechtle-Aktiengesellschaft",
+    "https://www.bechtle-comsoft.de/dam/jcr:2a5aa4a6-e766-4aff-a331-dc3dbeeb95ec/einzelabschlussbechtleag2018.pdf",
+    "https://www.bechtle.com/dam/jcr:16362afd-8c3f-4064-a280-b1ee0a47f2b2/gemeinsamer_bericht_Bechtle_AM.pdf"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.025,
+ "seconds": 2.8156325831077993,
+ "raw_path": "results/exa/low/n-registry-02.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_8134b5a628024a8d97422c83b397d0d9",
+  "usage": {
+   "emails": 0,
+   "searches": 3,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.1
+  },
+  "events_path": "results/exa/low/n-registry-02.events.json"
+ }
+}

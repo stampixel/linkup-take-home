@@ -1,0 +1,176 @@
+{
+ "system": "linkup-v2",
+ "effort": "medium",
+ "task_id": "n-people-01",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "person": "Sterling Jackson",
+    "previously_at": "JPMorganChase",
+    "current_employer": "Best Lawyers",
+    "current_title": "Chief Marketing Officer"
+   },
+   {
+    "person": "Matt Bates",
+    "previously_at": "NewGlobe",
+    "current_employer": "JumpCloud",
+    "current_title": "Chief Financial Officer"
+   },
+   {
+    "person": "Charlie Marriott",
+    "previously_at": "Storable",
+    "current_employer": "ROLLER",
+    "current_title": "President"
+   },
+   {
+    "person": "Tim Wroblewski",
+    "previously_at": "Krispy Krunchy Foods",
+    "current_employer": "Truck Parking Club",
+    "current_title": "Chief Success Officer"
+   }
+  ]
+ },
+ "text": "Sterling Jackson, formerly at JPMorganChase, now works at Best Lawyers as Chief Marketing Officer. Matt Bates, formerly at NewGlobe, now works at JumpCloud as Chief Financial Officer. Charlie Marriott, formerly at Storable, now works at ROLLER as President. Tim Wroblewski, formerly at Krispy Krunchy Foods, now works at Truck Parking Club as Chief Success Officer.",
+ "fields": {
+  "rows[0].person": {
+   "value": "Sterling Jackson",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].previously_at": {
+   "value": "JPMorganChase",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[0].current_employer": {
+   "value": "Best Lawyers",
+   "confidence": "high",
+   "citations": [
+    "https://signalnewsbinghamton.com/press-releases/175238/best-lawyers-names-sterling-jackson-its-first-chief-marketing-officer/",
+    "https://www.linkedin.com/in/sterlingwjackson"
+   ],
+   "granularity": "field"
+  },
+  "rows[0].current_title": {
+   "value": "Chief Marketing Officer",
+   "confidence": "high",
+   "citations": [
+    "https://lifestyle.ubi-interactive.com/story/1075563/best-lawyers-names-sterling-jackson-its-first-chief-marketing-officer/",
+    "https://www.linkedin.com/in/sterlingwjackson"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].person": {
+   "value": "Matt Bates",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].previously_at": {
+   "value": "NewGlobe",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[1].current_employer": {
+   "value": "JumpCloud",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/jumpcloud-appoints-veteran-tech-leader-matt-bates-as-new-cfo-302971530.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[1].current_title": {
+   "value": "Chief Financial Officer",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/jumpcloud-appoints-veteran-tech-leader-matt-bates-as-new-cfo-302971530.html"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].person": {
+   "value": "Charlie Marriott",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].previously_at": {
+   "value": "Storable",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[2].current_employer": {
+   "value": "ROLLER",
+   "confidence": "high",
+   "citations": [
+    "https://www.prnewswire.com/news-releases/roller-appoints-former-storable-president-charlie-marriott-to-help-accelerate-global-growth-302971261.html",
+    "https://www.roller.software/blog/roller-appoints-charlie-marriott-as-president"
+   ],
+   "granularity": "field"
+  },
+  "rows[2].current_title": {
+   "value": "President",
+   "confidence": "high",
+   "citations": [
+    "https://www.channelnewsasia.com/media-release/roller-appoints-former-storable-president-charlie-marriott-help-accelerate-global-growth-6724281"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].person": {
+   "value": "Tim Wroblewski",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].previously_at": {
+   "value": "Krispy Krunchy Foods",
+   "confidence": null,
+   "citations": [],
+   "granularity": "none"
+  },
+  "rows[3].current_employer": {
+   "value": "Truck Parking Club",
+   "confidence": "high",
+   "citations": [
+    "https://lifestyle.capitolhilltimes.com/story/1075647/truck-parking-club-adds-tim-wroblewski-as-chief-success-officer-to-scale-operations-across-its-growing-network/",
+    "https://toystoragenation.com/2026/12/18/wroblewski-joins-truck-parking-club/"
+   ],
+   "granularity": "field"
+  },
+  "rows[3].current_title": {
+   "value": "Chief Success Officer",
+   "confidence": "high",
+   "citations": [
+    "https://lifestyle.capitolhilltimes.com/story/1075647/truck-parking-club-adds-tim-wroblewski-as-chief-success-officer-to-scale-operations-across-its-growing-network/"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.087799,
+ "seconds": 28.9,
+ "raw_path": "results/linkup-v2/medium/n-people-01.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-v2/medium/traces/20261220-201701-6ef62f",
+  "schema_valid": true,
+  "usage": {
+   "searches": 8,
+   "fetches": 6,
+   "rounds": 3,
+   "modelCalls": 18,
+   "inputTokens": 100550,
+   "outputTokens": 8605
+  },
+  "cost_split": {
+   "total": 0.087799,
+   "linkup": 0.046,
+   "model": 0.041799
+  },
+  "agent_status": "completed"
+ }
+}

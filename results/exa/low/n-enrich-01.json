@@ -1,0 +1,220 @@
+{
+ "system": "exa",
+ "effort": "low",
+ "task_id": "n-enrich-01",
+ "status": "completed",
+ "structured": {
+  "rows": [
+   {
+    "company": "Deutsche Telekom",
+    "chief_executive": "Timotheus Höttges",
+    "head_office_city": "Bonn"
+   },
+   {
+    "company": "Mercedes-Benz Group",
+    "chief_executive": "Ola Källenius",
+    "head_office_city": "Stuttgart"
+   },
+   {
+    "company": "Commerzbank",
+    "chief_executive": "Bettina Orlopp",
+    "head_office_city": "Frankfurt am Main"
+   },
+   {
+    "company": "Deutsche Börse",
+    "chief_executive": "Stephan Leithner",
+    "head_office_city": "Frankfurt am Main"
+   },
+   {
+    "company": "Allianz",
+    "chief_executive": "Oliver Bäte",
+    "head_office_city": "Munich"
+   },
+   {
+    "company": "Bayer",
+    "chief_executive": "Bill Anderson",
+    "head_office_city": "Leverkusen"
+   }
+  ]
+ },
+ "text": "Identified each company’s chief executive and head-office city from official company pages and corporate profiles as of December 2026.",
+ "fields": {
+  "rows[0].company": {
+   "value": "Deutsche Telekom",
+   "confidence": "high",
+   "citations": [
+    "https://www.telekom.com/en/about-us/company-profile",
+    "https://en.wikipedia.org/wiki/Deutsche_Telekom"
+   ],
+   "granularity": "row"
+  },
+  "rows[0].chief_executive": {
+   "value": "Timotheus Höttges",
+   "confidence": "high",
+   "citations": [
+    "https://www.telekom.com/en/about-us/company-profile",
+    "https://en.wikipedia.org/wiki/Deutsche_Telekom"
+   ],
+   "granularity": "row"
+  },
+  "rows[0].head_office_city": {
+   "value": "Bonn",
+   "confidence": "high",
+   "citations": [
+    "https://www.telekom.com/en/about-us/company-profile",
+    "https://en.wikipedia.org/wiki/Deutsche_Telekom"
+   ],
+   "granularity": "row"
+  },
+  "rows[1].company": {
+   "value": "Mercedes-Benz Group",
+   "confidence": "high",
+   "citations": [
+    "https://group.mercedes-benz.com/company/at-a-glance.html",
+    "https://group.mercedes-benz.com/company/corporate-governance/board-of-management/"
+   ],
+   "granularity": "row"
+  },
+  "rows[1].chief_executive": {
+   "value": "Ola Källenius",
+   "confidence": "high",
+   "citations": [
+    "https://group.mercedes-benz.com/company/at-a-glance.html",
+    "https://group.mercedes-benz.com/company/corporate-governance/board-of-management/"
+   ],
+   "granularity": "row"
+  },
+  "rows[1].head_office_city": {
+   "value": "Stuttgart",
+   "confidence": "high",
+   "citations": [
+    "https://group.mercedes-benz.com/company/at-a-glance.html",
+    "https://group.mercedes-benz.com/company/corporate-governance/board-of-management/"
+   ],
+   "granularity": "row"
+  },
+  "rows[2].company": {
+   "value": "Commerzbank",
+   "confidence": "high",
+   "citations": [
+    "https://www.commerzbank.de/group/who-we-are/management/",
+    "https://ir-api.eqs.com/storage/ir/df147d/documents/3dedc121-44ac-4ff5-80a8-d7c749860c3d/Commerzbank_Interim_Report_6M_2026.pdf"
+   ],
+   "granularity": "row"
+  },
+  "rows[2].chief_executive": {
+   "value": "Bettina Orlopp",
+   "confidence": "high",
+   "citations": [
+    "https://www.commerzbank.de/group/who-we-are/management/",
+    "https://ir-api.eqs.com/storage/ir/df147d/documents/3dedc121-44ac-4ff5-80a8-d7c749860c3d/Commerzbank_Interim_Report_6M_2026.pdf"
+   ],
+   "granularity": "row"
+  },
+  "rows[2].head_office_city": {
+   "value": "Frankfurt am Main",
+   "confidence": "high",
+   "citations": [
+    "https://www.commerzbank.de/group/who-we-are/management/",
+    "https://ir-api.eqs.com/storage/ir/df147d/documents/3dedc121-44ac-4ff5-80a8-d7c749860c3d/Commerzbank_Interim_Report_6M_2026.pdf"
+   ],
+   "granularity": "row"
+  },
+  "rows[3].company": {
+   "value": "Deutsche Börse",
+   "confidence": "high",
+   "citations": [
+    "https://www.deutsche-boerse.com/dbg-en/investor-relations/corporate-governance/executive-board-overview/executive-board/Stephan-Leithner-31300",
+    "https://en.wikipedia.org/wiki/Deutsche_B%C3%B6rse"
+   ],
+   "granularity": "row"
+  },
+  "rows[3].chief_executive": {
+   "value": "Stephan Leithner",
+   "confidence": "high",
+   "citations": [
+    "https://www.deutsche-boerse.com/dbg-en/investor-relations/corporate-governance/executive-board-overview/executive-board/Stephan-Leithner-31300",
+    "https://en.wikipedia.org/wiki/Deutsche_B%C3%B6rse"
+   ],
+   "granularity": "row"
+  },
+  "rows[3].head_office_city": {
+   "value": "Frankfurt am Main",
+   "confidence": "high",
+   "citations": [
+    "https://www.deutsche-boerse.com/dbg-en/investor-relations/corporate-governance/executive-board-overview/executive-board/Stephan-Leithner-31300",
+    "https://en.wikipedia.org/wiki/Deutsche_B%C3%B6rse"
+   ],
+   "granularity": "row"
+  },
+  "rows[4].company": {
+   "value": "Allianz",
+   "confidence": "high",
+   "citations": [
+    "https://www.allianz.com/en/investor_relations/shareholders/faq.html",
+    "https://www.allianz.com/en/about-us/corporate-management/board-of-management/members.html"
+   ],
+   "granularity": "row"
+  },
+  "rows[4].chief_executive": {
+   "value": "Oliver Bäte",
+   "confidence": "high",
+   "citations": [
+    "https://www.allianz.com/en/investor_relations/shareholders/faq.html",
+    "https://www.allianz.com/en/about-us/corporate-management/board-of-management/members.html"
+   ],
+   "granularity": "row"
+  },
+  "rows[4].head_office_city": {
+   "value": "Munich",
+   "confidence": "high",
+   "citations": [
+    "https://www.allianz.com/en/investor_relations/shareholders/faq.html",
+    "https://www.allianz.com/en/about-us/corporate-management/board-of-management/members.html"
+   ],
+   "granularity": "row"
+  },
+  "rows[5].company": {
+   "value": "Bayer",
+   "confidence": "high",
+   "citations": [
+    "https://www.bayer.com/en/legal-notices/imprint",
+    "https://en.wikipedia.org/wiki/Bayer"
+   ],
+   "granularity": "row"
+  },
+  "rows[5].chief_executive": {
+   "value": "Bill Anderson",
+   "confidence": "high",
+   "citations": [
+    "https://www.bayer.com/en/legal-notices/imprint",
+    "https://en.wikipedia.org/wiki/Bayer"
+   ],
+   "granularity": "row"
+  },
+  "rows[5].head_office_city": {
+   "value": "Leverkusen",
+   "confidence": "high",
+   "citations": [
+    "https://www.bayer.com/en/legal-notices/imprint",
+    "https://en.wikipedia.org/wiki/Bayer"
+   ],
+   "granularity": "row"
+  }
+ },
+ "cost": 0.025,
+ "seconds": 5.973984125070274,
+ "raw_path": "results/exa/low/n-enrich-01.raw.json",
+ "error": null,
+ "stop_reason": "schema_satisfied",
+ "extra": {
+  "run_id": "agent_run_d42903654e564d3d963339e15d9d142a",
+  "usage": {
+   "emails": 0,
+   "searches": 3,
+   "phoneNumbers": 0,
+   "agentComputeUnits": 0.1
+  },
+  "events_path": "results/exa/low/n-enrich-01.events.json"
+ }
+}

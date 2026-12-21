@@ -1,0 +1,66 @@
+{
+ "id": "20261220-201638-589fcf",
+ "query": "Who is the current Chief Executive Officer of Cascale, and on what date did they take up the role?",
+ "effort": "medium",
+ "status": "completed",
+ "output": {
+  "text": "The current CEO of Cascale (formerly the Sustainable Apparel Coalition) is Ying McGuire, who took up the role on June 1, 2026.",
+  "structured": {
+   "name": "Ying McGuire",
+   "start_date": "June 1, 2026"
+  },
+  "grounding": [
+   {
+    "field": "name",
+    "citations": [
+     {
+      "url": "https://cascale.org/resources/press-news/press-releases/cascale-announces-ceo-appointment/",
+      "title": "Cascale Announces CEO Appointment | Cascale",
+      "published": "2026-02-10",
+      "quote": "Amsterdam, Hong Kong, Oakland (CA) – February 10, 2026: Cascale today announced the appointment of Ying McGuire as Chief Executive Officer, effective June 1, 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   },
+   {
+    "field": "start_date",
+    "citations": [
+     {
+      "url": "https://cascale.org/resources/press-news/press-releases/cascale-announces-ceo-appointment/",
+      "title": "Cascale Announces CEO Appointment | Cascale",
+      "published": "2026-02-10",
+      "quote": "Amsterdam, Hong Kong, Oakland (CA) – February 10, 2026: Cascale today announced the appointment of Ying McGuire as Chief Executive Officer, effective June 1, 2026."
+     },
+     {
+      "url": "https://www.just-style.com/news/cascale-ceo-appointment-ying-mcguire/",
+      "title": "Cascale selects Ying McGuire as new CEO",
+      "published": "2026-06-01",
+      "quote": "Ying McGuire will serve as the CEO of Cascale effective 1 June 2026."
+     }
+    ],
+    "confidence": "high",
+    "note": "official or independent sources agree"
+   }
+  ],
+  "unfilled": []
+ },
+ "stopReason": "complete",
+ "schemaValid": true,
+ "costDollars": {
+  "total": 0.011224,
+  "linkup": 0.005,
+  "model": 0.006224
+ },
+ "usage": {
+  "searches": 1,
+  "fetches": 0,
+  "rounds": 1,
+  "modelCalls": 3,
+  "inputTokens": 11997,
+  "outputTokens": 898
+ },
+ "seconds": 7.38,
+ "trace": "results/linkup-v2/medium/traces/20261220-201638-589fcf",
+ "error": null
+}

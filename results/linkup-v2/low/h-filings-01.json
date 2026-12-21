@@ -1,0 +1,62 @@
+{
+ "system": "linkup-v2",
+ "effort": "low",
+ "task_id": "h-filings-01",
+ "status": "completed",
+ "structured": {
+  "revenue_usd": 3325000000.0,
+  "net_income_usd": 536000000.0,
+  "fiscal_quarter_end": "2026-09-30"
+ },
+ "text": "Hilton Worldwide's GAAP net income for its most recent quarter reported on or before 30 November 2026 was $536 million, confirmed. Its total revenue for that quarter was reported as $3,325 million, but this is unconfirmed because it rests on only one unofficial source with medium confidence. The quarter's period end date is also unconfirmed, given as 2026-09-30 by one unofficial source with medium confidence, so the quarter identification itself is not fully verified.",
+ "fields": {
+  "revenue_usd": {
+   "value": 3325000000.0,
+   "confidence": "medium",
+   "citations": [
+    "https://walnutinvest.com/stocks/hlt/earnings"
+   ],
+   "granularity": "field"
+  },
+  "net_income_usd": {
+   "value": 536000000.0,
+   "confidence": "high",
+   "citations": [
+    "https://ir.hilton.com/news-events/investor-news/detail/419/hilton-reports-third-quarter-results",
+    "https://www.finanznachrichten.de/nachrichten-2026-10/69946038-hilton-worldwide-earnings-up-in-q3-guides-q4-fy26-020.htm"
+   ],
+   "granularity": "field"
+  },
+  "fiscal_quarter_end": {
+   "value": "2026-09-30",
+   "confidence": "medium",
+   "citations": [
+    "https://walnutinvest.com/stocks/hlt/earnings"
+   ],
+   "granularity": "field"
+  }
+ },
+ "cost": 0.00682,
+ "seconds": 6.84,
+ "raw_path": "results/linkup-v2/low/h-filings-01.raw.json",
+ "error": null,
+ "stop_reason": "complete",
+ "extra": {
+  "trace": "results/linkup-v2/low/traces/20261220-201329-e4e136",
+  "schema_valid": true,
+  "usage": {
+   "searches": 1,
+   "fetches": 0,
+   "rounds": 1,
+   "modelCalls": 3,
+   "inputTokens": 12518,
+   "outputTokens": 1136
+  },
+  "cost_split": {
+   "total": 0.00682,
+   "linkup": 0.005,
+   "model": 0.00182
+  },
+  "agent_status": "completed"
+ }
+}
