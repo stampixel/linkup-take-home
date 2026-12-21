@@ -1,0 +1,509 @@
+"""What one rule change is worth, measured on stored evidence, with no new searches or model calls.
+
+    uv run python -m bench.replay --effort medium
+
+Rebuilds each run's evidence table from its trace and judges it twice: with the rule as it ran, which must reproduce the
+stored output (the check that the replay is faithful), and with the change. This is an after-the-fact estimate on the
+same tasks that revealed the problem. It is never the headline score.
+
+The change: "not started yet" is read only from wording about taking the job ("will become", "will succeed", "takes
+office on") or a stated future date, not from any "will" in the sentence ("CEO X will present the results").
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import pathlib
+import re
+
+from linkup_agent.ledger import Evidence, Ledger, Slot, same_value
+from linkup_agent.steps import _FUTURE
+from linkup_agent.loop import _coerce, _leaf_schema
+from linkup_agent.text import host, normalize
+
+from .judge import Judge
+from .records import RunRecord
+from .score import score_task
+from .store import Store
+from .tasks import load_tasks
+
+STARTS_LATER = _FUTURE  # the corrected rule, as shipped after the benchmark
+
+
+def _date(x):
+    return dt.date.fromisoformat(x) if x else None
+
+
+def rebuild(trace_dir: str) -> tuple[Ledger, dt.date]:
+    events = [json.loads(line) for line in (pathlib.Path(trace_dir) / "trace.jsonl").read_text().splitlines() if line.strip()]
+    today = dt.date.fromisoformat(next(e["today"] for e in events if e["type"] == "start"))
+    slots = [Slot(id=s["id"], question=s["question"], kind=s["kind"], subject=s.get("subject") or "", row=s.get("row"),
+                  official_domains=s.get("official_domains") or []) for e in events if e["type"] == "plan" for s in e["slots"]]
+    ledger = Ledger(slots)
+    ids = {s.id for s in slots}
+    for e in events:
+        for a in (e.get("added") or []) if e["type"] == "evidence" else []:
+            if a["slot"] in ids:
+                ledger.add(Evidence(a["slot"], a["value"], a["stance"], a["quote"], a["url"], "", published=_date(a.get("published")),
+                                    effective=_date(a.get("effective")), official=bool(a.get("official"))))
+    return ledger, today
+
+
+def relax(ledger: Ledger, today: dt.date) -> int:
+    """Remove the 'tomorrow' marker from evidence whose wording is not about taking the job. Returns how many changed."""
+    n, tomorrow = 0, today + dt.timedelta(days=1)
+    for items in ledger.evidence.values():
+        for e in items:
+            if e.stance == "supports" and e.effective == tomorrow and not STARTS_LATER.search(normalize(e.quote)):
+                e.effective, n = None, n + 1
+    return n
+
+
+def best_supported(ledger: Ledger, slot: Slot) -> str | None:
+    """For a field that would be left blank: the value named by the most different sites, if any evidence supports one."""
+    groups: list[tuple[str, set]] = []
+    for e in ledger.evidence.get(slot.id, []):
+        if e.stance != "supports" or not e.value:
+            continue
+        for value, hosts in groups:
+            if same_value(value, e.value, slot.kind):
+                hosts.add(host(e.url))
+                break
+        else:
+            groups.append((e.value, {host(e.url)}))
+    return max(groups, key=lambda g: len(g[1]))[0] if groups else None
+
+
+def _set(structured: dict, task, path: str, value) -> None:
+    m = re.fullmatch(r"([^.\[\]]+)\[(\d+)\]\.(.+)", path)
+    if not m:
+        structured[path] = value
+        return
+    rows = structured.get(m[1]) or []
+    if int(m[2]) < len(rows):
+        rows[int(m[2])][m[3]] = value
+
+
+def replay(task, rec, judge, wording: bool, fill: bool):
+    """The task's score and fields with the chosen changes applied to its stored evidence."""
+    ledger, today = rebuild(rec.extra["trace"])
+    slots = [s for s in ledger.slots if s.id in rec.fields]
+    asran = {s.id: ledger.judge(s, today).value for s in slots}
+    if wording:
+        relax(ledger, today)
+    new, changed = json.loads(json.dumps(rec.structured)), []
+    for s in slots:
+        v = ledger.judge(s, today).value
+        if v is None and fill:
+            v = best_supported(ledger, s)
+        if v != asran[s.id]:
+            value, ok = _coerce(v, _leaf_schema(task.output_schema, s.path))
+            if ok:
+                _set(new, task, s.id, value)
+                changed.append(s.id)
+    scored = score_task(task, RunRecord(**{**rec.__dict__, "structured": new}), judge)
+    faithful = sum((asran[s.id] is None) == (rec.fields[s.id].value is None) for s in slots)
+    return scored, changed, faithful, len(slots)
+
+
+CHANGES = {"as run": (False, False), "wording rule": (True, False), "never blank when evidence backs a value": (False, True), "both": (True, True)}
+
+
+def main(argv=None) -> int:
+    p = argparse.ArgumentParser(prog="bench.replay")
+    p.add_argument("--tasks", default="tasks/headline.jsonl")
+    p.add_argument("--effort", default="low,medium,high")
+    args = p.parse_args(argv)
+    store, tasks = Store("results"), load_tasks(args.tasks)
+    judge = Judge(store.root / "judge_cache.jsonl")
+    summary: dict = {}
+    for effort in args.effort.split(","):
+        for name, (wording, fill) in CHANGES.items():
+            scores, marks, fields, ok, total = [], [], [], 0, 0
+            for task in tasks:
+                if not store.has("linkup", effort, task.id) or not task.paths():
+                    continue
+                scored, changed, faithful, n = replay(task, store.load("linkup", effort, task.id), judge, wording, fill)
+                scores.append(scored.score)
+                marks += [m for m in scored.marks.values() if not m.startswith("list ")]
+                fields += [f"{task.id} {c}: {scored.marks.get(c)}" for c in changed]
+                ok, total = ok + faithful, total + n
+            row = {"score": round(sum(scores) / len(scores), 3), "correct": marks.count("correct"), "wrong": marks.count("wrong"),
+                   "blank": marks.count("unanswered"), "fields_changed": fields}
+            summary.setdefault(effort, {"replay_check": f"{ok} of {total} fields filled or blank exactly as stored"})[name] = row
+            print(f"{effort:7} {name:40} score {row['score']:.3f}  correct {row['correct']}  wrong {row['wrong']}  blank {row['blank']}")
+        print(f"        check: {summary[effort]['replay_check']}")
+    (store.root / "replay-harness-changes.json").write_text(json.dumps(summary, indent=1, ensure_ascii=False))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
+"""Same-query index test: one plain query per task to Linkup and to Exa search, same result count, and a check of
+whether each known answer appears anywhere in the returned text. It compares the indexes, not the agents."""
+
+from __future__ import annotations
+
+import json
+import os
+import time
+
+import httpx
+
+from linkup_agent.config import load_env
+from linkup_agent.linkup import LinkupClient
+
+from .exa_search import ExaSearch
+from .match import value_in
+
+from .spend import SEARCH_PRICE, ExaSpend
+from .store import Store
+from .tasks import Task
+
+RESULTS = 10
+
+
+def found(gold, text: str) -> bool:
+    options = gold["any"] if isinstance(gold, dict) and "any" in gold else [gold]
+    for g in options:
+        if isinstance(g, list):
+            if all(found(x, text) for x in g):
+                return True
+            continue
+        if value_in(g, text):
+            return True
+    return False
+
+
+def _found_path(gold, text: str) -> bool:
+    """Lists of rows count as found when every row's name (its first field) is in the results."""
+    if isinstance(gold, list) and gold and isinstance(gold[0], dict):
+        return all(found(next(iter(row.values())), text) for row in gold)
+    return found(gold, text)
+
+
+def list_share(gold, text: str) -> float | None:
+    if isinstance(gold, list) and gold and isinstance(gold[0], dict):
+        return sum(found(next(iter(row.values())), text) for row in gold) / len(gold)
+    return None
+
+
+def queries_for(task: Task) -> list[tuple[str, list[str]]]:
+    """(query, the graded paths it should answer). Row tasks with a template ask once per row."""
+    paths = [p for p in task.paths() if task.gold[p] is not None]
+    if task.data and task.index_template:
+        return [(task.index_template.format(**row), [p for p in paths if p.startswith(f"rows[{i}].")]) for i, row in enumerate(task.data)]
+    return [(task.index_query or task.query, paths)]
+
+
+async def index_task(task: Task, store: Store, *, linkup=None, exa_http: httpx.AsyncClient | None = None, exa_key: str | None = None,
+                     spend: ExaSpend | None = None, force: bool = False) -> dict:
+    path = store.root / "index" / f"{task.id}.json"
+    if path.is_file() and not force:
+        return json.loads(path.read_text())
+    if linkup is None or exa_key is None:
+        load_env()
+    linkup = linkup or LinkupClient(api_key=os.environ["LINKUP_API_KEY"])
+    own = exa_http is None
+    exa_http = exa_http or httpx.AsyncClient()
+    exa = ExaSearch(exa_http, exa_key or os.environ["EXA_API_KEY"], spend or ExaSpend(), label=task.id)
+    queries = queries_for(task)
+    out: dict = {"task_id": task.id, "queries": [q for q, _ in queries], "engines": {}}
+    engines = {"linkup": {"found": {}, "share": {}, "seconds": [], "chars": 0, "cost": 0.0, "urls": [], "errors": []},
+               "exa": {"found": {}, "share": {}, "seconds": [], "chars": 0, "cost": 0.0, "urls": [], "errors": []}}
+    try:
+        for query, paths in queries:
+            response = await linkup.search(query, depth="standard", max_results=RESULTS)
+            texts = {"linkup": "\n".join(f"{h.name}\n{h.content}" for h in response.hits)}
+            engines["linkup"]["seconds"].append(response.seconds)
+            engines["linkup"]["cost"] += response.cost
+            engines["linkup"]["urls"] += [h.url for h in response.hits]
+            if response.error:
+                engines["linkup"]["errors"].append(response.error)
+            got = await exa.one(query, RESULTS)
+            texts["exa"] = "\n".join(f"{x.get('title') or ''}\n" + "\n".join(x.get("highlights") or []) for x in got["results"])
+            engines["exa"]["seconds"].append(got["seconds"])
+            engines["exa"]["cost"] += got["cost"]
+            engines["exa"]["urls"] += [x.get("url") for x in got["results"]]
+            if got["error"]:
+                engines["exa"]["errors"].append(got["error"])
+            for name, text in texts.items():
+                engines[name]["chars"] += len(text)
+                for p in paths:
+                    engines[name]["found"][p] = _found_path(task.gold[p], text)
+                    share = list_share(task.gold[p], text)
+                    if share is not None:
+                        engines[name]["share"][p] = round(share, 3)
+    finally:
+        if own:
+            await exa_http.aclose()
+    for name, e in engines.items():
+        out["engines"][name] = {"found": e["found"], "share": e["share"], "seconds": round(sum(e["seconds"]) / max(len(e["seconds"]), 1), 3),
+                                "chars": e["chars"], "cost": round(e["cost"], 6), "urls": e["urls"], "error": "; ".join(e["errors"]) or None}
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(out, indent=1, ensure_ascii=False))
+    return out
+"""Markdown report: one row per system and effort, paired differences with intervals, index test and per-task marks."""
+
+from __future__ import annotations
+
+import statistics as st
+from collections import defaultdict
+
+from .records import RunRecord
+from .score import TaskScore, paired, summarize
+from .tasks import Task
+
+EFFORT_ORDER = ["none", "minimal", "low", "medium", "high"]
+
+
+def _pct(x) -> str:
+    return "–" if x is None else f"{100 * x:.0f}%"
+
+
+PREDICTED = {"people": "Linkup", "registry": "Linkup", "filings": "Exa", "lists": "Exa", "enrich": "Even", "traps": "Even"}
+MAIN = ("baseline", "exa", "linkup")
+
+
+def _mean(scores, key, ids=None) -> float | None:
+    vals = [s.score for s in scores.get(key, []) if s.marks and (ids is None or s.task_id in ids)]
+    return st.mean(vals) if vals else None
+
+
+def _f(x) -> str:
+    return "–" if x is None else f"{x:.2f}"
+
+
+def extra_sections(tasks, records, scores, causes, subsets) -> list[str]:
+    lines: list[str] = []
+    by_key = defaultdict(list)
+    for r in records:
+        by_key[(r.system, r.effort)].append(r)
+    # Accepted measures
+    lines += ["", "**Accepted measures** (definitions and sources in `research/benchmarks.md`):", "",
+              "| System | Effort | Correct when it answered | F-score | Net score | Wrong when it did not know | Cost per score point |", "| - | - | - | - | - | - | - |"]
+    for system in ("exa", "linkup"):
+        for effort in ("low", "medium", "high"):
+            if (system, effort) in scores:
+                s = summarize(scores[(system, effort)], by_key[(system, effort)])
+                cpp = "–" if s["cost_per_point"] is None else f"${s['cost_per_point']:.3f}"
+                lines.append(f"| {system} | {effort} | {_pct(s['attempted_accuracy'])} | {s['f_score']:.2f} | {s['net_score']:+.0f} | {_pct(s['hallucination_rate'])} | {cpp} |")
+    # By group
+    groups = [g for g in PREDICTED if any(t.group == g for t in tasks)] + sorted({t.group for t in tasks} - set(PREDICTED))
+    if len(groups) > 1:
+        lines += ["", "**By group** (mean task score; the prediction was written before any run):", "",
+                  "| Group | Predicted edge | Linkup low | Exa low | Linkup medium | Exa medium | Ahead at low | Ahead at medium |", "| - | - | - | - | - | - | - | - |"]
+        for g in groups:
+            ids = {t.id for t in tasks if t.group == g}
+            v = {(s, e): _mean(scores, (s, e), ids) for s in ("linkup", "exa") for e in ("low", "medium")}
+
+            def ahead(e):
+                a, b = v[("linkup", e)], v[("exa", e)]
+                if a is None or b is None:
+                    return "–"
+                return "Linkup" if a - b > 0.02 else "Exa" if b - a > 0.02 else "Even"
+            lines.append(f"| {g} | {PREDICTED.get(g, '–')} | {_f(v[('linkup', 'low')])} | {_f(v[('exa', 'low')])} | {_f(v[('linkup', 'medium')])} | "
+                         f"{_f(v[('exa', 'medium')])} | {ahead('low')} | {ahead('medium')} |")
+    # Repeats
+    reps = sorted({k[0] for k in scores if "-r" in k[0]})
+    if reps:
+        lines += ["", "**Repeat runs** (the same task run three times at low; how far the task score moved):", ""]
+        for base in ("linkup", "exa"):
+            runs = [(base, "low")] + [(r, "low") for r in reps if r.startswith(base + "-r")]
+            if len(runs) < 2:
+                continue
+            ids = set.intersection(*[{s.task_id for s in scores.get(k, [])} for k in runs[1:]])
+            spreads = []
+            for i in sorted(ids):
+                vals = [s.score for k in runs for s in scores.get(k, []) if s.task_id == i]
+                spreads.append(max(vals) - min(vals))
+            changed = sum(x > 1e-9 for x in spreads)
+            lines.append(f"- {base}: {changed} of {len(spreads)} tasks changed score between runs; mean spread {st.mean(spreads) if spreads else 0:.2f}, largest {max(spreads) if spreads else 0:.2f}")
+    # Swap
+    if ("swap", "low") in scores:
+        a = {s.task_id: s.score for s in scores[("swap", "low")] if s.marks}
+        b = {s.task_id: s.score for s in scores.get(("linkup", "low"), []) if s.marks}
+        e = {s.task_id: s.score for s in scores.get(("exa", "low"), []) if s.marks}
+        shared = set(a) & set(b)
+        mean, lo, hi = paired(a, b) if shared else (0.0, 0.0, 0.0)
+        lines += ["", "**Search swap** (our agent with Exa's search in place of Linkup's, low effort; a system check, not an index comparison):", "",
+                  f"- our agent on Linkup search {_f(st.mean(b[i] for i in shared) if shared else None)}, the same agent on Exa search {_f(st.mean(a[i] for i in shared) if shared else None)}, "
+                  f"Exa Agent {_f(st.mean(e[i] for i in shared if i in e) if any(i in e for i in shared) else None)}",
+                  f"- swap minus ours: {mean:+.2f} [{lo:+.2f}, {hi:+.2f}] over {len(shared)} tasks"]
+    # Feature-off
+    offs = sorted(k[0] for k in scores if k[0].startswith("linkup-no-") and k[1] == "medium")
+    if offs:
+        full = {s.task_id: s.score for s in scores.get(("linkup", "medium"), []) if s.marks}
+        lines += ["", "**One feature off** (medium effort, same tasks; a negative difference means the feature helps):", "",
+                  "| Version | Tasks | Score | Full agent on the same tasks | Difference (95% interval) | Cost / task |", "| - | - | - | - | - | - |"]
+        for name in offs:
+            a = {s.task_id: s.score for s in scores[(name, "medium")] if s.marks}
+            shared = set(a) & set(full)
+            mean, lo, hi = paired(a, full) if shared else (0.0, 0.0, 0.0)
+            cost = st.mean(r.cost for r in by_key[(name, "medium")]) if by_key[(name, "medium")] else 0.0
+            lines.append(f"| {name} | {len(shared)} | {_f(st.mean(a[i] for i in shared) if shared else None)} | {_f(st.mean(full[i] for i in shared) if shared else None)} | "
+                         f"{mean:+.2f} [{lo:+.2f}, {hi:+.2f}] | ${cost:.3f} |")
+    # Causes
+    if causes:
+        lines += ["", "**Why fields were lost** (fields where the two agents' marks differ; ours observed from the trace, Exa's inferred):", "",
+                  "| System | Retrieval | Reading | Reasoning | Harness |", "| - | - | - | - | - |"]
+        for system in ("exa", "linkup"):
+            mine = [c for c in causes if c["system"] == system]
+            lines.append(f"| {system} | " + " | ".join(str(sum(c["cause"] == k for c in mine)) for k in ("retrieval", "reading", "reasoning", "harness")) + " |")
+    return lines
+
+
+def report(tasks: list[Task], records: list[RunRecord], scores: dict[tuple[str, str], list[TaskScore]], index: list[dict],
+           citations: dict[str, str], causes: list[dict] | None = None, subsets: dict | None = None) -> str:
+    lines = [f"# Results ({len(tasks)} tasks: " + ", ".join(f"{k} {v}" for k, v in sorted(_count(t.set for t in tasks).items())) + ")", ""]
+    lines += ["| System | Effort | Tasks | Task score | Correct | Wrong | Unanswered | Marked high | High but wrong | Citations supported | Cost / task | p50 s | p95 s | Failed | Missing |",
+              "| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |"]
+    groups: dict[tuple[str, str], list[RunRecord]] = defaultdict(list)
+    for r in records:
+        groups[(r.system, r.effort)].append(r)
+    keys = sorted(groups, key=lambda k: (k[0] not in MAIN, EFFORT_ORDER.index(k[1]) if k[1] in EFFORT_ORDER else 9, k[0]))
+    for system, effort in keys:
+        s = summarize(scores.get((system, effort), []), groups[(system, effort)])
+        cites = [v for k, v in citations.items() if k.startswith(f"{system}|{effort}|")]
+        checked = [v for v in cites if v != "unreachable"]
+        support = sum(v == "supported" for v in checked) / len(checked) if checked else None
+        lines.append(f"| {system} | {effort} | {s['tasks']} | {s['task_score']:.2f} | {_pct(s['correct'])} | {_pct(s['wrong'])} | {_pct(s['unanswered'])} | "
+                     f"{_pct(s['high_share'])} | {_pct(s['high_wrong_rate'])} | {_pct(support)} | ${s['cost_mean']:.3f} | "
+                     f"{s['p50_seconds'] or 0:.1f} | {s['p95_seconds'] or 0:.1f} | {s['failed'] - s['missing']} | {s['missing']} |")
+    lines += ["", "**Paired differences, Linkup minus Exa (task score, 95% bootstrap interval):**", ""]
+    for effort in EFFORT_ORDER:
+        a = {s.task_id: s.score for s in scores.get(("linkup", effort), []) if s.marks}
+        b = {s.task_id: s.score for s in scores.get(("exa", effort), []) if s.marks}
+        if a and b:
+            mean, low, high = paired(a, b)
+            lines.append(f"- {effort}: {mean:+.2f} [{low:+.2f}, {high:+.2f}] over {len(set(a) & set(b))} shared tasks")
+    if index:
+        lines += ["", "**Same-query index test** (known answer anywhere in the top 10 results):", "",
+                  "| Engine | Answers found | Median seconds | Median characters | Cost / query |", "| - | - | - | - | - |"]
+        for engine in ("linkup", "exa"):
+            rows = [i["engines"][engine] for i in index if engine in i["engines"]]
+            hits = [v for r in rows for v in r["found"].values()]
+            lines.append(f"| {engine} | {sum(hits)}/{len(hits)} | {st.median(r['seconds'] for r in rows):.2f} | {st.median(r['chars'] for r in rows):.0f} | "
+                         f"${st.mean(r['cost'] for r in rows):.4f} |")
+    lines += extra_sections(tasks, records, scores, causes, subsets)
+    lines += ["", "**Per task** (c correct, w wrong, u unanswered, l list score):", "", "| Task | " + " | ".join(f"{s} {e}" for s, e in keys) + " |",
+              "| - |" + " - |" * len(keys)]
+    for t in tasks:
+        cells = []
+        for key in keys:
+            sc = next((s for s in scores.get(key, []) if s.task_id == t.id), None)
+            cells.append("".join(m[0] for m in sc.marks.values()) if sc else "")
+        lines.append(f"| {t.id} | " + " | ".join(cells) + " |")
+    return "\n".join(lines) + "\n"
+
+
+def _count(items) -> dict:
+    out: dict = defaultdict(int)
+    for i in items:
+        out[i] += 1
+    return out
+scores-headline <class 'dict'> 15 ['baseline|none', 'exa|high', 'exa|low', 'exa|medium', 'exa-r2|low', 'exa-r3|low', 'linkup|high', 'linkup|low']
+   baseline|none [{"task_id": "h-enrich-01", "marks": {"rows[0].chief_executive": "correct", "rows[0].head_office_city": "correct", "rows[1].chief_executive": "correct", "rows[1].head_office_city": "correct", "rows[2].chief_executive": "correct", "rows[2].head_office_city": "correct", "rows[3].chief_executive": "correct", "rows[3].head_office_city": "correct", "rows[4].chief_executive": "correct", "rows[4].head_office_city": "correct", "rows[5].chief_executive": "correct", "rows[5].head_office_city": "correct"},
+   exa|high [{"task_id": "h-enrich-02", "marks": {"rows[0].chief_executive": "correct", "rows[0].head_office_city": "correct", "rows[1].chief_executive": "correct", "rows[1].head_office_city": "correct", "rows[2].chief_executive": "correct", "rows[2].head_office_city": "correct", "rows[3].chief_executive": "correct", "rows[3].head_office_city": "correct", "rows[4].chief_executive": "correct", "rows[4].head_office_city": "correct", "rows[5].chief_executive": "correct", "rows[5].head_office_city": "correct"},
+   exa|low [{"task_id": "h-enrich-01", "marks": {"rows[0].chief_executive": "correct", "rows[0].head_office_city": "correct", "rows[1].chief_executive": "correct", "rows[1].head_office_city": "correct", "rows[2].chief_executive": "correct", "rows[2].head_office_city": "correct", "rows[3].chief_executive": "correct", "rows[3].head_office_city": "correct", "rows[4].chief_executive": "correct", "rows[4].head_office_city": "correct", "rows[5].chief_executive": "correct", "rows[5].head_office_city": "correct"},
+   exa|medium [{"task_id": "h-enrich-01", "marks": {"rows[0].chief_executive": "correct", "rows[0].head_office_city": "correct", "rows[1].chief_executive": "correct", "rows[1].head_office_city": "correct", "rows[2].chief_executive": "correct", "rows[2].head_office_city": "correct", "rows[3].chief_executive": "correct", "rows[3].head_office_city": "correct", "rows[4].chief_executive": "correct", "rows[4].head_office_city": "correct", "rows[5].chief_executive": "correct", "rows[5].head_office_city": "correct"},
+   exa-r2|low [{"task_id": "h-enrich-04", "marks": {"rows[0].chief_executive": "correct", "rows[0].head_office_city": "correct", "rows[1].chief_executive": "wrong", "rows[1].head_office_city": "correct", "rows[2].chief_executive": "correct", "rows[2].head_office_city": "correct", "rows[3].chief_executive": "correct", "rows[3].head_office_city": "correct", "rows[4].chief_executive": "correct", "rows[4].head_office_city": "correct", "rows[5].chief_executive": "correct", "rows[5].head_office_city": "correct"}, "
+   exa-r3|low [{"task_id": "h-enrich-04", "marks": {"rows[0].chief_executive": "correct", "rows[0].head_office_city": "correct", "rows[1].chief_executive": "correct", "rows[1].head_office_city": "correct", "rows[2].chief_executive": "correct", "rows[2].head_office_city": "correct", "rows[3].chief_executive": "correct", "rows[3].head_office_city": "correct", "rows[4].chief_executive": "correct", "rows[4].head_office_city": "correct", "rows[5].chief_executive": "correct", "rows[5].head_office_city": "correct"},
+scores-headline-corrected <class 'dict'> 15 ['baseline|none', 'exa|high', 'exa|low', 'exa|medium', 'exa-r2|low', 'exa-r3|low', 'linkup|high', 'linkup|low']
+   baseline|none [{"task_id": "h-enrich-01", "marks": {"rows[0].chief_executive": "correct", "rows[0].head_office_city": "correct", "rows[1].chief_executive": "correct", "rows[1].head_office_city": "correct", "rows[2].chief_executive": "correct", "rows[2].head_office_city": "correct", "rows[3].chief_executive": "correct", "rows[3].head_office_city": "correct", "rows[4].chief_executive": "correct", "rows[4].head_office_city": "correct", "rows[5].chief_executive": "correct", "rows[5].head_office_city": "correct"},
+   exa|high [{"task_id": "h-enrich-02", "marks": {"rows[0].chief_executive": "correct", "rows[0].head_office_city": "correct", "rows[1].chief_executive": "correct", "rows[1].head_office_city": "correct", "rows[2].chief_executive": "correct", "rows[2].head_office_city": "correct", "rows[3].chief_executive": "correct", "rows[3].head_office_city": "correct", "rows[4].chief_executive": "correct", "rows[4].head_office_city": "correct", "rows[5].chief_executive": "correct", "rows[5].head_office_city": "correct"},
+   exa|low [{"task_id": "h-enrich-01", "marks": {"rows[0].chief_executive": "correct", "rows[0].head_office_city": "correct", "rows[1].chief_executive": "correct", "rows[1].head_office_city": "correct", "rows[2].chief_executive": "correct", "rows[2].head_office_city": "correct", "rows[3].chief_executive": "correct", "rows[3].head_office_city": "correct", "rows[4].chief_executive": "correct", "rows[4].head_office_city": "correct", "rows[5].chief_executive": "correct", "rows[5].head_office_city": "correct"},
+   exa|medium [{"task_id": "h-enrich-01", "marks": {"rows[0].chief_executive": "correct", "rows[0].head_office_city": "correct", "rows[1].chief_executive": "correct", "rows[1].head_office_city": "correct", "rows[2].chief_executive": "correct", "rows[2].head_office_city": "correct", "rows[3].chief_executive": "correct", "rows[3].head_office_city": "correct", "rows[4].chief_executive": "correct", "rows[4].head_office_city": "correct", "rows[5].chief_executive": "correct", "rows[5].head_office_city": "correct"},
+   exa-r2|low [{"task_id": "h-enrich-04", "marks": {"rows[0].chief_executive": "correct", "rows[0].head_office_city": "correct", "rows[1].chief_executive": "wrong", "rows[1].head_office_city": "correct", "rows[2].chief_executive": "correct", "rows[2].head_office_city": "correct", "rows[3].chief_executive": "correct", "rows[3].head_office_city": "correct", "rows[4].chief_executive": "correct", "rows[4].head_office_city": "correct", "rows[5].chief_executive": "correct", "rows[5].head_office_city": "correct"}, "
+   exa-r3|low [{"task_id": "h-enrich-04", "marks": {"rows[0].chief_executive": "correct", "rows[0].head_office_city": "correct", "rows[1].chief_executive": "correct", "rows[1].head_office_city": "correct", "rows[2].chief_executive": "correct", "rows[2].head_office_city": "correct", "rows[3].chief_executive": "correct", "rows[3].head_office_city": "correct", "rows[4].chief_executive": "correct", "rows[4].head_office_city": "correct", "rows[5].chief_executive": "correct", "rows[5].head_office_city": "correct"},
+causes-headline-corrected <class 'list'> 80 {"effort": "low", "task": "h-enrich-01", "group": "enrich", "path": "rows[1].chief_executive", "system": "linkup", "mark": "unanswered", "cause": "reasoning", "basis": "observed", "note": "the answer was in the evidence table but nothing was output"}
+replay-harness-changes <class 'dict'> 3 ['low', 'medium', 'high']
+   low {"replay_check": "218 of 218 fields filled or blank exactly as stored", "as run": {"score": 0.808, "correct": 169, "wrong": 10, "blank": 31, "fields_changed": []}, "wording rule": {"score": 0.814, "correct": 172, "wrong": 10, "blank": 28, "fields_changed": ["h-people-05 rows[2].current_title: correct", "h-enrich-01 rows[5].chief_executive: correct", "h-enrich-06 rows[4].chief_executive: correct"]}, "never blank when evidence backs a value": {"score": 0.82, "correct": 175, "wrong": 10, "blank": 2
+   medium {"replay_check": "218 of 218 fields filled or blank exactly as stored", "as run": {"score": 0.841, "correct": 184, "wrong": 12, "blank": 14, "fields_changed": []}, "wording rule": {"score": 0.857, "correct": 193, "wrong": 11, "blank": 6, "fields_changed": ["h-people-05 rows[2].current_title: correct", "h-enrich-01 rows[0].chief_executive: correct", "h-enrich-01 rows[1].chief_executive: correct", "h-enrich-01 rows[5].chief_executive: correct", "h-enrich-02 rows[3].chief_executive: correct", "h-en
+   high {"replay_check": "55 of 55 fields filled or blank exactly as stored", "as run": {"score": 0.834, "correct": 47, "wrong": 4, "blank": 2, "fields_changed": []}, "wording rule": {"score": 0.841, "correct": 48, "wrong": 4, "blank": 1, "fields_changed": ["h-enrich-06 rows[4].chief_executive: correct"]}, "never blank when evidence backs a value": {"score": 0.848, "correct": 49, "wrong": 4, "blank": 0, "fields_changed": ["h-enrich-02 rows[2].chief_executive: correct", "h-enrich-06 rows[4].chief_executi
+citations <class 'dict'> 1835 ['exa|low|dev-braze|enterprise_value_usd', 'exa|low|dev-braze|price_per_share_usd', 'exa|low|dev-braze|announced', 'exa|low|dev-cates|employer', 'exa|low|dev-cates|title', 'exa|low|dev-ecb|name', 'exa|low|dev-ecb|since', 'exa|low|dev-executives|rows[0].current_holder']
+   exa|low|dev-braze|enterprise_value_usd "supported"
+   exa|low|dev-braze|price_per_share_usd "supported"
+   exa|low|dev-braze|announced "supported"
+   exa|low|dev-cates|employer "supported"
+   exa|low|dev-cates|title "supported"
+   exa|low|dev-ecb|name "supported"
+{
+ "task_id": "h-lists-01",
+ "queries": [
+  "Who are the current members of the Executive Committee of Vodafone Group Plc as of 20 December 2026? Give every member and their job title."
+ ],
+ "engines": {
+  "linkup": {
+   "found": {
+    "members": false
+   },
+   "share": {
+    "members": 0.636
+   },
+   "seconds": 2.065,
+   "chars": 17423,
+   "cost": 0.005,
+   "urls": [
+    "https://investing.thisismoney.co.uk/rns/news/36392465",
+    "https://hk.marketscreener.com/quote/stock/VODAFONE-GROUP-PLC-15867071/company/",
+    "https://ae.marketscreener.com/quote/stock/VODAFONE-GROUP-PLC-15867071/company/",
+    "https://in.marketscreener.com/quote/stock/VODAFONE-GROUP-PLC-15867071/company/",
+    "https://sa.marketscreener.com/quote/stock/VODAFONE-GROUP-PLC-15867071/company/",
+    "https://shareprices.com/rns/vodafone-executive-committee-changes-15pk5k0w8e7rc1o/",
+    "https://www.sec.gov/Archives/edgar/data/839923/000165495426010316/a6807f.htm",
+    "http://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-changes/3962-4c-ab-b1-cd-458986",
+    "https://www.investegate.co.uk/announcement/rns/vodafone-group--vod/vodafone-executive-committee-changes/9906214",
+    "https://adviseiq.ai/company/vodafone-group"
+   ],
+   "error": null
+  },
+  "exa": {
+   "found": {
+    "members": true
+   },
+   "share": {
+    "members": 1.0
+   },
+   "seconds": 0.275,
+   "chars": 10306,
+   "cost": 0.004,
+   "urls": [
+    "https://www.vodafone.com/our-company/leadership/executive-committees",
+    "https://reports.investors.vodafone.com/view/500231330/76/",
+    "https://www.londonstockexchange.com/en/news/article/VOD/vodafone-executive-committee-changes/3962-4c-ab-b1-cd-458986",
+    "https://www.vodafone.com/our-company/leadership",
+    "https://reports.investors.vodafone.com/view/500231330/83/",
+    "https://www.sec.gov/Archives/edgar/data/1855428/000112329226000184/schedule.htm",
+    "https://www.sec.gov/Archives/edgar/data/839923/000165495426010316/0001654954-26-010316.txt",
+    "https://people.equilar.com/bio/org/vodafone-group-public-limited-company/4273",
+    "https://linkedin.com/in/joakim-reiter",
+    "https://linkedin.com/in/guillaume-boutin"
+   ],
+   "error": null
+  }
+ }
+}results/linkup:
+high
+low
+medium
+
+results/linkup/low:
+dev-braze.json
+dev-braze.raw.json
+dev-cates.json
+dev-cates.raw.json
+results/exa:
+high
+low
+medium
+
+results/second_judge:
+keys.json
+out.json
+prompt.txt
+
+results/swap:
+low

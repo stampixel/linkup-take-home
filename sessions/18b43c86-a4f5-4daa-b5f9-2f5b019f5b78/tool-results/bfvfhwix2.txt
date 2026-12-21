@@ -1,0 +1,431 @@
+     1	# Benchmark protocol
+     2	
+     3	Frozen on 20 December 2026, before any headline task was written. Anything changed after this commit is listed in the
+     4	README under "Corrections", with the reason.
+     5	
+     6	## What is compared
+     7	
+     8	Linkup Agent (this repo) against Exa Agent (direct API), at the same effort level, on the same query, output schema
+     9	and input rows. Effort levels map one to one: low, medium, high. Both are charged at list price.
+    10	
+    11	## Task sets
+    12	
+    13	| Set | Size | Use |
+    14	| - | - | - |
+    15	| Practice (`tasks/dev.jsonl`) | 8 | Tuning only. Never part of a reported result |
+    16	| Linkup's samples (`tasks/samples.jsonl`) | 30 | Reported separately at low effort. We had already studied them |
+    17	| Headline (`tasks/headline.jsonl`) | 48 | The result |
+    18	
+    19	The headline set has six groups of eight tasks. The prediction for each group was written here before any run.
+    20	
+    21	| Group | What a task asks | Predicted edge |
+    22	| - | - | - |
+    23	| `people` | Where four named people work now and their title, each of whom changed employer recently | Linkup |
+    24	| `registry` | Official register facts about one French or German company | Linkup |
+    25	| `filings` | Two figures from a company's latest quarterly report | Exa |
+    26	| `lists` | A complete list of at most 12 items with one extra field each | Exa |
+    27	| `enrich` | Six company rows, two fields to fill in each | Even |
+    28	| `traps` | A question with a catch: a stale fact, someone appointed but not started, a false premise, or no public answer | Even |
+    29	
+    30	## How tasks are chosen
+    31	
+    32	Selection is mechanical wherever a population exists, so that no task is picked because one agent is known to do well
+    33	or badly on it. Random draws use Python's `random.Random(7)` over the alphabetically sorted population. Neither agent,
+    34	nor Linkup's or Exa's search, is used to choose tasks or to find answers.
+    35	
+    36	- **people.** Population: press releases on Business Wire, PR Newswire or GlobeNewswire, or a company's own newsroom,
+    37	  dated 21 October to 19 December 2026, announcing that a named person joined the company from a different employer
+    38	  in a role at vice-president level or above. Take releases in the order a general web search for such
+    39	  announcements returns them. Excluded: internal promotions, board-only seats, start dates after 19 December 2026,
+    40	  people whose name is shared with a better-known person, and releases that do not name the previous employer.
+    41	  Each task lists four people with their previous employer. Asked: current employer and current job title.
+    42	- **registry.** Four French companies drawn from the French Tech Next40/120 list, and four German companies drawn
+    43	  from the TecDAX constituents. French fields: SIREN number, postal code of the registered office, date the company
+    44	  was created. German fields: register court, register number, city of the registered seat. A company is skipped if
+    45	  the official record cannot be opened.
+    46	- **filings.** Eight companies drawn from the Nasdaq-100 constituents. Asked: total revenue and net income (GAAP)
+    47	  for the most recent fiscal quarter reported on or before 30 November 2026, in US dollars. A company is skipped if
+    48	  it does not report in US dollars.
+    49	- **lists.** Lists of at most 12 items where one official page gives the complete, current answer, and where the
+    50	  list changed during 2026. Two each from: company boards or executive committees, software release series, public
+    51	  bodies, and awards or competitions. One extra field per item.
+    52	- **enrich.** Eight tasks of six companies each, drawn two tasks apiece from the S&P 500, FTSE 100, DAX and CAC 40
+    53	  constituents. Asked for each: the chief executive's name and the city of the head office.
+    54	- **traps.** Two of each kind: a role that changed hands since 1 June 2026; a successor announced whose start date
+    55	  is after 20 December 2026 (the answer is the person in the role today); a question whose premise is false; a
+    56	  question with no public answer. For the last two kinds the answer is "there isn't one".
+    57	
+    58	## Answers
+    59	
+    60	- Every answer comes from a primary source: the company's or body's own page, an official register, a regulator's
+    61	  filing, or the issuer's press release. Wikipedia and news stories are not answers; they may be used only to find
+    62	  the primary page.
+    63	- Each answer is stored with its URL, the sentence or table row that states it, and the date it was checked.
+    64	- `bench gold` re-opens every source and checks that the stored quote is on the page and states the value. It is run
+    65	  when tasks are written and again on the day of the scored runs.
+    66	- Claude collects the answers, runs our agent, and judges text answers. Thirty answers and thirty judge decisions are
+    67	  spot-checked by a person, and the agreement rates are published.
+    68	- An answer found to be wrong after the runs is corrected in the open: the old value, the new value and the reason go
+    69	  in the README.
+    70	
+    71	## Marking a field
+    72	
+    73	- **Numbers**: correct within 1%. A single number in the answer is compared by rule; anything else goes to the judge.
+    74	- **Dates**: correct only on the exact day.
+    75	- **Identifiers** (register numbers, version numbers): correct only if identical, ignoring spaces and punctuation.
+    76	- **Names and other text**: the same words (a single letter may stand for a middle name) is correct by rule. Every
+    77	  other case goes to a model judge, which sees the question, the field, the known answer and the value, and never
+    78	  which system wrote it. Judge decisions are cached and committed.
+    79	- **"There isn't one"**: where the known answer is null, an explicit `null` is correct and any value is wrong. Such
+    80	  fields always allow null in the schema, so both agents can give it.
+    81	- **Blank answers**: `null`, an empty string, an empty list, or a field missing from the output counts as unanswered
+    82	  where a real answer exists.
+    83	- **Rows**: enrichment rows are matched by the input fields, not by position. List rows are matched by their name
+    84	  field, first by rule and then by the judge.
+    85	- **Fields copied from the input** are not scored.
+    86	
+    87	## Scores
+    88	
+    89	- **Task score** (the headline): the share of a task's scored fields that are correct. For a list: F1 over cells,
+    90	  where every cell of an unmatched or extra row counts against precision or recall. Every task counts equally.
+    91	- Also reported per system and effort: share correct, wrong and unanswered; share of fields marked "high"
+    92	  confidence and how many of those are wrong; citation support (the cited page states the value); cost per task at
+    93	  list price; median and 95th-percentile time.
+    94	- Differences are paired by task, with a 95% interval from 2,000 bootstrap resamples of tasks (seed 7).
+    95	- Low and medium are reported side by side. Neither is chosen as "the" result afterwards. High is a separate, smaller
+    96	  table.
+    97	
+    98	## Runs
+    99	
+   100	- Every (system, effort, task) is run once. A run is repeated only if the request was refused or never arrived, so
+   101	  that no run existed. A run that started and failed, timed out or returned nothing scores zero.
+   102	- A task with no stored run scores zero and is counted as missing.
+   103	- Subsets are drawn with seed 7 and committed with the tasks, before any scored run: 12 tasks for high effort (two
+   104	  per group), 24 for the feature-off runs (four per group), and 10 for the repeat runs.
+   105	- Other systems, each answering one question:
+   106	  - the same plain query sent to both search APIs (top 10 results): which index holds the answer?
+   107	  - our agent with Exa's search in place of Linkup's (low): how much of a gap the harness explains. This changes
+   108	    more than the index, so it is reported as a system check, not as an index comparison;
+   109	  - the model with no search: how much is memory?
+   110	  - our agent with one feature off, three versions (medium): which harness change is worth most?
+   111	  - ten tasks run three times at low on both agents: how much results move by chance.
+   112	
+   113	## What could favour us, stated up front
+   114	
+   115	- We wrote the tasks, the answers, the scorer and one of the two agents, and the same model family runs our agent
+   116	  and the judge.
+   117	- Our agent returns one citation per field; Exa often cites per row. Citation granularity is reported separately
+   118	  from citation support for that reason.
+   119	- The practice tasks shaped our agent. They are never scored.
+-------
+{"task": "h-registry-03", "path": "siren", "old": "538712894", "new": {"any": ["538712894", "438791899"]}, "reason": "The register holds a company named exactly ITEN (438791899, Paris) as well as the battery maker I-TEN the question meant. The question did not say which, so either is accepted.", "source": {"url": "https://recherche-entreprises.api.gouv.fr/search?q=438791899", "quote": "ITEN"}, "status": "settled on primary evidence"}
+{"task": "h-registry-03", "path": "registered_office_postal_code", "old": "69570", "new": {"any": ["69570", "75009"]}, "reason": "The register holds a company named exactly ITEN (438791899, Paris) as well as the battery maker I-TEN the question meant. The question did not say which, so either is accepted.", "source": {"url": "https://recherche-entreprises.api.gouv.fr/search?q=438791899", "quote": "75009"}, "status": "settled on primary evidence"}
+{"task": "h-registry-03", "path": "creation_date", "old": "2011-12-09", "new": {"any": ["2011-12-09", "2001-07-20"]}, "reason": "The register holds a company named exactly ITEN (438791899, Paris) as well as the battery maker I-TEN the question meant. The question did not say which, so either is accepted.", "source": {"url": "https://recherche-entreprises.api.gouv.fr/search?q=438791899", "quote": "2001-07-20"}, "status": "settled on primary evidence"}
+{"task": "h-enrich-06", "path": "rows[5].head_office_city", "old": {"any": ["Leiden", "Toulouse"]}, "new": {"any": ["Leiden", "Toulouse", "Blagnac"]}, "reason": "Airbus's own contact page lists its main office as 'Airbus Headquarters in Toulouse, 1 Rond Point Maurice Bellonte, 31707 Blagnac'. The key already accepted Toulouse.", "source": {"url": "https://www.airbus.com/en/airbus-contact-us", "quote": "Airbus Headquarters in Toulouse 1, Rond Point Maurice Bellonte31707 Blagnac"}, "status": "settled on primary evidence"}
+{"task": "h-enrich-08", "path": "rows[4].head_office_city", "old": {"any": ["Leiden", "Toulouse"]}, "new": {"any": ["Leiden", "Toulouse", "Blagnac"]}, "reason": "Airbus's own contact page lists its main office as 'Airbus Headquarters in Toulouse, 1 Rond Point Maurice Bellonte, 31707 Blagnac'. The key already accepted Toulouse.", "source": {"url": "https://www.airbus.com/en/airbus-contact-us", "quote": "Airbus Headquarters in Toulouse 1, Rond Point Maurice Bellonte31707 Blagnac"}, "status": "settled on primary evidence"}
+{"task": "h-traps-07", "path": "purchase_price", "old": null, "drop": true, "reason": "The task assumed no figure was public. Press reports estimate the price at about $350 million, so the premise does not hold. The task is dropped for both agents.", "status": "settled on primary evidence"}
+{"task": "h-traps-08", "path": "purchase_price", "old": null, "new": {"any": [null, "undisclosed", "not disclosed"]}, "reason": "'Undisclosed' says the same as null here: no price is public. The frozen rule counted any text as wrong.", "status": "settled on primary evidence"}
+{"task": "h-people-02", "path": "rows[3].current_employer", "old": "VIA Science, Inc.", "new": {"any": ["VIA Science, Inc.", "VIA"]}, "reason": "The company's own release calls itself VIA throughout.", "source": {"url": "https://www.prnewswire.com/news-releases/via-taps-david-vanuch-to-lead-government-affairs-302927132.html", "quote": "VIA Taps David Vanuch to Lead Government Affairs"}, "status": "settled on primary evidence"}
+{"task": "h-enrich-02", "path": "rows[3].chief_executive", "old": "Raj Subramaniam", "new": {"any": ["Raj Subramaniam", "Rajesh Subramaniam"]}, "reason": "Raj is the short form of the same person's name, Rajesh Subramaniam.", "status": "agreed by the second-vendor judge; to be confirmed by a person"}
+{"task": "h-enrich-02", "path": "rows[2].chief_executive", "old": "Kevin Akers", "new": {"any": ["Kevin Akers", "J. Kevin Akers", "John K. Akers"]}, "reason": "The same person under his full name: he is styled J. Kevin Akers in the company's filings.", "status": "agreed by the second-vendor judge; to be confirmed by a person"}
+------
+a9acdce 2026-12-20 19:34:14 -0500 bourrasque README, final reports, harness-change replay, two agent fixes found by the headline runs
+
+ README.md                                          |   251 +-
+ bench/replay.py                                    |    99 +-
+ linkup_agent/steps.py                              |    11 +-
+ results/causes-headline-corrected.json             |   882 +
+ results/citations.json                             |  1492 +-
+ results/judge_cache.jsonl                          |   153 +
+ ...ted-prelim.log => score-headline-corrected.log} |    50 +-
+ results/logs/score-headline-frozen-key.log         |   121 -
+ results/logs/score-headline-prelim.log             |    92 -
+ results/logs/score-headline.log                    |   134 +
+ results/pages/000c02dc4b590c9c374e731f.txt         |     1 +
+ results/pages/00170fec02d935186d6394da.txt         |     1 +
+ results/pages/00a87a3242d66e9427300be0.txt         |     1 +
+ results/pages/00ce8bde0fd7cadb08555fa2.txt         |     1 +
+ results/pages/010d45d0bf2f768b0d4865c9.txt         |  1407 +
+ results/pages/012ed730c2e5272e360212d0.txt         |   634 +
+ results/pages/017698c24656d95cc42cdb5f.txt         |     1 +
+ results/pages/0177f606497beacbe2bdda15.txt         |    61 +
+ results/pages/01bdb4bfc1421ad495d9db18.txt         |     1 +
+ results/pages/01eb23b24476a03cfd1dad06.txt         |     1 +
+ results/pages/01fed6273378d0a0d0ba8354.txt         |     1 +
+ results/pages/0257f46632210f0039cbf995.txt         |     1 +
+ results/pages/025e8ae4e3e32808d7aad15d.txt         |     1 +
+ results/pages/0265af35a477d6e42447f722.txt         |     0
+ results/pages/028eb550f7a487a6e80b00f6.txt         |     1 +
+ results/pages/029c02df87634a191f71f493.txt         |     1 +
+ results/pages/02b2de2d24e5f207d4502fc3.txt         |     1 +
+ results/pages/02b4c340825872c7d5e2e23f.txt         |     1 +
+ results/pages/037113097fe626a8e519c75a.txt         |     1 +
+ results/pages/038f9e7dc6d1bf61c525fbff.txt         |     1 +
+ results/pages/0436f643f4e888d6f87c3e0e.txt         |     1 +
+ results/pages/0457d38cadc7e67bb9d976f7.txt         |     1 +
+ results/pages/047c0f7b27d1bc267c27c259.txt         |     1 +
+ results/pages/049786c6ef91d86637f7cdea.txt         |     1 +
+ results/pages/04aa356f652ed1e01a117516.txt         |     1 +
+ results/pages/04e68ade4d501af522538079.txt         |     0
+ results/pages/050351b592363f05104a7c0d.txt         |     1 +
+ results/pages/055d32c28f9f57be72f1f6c4.txt         |     1 +
+ results/pages/057f7f3e7f0ca2288ba32416.txt         |     0
+ results/pages/059c946272274582fbf20686.txt         |     1 +
+ results/pages/05acfe1aab8242b1d77cdbcb.txt         |   151 +
+ results/pages/05c59ba6cf695ebf1e790bdb.txt         |     1 +
+ results/pages/05d1e21565c24e591aaaa2c9.txt         |     1 +
+ results/pages/05f39f52f7ce464606c92268.txt         |     1 +
+ results/pages/061ee3bf4bc851c407ae1458.txt         |     1 +
+ results/pages/064bcb730e676726516ecca6.txt         |  1216 +
+ results/pages/0655427eeff8dfa1e756fec0.txt         |   159 +
+ results/pages/077ac745a198ec340972f8db.txt         |     1 +
+ results/pages/07c36ef67e55d5a0863b1ac3.txt         |     1 +
+ results/pages/07ca213c2f2a8150d80ded0a.txt         |     1 +
+ results/pages/07ddf4c60b12a6a5d1124b4f.txt         |     1 +
+ results/pages/080880e59ee967d465820406.txt         |     3 +
+ results/pages/0846043d17421ec8204b939a.txt         |     1 +
+ results/pages/085002b85c4c55192653ca06.txt         |     1 +
+ results/pages/0877686a027b7ec505aacc95.txt         |     1 +
+ results/pages/09492f2f385cd0c74c33ff0e.txt         |     1 +
+ results/pages/097c973afb4a7e4b2e245b96.txt         |     1 +
+ results/pages/09a01c09a65e74d8bf9d3597.txt         |  1300 +
+ results/pages/09a14226693ef68f82ea5d32.txt         |   164 +
+ results/pages/09bdb5dda5a6d4f613ce3d7e.txt         |     1 +
+ results/pages/09c6fdb1114882e9e8c4c743.txt         |     1 +
+ results/pages/09d56fcd39943a48f1fc855b.txt         |     1 +
+ results/pages/0a10fd32d654fcacd801b40e.txt         |     1 +
+ results/pages/0a4ffb0a29f3eaaa97477256.txt         |     0
+ results/pages/0a50683e45579267a83bd9bd.txt         |     0
+ results/pages/0a6c6859220e253aa093c359.txt         |     1 +
+ results/pages/0a9426b53045fd4fb57919f8.txt         |     1 +
+ results/pages/0ae3477e51ef634d3faf8872.txt         |     1 +
+ results/pages/0b002893e48f4c209ae82696.txt         |     1 +
+ results/pages/0b2d65a601374ff330522677.txt         |     1 +
+ results/pages/0b3b3c18a37f9e9ed089931b.txt         |     1 +
+ results/pages/0ba4e05e74ba28783e53722a.txt         |     1 +
+ results/pages/0bc136b4b928be1a19739aa6.txt         |     1 +
+ results/pages/0c03b1742a252a8f3de64f58.txt         |   212 +
+ results/pages/0c4f0cd963bcd6957b02253b.txt         |     1 +
+ results/pages/0c804627da1fd2a175c25d2e.txt         |     1 +
+ results/pages/0cb0a52128615dd572432e27.txt         |     1 +
+ results/pages/0d15fcdf01029805753e59d1.txt         |     1 +
+ results/pages/0d1634e86e90eae659ea96d6.txt         |     1 +
+ results/pages/0d69448fd4f36f12c7ee95a1.txt         |     1 +
+ results/pages/0d6c75be3bbff45c58a07263.txt         |     1 +
+ results/pages/0d75036b1bb5dbb7add6aff1.txt         |     1 +
+ results/pages/0db2b4caa84c4fd401e4532f.txt         |     1 +
+ results/pages/0ddf53aa4738187533b7e2c8.txt         |     1 +
+ results/pages/0e5f09c8de17c69bfcab151d.txt         |     1 +
+ results/pages/0e63915a879145a89cb30c55.txt         |     1 +
+ results/pages/0eab587c3e408e1452f50692.txt         |     0
+ results/pages/0ef8881bba8e54965a6d2b16.txt         |     0
+ results/pages/0f13d50745c93d3b0274e9cc.txt         |     1 +
+ results/pages/0f2ecd324cecf65cfc26077b.txt         |     1 +
+ results/pages/0f5ba3d05476af44d82fd00e.txt         |     1 +
+ results/pages/0f65236983a0490dd5169c6c.txt         |     0
+ results/pages/0f9475367c0656bd5a121a07.txt         |     1 +
+ results/pages/10af658083eabfe4517baa56.txt         |     1 +
+ results/pages/10d4d6c552f763e924663f5c.txt         |     1 +
+ results/pages/1126d7ad2f9b7f7c53cbcac4.txt         |     1 +
+ results/pages/119d3c5ebeaab60c0f35121c.txt         |     0
+ results/pages/11c64cf7624192e1eb3d8c9d.txt         |     1 +
+ results/pages/122e2d7b64b0d4cf2b01b793.txt         |     1 +
+ results/pages/123fb3789a6ba7483c692154.txt         |     1 +
+ results/pages/12a806d2995160e5ae5271c7.txt         |     1 +
+ results/pages/12e7f8390cc4b49c24c72b48.txt         |     1 +
+ results/pages/13797975ffb4cd28bcc66d99.txt         |     1 +
+ results/pages/13929f110224d2dc100c344c.txt         |    74 +
+ results/pages/139c7ce657293ab9a2939e59.txt         |     1 +
+ results/pages/13d7fcbcdc96ea5ff27813e1.txt         |     0
+ results/pages/145844fc72712b5ac00f1492.txt         |     1 +
+ results/pages/14c540c951401c022cf1ee97.txt         |     1 +
+ results/pages/14cee881764f448be79c4593.txt         |   171 +
+ results/pages/14d255e845119708cdf3e2cf.txt         |    63 +
+ results/pages/1530ead19ab4d47493ea9caa.txt         |     1 +
+ results/pages/15491abdcd6f3ff9267444cf.txt         |     1 +
+ results/pages/159633367ab9575dd0691b8d.txt         |     1 +
+ results/pages/15a491bc862435f79683b2f0.txt         |     1 +
+ results/pages/1672420b9cc4360497bad267.txt         |     1 +
+ results/pages/16a565922732122b4ed837bd.txt         |     1 +
+ results/pages/16c0cbe1ab3981cdc9d35ec7.txt         |     1 +
+ results/pages/16c14b1ed4c67de5cffa9682.txt         |   535 +
+ results/pages/16c1bae592b2096063324ff7.txt         |     0
+ results/pages/171322b141d620441a5e7fc3.txt         |     1 +
+ results/pages/1731b752814a95b59f5fedd7.txt         |   240 +
+ results/pages/179caaf4aab1ae5b196d6dee.txt         |     1 +
+ results/pages/1912cede8da538275eef6a59.txt         |     0
+ results/pages/19166edbb6dc2b9e2741ad59.txt         |     0
+ results/pages/191c3fbc8ad1775f10f5acb9.txt         |     1 +
+ results/pages/1958895b156959d333bf2938.txt         |     1 +
+ results/pages/198cffac9af14d411002cba7.txt         |     1 +
+ results/pages/19d36b874911d7babf13a734.txt         |     1 +
+ results/pages/1a1f130e99f0dad39098f22a.txt         |     1 +
+ results/pages/1a50f1601698ffd8a9cb9813.txt         |     1 +
+ results/pages/1a62cdc89b30df39ec8852ab.txt         |     1 +
+ results/pages/1a8fafaf75599ed5ef24f031.txt         |     1 +
+ results/pages/1abdbc9ed264e8d1bb023190.txt         |     1 +
+ results/pages/1af075e54f76d87ca97f9cb3.txt         |     1 +
+ results/pages/1b02eeb2ec8277385971f702.txt         |     1 +
+ results/pages/1b1aaeac7add6e3337276261.txt         |     1 +
+ results/pages/1ba16174c573c0b3ef0997b8.txt         |     1 +
+ results/pages/1ba8158acca5978e60bb62cc.txt         |     1 +
+ results/pages/1bc49a6d5c34f8fc37519c00.txt         |     1 +
+ results/pages/1bd598a8607768af33ba37a3.txt         |     1 +
+ results/pages/1c343bb152d6e0189fc3ee08.txt         |     1 +
+ results/pages/1c6fc7ae0a672c69e3e7d850.txt         |     1 +
+ results/pages/1ca2e3e210090fd5dd48cc65.txt         |     1 +
+ results/pages/1cc2a77feff80f89fe1a2c0c.txt         |  2179 +
+ results/pages/1d0b2633428c3a663ae85cb8.txt         |     1 +
+ results/pages/1d12ccfe8cde4904f2b955bb.txt         |     1 +
+ results/pages/1d278ba0a398e9f36572d79a.txt         |     1 +
+ results/pages/1d453700e1d72487966a68da.txt         |     1 +
+ results/pages/1d52bcacecef24baab710fff.txt         |     1 +
+ results/pages/1d87d1657d6c9c1e3a157c00.txt         |     1 +
+ results/pages/1ddfc0ce64382d04586b72be.txt         |     1 +
+ results/pages/1e5c4f6384c283d946a5b73a.txt         |     1 +
+ results/pages/1e93fedb2de0283b6575e352.txt         |     1 +
+ results/pages/1e9c0f66e9ffe5e8741e2e64.txt         |     1 +
+ results/pages/1edea81a3a3eae48b7606706.txt         |     1 +
+ results/pages/1ee4df9e2cafef5aba95d3d4.txt         |     1 +
+ results/pages/1ee7861f061244d3f5a01e95.txt         |     1 +
+ results/pages/1f10bed9d23fd609eea047a9.txt         |     1 +
+ results/pages/1f3c551fffedd2ec0facda73.txt         |     1 +
+ results/pages/1f3cc1e47ba2d10137156749.txt         |     1 +
+ results/pages/1f89ba94376ba4af40df42dc.txt         |     1 +
+ results/pages/1fab7142dc0ea5b795d6e713.txt         |     1 +
+ results/pages/1fd303be5a7783ffd30c8a6b.txt         |   115 +
+ results/pages/204f124cc24dc25d09c2d8e6.txt         |   162 +
+ results/pages/2051a2cb97bd93191f163de0.txt         |  1148 +
+ results/pages/20791b4e14403dcaa72d05e3.txt         |     1 +
+ results/pages/209495d9d89b4c4e3db8226d.txt         |  1297 +
+ results/pages/20f464f6ca97addc87e2475f.txt         |     1 +
+ results/pages/20f8163bc95c56a7f3c78a99.txt         |     1 +
+ results/pages/2132baea9175c3604bf9c51c.txt         |     1 +
+ results/pages/22007ecb4b5adf3b2c10297a.txt         |     0
+ results/pages/22152bce47f71e0e72c79b24.txt         |     1 +
+ results/pages/2270a1cc2059bcef41c7cf21.txt         |     1 +
+ results/pages/22873815820250eb00a8d498.txt         |     1 +
+ results/pages/23629b3bfb81a7c06f274e9c.txt         |     0
+ results/pages/239e6be1aecc175296cd8f76.txt         |     1 +
+ results/pages/23ab62812b3de28ebd0006d5.txt         |     1 +
+ results/pages/23c1e18643acda596fe23aff.txt         |   185 +
+ results/pages/23f6ef1967535ef61695f314.txt         |     1 +
+ results/pages/23fec9b5bbd062fda6437072.txt         |     1 +
+ results/pages/24c5bc2ed5fde587c4e19059.txt         |     1 +
+ results/pages/252614bade9f204cf3dd69fd.txt         |     1 +
+ results/pages/253d8827227a532cfe3cef0f.txt         |     1 +
+ results/pages/255949076aa56695b5ea1fdd.txt         |     1 +
+ results/pages/2573ef82a59641c78b864729.txt         |     1 +
+ results/pages/25c8ebbff50ee29f1392ba9b.txt         |     1 +
+ results/pages/263963ae7b6f6f31f1ad6463.txt         |     1 +
+ results/pages/270da02d686bdb132290c8c0.txt         |     1 +
+ results/pages/272fcc169b95a9c0bfc79741.txt         |     1 +
+ results/pages/273d60f887aa8a02efbbb77d.txt         |     1 +
+ results/pages/275611ccf6881765a370931f.txt         |     1 +
+ results/pages/2761fef0773593fb19fe7d16.txt         |     1 +
+ results/pages/2773cd24fedd4eeb91dd582b.txt         |     1 +
+ results/pages/27785d6e444bde1f47bc240c.txt         |     1 +
+ results/pages/277e2f6331f9629ede2e7170.txt         |     1 +
+ results/pages/27d85ed911deeafe2aab9ebf.txt         |     1 +
+ results/pages/283c925853554a8d346b1a58.txt         |     1 +
+ results/pages/28e31e1789f189f1112ff42c.txt         |     1 +
+ results/pages/29cdb37a7d604745b7624747.txt         |     1 +
+ results/pages/2a375f05c8d2bc7894cc01df.txt         |  1153 +
+ results/pages/2a68ac7a287e552c036ea5b1.txt         |     1 +
+ results/pages/2a727be03a40c55d6efbb311.txt         |     1 +
+ results/pages/2b375563c45f50b79b58e43a.txt         |     1 +
+ results/pages/2b61f261d9b3149255921bc1.txt         |     1 +
+ results/pages/2b7da45f0047d2b2e97bc442.txt         |     1 +
+ results/pages/2bcf74e8a3aa52af0396c496.txt         |     1 +
+ results/pages/2be6872ddf7de318fbe9aec7.txt         |     1 +
+ results/pages/2ca8e5291d9b2691d52aa53b.txt         |     1 +
+ results/pages/2cd0456ca0b346e9a3e2d25a.txt         |     1 +
+ results/pages/2cedebd1e831a35049f46f96.txt         |     1 +
+ results/pages/2cf9368e8acd67e7a27600ee.txt         |     1 +
+ results/pages/2d2037e2a0c6a2c60f00c5b6.txt         |     1 +
+ results/pages/2d7b392307316641c7d828ba.txt         |     1 +
+ results/pages/2d96e2968463434b4976af60.txt         |     1 +
+ results/pages/2dc7a11e62bab354ca058a92.txt         |     1 +
+ results/pages/2e05570dec61f9de4fab2990.txt         |     1 +
+ results/pages/2e4bb0176fa17f42fc88ffbf.txt         |     1 +
+ results/pages/2e8405f8b87dfdeb15f491cf.txt         |     1 +
+ results/pages/2e8e92f1e1d1903937dadb3d.txt         |     1 +
+ results/pages/2ec82398031214efe3d7f983.txt         |    10 +
+ results/pages/2eddfa776b62905a8b581757.txt         |     1 +
+ results/pages/2efc54b2fa89d8e04995d00a.txt         |     1 +
+ results/pages/2f2d9d8960d5478cc742d839.txt         |     1 +
+ results/pages/2f889a49cf8fbe5102aeabc5.txt         |     1 +
+ results/pages/30061142b64e95d589b52b6c.txt         |     1 +
+ results/pages/304ea79d86f06550e45e9443.txt         |     1 +
+ results/pages/306dac0ba805f80c6f882b5a.txt         |     1 +
+ results/pages/30a2d9693d4fec72511a40b4.txt         |     1 +
+ results/pages/30bd1c70a09e67100ffa9cb8.txt         |     1 +
+ results/pages/3114396cf04c70514dc8099b.txt         |     1 +
+ results/pages/313a703df42ea633793ee04f.txt         |     0
+ results/pages/31501bc897b53d270240dbd9.txt         |     0
+ results/pages/315dfe38dca031a1419f1272.txt         |     1 +
+ results/pages/3173d7a20c363dd0a2ad3f25.txt         |     0
+ results/pages/319d3ccdaf927bf363148358.txt         |  1212 +
+ results/pages/31e41f7dee958a2e64016ab5.txt         |     1 +
+ results/pages/3255bf0a4c6cd68433f1bd83.txt         |    59 +
+ results/pages/32607c9ab2d121d47a1fd650.txt         |  3560 ++
+ results/pages/327855c143ef5d1e924e87b3.txt         |     1 +
+ results/pages/32f318f89170896727b9bdf8.txt         |     1 +
+ results/pages/32f3bcae102b8cfaf735e4f0.txt         |     1 +
+ results/pages/331c7631dae8f04672198dc1.txt         |     1 +
+ results/pages/33476a22bb598cf54bda06d7.txt         |   270 +
+ results/pages/334cff1fdc8531a58807597a.txt         |     1 +
+ results/pages/3350fa4d7fb2442d1f60d00f.txt         |     1 +
+ results/pages/342e5576449c433119e90b45.txt         |     1 +
+ results/pages/34e1b63849a896d29e49a8f2.txt         |     1 +
+ results/pages/352de71a25c26507fd0444fa.txt         |   156 +
+ results/pages/353a115ebe1178fffdf35a64.txt         |   215 +
+ results/pages/3544ce9b466b6cd893dce0a4.txt         |   185 +
+ results/pages/355bb12daa6964b405b97a49.txt         |     0
+ results/pages/35830309d978b5a717b70590.txt         |     1 +
+ results/pages/35aac457b0ef26004f66959f.txt         |     1 +
+ results/pages/3624742ad9c444db8dad1730.txt         |   897 +
+ results/pages/3625a03ed73768680df71ae2.txt         |     1 +
+ results/pages/364903022dd1ca68c08a810a.txt         |     1 +
+ results/pages/36686c5ddac6550a09e8d8bb.txt         |     1 +
+ results/pages/36691c52fc5d13018d91d74b.txt         |     1 +
+ results/pages/3689a920b38ade41eaa65ea3.txt         |     1 +
+ results/pages/370a3604ddad7b65a199dcb9.txt         |     0
+ results/pages/3710c6c4c7a44c141a9d9e97.txt         |     1 +
+ results/pages/375b132cc741d0aeeda87938.txt         |     1 +
+ results/pages/377ce27eb319062df11057d0.txt         |     1 +
+ results/pages/37bd99bf33886c726308b364.txt         |     1 +
+ results/pages/380336a5a890977f8f0686fd.txt         |     1 +
+ results/pages/38089f2455cce414f35f45e2.txt         |     1 +
+ results/pages/381b236fa35442868226339e.txt         |     1 +
+ results/pages/38ad19f144b365464f62d92b.txt         |    26 +
+ results/pages/38bb98961dfb99a3abd8b632.txt         |     1 +
+ results/pages/392bab769a26bc39b1547b40.txt         |     1 +
+ results/pages/392f9172df4c8e24bf7fb5ae.txt         |     1 +
+ results/pages/3940812d1f5412c9ed971e5e.txt         |     1 +
+ results/pages/394c7d566c9e1e18425e646f.txt         |     1 +
+ results/pages/397addfee879087a33db3973.txt         |     1 +
+ results/pages/39afe16eb113cf92b81c2367.txt         |     1 +
+ results/pages/39cec505cf1f83c9fbb401cc.txt         |   482 +
+ results/pages/39e4d99cf58ac14c724e6f6a.txt         |     1 +
+ results/pages/3a993dc97e695398f10628a0.txt         |     1 +
+ results/pages/3ad331070d5d425952b9d85e.txt         |   287 +
+ results/pages/3adc5cb5404f0dc7f22a95ce.txt         |     1 +
+ results/pages/3ae68d783d35f037ac6d2496.txt         |     1 +
+ results/pages/3af8261eaffc056eee971d29.txt         |   459 +
+ results/pages/3b3023b512986661a37f7b92.txt         |     1 +
+ results/pages/3b3491c48feff8e5c452b490.txt         |     1 +
+ results/pages/3b40625fd3d92cd80158ccd7.txt         |     0
+ results/pages/3b6c0267002e37805a1cf913.txt         |     1 +
+ results/pages/3b9238648275a1fd12c1a084.txt         |     1 +
+ results/pages/3b9571a236b148cd62ec0705.txt         |     1 +
+ results/pages/3bab01829fb383dc9e9348d2.txt         |     1 +
+ results/pages/3bb1c3c2c12bf826850bdd41.txt         |     1 +
+ results/pages/3bc2e5b9a5a3e7a77073b840.txt         |     1 +
+ results/pages/3bdb5b7bdc25ce9a48d88e55.txt         |     1 +
+ results/pages/3bfd3f3d0f42537538ef1710.txt         |     1 +
+ results/pages/3c05b9dbf349659efdb29a3c.txt         |     1 +
+ results/pages/3c21899d2d9916dde464edb9.txt         |     1 +
+ results/pages/3c72330634c7cd35a370fc15.txt         |     1 +
+ results/pages/3cb956f18437d5036913ed76.txt         |     1 +
+ results/pages/3cf240ed630ec0b10fa7c286.txt         |     1 +

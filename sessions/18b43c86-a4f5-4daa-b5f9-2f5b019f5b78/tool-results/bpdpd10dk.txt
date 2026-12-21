@@ -1,0 +1,706 @@
+"""Citation check: does any cited page actually state the value? Pages are fetched once (plain HTTP, then Linkup /fetch)
+and cached, and the same fetcher is used for both agents so neither gets a friendlier reader."""
+
+from __future__ import annotations
+
+import asyncio
+import hashlib
+import html
+import os
+import pathlib
+import re
+
+import httpx
+
+from linkup_agent.config import load_env
+from linkup_agent.linkup import LinkupClient
+
+from .gold import states  # reads tables printed in thousands or millions, as filings are
+from .index_test import found
+from .records import RunRecord
+from .tasks import Task
+
+
+def _text(raw_html: str) -> str:
+    raw_html = re.sub(r"(?s)<(script|style|noscript)[^>]*>.*?</\1>", " ", raw_html)
+    return html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", raw_html)))
+
+
+class Fetcher:
+    def __init__(self, cache_dir: str | pathlib.Path = "results/pages", linkup=None, http: httpx.AsyncClient | None = None) -> None:
+        self.dir = pathlib.Path(cache_dir)
+        self.dir.mkdir(parents=True, exist_ok=True)
+        self.linkup = linkup
+        self.http = http
+        self.cost = 0.0
+
+    async def get(self, url: str) -> str | None:
+        f = self.dir / (hashlib.sha256(url.encode()).hexdigest()[:24] + ".txt")
+        if f.exists():
+            text = f.read_text()
+            return text or None
+        text = None
+        try:
+            client = self.http or httpx.AsyncClient(follow_redirects=True, headers={"user-agent": "Mozilla/5.0 (benchmark citation check)"})
+            r = await client.get(url, timeout=20)
+            if r.status_code == 200 and "html" in r.headers.get("content-type", "") or r.status_code == 200 and "text" in r.headers.get("content-type", ""):
+                text = _text(r.text)
+            if self.http is None:
+                await client.aclose()
+        except httpx.HTTPError:
+            text = None
+        if not text or len(text) < 200:
+            if self.linkup is None:
+                load_env()
+                self.linkup = LinkupClient(api_key=os.environ["LINKUP_API_KEY"])
+            page = await self.linkup.fetch(url)
+            self.cost += page.cost
+            text = page.markdown or None
+        f.write_text(text or "")
+        return text
+
+
+def citation_key(record: RunRecord, path: str) -> str:
+    """Includes the value and URLs, so a rerun with a different answer is checked again instead of reusing old verdicts."""
+    f = record.fields.get(path)
+    sig = hashlib.sha256(repr((f.value, f.citations) if f else None).encode()).hexdigest()[:10]
+    return f"{record.system}|{record.effort}|{record.task_id}|{path}|{sig}"
+
+
+async def check_citations(tasks: list[Task], records: list[RunRecord], fetcher: Fetcher) -> dict[str, str]:
+    """Key "system|effort|task|path" -> supported, unsupported or unreachable. Only graded fields with a value and citations."""
+    by_id = {t.id: t for t in tasks}
+    out: dict[str, str] = {}
+    # Fetch every cited page once, eight at a time, then judge support from the fetched text.
+    urls = dict.fromkeys(u for r in records if r.task_id in by_id for p in by_id[r.task_id].paths()
+                         if (f := r.fields.get(p)) and f.value is not None for u in f.citations[:3])
+    gate = asyncio.Semaphore(8)
+
+    async def fetch(url):
+        async with gate:
+            return url, await fetcher.get(url)
+
+    fetched = dict(await asyncio.gather(*(fetch(u) for u in urls)))
+    for r in records:
+        task = by_id.get(r.task_id)
+        if task is None:
+            continue
+        for p in task.paths():
+            f = r.fields.get(p)
+            if not f or f.value is None or not f.citations:
+                continue
+            pages = [fetched.get(u) for u in f.citations[:3]]
+            reachable = [t for t in pages if t]
+            status = "unreachable" if not reachable else ("supported" if any(found(f.value, t) or states(f.value, t) for t in reachable) else "unsupported")
+            out[citation_key(r, p)] = status
+    return out
+"""What one rule change is worth, measured on stored evidence, with no new searches or model calls.
+
+    uv run python -m bench.replay --effort medium
+
+Rebuilds each run's evidence table from its trace and judges it twice: with the rule as it ran, which must reproduce the
+stored output (the check that the replay is faithful), and with the change. This is an after-the-fact estimate on the
+same tasks that revealed the problem. It is never the headline score.
+
+The change: "not started yet" is read only from wording about taking the job ("will become", "will succeed", "takes
+office on") or a stated future date, not from any "will" in the sentence ("CEO X will present the results").
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import pathlib
+import re
+
+from linkup_agent.ledger import Evidence, Ledger, Slot, same_value
+from linkup_agent.steps import _FUTURE
+from linkup_agent.loop import _coerce, _leaf_schema
+from linkup_agent.text import host, normalize
+
+from .judge import Judge
+from .records import RunRecord
+from .score import score_task
+from .store import Store
+from .tasks import load_tasks
+
+STARTS_LATER = _FUTURE  # the corrected rule, as shipped after the benchmark
+
+
+def _date(x):
+    return dt.date.fromisoformat(x) if x else None
+
+
+def rebuild(trace_dir: str) -> tuple[Ledger, dt.date]:
+    events = [json.loads(line) for line in (pathlib.Path(trace_dir) / "trace.jsonl").read_text().splitlines() if line.strip()]
+    today = dt.date.fromisoformat(next(e["today"] for e in events if e["type"] == "start"))
+    slots = [Slot(id=s["id"], question=s["question"], kind=s["kind"], subject=s.get("subject") or "", row=s.get("row"),
+                  official_domains=s.get("official_domains") or []) for e in events if e["type"] == "plan" for s in e["slots"]]
+    ledger = Ledger(slots)
+    ids = {s.id for s in slots}
+    for e in events:
+        for a in (e.get("added") or []) if e["type"] == "evidence" else []:
+            if a["slot"] in ids:
+                ledger.add(Evidence(a["slot"], a["value"], a["stance"], a["quote"], a["url"], "", published=_date(a.get("published")),
+                                    effective=_date(a.get("effective")), official=bool(a.get("official"))))
+    return ledger, today
+
+
+def relax(ledger: Ledger, today: dt.date) -> int:
+    """Remove the 'tomorrow' marker from evidence whose wording is not about taking the job. Returns how many changed."""
+    n, tomorrow = 0, today + dt.timedelta(days=1)
+    for items in ledger.evidence.values():
+        for e in items:
+            if e.stance == "supports" and e.effective == tomorrow and not STARTS_LATER.search(normalize(e.quote)):
+                e.effective, n = None, n + 1
+    return n
+
+
+def best_supported(ledger: Ledger, slot: Slot) -> str | None:
+    """For a field that would be left blank: the value named by the most different sites, if any evidence supports one."""
+    groups: list[tuple[str, set]] = []
+    for e in ledger.evidence.get(slot.id, []):
+        if e.stance != "supports" or not e.value:
+            continue
+        for value, hosts in groups:
+            if same_value(value, e.value, slot.kind):
+                hosts.add(host(e.url))
+                break
+        else:
+            groups.append((e.value, {host(e.url)}))
+    return max(groups, key=lambda g: len(g[1]))[0] if groups else None
+
+
+def _set(structured: dict, task, path: str, value) -> None:
+    m = re.fullmatch(r"([^.\[\]]+)\[(\d+)\]\.(.+)", path)
+    if not m:
+        structured[path] = value
+        return
+    rows = structured.get(m[1]) or []
+    if int(m[2]) < len(rows):
+        rows[int(m[2])][m[3]] = value
+
+
+def replay(task, rec, judge, wording: bool, fill: bool):
+    """The task's score and fields with the chosen changes applied to its stored evidence."""
+    ledger, today = rebuild(rec.extra["trace"])
+    slots = [s for s in ledger.slots if s.id in rec.fields]
+    asran = {s.id: ledger.judge(s, today).value for s in slots}
+    if wording:
+        relax(ledger, today)
+    new, changed = json.loads(json.dumps(rec.structured)), []
+    for s in slots:
+        v = ledger.judge(s, today).value
+        if v is None and fill:
+            v = best_supported(ledger, s)
+        if v != asran[s.id]:
+            value, ok = _coerce(v, _leaf_schema(task.output_schema, s.path))
+            if ok:
+                _set(new, task, s.id, value)
+                changed.append(s.id)
+    scored = score_task(task, RunRecord(**{**rec.__dict__, "structured": new}), judge)
+    faithful = sum((asran[s.id] is None) == (rec.fields[s.id].value is None) for s in slots)
+    return scored, changed, faithful, len(slots)
+
+
+CHANGES = {"as run": (False, False), "wording rule": (True, False), "never blank when evidence backs a value": (False, True), "both": (True, True)}
+
+
+def main(argv=None) -> int:
+    p = argparse.ArgumentParser(prog="bench.replay")
+    p.add_argument("--tasks", default="tasks/headline.jsonl")
+    p.add_argument("--effort", default="low,medium,high")
+    args = p.parse_args(argv)
+    store, tasks = Store("results"), load_tasks(args.tasks)
+    judge = Judge(store.root / "judge_cache.jsonl")
+    summary: dict = {}
+    for effort in args.effort.split(","):
+        for name, (wording, fill) in CHANGES.items():
+            scores, marks, fields, ok, total = [], [], [], 0, 0
+            for task in tasks:
+                if not store.has("linkup", effort, task.id) or not task.paths():
+                    continue
+                scored, changed, faithful, n = replay(task, store.load("linkup", effort, task.id), judge, wording, fill)
+                scores.append(scored.score)
+                marks += [m for m in scored.marks.values() if not m.startswith("list ")]
+                fields += [f"{task.id} {c}: {scored.marks.get(c)}" for c in changed]
+                ok, total = ok + faithful, total + n
+            row = {"score": round(sum(scores) / len(scores), 3), "correct": marks.count("correct"), "wrong": marks.count("wrong"),
+                   "blank": marks.count("unanswered"), "fields_changed": fields}
+            summary.setdefault(effort, {"replay_check": f"{ok} of {total} fields filled or blank exactly as stored"})[name] = row
+            print(f"{effort:7} {name:40} score {row['score']:.3f}  correct {row['correct']}  wrong {row['wrong']}  blank {row['blank']}")
+        print(f"        check: {summary[effort]['replay_check']}")
+    (store.root / "replay-harness-changes.json").write_text(json.dumps(summary, indent=1, ensure_ascii=False))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
+"""Why a field was lost: one cause per field where the two agents' marks differ.
+
+| Cause | Meaning |
+| - | - |
+| retrieval | The answer was never in anything the agent retrieved |
+| reading | A retrieved page had it, but it did not reach the evidence table (not extracted, or rejected by a check) |
+| reasoning | It was in the evidence table but another value, or no value, was output; or a value was given where none exists |
+| harness | The run failed, or stopped for budget or time before finding it |
+| task | Our question or answer was ambiguous (assigned by hand, never by this code) |
+
+For our agent the cause is **observed** from its trace. Exa's API shows which pages it listed but not what it read,
+so its causes are **inferred**: from whether the answer was in Exa's own top 10 for the plain query (the index test)
+and whether a page it cited states the answer.
+"""
+
+from __future__ import annotations
+
+import json
+import pathlib
+import re
+
+from .index_test import found
+from .match import fold
+from .records import RunRecord
+from .score import TaskScore
+from .tasks import Task
+
+HARNESS_STOPS = {"budget", "time", "error"}
+
+
+def _strings(node) -> list[str]:
+    """Every result as one text: search hits (name + content) and fetched pages (markdown), whatever the raw shape."""
+    out = []
+    if isinstance(node, dict):
+        if isinstance(node.get("markdown"), str):
+            out.append(node["markdown"])
+        if any(isinstance(node.get(k), str) for k in ("content", "name", "title")) or isinstance(node.get("highlights"), list):
+            out.append(" ".join([str(node.get("name") or node.get("title") or ""), str(node.get("content") or "")] + [str(h) for h in node.get("highlights") or []]))
+        for v in node.values():
+            if isinstance(v, (dict, list)):
+                out += _strings(v)
+    elif isinstance(node, list):
+        for v in node:
+            out += _strings(v)
+    return out
+
+
+def retrieved_texts(trace_dir: str | pathlib.Path) -> list[str]:
+    texts = []
+    for f in sorted(pathlib.Path(trace_dir).glob("raw/*.json")):
+        try:
+            texts += _strings(json.loads(f.read_text()))
+        except (ValueError, OSError):
+            continue
+    return texts
+
+
+def _row_keys(task: Task, path: str) -> list[str]:
+    m = re.match(r"rows\[(\d+)\]\.", path)
+    if not (m and task.data and int(m[1]) < len(task.data)):
+        return []
+    return [str(v) for v in task.data[int(m[1])].values()][:1]  # the row's first input field names the row
+
+
+def _states(gold, text: str, keys: list[str]) -> bool:
+    """The text states the answer and, for a row task, is about that row."""
+    if isinstance(gold, list) and gold and isinstance(gold[0], dict):
+        return all(found(next(iter(row.values())), text) for row in gold)
+    if not found(gold, text):
+        return False
+    return all(set(re.findall(r"[a-z0-9]+", fold(k))) <= set(re.findall(r"[a-z0-9]+", fold(text))) for k in keys)
+
+
+def _events(trace_dir) -> list[dict]:
+    f = pathlib.Path(trace_dir) / "trace.jsonl"
+    return [json.loads(line) for line in f.read_text().splitlines() if line.strip()] if f.is_file() else []
+
+
+def linkup_cause(task: Task, path: str, record: RunRecord, trace_dir) -> dict:
+    """Observed cause for a field our agent lost, read from its trace."""
+    if record.status == "failed" or trace_dir is None:
+        return {"cause": "harness", "basis": "observed", "note": f"run failed: {record.error or 'no run'}"}
+    gold = task.gold[path]
+    options = gold["any"] if isinstance(gold, dict) and "any" in gold else [gold]
+    out = record.fields.get(path)
+    value = out.value if out else None
+    if all(o is None for o in options):
+        return {"cause": "reasoning", "basis": "observed", "note": f"gave {value!r} where there is no answer"}
+    events = _events(trace_dir)
+    stop = next((e.get("stop") for e in reversed(events) if e.get("type") == "finish"), None)
+    keys = _row_keys(task, path)
+    is_list = isinstance(gold, list) and bool(gold) and isinstance(gold[0], dict)
+    slot_prefix = path + "[" if is_list else None
+    added, dropped = [], []
+    for e in events:
+        if e.get("type") != "evidence":
+            continue
+        for a in e.get("added") or []:
+            if isinstance(a, dict) and (a.get("slot") == path or (slot_prefix and str(a.get("slot", "")).startswith(slot_prefix))):
+                added.append(a)
+        for d in e.get("dropped") or []:
+            if isinstance(d, dict) and (d.get("slot_id") == path or (slot_prefix and str(d.get("slot_id", "")).startswith(slot_prefix))):
+                dropped.append(d)
+    if not is_list and any(a.get("value") is not None and found(gold, str(a["value"])) for a in added):
+        chosen = "nothing" if value is None else repr(value)
+        return {"cause": "reasoning", "basis": "observed", "note": f"the answer was in the evidence table but {chosen} was output"}
+    texts = retrieved_texts(trace_dir)
+    if any(_states(gold, t, keys) for t in texts):
+        why = next((d.get("why") for d in dropped if d.get("value") is not None and not is_list and found(gold, str(d["value"]))), None)
+        if is_list and added:
+            return {"cause": "reasoning", "basis": "observed", "note": "every item was on a retrieved page; rows or cells were dropped or filled wrongly"}
+        note = f"extracted but rejected: {why}" if why else "on a retrieved page but not extracted"
+        return {"cause": "reading", "basis": "observed", "note": note}
+    if stop in HARNESS_STOPS:
+        return {"cause": "harness", "basis": "observed", "note": f"stopped for {stop} before the answer was retrieved"}
+    return {"cause": "retrieval", "basis": "observed", "note": "the answer was in nothing the agent retrieved"}
+
+
+def exa_cause(task: Task, path: str, record: RunRecord, index_found: bool, cited_page_has: bool) -> dict:
+    """Inferred cause for a field Exa Agent lost."""
+    if record.status == "failed":
+        return {"cause": "harness", "basis": "observed", "note": f"run failed: {record.error or 'no run'}"}
+    gold = task.gold[path]
+    options = gold["any"] if isinstance(gold, dict) and "any" in gold else [gold]
+    out = record.fields.get(path)
+    value = out.value if out else None
+    if all(o is None for o in options):
+        return {"cause": "reasoning", "basis": "inferred", "note": f"gave {value!r} where there is no answer"}
+    if not index_found and not cited_page_has:
+        return {"cause": "retrieval", "basis": "inferred", "note": "not in Exa's top 10 for the plain query, nor on a page it cited"}
+    where = "on a page it cited" if cited_page_has else "in Exa's top 10 for the plain query"
+    if value in (None, "", []):
+        return {"cause": "reading", "basis": "inferred", "note": f"the answer was {where}, but the field was left blank"}
+    return {"cause": "reasoning", "basis": "inferred", "note": f"the answer was {where}, but {value!r} was output"}
+
+
+def disagreements(scores: dict[tuple[str, str], list[TaskScore]], a: str = "linkup", b: str = "exa") -> list[dict]:
+    """Fields where the two agents' marks differ at the same effort level."""
+    out = []
+    for effort in ("low", "medium", "high"):
+        left = {s.task_id: s for s in scores.get((a, effort), [])}
+        right = {s.task_id: s for s in scores.get((b, effort), [])}
+        for task_id in sorted(set(left) & set(right)):
+            for path, mark in left[task_id].marks.items():
+                other = right[task_id].marks.get(path)
+                if other is not None and other != mark:
+                    out.append({"effort": effort, "task": task_id, "path": path, a: mark, b: other})
+    return out
+"""Linkup Agent as a benchmark system. Traces go under results/linkup/<effort>/traces/ so they ship with the results."""
+
+from __future__ import annotations
+
+import datetime as dt
+import time
+
+from linkup_agent import run
+
+from .records import RunRecord, from_linkup
+from .store import Store
+from .tasks import Task
+
+
+async def run_linkup(task: Task, effort: str, store: Store, *, linkup=None, model=None, force: bool = False, today: dt.date | None = None,
+                     system: str = "linkup", features=None, after=None) -> RunRecord:
+    """`system` is the label the run is stored under (linkup, linkup-no-packing, linkup-r2, swap)."""
+    if store.has(system, effort, task.id) and not force:
+        return store.load(system, effort, task.id)
+    trace_dir = store.root / system / effort / "traces"
+    start = time.monotonic()
+    try:
+        result = await run(task.query, effort=effort, output_schema=task.output_schema, input={"data": task.data} if task.data else None,
+                           linkup=linkup, model=model, trace_dir=trace_dir, today=today, features=features)
+    except Exception:
+        # A harness crash (missing key, a bug) is not the agent failing: store nothing, so it is fixed and run again.
+        # The agent's own failures come back as status "failed" and are stored and scored.
+        raise
+    d = result.to_dict()
+    status = "failed" if d["status"] == "failed" else "completed"
+    record = RunRecord(system, effort, task.id, status, d["output"]["structured"], d["output"]["text"], from_linkup(d), d["costDollars"]["total"],
+                       d["seconds"], None, d.get("error"), d["stopReason"],
+                       {"trace": d["trace"], "schema_valid": d["schemaValid"], "usage": d["usage"], "cost_split": d["costDollars"], "agent_status": d["status"]})
+    if after is not None:
+        record.extra.update(after())
+    return store.save(record, d)
+"""One result shape for every system, so scoring never needs to know which agent produced an answer."""
+
+from __future__ import annotations
+
+import re
+from dataclasses import asdict, dataclass, field
+from typing import Any
+
+
+@dataclass
+class FieldOut:
+    value: Any
+    confidence: str | None
+    citations: list[str]
+    granularity: str  # field, row or none
+
+
+@dataclass
+class RunRecord:
+    system: str  # linkup, exa or baseline
+    effort: str
+    task_id: str
+    status: str  # completed, partial or failed
+    structured: dict | None
+    text: str
+    fields: dict[str, FieldOut]
+    cost: float
+    seconds: float
+    raw_path: str | None
+    error: str | None
+    stop_reason: str | None = None
+    extra: dict = field(default_factory=dict)
+
+    def to_dict(self) -> dict:
+        d = asdict(self)
+        return d
+
+    @classmethod
+    def from_dict(cls, d: dict) -> "RunRecord":
+        d = dict(d)
+        d["fields"] = {k: FieldOut(**v) for k, v in (d.get("fields") or {}).items()}
+        return cls(**d)
+
+
+def flatten(obj: Any, prefix: str = "") -> dict[str, Any]:
+    """Leaf paths of a structured answer, in the agent's path form. Lists of plain values stay as one leaf."""
+    out: dict[str, Any] = {}
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            out.update(flatten(v, f"{prefix}.{k}" if prefix else k))
+    elif isinstance(obj, list) and any(isinstance(x, dict) for x in obj):
+        for i, v in enumerate(obj):
+            out.update(flatten(v, f"{prefix}[{i}]"))
+    else:
+        out[prefix] = obj
+    return out
+
+
+def _urls(citations: list) -> list[str]:
+    return [c["url"] for c in citations or [] if isinstance(c, dict) and c.get("url")]
+
+
+def from_linkup(result: dict) -> dict[str, FieldOut]:
+    output = result.get("output") or {}
+    grounding = {g["field"]: g for g in output.get("grounding") or [] if g.get("field")}
+    fields: dict[str, FieldOut] = {}
+    for path, value in flatten(output.get("structured") or {}).items():
+        g = grounding.get(path, {})
+        urls = _urls(g.get("citations"))
+        fields[path] = FieldOut(value, g.get("confidence"), urls, "field" if urls else "none")
+    return fields
+
+
+def from_exa(run: dict) -> dict[str, FieldOut]:
+    """Exa grounds a field or a whole row ("structured.rows[0]"). Row-level citations apply to every field in that row."""
+    output = run.get("output") or {}
+    by_path: dict[str, dict] = {}
+    for g in output.get("grounding") or []:
+        path = re.sub(r"^structured\.?", "", g.get("field") or "")
+        by_path[path] = g
+    fields: dict[str, FieldOut] = {}
+    for path, value in flatten(output.get("structured") or {}).items():
+        if path in by_path:
+            g, granularity = by_path[path], "field"
+        else:
+            parent = next((p for p in sorted(by_path, key=len, reverse=True) if p and (path.startswith(p + ".") or path.startswith(p + "["))), None)
+            g, granularity = (by_path[parent], "row") if parent else ({}, "none")
+        urls = _urls(g.get("citations"))
+        fields[path] = FieldOut(value, g.get("confidence"), urls, granularity if urls else "none")
+    return fields
+                return False
+            results = [[_rule(g, v) for v in value] for g in gold]
+            if all(any(r is True for r in row) for row in results):
+                return True
+            return None if any(r is None for row in results for r in row) else False
+        return None
+    if isinstance(gold, str) and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", gold.strip()) and (
+            (re.fullmatch(r"\s*\d[\d\s\-/]*\d\s*", gold) and len(compact(gold)) >= 5) or re.fullmatch(r"\d+(\.\d+){2,}", gold.strip())):
+        return _identifier(gold, value)
+    g_num = _numeric_gold(gold)
+    if g_num is not None:
+        if isinstance(value, (int, float)) and not isinstance(value, bool):
+            return close(g_num, float(value), NUMBER_TOLERANCE)
+        found = numbers(str(value))
+        if len(NUMBER.findall(str(value))) == 1 and found:
+            return close(g_num, found[0], NUMBER_TOLERANCE)  # one number in the answer: the rule decides
+        return None  # none or several numbers: let the judge read it
+    if isinstance(gold, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", gold.strip()):
+        value_date = as_date(value) if isinstance(value, str) else None
+        return (value_date == as_date(gold)) if value_date is not None else None
+    if compact(gold) and compact(gold) == compact(value):
+        return True
+    if re.fullmatch(r"[\d\s.\-/]+", str(gold).strip()):
+        return _identifier(gold, value)
+    if names_equal(gold, value):
+        return True
+    return None
+
+
+def mark(gold: Any, value: Any, question: str, judge: JudgeLike) -> str:
+    """correct, wrong or unanswered. An absent or empty answer is unanswered; only an explicit null matches a null gold."""
+    if value is _ABSENT or value == "" or value == []:
+        return "unanswered"
+    options = gold["any"] if isinstance(gold, dict) and "any" in gold else [gold]
+    if value is None:
+        return "correct" if any(o is None for o in options) else "unanswered"
+    real = [o for o in options if o is not None]
+    if not real:
+        return "wrong"
+    decisions = [_rule(g, value) for g in real]
+    if any(d is True for d in decisions):
+        return "correct"  # any rule match wins before the judge is asked
+    undecided = [g for g, d in zip(real, decisions) if d is None]
+    return "correct" if any(judge.same(question, g, value) for g in undecided) else "wrong"
+
+
+def _walk(structured, path: str):
+    """The value at a path, or _ABSENT if the path does not exist. A null parent makes its fields an explicit null."""
+    node = structured
+    for name, index in re.findall(r"([^.\[\]]+)(?:\[(\d+)\])?", path):
+        if node is None:
+            return None
+        if not isinstance(node, dict) or name not in node:
+            return _ABSENT
+        node = node[name]
+        if index:
+            if node is None:
+                return None
+            if not isinstance(node, list) or int(index) >= len(node):
+                return _ABSENT
+            node = node[int(index)]
+    return node
+
+
+def _row_lookup(task: Task, structured, path: str):
+    """For enrichment, find the answer row by the input row's own values, not by position."""
+    m = re.fullmatch(r"([^.\[\]]+)\[(\d+)\]\.(.+)", path)
+    if not (m and task.data and isinstance(structured, dict)):
+        return _walk(structured, path)
+    array, i, rest = m[1], int(m[2]), m[3]
+    rows = structured.get(array)
+    if not isinstance(rows, list) or i >= len(task.data):
+        return _ABSENT
+    keys = task.data[i]
+    for row in rows:
+        if isinstance(row, dict) and all(compact(row.get(k)) == compact(v) for k, v in keys.items()):
+            return _walk(row, rest)
+    return _ABSENT
+
+
+def list_f1(gold_rows: list[dict], pred_rows: list[dict], question: str, judge: JudgeLike) -> float:
+    """Cell-level F1 for a list: rows are matched by their first field (the name); every cell of a matched row is marked.
+    Precision counts every predicted cell, so extra rows cost precision; recall counts every gold cell."""
+    if not gold_rows:
+        return 1.0 if not pred_rows else 0.0
+    if not pred_rows:
+        return 0.0
+    key = next(iter(gold_rows[0]))
+    pairs: dict[int, int] = {}
+    # Rows are paired by their name: first by rule alone, then the judge looks only at what is left over.
+    for by_rule in (True, False):
+        for gi, g in enumerate(gold_rows):
+            if gi in pairs:
+                continue
+            for pi, p in enumerate(pred_rows):
+                if pi in pairs.values() or not isinstance(p, dict) or p.get(key) in (None, ""):
+                    continue
+                if by_rule:
+                    hit = any(_rule(o, p[key]) is True for o in (g[key]["any"] if isinstance(g[key], dict) else [g[key]]))
+                else:
+                    hit = mark(g[key], p[key], f"{question}\n(Checking one cell: the {key} of one row.)", judge) == "correct"
+                if hit:
+                    pairs[gi] = pi
+                    break
+    correct = 0
+    for gi, pi in pairs.items():
+        g, p = gold_rows[gi], pred_rows[pi]
+        name = g[key]["any"][0] if isinstance(g[key], dict) else g[key]
+        correct += 1  # the name cell matched
+        correct += sum(mark(gv, p.get(k, _ABSENT), f"{question}\n(Checking one cell: the {k} of the row for {name}.)", judge) == "correct"
+                       for k, gv in g.items() if k != key)
+    gold_cells = sum(len(g) for g in gold_rows)
+    pred_cells = len(gold_rows[0]) * len(pred_rows)
+    precision, recall = correct / pred_cells, correct / gold_cells
+    return 0.0 if correct == 0 else 2 * precision * recall / (precision + recall)
+
+
+@dataclass
+class TaskScore:
+    task_id: str
+    marks: dict[str, str]
+    score: float
+
+
+def score_task(task: Task, record: RunRecord, judge: JudgeLike) -> TaskScore:
+    paths = task.paths()
+    marks: dict[str, str] = {}
+    for p in paths:
+        if record.status == "failed":
+            marks[p] = "unanswered"
+            continue
+        gold = task.gold[p]
+        if isinstance(gold, list) and gold and isinstance(gold[0], dict):
+            predicted = _walk(record.structured or {}, p)
+            marks[p] = f"list {list_f1(gold, predicted if isinstance(predicted, list) else [], task.query, judge):.2f}"
+            continue
+        marks[p] = mark(gold, _row_lookup(task, record.structured or {}, p), f"{task.query} (field: {p})", judge)
+    values = [float(m.split()[1]) if m.startswith("list ") else float(m == "correct") for m in marks.values()]
+    return TaskScore(task.id, marks, sum(values) / len(paths) if paths else 0.0)
+
+
+def _pct(values: list[float], q: float) -> float | None:
+    if not values:
+        return None
+    ordered = sorted(values)
+    return ordered[min(len(ordered) - 1, int(round(q * (len(ordered) - 1))))]
+
+
+def summarize(scores: list[TaskScore], records: list[RunRecord]) -> dict:
+    by_task = {r.task_id: r for r in records}
+    marks = [(s.task_id, p, m) for s in scores for p, m in s.marks.items() if not m.startswith("list ")]
+    answered = [(t, p, m) for t, p, m in marks if m != "unanswered"]
+    high = [(t, p, m) for t, p, m in answered if t in by_task and by_task[t].fields.get(p) and by_task[t].fields[p].confidence == "high"]
+    n = len(marks) or 1
+    correct = sum(m == "correct" for *_, m in marks) / n
+    wrong = sum(m == "wrong" for *_, m in marks) / n
+    blank = sum(m == "unanswered" for *_, m in marks) / n
+    attempted = correct / (correct + wrong) if correct + wrong else 0.0
+    graded = [s for s in scores if s.marks]  # a task with no graded field (no reliable answer exists) is not a zero
+    task_score = st.mean(s.score for s in graded) if graded else 0.0
+    cost_mean = st.mean(r.cost for r in records) if records else 0.0
+    return {
+        # Measures other benchmarks use, defined in research/benchmarks.md section 2.
+        "attempted_accuracy": attempted,  # SimpleQA "correct given attempted"
+        "f_score": 2 * correct * attempted / (correct + attempted) if correct + attempted else 0.0,  # SimpleQA F-score
+        "net_score": round(100 * (correct - wrong), 1),  # AA-Omniscience style: a wrong answer costs what a right one earns
+        "hallucination_rate": wrong / (wrong + blank) if wrong + blank else 0.0,  # wrong when it did not know
+        "cost_per_point": round(cost_mean / task_score, 4) if task_score else None,
+        "tasks": len(graded),
+        "ungraded_tasks": len(scores) - len(graded),
+        "task_score": task_score,
+        "correct": sum(m == "correct" for *_, m in marks) / n,
+        "wrong": sum(m == "wrong" for *_, m in marks) / n,
+        "unanswered": sum(m == "unanswered" for *_, m in marks) / n,
+        "high_share": len(high) / len(answered) if answered else 0.0,
+        "high_wrong_rate": sum(m == "wrong" for *_, m in high) / len(high) if high else 0.0,
+        "cost_mean": st.mean(r.cost for r in records) if records else 0.0,
+        "p50_seconds": st.median(r.seconds for r in records) if records else None,
+        "p95_seconds": _pct([r.seconds for r in records], 0.95),
+        "failed": sum(r.status == "failed" for r in records),
+        "missing": sum(r.extra.get("missing", False) for r in records),
+    }
+
+
+def paired(a: dict[str, float], b: dict[str, float]) -> tuple[float, float, float]:
+    """Mean of a minus b over shared tasks, with a 95% bootstrap interval (task-level resampling, fixed seed)."""
+    tasks = sorted(set(a) & set(b))
+    if not tasks:
+        return (0.0, 0.0, 0.0)
+    diffs = [a[t] - b[t] for t in tasks]
+    rng = random.Random(SEED)
+    means = sorted(st.mean(rng.choice(diffs) for _ in diffs) for _ in range(BOOTSTRAP_SAMPLES))
+    return (round(st.mean(diffs), 4), round(means[int(0.025 * (BOOTSTRAP_SAMPLES - 1))], 4), round(means[int(0.975 * (BOOTSTRAP_SAMPLES - 1))], 4))

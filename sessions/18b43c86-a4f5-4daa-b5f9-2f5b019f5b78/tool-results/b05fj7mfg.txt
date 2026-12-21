@@ -1,0 +1,686 @@
+=== https://exa.ai/docs/agent/quickstart.md
+---
+agent:
+  instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
+  endpoint: https://exa.ai/docs/.well-known/search?q={query}
+  method: GET
+  documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
+---
+
+> ## Documentation Index
+> Fetch the complete documentation index at: https://exa.ai/docs/llms.txt
+> Use this file to discover all available pages before exploring further.
+
+> ## Agent Instructions
+> The Exa API is served at https://api.exa.ai. Authenticate with `Authorization: Bearer $EXA_API_KEY` (or `x-api-key: $EXA_API_KEY`); create keys at https://dashboard.exa.ai/api-keys?utm_source=docs&utm_medium=docs&utm_campaign=markdown_instructions. Every way an agent can get access to Exa is described at https://exa.ai/auth.md.
+> Prefer the official SDKs, `exa-py` (`pip install exa-py`) and `exa-js` (`npm install exa-js`); both read `EXA_API_KEY` from the environment.
+> Tool-using agents can call Exa without writing code through the hosted MCP server at https://mcp.exa.ai/mcp, or install the Exa agent skill with `npx skills add exa-labs/agent-skills` (skill file: https://exa.ai/docs/skill.md).
+> The OpenAPI specs at https://exa.ai/docs/exa-spec.yaml and https://exa.ai/docs/team-management-spec.yaml are the source of truth for request and response schemas.
+
+# Exa Agent
+
+> Run deep research, list-building, and enrichment workflows that return structured outputs.
+
+Exa Agent is an async, usage-based web research agent API for high-compute tasks like list building, enrichment, and deep research. It handles complex reasoning and can return many structured output fields.
+
+Think of it as a context agent: you describe the data you want and the shape it should come back in, and Exa Agent orchestrates the tool calls needed to get there. A single run can fan out many searches across different angles, read and condense the pages behind them, split list building into subtasks that run in parallel, verify each candidate against your criteria, enrich contacts, and query any [Exa Connect](https://exa.ai/docs/agent/connect/overview.md) data partners you attach. You get the assembled context back as one grounded, structured result instead of orchestrating each `/search` and `/contents` call yourself.
+
+Each run can return a natural-language answer, schema-validated JSON, field-level grounding, metadata, and a cost breakdown. You can retrieve completed runs later, list past runs, replay events, or continue from a previous run.
+
+> [!TIP]
+>
+> Prefer MCP? Exa Agent and [Exa Connect](https://exa.ai/docs/agent/connect/overview.md) are available in [Exa MCP](https://exa.ai/docs/get-started/exa-mcp.md#exa-agent). Connect with OAuth or your API key and the `agent_run` tool is enabled by default, so you can run multi-step research, list-building, enrichment, and structured output from Claude, Cursor, and other MCP clients.
+
+## When to use Exa Agent
+
+Use Exa Agent when a workflow needs more than a single search or extraction call, or when you would otherwise write your own loop of searches, page reads, and verification steps to assemble the data:
+
+* Build lists from open-ended criteria, then enrich each result
+* Research entities across many fields with citations
+* Run multi-hop tasks like "find companies, then find their decision makers"
+* Produce structured JSON from a long-running web research task
+* Combine web research with premium data partners in one grounded answer
+* Continue from a previous run with a follow-up request like "find 10 more results"
+
+Exa Agent is higher-latency and async by design. For a single low-latency search where you orchestrate the calls yourself, start with the [Search API](https://exa.ai/docs/search/quickstart.md).
+
+## Quickstart
+
+This example starts a run that builds a structured list of people matching your criteria. It returns JSON in `output.structured`.
+
+### 1. Install the Exa SDK
+
+```bash Python theme={null}
+pip install exa-py
+
+# Or, if using uv:
+uv add exa-py
+```
+
+```bash JavaScript theme={null}
+npm install exa-js
+```
+
+### 2. Set your API key
+
+> [tab] macOS/Linux
+>
+> ```bash theme={null}
+> export EXA_API_KEY="your-api-key"
+> ```
+
+> [tab] Windows
+>
+> ```powershell theme={null}
+> setx EXA_API_KEY "your-api-key"
+> ```
+
+### 3. Create a run
+
+```python Python theme={null}
+import json
+from exa_py import Exa
+
+exa = Exa()
+run = exa.agent.runs.create(
+    query="Find engineering leaders at AI infrastructure companies that raised a Series A or B in the last 6 months.",
+    output_schema={
+        "type": "object",
+        "properties": {
+            "people": {
+                "type": "array",
+                "maxItems": 10,
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "name": {"type": "string"},
+                        "job_title": {"type": "string"},
+                        "linkedin_url": {"type": "string", "format": "uri"},
+                    },
+                    "required": ["name", "job_title", "linkedin_url"],
+                },
+            }
+        },
+        "required": ["people"],
+    },
+    effort="auto",
+)
+
+print(json.dumps(run.model_dump(), indent=2))
+```
+
+```javascript JavaScript theme={null}
+import Exa from "exa-js";
+
+const exa = new Exa();
+const run = await exa.agent.runs.create({
+  query:
+    "Find engineering leaders at AI infrastructure companies that raised a Series A or B in the last 6 months.",
+  outputSchema: {
+    type: "object",
+    properties: {
+      people: {
+        type: "array",
+        maxItems: 10,
+        items: {
+          type: "object",
+          properties: {
+            name: { type: "string" },
+            job_title: { type: "string" },
+            linkedin_url: { type: "string", format: "uri" }
+          },
+          required: ["name", "job_title", "linkedin_url"]
+        }
+      }
+    },
+    required: ["people"]
+  },
+  effort: "auto"
+});
+
+console.log(JSON.stringify(run, null, 2));
+```
+
+```bash cURL theme={null}
+curl -s -X POST "https://api.exa.ai/agent/runs" \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer $EXA_API_KEY" \
+  -d '{
+    "query": "Find engineering leaders at AI infrastructure companies that raised a Series A or B in the last 6 months.",
+    "effort": "auto",
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "people": {
+          "type": "array",
+          "maxItems": 10,
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": { "type": "string" },
+              "job_title": { "type": "string" },
+              "linkedin_url": { "type": "string", "format": "uri" }
+            },
+            "required": ["name", "job_title", "linkedin_url"]
+          }
+        }
+      },
+      "required": ["people"]
+    }
+  }'
+```
+
+Add `Accept: text/event-stream` when creating a run to receive server-sent events as the run is queued, started, and completed. See [Stream events](#stream-events) for more details.
+
+### 4. Poll for completion
+
+If you do not stream events, save the returned `id` and poll the run until it reaches a terminal status.
+
+```python Python theme={null}
+import json
+from exa_py import Exa
+
+exa = Exa()
+run_id = "agent_run_01j..."
+run = exa.agent.runs.poll_until_finished(
+    run_id,
+    poll_interval=4000,
+)
+
+print(json.dumps(run.model_dump(), indent=2))
+```
+
+```javascript JavaScript theme={null}
+import Exa from "exa-js";
+
+const exa = new Exa();
+const runId = "agent_run_01j...";
+const run = await exa.agent.runs.pollUntilFinished(runId, {
+  pollInterval: 4000
+});
+
+console.log(JSON.stringify(run, null, 2));
+```
+
+```bash cURL theme={null}
+RUN_ID="agent_run_01j..."
+
+while true; do
+  RUN_JSON="$(curl -s "https://api.exa.ai/agent/runs/$RUN_ID" \
+    -H "Authorization: Bearer $EXA_API_KEY")"
+
+  STATUS="$(echo "$RUN_JSON" | python3 -c 'import json,sys; print(json.load(sys.stdin)["status"])')"
+  echo "status=$STATUS"
+
+  if [ "$STATUS" = "completed" ] || [ "$STATUS" = "failed" ] || [ "$STATUS" = "cancelled" ]; then
+    echo "$RUN_JSON"
+    break
+  fi
+
+  sleep 4
+done
+```
+
+Completed runs include:
+
+* `output.text`: a natural-language answer
+* `output.structured`: validated JSON when you provide `outputSchema`
+* `output.grounding`: citations for text or structured fields, when emitted
+* `costDollars`: the run's cost breakdown
+
+> [!NOTE]
+>
+> Exa Agent is also available through the OpenAI-compatible Responses API. Point
+> the OpenAI SDK at `https://api.exa.ai`, use `model: "exa-agent"`, and choose
+> synchronous, streaming, or background execution. See [OpenAI SDK
+> compatibility](https://exa.ai/docs/integrations/openai-sdk.md#agent-via-responses-api).
+
+## Verify and enrich a specific entity
+
+Beyond list building, use Exa Agent to inspect a single known entity, verify a claim against authoritative sources, and return structured enrichment. This example checks whether a company's official website has a publicly accessible pricing page, and enriches the result with pricing details when they are available. The schema requires only `domain` and `verdict`; everything else is optional enrichment.
+
+```python Python theme={null}
+import json
+from exa_py import Exa
+
+exa = Exa()
+run = exa.agent.runs.create(
+    query="Inspect the official website redbarnrobotics.com and determine whether it has a publicly accessible pricing or plans page. A dedicated pricing page counts as present even if it only says 'Contact sales'.",
+    system_prompt="Judge only the company specified in the query. Use present only when a public pricing or plans page is found. Use absent only after successfully inspecting the website and finding no such page. If the website is unreachable, blocked, fails to render, or cannot be inspected reliably, use cannot_verify. Never use absent when inspection failed. Use only the company's official website as evidence.",
+    effort="low",
+    output_schema={
+        "type": "object",
+        "additionalProperties": False,
+        "required": ["domain", "verdict"],
+        "properties": {
+            "domain": {"type": "string", "const": "redbarnrobotics.com"},
+            "verdict": {
+                "type": "string",
+                "enum": ["present", "absent", "cannot_verify"],
+            },
+            "pricing_page_url": {"type": ["string", "null"], "format": "uri"},
+            "displays_numeric_prices": {"type": ["boolean", "null"]},
+            "pricing_model": {
+                "type": ["string", "null"],
+                "enum": [
+                    "free",
+                    "subscription",
+                    "usage_based",
+                    "one_time",
+                    "custom_quote",
+                    "mixed",
+                    "other",
+                    None,
+                ],
+            },
+            "starting_price": {"type": ["number", "null"], "minimum": 0},
+            "currency": {
+                "type": ["string", "null"],
+                "description": "ISO 4217 code such as USD or EUR.",
+            },
+            "billing_period": {
+                "type": ["string", "null"],
+                "enum": [
+                    "monthly",
+                    "annual",
+                    "one_time",
+                    "usage_based",
+                    "variable",
+                    "other",
+                    None,
+                ],
+            },
+            "has_free_plan": {"type": ["boolean", "null"]},
+            "has_free_trial": {"type": ["boolean", "null"]},
+            "reasoning": {"type": ["string", "null"], "maxLength": 300},
+        },
+    },
+)
+run = exa.agent.runs.poll_until_finished(run.id)
+
+print(json.dumps(run.output.structured if run.output else None, indent=2))
+```
+
+```typescript TypeScript theme={null}
+import Exa from "exa-js";
+
+const exa = new Exa();
+const run = await exa.agent.runs.create({
+  query:
+    "Inspect the official website redbarnrobotics.com and determine whether it has a publicly accessible pricing or plans page. A dedicated pricing page counts as present even if it only says 'Contact sales'.",
+  systemPrompt:
+    "Judge only the company specified in the query. Use present only when a public pricing or plans page is found. Use absent only after successfully inspecting the website and finding no such page. If the website is unreachable, blocked, fails to render, or cannot be inspected reliably, use cannot_verify. Never use absent when inspection failed. Use only the company's official website as evidence.",
+  effort: "low",
+  outputSchema: {
+    type: "object",
+    additionalProperties: false,
+    required: ["domain", "verdict"],
+    properties: {
+      domain: { type: "string", const: "redbarnrobotics.com" },
+      verdict: {
+        type: "string",
+        enum: ["present", "absent", "cannot_verify"]
+      },
+      pricing_page_url: { type: ["string", "null"], format: "uri" },
+      displays_numeric_prices: { type: ["boolean", "null"] },
+      pricing_model: {
+        type: ["string", "null"],
+        enum: [
+          "free",
+          "subscription",
+          "usage_based",
+          "one_time",
+          "custom_quote",
+          "mixed",
+          "other",
+          null
+        ]
+      },
+      starting_price: { type: ["number", "null"], minimum: 0 },
+      currency: {
+        type: ["string", "null"],
+        description: "ISO 4217 code such as USD or EUR."
+      },
+      billing_period: {
+        type: ["string", "null"],
+        enum: [
+          "monthly",
+          "annual",
+          "one_time",
+          "usage_based",
+          "variable",
+          "other",
+          null
+        ]
+      },
+      has_free_plan: { type: ["boolean", "null"] },
+      has_free_trial: { type: ["boolean", "null"] },
+      reasoning: { type: ["string", "null"], maxLength: 300 }
+    }
+  }
+});
+const completedRun = await exa.agent.runs.pollUntilFinished(run.id);
+
+console.log(JSON.stringify(completedRun.output?.structured, null, 2));
+```
+
+```bash cURL theme={null}
+curl -s -X POST "https://api.exa.ai/agent/runs" \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer $EXA_API_KEY" \
+  -d '{
+    "query": "Inspect the official website redbarnrobotics.com and determine whether it has a publicly accessible pricing or plans page. A dedicated pricing page counts as present even if it only says '"'"'Contact sales'"'"'.",
+    "systemPrompt": "Judge only the company specified in the query. Use present only when a public pricing or plans page is found. Use absent only after successfully inspecting the website and finding no such page. If the website is unreachable, blocked, fails to render, or cannot be inspected reliably, use cannot_verify. Never use absent when inspection failed. Use only the company'"'"'s official website as evidence.",
+    "effort": "low",
+    "outputSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["domain", "verdict"],
+      "properties": {
+        "domain": { "type": "string", "const": "redbarnrobotics.com" },
+        "verdict": {
+          "type": "string",
+          "enum": ["present", "absent", "cannot_verify"]
+        },
+        "pricing_page_url": { "type": ["string", "null"], "format": "uri" },
+        "displays_numeric_prices": { "type": ["boolean", "null"] },
+        "pricing_model": {
+          "type": ["string", "null"],
+          "enum": ["free", "subscription", "usage_based", "one_time", "custom_quote", "mixed", "other", null]
+        },
+        "starting_price": { "type": ["number", "null"], "minimum": 0 },
+        "currency": {
+          "type": ["string", "null"],
+          "description": "ISO 4217 code such as USD or EUR."
+        },
+        "billing_period": {
+          "type": ["string", "null"],
+          "enum": ["monthly", "annual", "one_time", "usage_based", "variable", "other", null]
+        },
+        "has_free_plan": { "type": ["boolean", "null"] },
+        "has_free_trial": { "type": ["boolean", "null"] },
+        "reasoning": { "type": ["string", "null"], "maxLength": 300 }
+      }
+    }
+  }'
+```
+
+> [!NOTE]
+>
+> Schemas for verification workflows should account for uncertainty. Make
+> fields that may not be verifiable nullable and leave them out of `required`,
+> so the agent can return `null` instead of fabricating a value. The `verdict`
+> enum distinguishes a failed inspection (`cannot_verify`) from actual negative
+> evidence (`absent`): a site that could not be reached is not evidence that
+> the page does not exist.
+
+## Stream events
+
+Streaming keeps the create request open and sends Server-Sent Events (SSE) until the run completes. See [Event format](#event-format) for the event types and payloads.
+
+Set `stream=True` in Python, `stream: true` in JavaScript, or send `Accept: text/event-stream` over HTTP:
+
+```python Python theme={null}
+from exa_py import Exa
+
+exa = Exa()
+events = exa.agent.runs.create(
+    query="Find five recently launched developer tools for evaluating AI agents.",
+    stream=True,
+)
+
+for event in events:
+    print(event.event, event.data)
+```
+
+```javascript JavaScript theme={null}
+import Exa from "exa-js";
+
+const exa = new Exa();
+const events = await exa.agent.runs.create({
+  query: "Find five recently launched developer tools for evaluating AI agents.",
+  stream: true
+});
+
+for await (const event of events) {
+  console.log(event.event, event.data);
+}
+```
+
+```bash cURL theme={null}
+curl -N -X POST "https://api.exa.ai/agent/runs" \
+  -H "Content-Type: application/json" \
+  -H "Accept: text/event-stream" \
+  -H "Authorization: Bearer $EXA_API_KEY" \
+  -d '{
+    "query": "Find five recently launched developer tools for evaluating AI agents."
+  }'
+```
+
+### Event format
+
+Each SSE frame contains an event ID, event name, and JSON payload:
+
+```text theme={null}
+id: 1
+event: agent_run.created
+data: {"id":"agent_run_01j...","status":"queued","createdAt":"2026-05-07T21:21:52.051Z"}
+```
+
+The stream may also contain comment lines such as `: keep-alive`. SSE clients ignore comments automatically; custom parsers should do the same.
+
+### Event types
+
+| Event | `data` payload | How to use it |
+| - | - | - |
+| `agent_run.created` | `{ id, status: "queued", createdAt }` | Save the run ID as soon as the request is accepted. |
+| `agent_run.started` | `{ id, status: "running" }` | Mark the run as actively processing. |
+| `agent_run.completed` | The completed Agent run object | Read the final answer from `data.output.text` or `data.output.structured`, and citations from `data.output.grounding`. |
+| `agent_run.failed` | `{ id, status: "failed", error }` | Surface `error.code` and `error.message`; no completed output is available. |
+| `agent_run.cancelled` | `{ id, status: "cancelled", ... }` | Stop consuming the stream and handle the run as cancelled. |
+
+Events associated with the same research step include a `callId`. It corresponds to `item.call_id` in tool progress events. Use it to group search traces, sources, and tool progress. Some search-trace descriptions are generated asynchronously and can arrive after the source or tool event they describe, so do not correlate them by arrival order alone.
+
+Treat `agent_run.source.added` as a live preview rather than a complete citation list. The terminal run's `output.grounding` is the authoritative grounding output.
+
+### Replay stored events
+
+For non-ZDR runs, [`GET /agent/runs/{id}/events`](https://exa.ai/docs/reference/agent-api/list-run-events) returns stored events as paginated JSON. In the SDKs, call `agent.runs.events.list` and pass the previous page's `next_cursor` (Python) or `nextCursor` (JavaScript) as `cursor` while `has_more` or `hasMore` is true. Over HTTP, send `Accept: text/event-stream` to replay the stored events as SSE, and `Last-Event-ID` to skip events your client has already processed:
+
+```python Python theme={null}
+from exa_py import Exa
+
+exa = Exa()
+page = exa.agent.runs.events.list(
+    "agent_run_01j...",
+    limit=100,
+)
+
+for event in page.data:
+    print(event.id, event.event, event.data)
+```
+
+```javascript JavaScript theme={null}
+import Exa from "exa-js";
+
+const exa = new Exa();
+const page = await exa.agent.runs.events.list("agent_run_01j...", {
+  limit: 100
+});
+
+for (const event of page.data) {
+  console.log(event.id, event.event, event.data);
+}
+```
+
+```bash cURL theme={null}
+curl -N "https://api.exa.ai/agent/runs/agent_run_01j.../events" \
+  -H "Accept: text/event-stream" \
+  -H "Last-Event-ID: 12" \
+  -H "Authorization: Bearer $EXA_API_KEY"
+```
+
+The replay endpoint sends the events stored at request time and then closes; it does not continue following a running run. ZDR runs do not retain events and cannot be replayed.
+
+For forward compatibility, ignore event names your application does not recognize and continue until a terminal event arrives.
+
+## Return structured JSON
+
+Use `outputSchema` to return schema-validated JSON in `output.structured`.
+
+`outputSchema` supports the [JSON Schema specification](https://json-schema.org/).
+
+Runs with a schema that no output can satisfy fail fast with a `400` `INVALID_OUTPUT_SCHEMA` error. For example, a root object with `additionalProperties: false` whose `required` list names a property missing from its `properties`.
+
+To request contact information, describe the desired contact fields in `outputSchema`. Use standard JSON Schema shapes such as `{ "type": "string", "format": "email" }` for email addresses, `{ "type": "string", "format": "phone" }` for phone numbers, and `{ "type": "string", "format": "uri" }` for URLs. Bound list sizes with `maxItems` when possible so the maximum contact-enrichment cost is predictable.
+
+```python Python theme={null}
+import json
+from exa_py import Exa
+
+exa = Exa()
+run = exa.agent.runs.create(
+    query="Find AI infrastructure companies that raised a Series A or B in the last 6 months.",
+    effort="auto",
+    output_schema={
+        "type": "object",
+        "properties": {
+            "companies": {
+                === https://docs.linkup.so/llms.txt
+# Linkup API Documentation
+
+- [Introduction](https://docs.linkup.so/pages/documentation/get-started/introduction.md): The production-grade web search API for AI.
+- [Quickstart](https://docs.linkup.so/pages/documentation/get-started/quickstart.md): Integrate with Linkup in 5 minutes
+- [For AI agents](https://docs.linkup.so/pages/documentation/get-started/for-agents.md): Download the Linkup knowledge pack for agents: what you can build, which API to call, and how to write optimized queries and workflows.
+- [Search overview](https://docs.linkup.so/pages/documentation/endpoints/search/overview.md): Agentic web search with four depths and three output types: sources and snippets, sourced answers, or structured JSON.
+- [Search best practices](https://docs.linkup.so/pages/documentation/endpoints/search/best-practices.md): Depth selection, per-depth query patterns, source filtering, and schema design for /search.
+- [Search for AI agents](https://docs.linkup.so/pages/documentation/endpoints/search/for-agents.md): Self-contained /search integration prompt for coding agents (Cursor, Claude Code, etc.) and tool-using LLMs.
+- [Fetch overview](https://docs.linkup.so/pages/documentation/endpoints/fetch/overview.md): Real-time page content extractor. Clean, LLM-ready markdown from any public URL — HTML or PDF — with optional typed JSON from the same page.
+- [Fetch best practices](https://docs.linkup.so/pages/documentation/endpoints/fetch/best-practices.md): Retrieval modes, JavaScript rendering, structured JSON from a known URL, pairing /fetch with /search, and operational constraints.
+- [Fetch for AI agents](https://docs.linkup.so/pages/documentation/endpoints/fetch/for-agents.md): Self-contained /fetch integration prompt for coding agents and tool-using LLMs that need full page content or typed JSON from a known URL.
+- [Research overview](https://docs.linkup.so/pages/documentation/endpoints/research/overview.md): Research agent that navigates the web to produce sourced answers, from precise factual claims to multi-section reports.
+- [Research best practices](https://docs.linkup.so/pages/documentation/endpoints/research/best-practices.md): Mode and reasoning-depth selection, question phrasing, polling, and failure handling for /research.
+- [Research for AI agents](https://docs.linkup.so/pages/documentation/endpoints/research/for-agents.md): Self-contained /research integration prompt for coding agents and tool-using LLMs that need multi-step web research.
+- [Tasks overview](https://docs.linkup.so/pages/documentation/endpoints/tasks/overview.md): Asynchronous batch wrapper around /search, /fetch, and /research.
+- [Tasks best practices](https://docs.linkup.so/pages/documentation/endpoints/tasks/best-practices.md): When to use /tasks, batch sizing, polling strategy, error handling, and cost considerations.
+- [Tasks for AI agents](https://docs.linkup.so/pages/documentation/endpoints/tasks/for-agents.md): Self-contained /tasks integration prompt for coding agents that need to run Linkup searches asynchronously in batch.
+- [Extract overview](https://docs.linkup.so/pages/documentation/endpoints/extract/overview.md): Closed-beta agent that turns a web page into structured rows of data, delivered as a downloadable NDJSON file.
+- [Extract best practices](https://docs.linkup.so/pages/documentation/endpoints/extract/best-practices.md): Query phrasing, schema design, URL verification, polling, and failure handling for /extract.
+- [Extract for AI agents](https://docs.linkup.so/pages/documentation/endpoints/extract/for-agents.md): Self-contained /extract integration prompt for coding agents that need structured data extraction from the web (closed beta).
+- [Training platform overview](https://docs.linkup.so/pages/documentation/training-platform/overview.md): Web search built for model training: up to 1M QPS at $0.25 CPM, billed by the hour, with results that do not leak the answer or drift between runs.
+- [Rewind](https://docs.linkup.so/pages/documentation/training-platform/rewind.md): Query the web as it was on a given date. Nothing published after that date shows up.
+- [Pause](https://docs.linkup.so/pages/documentation/training-platform/pause.md): Query a pinned, stable version of the web. Same query, same results, for the whole length of your training and eval runs.
+- [Play](https://docs.linkup.so/pages/documentation/training-platform/play.md): Query the current Linkup index from training pipelines. On hold.
+- [Pricing](https://docs.linkup.so/pages/documentation/platform/pricing.md): How the Linkup API pricing system works
+- [Authentication](https://docs.linkup.so/pages/documentation/platform/authentication.md): Authenticate with the Linkup API
+- [x402 Payment Protocol](https://docs.linkup.so/pages/documentation/platform/x402.md): Pay per request with USDC on Base. No account needed.
+- [Licensed and primary sources](https://docs.linkup.so/pages/documentation/platform/premium-sources.md): What Linkup searches: its own web index, licensed AFP news wire, official registries and filings through domain filters and Fetch, and custom sources on enterprise plans.
+- [Errors](https://docs.linkup.so/pages/documentation/platform/errors.md): Linkup API errors and how to handle them
+- [Rate Limits](https://docs.linkup.so/pages/documentation/platform/rate-limits.md): Default 10 queries per second per organization on Search and Fetch, and 5 QPS on Rewind. The Training platform scales to 1M QPS for RL rollouts and evals.
+- [Migrating from SerpAPI](https://docs.linkup.so/pages/documentation/tutorials/migrating-from-serpapi.md): Guide for switching from SerpAPI to Linkup
+- [Migrating from Tavily](https://docs.linkup.so/pages/documentation/tutorials/migrating-from-tavily.md): Guide for switching from Tavily Search and Extract to Linkup Search and Fetch
+- [Migrating from Exa](https://docs.linkup.so/pages/documentation/tutorials/migrating-from-exa.md): Guide for switching from Exa Search, Contents, and Answer to Linkup Search and Fetch
+- [Structured Output Guide](https://docs.linkup.so/pages/documentation/tutorials/structured-output-guide.md): How to take advantage of Structured Outputs
+- [Source Filtering](https://docs.linkup.so/pages/documentation/tutorials/filtering.md): How to filter your search on sources.
+- [Find LinkedIn Profiles](https://docs.linkup.so/pages/documentation/tutorials/linkedin-profile.md): A practical guide to quickly locate official LinkedIn home‑page URLs for companies or people
+- [Signup Radar ](https://docs.linkup.so/pages/documentation/tutorials/signup-radar.md): Building a signup radar to get to know your new users
+- [Company Intelligence Engine](https://docs.linkup.so/pages/documentation/tutorials/company-intelligence/company-intelligence.md): Build a real-time company research system using the Linkup API.
+- [Peers Finder](https://docs.linkup.so/pages/documentation/tutorials/peers-finder/peers-finder.md): Learn how to find comparable companies using the Linkup API with Google Sheets
+- [Company Descriptions Generator](https://docs.linkup.so/pages/documentation/tutorials/company-descriptions.md): Building a tool to generate rich company descriptions using Linkup API
+- [Automating Lead Qualification](https://docs.linkup.so/pages/documentation/tutorials/company-data-enrichment.md): Learn how to automatically research and score your leads using Linkup AI to prioritize high-value prospects
+- [Meeting Prep](https://docs.linkup.so/pages/documentation/tutorials/meeting-prep/meeting-prep.md): Build a meeting prep agent using Linkup inside Xpander
+- [Frequently Asked Questions](https://docs.linkup.so/pages/faq/faq.md)
+- [Typescript SDK](https://docs.linkup.so/pages/sdk/js/js.md): How to use Linkup Javascript SDK natively in your apps.
+- [Python SDK](https://docs.linkup.so/pages/sdk/python/python.md): How to use Linkup Python SDK natively in your apps.
+- [OpenAI SDK](https://docs.linkup.so/pages/sdk/open-ai/open-ai.md): How to use OpenAI SDK natively in your apps.
+- [CLI](https://docs.linkup.so/pages/sdk/cli/cli.md): How to use the Linkup CLI from your terminal and scripts.
+- [/search](https://docs.linkup.so/pages/documentation/endpoints/search/reference.md): The `/search` endpoint allows you to retrieve web content.
+- [/fetch](https://docs.linkup.so/pages/documentation/endpoints/fetch/reference.md): The `/fetch` endpoint allows you to fetch a single webpage from a given URL.
+- [/research](https://docs.linkup.so/pages/documentation/endpoints/research/post.md): The `POST /research` method creates an asynchronous research task which can perform a comprehensive web research.
+- [/research](https://docs.linkup.so/pages/documentation/endpoints/research/list.md): The `GET /research` method, without research task identifier, lists all created research tasks for the authenticated organization, with pagination.
+- [/research/:id](https://docs.linkup.so/pages/documentation/endpoints/research/get.md): The `GET /research/:id` method, with research task identifier, retrieves a specific research task information.
+- [/tasks](https://docs.linkup.so/pages/documentation/endpoints/tasks/post.md): The `/tasks` endpoint allows you to run Linkup's `/search`, `/fetch`, and `/research` calls in batch and asynchronously.
+- [/tasks](https://docs.linkup.so/pages/documentation/endpoints/tasks/list.md): The `GET /tasks` method, without a task identifier, lists all created tasks for the authenticated organization, with pagination.
+- [/tasks/:id](https://docs.linkup.so/pages/documentation/endpoints/tasks/get.md): The `GET /tasks/:id` method, with task identifier, retrieves a specific task information.
+- [/extract](https://docs.linkup.so/pages/documentation/endpoints/extract/post.md): [BETA] The `POST /extract` method creates an asynchronous extract task.
+- [/extract](https://docs.linkup.so/pages/documentation/endpoints/extract/list.md): [BETA] The `GET /extract` method, without extract task identifier, lists all created extract tasks for the authenticated organization, with pagination.
+- [/extract/:id](https://docs.linkup.so/pages/documentation/endpoints/extract/get.md): [BETA] The `GET /extract/:id` method, with extract task identifier, retrieves a specific extract task information.
+- [/rewind/search](https://docs.linkup.so/pages/documentation/endpoints/rewind/search.md): [BETA] The `/rewind/search` endpoint searches the web as it was by the end of a given UTC day.
+- [/rewind/fetch](https://docs.linkup.so/pages/documentation/endpoints/rewind/fetch.md): [BETA] The `/rewind/fetch` endpoint returns a page as it was by the end of a given UTC day.
+- [/credits/balance](https://docs.linkup.so/pages/documentation/endpoints/account/balance.md): The `/credits/balance` endpoint allows you to retrieve your current credits balance.
+- [Integrations](https://docs.linkup.so/pages/integrations/integrations.md): How to integrate Linkup in your application.
+- [Linkup MCP Server](https://docs.linkup.so/pages/integrations/mcp/mcp.md): Linkup MCP Server allows you to use the Linkup API in your MCP clients.
+- [Linkup Skills](https://docs.linkup.so/pages/integrations/linkup-skill.md): Reusable knowledge modules that teach AI agents how to use Linkup effectively
+- [Linkup + OpenClaw](https://docs.linkup.so/pages/integrations/openclaw/openclaw.md): Integrate Linkup with OpenClaw to give your self-hosted agent real-time web search via the clawhub skill registry
+- [Vercel AI SDK](https://docs.linkup.so/pages/integrations/vercel-ai-sdk.md): How to use Linkup with the Vercel AI SDK
+- [Langchain](https://docs.linkup.so/pages/integrations/langchain.md): How to use Linkup with our Langchain SDK
+- [Add web search to a LangChain agent](https://docs.linkup.so/pages/integrations/langchain-agent.md): How to add Linkup web search to a LangChain agent with the langchain-linkup tool
+- [LangGraph web search and full-page fetch](https://docs.linkup.so/pages/integrations/langgraph-search-fetch.md): Use one Linkup API and Python SDK in LangGraph for web search, arbitrary URL fetching up to 20 MB HTML or 100 MB PDFs, and typed JSON extraction.
+- [CrewAI](https://docs.linkup.so/pages/integrations/crewai.md): Use Linkup as a web search tool with CrewAI multi-agent systems
+- [LlamaIndex](https://docs.linkup.so/pages/integrations/llama-index.md): How to use Linkup in LlamaIndex
+- [Huggingface](https://docs.linkup.so/pages/integrations/huggingface.md): How to use Linkup with Huggingface
+- [Agno](https://docs.linkup.so/pages/integrations/agno/agno.md): How to use Linkup with Agno
+- [Composio](https://docs.linkup.so/pages/integrations/composio/composio.md): How to use Linkup in Composio
+- [Keywords AI](https://docs.linkup.so/pages/integrations/keywordsai.md): How to use Keywords AI with Linkup to call 300+ LLMs and get LLM observability
+- [Chainlit Chatbot](https://docs.linkup.so/pages/integrations/chatbot/build-your-chatbot.md): Connect your Chainlit chatbot to the internet with Linkup
+- [SurfSense](https://docs.linkup.so/pages/integrations/surfsense/surfsense.md): How to use Linkup with SurfSense
+- [FriendliAI](https://docs.linkup.so/pages/integrations/friendliai/friendliai.md): Use Linkup as a web search tool for LLMs served by FriendliAI
+- [Cerebras](https://docs.linkup.so/pages/integrations/cerebras.md): Use Linkup as a real-time web search tool for models served on Cerebras' ultra-fast inference platform
+- [Baseten](https://docs.linkup.so/pages/integrations/baseten/baseten.md): Use Linkup as a real-time web search tool for models served on Baseten's serverless inference platform
+- [SambaNova](https://docs.linkup.so/pages/integrations/sambanova/sambanova.md): Use Linkup as a real-time web search tool for models served on SambaCloud's high-speed inference platform
+- [Clay](https://docs.linkup.so/pages/integrations/clay/clay.md): Enrich Companies in Clay using Linkup Web Search
+- [Cargo](https://docs.linkup.so/pages/integrations/cargo/cargo.md): Search the web and enrich records in Cargo with Linkup
+- [Softr](https://docs.linkup.so/pages/integrations/softr/softr.md): Add web search and page fetch to Softr workflows
+- [Zapier](https://docs.linkup.so/pages/integrations/zapier/zapier.md): Integrate Linkup in Zapier to augment your workflows
+- [Make](https://docs.linkup.so/pages/integrations/make/make.md): How to connect Make to web search
+- [n8n](https://docs.linkup.so/pages/integrations/n8n/n8n.md): Use the official Linkup node in n8n
+- [Web search in an n8n AI agent](https://docs.linkup.so/pages/integrations/n8n/n8n-ai-agent.md): How to give an n8n AI Agent web search with the Linkup node or an HTTP Request tool
+- [Windmill](https://docs.linkup.so/pages/integrations/windmill/windmill.md): Add Linkup web search, page fetching, and research to Windmill workflows and AI agents
+- [Dify](https://docs.linkup.so/pages/integrations/dify/dify.md): Integrate Linkup with Dify to enhance your AI workflows
+- [Pipedream](https://docs.linkup.so/pages/integrations/pipedream/pipedream.md): How to use Linkup in Pipedream
+- [Xpander](https://docs.linkup.so/pages/integrations/xpander/xpander.md): Integrate Linkup with Xpander to enhance your AI workflows
+- [Linkup + Claude](https://docs.linkup.so/pages/integrations/linkup-claude.md): Use Claude's function calling capabilities to integrate with Linkup
+- [Linkup + OpenAI](https://docs.linkup.so/pages/integrations/linkup-openai.md): Use OpenAI's function calling capabilities to integrate with Linkup
+- [Linkup + Mistral](https://docs.linkup.so/pages/integrations/linkup-mistral.md): Use Mistral AI's function calling capabilities to integrate with Linkup
+- [Lovable](https://docs.linkup.so/pages/integrations/lovable/lovable.md): How to use Linkup with Lovable
+- [Google Sheet](https://docs.linkup.so/pages/integrations/google-sheet/google-sheet.md): How to use Linkup in Google Sheet
+- [Rewind on the public API](https://docs.linkup.so/pages/changelog/rewind-endpoint.md): _Released: December 2026_
+- [10 results by default](https://docs.linkup.so/pages/changelog/default-max-results.md): _Effective: December 1, 2026_
+- [Dynamic snippets](https://docs.linkup.so/pages/changelog/dynamic-snippets.md): _Released: November 2026_
+- [Weather answers in Search](https://docs.linkup.so/pages/changelog/weather-answers.md): _Released: November 2026_
+- [AFP Premium Source](https://docs.linkup.so/pages/changelog/afp.md): _Released: November 2026_
+- [Linkup Flash (Alpha)](https://docs.linkup.so/pages/changelog/flash-depth.md): _Released: September 2026_
+- [Fetch structured output](https://docs.linkup.so/pages/changelog/fetch-structured-output.md): _Released: August 2026_
+- [Fetch Pro mode](https://docs.linkup.so/pages/changelog/fetch-pro-mode.md): _Released: August 2026_
+- [Extract Endpoint](https://docs.linkup.so/pages/changelog/extract-endpoint.md): _Released: June 2026 (closed beta)_
+- [Linkup CLI](https://docs.linkup.so/pages/changelog/cli.md): _Released: June 2026_
+- [USD Pricing](https://docs.linkup.so/pages/changelog/usd-pricing.md): _Released: May 2026_
+- [Research Endpoint](https://docs.linkup.so/pages/changelog/research-endpoint.md): _Released: May 2026_
+- [Tasks Endpoint](https://docs.linkup.so/pages/changelog/tasks-endpoint.md): _Released: April 2026_
+- [x402 Payment Protocol](https://docs.linkup.so/pages/changelog/x402.md): _Released: March 2026_
+- [Fast Depth](https://docs.linkup.so/pages/changelog/fast-depth.md): _Released: February 2026_
+- [maxResults parameter](https://docs.linkup.so/pages/changelog/max-results.md): _Released: November 14, 2025_
+- [Fetch Endpoint](https://docs.linkup.so/pages/changelog/fetch-endpoint.md): _Released: September 12, 2025_
+- [URL Filtering](https://docs.linkup.so/pages/changelog/urlfiltering.md): _Released: jun 20, 2025_
+- [Dates Filtering](https://docs.linkup.so/pages/changelog/datefiltering.md): _Released: March 19, 2024_
+- [Adding Images](https://docs.linkup.so/pages/changelog/addingimages.md): _Released: January 07, 2025_
+- [Overview](https://docs.linkup.so/pages/security-and-privacy/overview.md): Security and privacy documentation for security reviews: certifications, data processing model, and available controls.
+- [Data processing and privacy](https://docs.linkup.so/pages/security-and-privacy/data-processing-privacy.md): Default query processing regions, GDPR scope for customer data, ZDR, and enterprise processing controls.
+- [EU data residency, GDPR and ZDR](https://docs.linkup.so/pages/security-and-privacy/eu-data-residency.md): Where Linkup processes queries, how to guarantee EU processing, GDPR and the online DPA, zero data retention on the Enterprise plan, and the certifications security reviews ask for.
+- [Security and compliance](https://docs.linkup.so/pages/security-and-privacy/security-compliance.md): Security controls, certifications, encryption, access management, and vulnerability practices.
+- [Content safety and index controls](https://docs.linkup.so/pages/security-and-privacy/content-safety-index-controls.md): Default content filtering categories, quality scoring, ethical crawling, and enterprise index configuration options.
+- [Frequently Asked Questions](https://docs.linkup.so/pages/security-and-privacy/faq.md): Common security and privacy questions for security and compliance reviews.
+
+## OpenAPI Specs
+
+- [openapi](https://api.linkup.so/v1/openapi.json)
+
+## Optional
+
+- [Playground](https://app.linkup.so/playground)
+- [Discord](https://discord.com/invite/9q9mCYJa86)
+- [Talk to us](https://calendar.app.google/zNUZz7RxgMMk9pKW7)
+
+
+This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.
+[200 text/plain; charset=utf-8]

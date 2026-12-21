@@ -1,0 +1,847 @@
+=== pages/documentation/endpoints/search/best-practices
+# Search best practices
+
+> Depth selection, per-depth query patterns, source filtering, and schema design for /search.
+
+This page covers how to pick a depth, how to phrase queries for each of
+`"flash"`, `"fast"`, `"standard"`, and `"deep"`, how to choose an output type, and how to
+apply source and date filtering on the **Search** endpoint.
+
+## Choosing depth
+
+The `depth` parameter controls if / how agentic search is used within the search.
+
+| Use case | Recommended setting |
+| - | - |
+| Lowest latency | `"flash"` (alpha) |
+| Keyword-style lookup at \~1s, higher-quality one-shot | `"fast"` |
+| Instruction-based retrieval comparable to one or a few Google searches | `"standard"` |
+| Breadth across adjacent keywords (news, research) | `"standard"` with explicit "run several searches with adjacent keywords" |
+| Scrape one URL provided in the query and run a search | `"standard"` |
+| Scrape several known URLs and run several searches | `"deep"` |
+| Find a URL, then scrape it | `"deep"` |
+
+Rule of thumb: lowest latency → alpha `"flash"`; keyword lookup at \~1s →
+`"fast"`; if one or a few parallel Google searches would answer the question →
+`"standard"`; if a human would open multiple tabs or follow leads → `"deep"`.
+
+> [!TIP]
+>
+> `"standard"` and `"deep"` can scrape URLs provided in the query. `"standard"`
+> accepts one URL; `"deep"` accepts several and scrapes them with JavaScript
+> rendering.
+
+## Per-depth guidance
+
+> [tab] flash (Alpha)
+>
+> > [!NOTE]
+> >
+> > `"flash"` (Alpha) is the lowest-latency mode. It is keyword-only and
+> > bypasses the LLM entirely.
+> >
+> > It returns results in under 200 ms.
+>
+> ### Behaviour
+>
+> * Single-pass retrieval against our index. No LLM involvement.
+> * No query interpretation, no evaluation.
+> * The query string is passed to the index as written. For time-sensitive queries, Linkup adds the current date.
+> * No in-query URL scraping, no sub-searches, no iteration.
+>
+> ### When to use it
+>
+> * Conversational AI use cases where latency is critical.
+> * High-volume pipelines.
+> * Lookups for one specific piece of information.
+>
+> ### When not to use it
+>
+> * Anything that requires reading a page (use `"standard"` for one URL,
+>   `"deep"` for several).
+> * Any query whose intent depends on instruction parsing, ordering, or
+>   multi-step retrieval — `"flash"` will treat the instructions as keywords.
+>
+> ### Query shape
+>
+> Keep queries short and keyword-shaped:
+>
+> ```text theme={"system"}
+> NVIDIA Q4 2024 revenue
+> ```
+>
+> ```text theme={"system"}
+> Latest EU AI Act guidance
+> ```
+
+> [tab] fast
+>
+> > [!NOTE]
+> >
+> > `"fast"` is keyword-only and bypasses the LLM entirely.
+> >
+> > It returns
+> > higher-quality one-shot results in about a second.
+> > For the tightest latency budget, use `"flash"`.
+>
+> ### Behaviour
+>
+> * Single-pass, keyword-like search with no LLM involvement.
+> * No query interpretation, no evaluation.
+> * The query string is passed to the index as written. For time-sensitive queries, Linkup adds the current date.
+> * No in-query URL scraping, no sub-searches, no iteration.
+>
+> ### When to use it
+>
+> * Conversational AI use cases where \~1s is acceptable and ranking quality matters.
+> * High-volume pipelines that do not need agentic planning.
+> * Lookups for one specific piece of information.
+>
+> ### When not to use it
+>
+> * Anything that requires reading a page (use `"standard"` for one URL,
+>   `"deep"` for several).
+> * Any query whose intent depends on instruction parsing, ordering, or
+>   multi-step retrieval — `"fast"` will treat the instructions as keywords.
+> * A latency budget under 200 ms — use `"flash"` instead.
+>
+> ### Query shape
+>
+> Keep queries short and keyword-shaped:
+>
+> ```text theme={"system"}
+> NVIDIA Q4 2024 revenue
+> ```
+>
+> ```text theme={"system"}
+> Current EUR/USD exchange rate
+> ```
+
+> [tab] standard
+>
+> > [!NOTE]
+> >
+> > `"standard"` runs a single iteration of agentic search.
+> >
+> > The agent
+> > interprets the query, can split it into parallel sub-searches when
+> > appropriate, and can scrape one URL provided in the query string.
+> >
+> > Outputs from one iteration are not reused in another (an extracted
+> > URL cannot be passed back into a follow-up step within the same
+> > call).
+> >
+> > Latency is approximately 1–3 seconds.
+>
+> ### When to use it
+>
+> * Queries answerable by one well-targeted search.
+> * Breadth across adjacent keywords for research and news, with an
+>   explicit instruction such as "run several searches with adjacent
+>   keywords".
+> * A single known URL that needs to be combined with a search.
+> * High-volume or low-latency use cases where the answer is likely
+>   found in one pass.
+>
+> ### Adjacent searches for breadth
+>
+> `"standard"` can run multiple searches in parallel within a single call.
+> The agent fans out automatically when a query implies it, but stating
+> the dimensions explicitly gives the caller direct control over
+> coverage.
+>
+> | Use case | Prompt |
+> | - | - |
+> | Company research | Build a profile on `{company}`. Run several searches to map (i) its products, (ii) its team, and (iii) its business model. |
+> | News | Find recent news about OpenAI. Run several searches with adjacent keywords. |
+> | Trends | What are people saying about AI agents on Twitter and Reddit? Run several searches. |
+>
+> For coverage-style workloads (news, trends), bare adjacent-search
+> prompts are enough; the agent picks the angles. For workloads where
+> specific dimensions matter (company research, competitive analysis),
+> naming the dimensions in the prompt produces more reliable coverage.
+>
+> ### In-query URL scraping (one URL per call)
+>
+> `"standard"` can scrape one URL provided in the query. A combined
+> search-and-scrape call:
+>
+> ```text theme={"system"}
+> Scrape the website linkup.so.
+> Also run a search to find articles, news, and posts mentioning linkup.so clients.
+> Based on the content from the website and from the search,
+> return a list of clients that use Linkup, with the source for each.
+> ```
+>
+> For workloads with several known URLs and adjacent searches, several
+> `"standard"` calls or one `"deep"` call works best.
+
+> [tab] deep
+>
+> > [!NOTE]
+> >
+> > `"deep"` runs several iterations of agentic search.
+> >
+> > It supports sequential
+> > instructions, where outputs from one step are used in the next (for
+> > example, search first, then scrape a discovered URL).
+> >
+> > Latency is
+> > approximately 5–30 seconds.
+>
+> ### When to use it
+>
+> * Sequential work where uterior steps depends on the first (locate a
+>   URL, then read it; find a list of pages, then scrape each).
+> * Queries that explicitly require multiple searches and multiple
+>   scrapes.
+> * Cases where information is not reliably found in a single pass.
+> * Workloads where the requirements are undetermined and reliability
+>   matters more than latency.
+>
+> ### Sequential ordering
+>
+> Use instruction-style prompts. `"deep"` follows ordering literally, so
+> name the steps:
+>
+> ```text theme={"system"}
+> First find Datadog's pricing page URL.
+> Then scrape that URL.
+> Then return plan names, per-host prices, and included features as JSON.
+> ```
+>
+> For chained URL discovery (a common LinkedIn-style two-step pattern):
+>
+> ```text theme={"system"}
+> First find LinkedIn posts on context engineering.
+> Then, for each URL, extract the LinkedIn comments.
+> ```
+>
+> Compound prompts that decompose the work and assign a role to the
+> agent also work well in `"deep"`:
+>
+> ```text theme={"system"}
+> Your role is to map a company's value proposition from its website.
+>
+> Inputs: {company_name}, {company_website}.
+>
+> - First, find and scrape the homepage and primary product pages.
+> - From each page, extract: headline claims, customer benefits,
+>   differentiator language, and CTAs.
+> - Then, synthesize the extracted data into a summary of the value
+>   proposition.
+> - Avoid vague marketing fluff. Focus on concrete external value claims.
+> ```
+>
+> ### In-query URL scraping (chained scrapes)
+>
+> `"deep"` can scrape multiple URLs in a single call, including URLs
+> discovered during earlier iterations. This is essential for:
+>
+> * Detailed answers that rely on full pages rather than search snippets.
+> * Returning a list of precise items found on a page (product
+>   characteristics, PDF links, downstream URLs).
+> * Tasks requiring prices, images, or specifications that only appear
+>   on the source page.
+
+***
+
+## Chain with Fetch
+
+An alternative to in-query URL scraping: use **Search** to find candidate
+URLs, then call [**Fetch**](https://docs.linkup.so/pages/documentation/endpoints/fetch/overview.md)
+on the most relevant ones. This gives the caller direct control over which
+pages get scraped and how their content is processed downstream.
+
+```python python theme={"system"}
+search = client.search(query="Datadog pricing tiers", depth="standard", output_type="searchResults")
+for r in search.results[:3]:
+    page = client.fetch(url=r.url, render_js=True)
+    # process page yourself
+```
+
+```js js theme={"system"}
+const search = await client.search({
+  query: 'Datadog pricing tiers',
+  depth: 'standard',
+  outputType: 'searchResults',
+});
+for (const r of search.results.slice(0, 3)) {
+  const page = await client.fetch({ url: r.url, renderJs: true });
+  // process page yourself
+}
+```
+
+***
+
+## Prompting best practice
+
+`"standard"` and `"deep"` mode use [agentic search](https://docs.linkup.so/pages/documentation/endpoints/search/overview.md#agentic-search-standard-
+=== pages/documentation/endpoints/fetch/best-practices
+# Fetch best practices
+
+> Retrieval modes, JavaScript rendering, structured JSON from a known URL, pairing /fetch with /search, and operational constraints.
+
+This page covers when to use the `"pro"` mode, when to render JavaScript,
+when to extract raw HTML or image URLs, when to ask **Fetch** for typed JSON,
+and how to pair **Fetch** with
+[**Search**](https://docs.linkup.so/pages/documentation/endpoints/search/overview.md).
+
+## Choosing a retrieval mode
+
+Use `"standard"` for `mode` on regular pages. It is the default and the most
+cost-effective option.
+
+Use `"pro"` for `mode` on hard-to-retrieve pages. Pro fetch delivers
+significantly higher success rates on hard-to-retrieve pages. It has a higher
+per-call cost.
+
+`mode` and `renderJs` are independent. Choose `mode` based on how difficult
+the page is to access, and choose `renderJs` based on whether the page needs
+JavaScript to display its content.
+
+```json theme={"system"}
+{
+  "url": "https://example.com/hard-to-retrieve-page",
+  "mode": "pro",
+  "renderJs": false
+}
+```
+
+## When to render JavaScript
+
+Many modern sites load content via JavaScript. Within an agentic pipeline,
+setting `renderJs` to `true` is the safer default: it ensures the full content
+of the page is extracted and provided to the agent.
+
+Setting `renderJs` to `false` is appropriate when targeting a known set of
+static pages, once the specific site has been confirmed to return full content
+without JavaScript rendering. The default is `false` and the no-JS rate is
+cheaper (\$0.001 vs \$0.005 per call).
+
+Indicators that `renderJs` should be `true`:
+
+* The returned markdown is substantially shorter than the live page.
+* The output contains repeated boilerplate such as "Loading..." or "JavaScript is required".
+* Sections visible in a browser are missing entirely from the returned markdown.
+
+## Pairing with Search
+
+A common pattern uses **Search** to find candidate URLs and **Fetch** to
+retrieve them in full when the agent needs the entire page rather than the
+snippets returned by **Search**.
+
+```python theme={"system"}
+search_results = client.search(
+    query="Datadog pricing tiers and per-host costs",
+    depth="standard",
+    output_type="searchResults",
+)
+
+for result in search_results.results[:3]:
+    page = client.fetch(url=result.url, render_js=True)
+    # feed page.markdown into your LLM, or pass schema to get typed JSON in data
+```
+
+Selection of pages to fetch can be done:
+
+* agentic: ask the agent to fetch the most relevant pages based on the page snippets returned by **Search**.
+* programmatic: set `maxResults` in **Search** and fetch all URLs.
+
+## Working with raw HTML and images
+
+**Fetch** returns clean markdown by default. Two flags add adjacent
+representations of the same page when the markdown alone is insufficient.
+
+### `extractImages`
+
+Set `extractImages` to `true` to additionally return a list of image URLs found
+on the page (product photos, charts on a financial page, recipe images).
+Adds latency; enable only for workflows that consume image URLs.
+
+### `includeRawHtml`
+
+Set `includeRawHtml` to `true` for:
+
+* workflows that need to operate on the full page HTML;
+* pages whose structure (complex tables, embedded widgets) is erased during markdown conversion.
+
+Both flags default to `false` and can be combined with `renderJs` set to `true`.
+They are independent of `schema`.
+
+## Structured output
+
+Use `schema` when you already have a URL and want typed JSON from **this
+page**. Default **Fetch** stays markdown-only; `schema` is the switch that
+adds `data`.
+
+Put the shape and per-field meaning in the schema. Field `description`s tell
+the model what to look for. `schema` without `instructions` is valid.
+
+Use `instructions` for global rules the schema cannot express:
+
+* "public list prices only"
+* "express monetary values in USD"
+* "if a role is listed in several cities, emit one item per city"
+
+`instructions` only steers schema fill. It does not trim or rewrite
+`markdown`. `instructions` without `schema` returns a `400`. Maximum 4,000
+characters.
+
+Keep the schema a JSON Schema object (`type` `"object"`). Keep it shallow:
+primitive fields and one level of arrays are more reliable than deep nesting.
+
+If a field is not on the page, it is omitted from `data` — including fields
+marked `required`. The model does not invent values.
+
+**Fetch** with `schema` reads this URL only. It does not follow links and it
+does not crawl a site.
+
+Adding a `schema` costs a flat \$0.001 on top of whatever the call would have
+cost as markdown. See the
+[Fetch pricing table](https://docs.linkup.so/pages/documentation/endpoints/fetch/overview.md#pricing)
+for every combination.
+
+| Job | Use |
+| - | - |
+| One known URL, markdown | **Fetch** |
+| One known URL, typed JSON from that page | **Fetch** with `schema` |
+| Many rows from a listing page, possibly following links | [**Extract**](https://docs.linkup.so/pages/documentation/endpoints/extract/overview.md) (closed beta) |
+| No URL yet, structured JSON from the web | [**Search**](https://docs.linkup.so/pages/documentation/endpoints/search/overview.md) with `outputType` `"structured"` and `structuredOutputSchema` |
+
+Search keeps `structuredOutputSchema`. **Fetch** uses `schema` and
+`instructions`.
+
+```json theme={"system"}
+{
+  "url": "https://www.linkup.so/careers",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "jobs": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "position": {
+              "type": "string",
+              "description": "The job title or position"
+            },
+            "city": {
+              "type": "string",
+              "description": "The city where the job is located"
+            }
+          }
+        }
+      }
+    }
+  },
+  "instructions": "If a position is listed in multiple cities, emit one jobs item per city so jobs[].city is a single city."
+}
+```
+
+## Common pitfalls
+
+Bad → Fix pairs grounded in the documented constraints of **Fetch** (HTML and PDF,
+20 MB HTML / 100 MB PDF caps, anonymous, optional JavaScript rendering for HTML pages).
+
+**SPA fetched without `renderJs`.** The markdown comes back near-empty because
+the content is rendered client-side.
+
+```json Bad theme={"system"}
+{ "url": "https://app.example.com/dashboard", "renderJs": false }
+```
+
+```json Fix theme={"system"}
+{ "url": "https://app.example.com/dashboard", "renderJs": true }
+```
+
+**Passing an unsupported binary URL.** **Fetch** supports HTML and PDF. ZIPs,
+images, videos, and other binary content return a `400` error.
+
+```json Bad theme={"system"}
+{ "url": "https://example.com/archive.zip" }
+```
+
+```json Fix theme={"system"}
+{ "url": "https://example.com/whitepaper.pdf" }
+```
+
+**Expecting Fetch to retrieve content behind a login wall.** The endpoint
+is anonymous and returns what a logged-out visitor would see.
+
+```json Bad theme={"system"}
+{ "url": "https://app.example.com/private/report" }
+```
+
+```json Fix theme={"system"}
+{ "url": "https://example.com/public/press-release" }
+```
+
+**Sending `instructions` without `schema`.** Structured output has no prose
+mode. `instructions` only steers schema fill, so the request is rejected.
+
+```json Bad theme={"system"}
+{
+  "url": "https://example.com/pricing",
+  "instructions": "Return list prices in USD"
+}
+```
+
+```json Fix theme={"system"}
+{
+  "url": "https://example.com/pricing",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "plans": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "name": { "type": "string", "description": "Plan name" },
+            "priceUsd": { "type": "number", "description": "Public list price in USD" }
+          }
+        }
+      }
+    }
+  },
+  "instructions": "Use public list prices only and express monetary values in USD."
+}
+```
+
+**Expecting Fetch to follow links or fill fields that are not on the page.**
+**Fetch** reads this URL only. Missing fields are omitted from `data`, not
+invented. For many rows across a listing, use
+[**Extract**](https://docs.linkup.so/pages/documentation/endpoints/extract/overview.md).
+
+## Resources
+
+* [Fetch overview](https://docs.linkup.so/pages/documentation/endpoints/fetch/overview.md)
+* [Extract overview](https://docs.linkup.so/pages/documentation/endpoints/extract/overview.md)
+* [Search best practices](https://docs.linkup.so/pages/documentation/endpoints/search/best-practices.md)
+* [Errors](https://docs.linkup.so/pages/documentation/platform/errors.md)
+* [Rate limits](https://docs.linkup.so/pages/documentation/platform/rate-limits.md)
+
+
+This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.
+=== pages/documentation/platform/rate-limits
+# Rate Limits
+
+> Default 10 queries per second per organization on Search and Fetch, and 5 QPS on Rewind. The Training platform scales to 1M QPS for RL rollouts and evals.
+
+For our [**Search**](https://docs.linkup.so/pages/documentation/endpoints/search/overview.md) and [**Fetch**](https://docs.linkup.so/pages/documentation/endpoints/fetch/overview.md) endpoints, our rate limits are currently set at `10 queries per second` per organization. For the public [**Rewind**](https://docs.linkup.so/pages/documentation/training-platform/rewind.md) endpoints (`POST /v1/rewind/search` and `POST /v1/rewind/fetch`), the rate limit is `5 queries per second` per organization on each endpoint. For [x402](https://docs.linkup.so/pages/documentation/platform/x402.md) requests, rate limits are applied per IP address instead of per organization.
+
+If you need higher rate limits, please reach out to [contact@linkup.so](mailto:contact@linkup.so) to discuss Custom plans.
+
+## Model training workloads
+
+The limit above applies to the grounding endpoints. For RL rollouts, evals and backtests that send thousands of searches at once, use the [**Training platform**](https://docs.linkup.so/pages/documentation/training-platform/overview.md) instead: it runs on separate capacity (a shared trial cluster, guaranteed capacity, on/off deployments or your own cloud) sized for training throughput, up to 1M queries per second. Its [**Rewind**](https://docs.linkup.so/pages/documentation/training-platform/rewind.md) and [**Pause**](https://docs.linkup.so/pages/documentation/training-platform/pause.md) products also keep results free of leakage and stable across runs.
+
+
+This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.
+=== pages/changelog/dynamic-snippets
+# Dynamic snippets
+
+> _Released: November 2026_
+
+We're excited to introduce **dynamic snippets** in the [**Search**](https://docs.linkup.so/pages/documentation/endpoints/search/overview.md) endpoint. Our models read the whole page at query time and keep only the parts relevant to your query.
+
+### What changes
+
+* **Smaller snippets:** each result's snippet is about half the size, so your agent reads fewer tokens on every call.
+* **Better accuracy:** the passages that answer your query stay in, and results are more accurate.
+* **Same response format:** snippets are still returned in the `content` field of each result.
+
+### Controlling snippet length
+
+By default, Linkup selects all relevant passages automatically. If your agent runs within a tight context window, pass `maxTokensPerSnippet` (positive integer, minimum `1`) to set a best-effort upper bound on the approximate number of tokens returned per snippet. Snippets from sources where compression does not apply may exceed this budget.
+
+```shell curl theme={"system"}
+curl --request POST \
+  --url https://api.linkup.so/v1/search \
+  --header 'Authorization: Bearer {{LINKUP_API_KEY}}' \
+  --header 'Content-Type: application/json' \
+  --data '{
+  "q": "Latest ECB interest rate decision",
+  "depth": "standard",
+  "outputType": "searchResults",
+  "maxTokensPerSnippet": 128
+}'
+```
+
+```python python theme={"system"}
+from linkup import LinkupClient
+
+client = LinkupClient(api_key="{{LINKUP_API_KEY}}")
+
+response = client.search(
+    query="Latest ECB interest rate decision",
+    depth="standard",
+    output_type="searchResults",
+    max_tokens_per_snippet=128,
+)
+print(response)
+```
+
+```javascript js theme={"system"}
+import { LinkupClient } from 'linkup-sdk';
+
+const client = new LinkupClient({
+  apiKey: '{{LINKUP_API_KEY}}',
+});
+
+const response = await client.search({
+  query: 'Latest ECB interest rate decision',
+  depth: 'standard',
+  outputType: 'searchResults',
+  maxTokensPerSnippet: 128,
+});
+console.log(response);
+```
+
+### Rollout
+
+Dynamic snippets are rolling out by default at every `depth` during the week of November 16, 2026. There is nothing to change in your requests, and the price stays the same.
+
+For more details, see [Search overview](https://docs.linkup.so/pages/documentation/endpoints/search/overview.md).
+
+
+This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.
+=== pages/documentation/endpoints/research/overview
+# Research overview
+
+> Research agent that navigates the web to produce sourced answers, from precise factual claims to multi-section reports.
+
+**Research** is Linkup's autonomous research agent that investigates the web
+to handle questions a single search query cannot resolve.
+Use cases include:
+
+* verified answers to precise questions,
+* focused investigations of a defined subject, and
+* broad multi-angle reports.
+
+The agent gathers evidence from multiple sources in parallel, iterates through investigation, and returns a sourced response with inline citations.
+
+**Research** is built around three modes, four reasoning depths, and two output types.
+
+![Research results on the SealQA-0 benchmark](https://mintcdn.com/linkup-8b5c238e/GqgBxxy_ZauQHXup/images/Frame%202147254477%20\(1\).png?fit=max\&auto=format\&n=GqgBxxy_ZauQHXup\&q=85\&s=3b1ea0b7b4e7118c24cf46d85022f1e3)
+
+Research results on the SealQA-0 benchmark.
+
+Research ranks #1 on the SealQA-0 benchmark for sourced QA.
+
+## Modes
+
+The `mode` parameter pins the type of investigation performed.
+
+| Mode | Description | Typical use |
+| - | - | - |
+| `"answer"` | Returns a precise, evidence-backed answer to a question with a definitive solution. | Hard questions with a single correct answer that require verification across multiple sources. *Example: "Which 12 S\&P 500 companies gained more than 50% with market capitalization above \$5B in Q3 2025?"* |
+| `"investigate"` | Returns a focused report on a single defined subject, examining each angle and verifying claims. | In-depth reads on a defined entity. *Example: "Risk profile and regulatory history of company X."* |
+| `"research"` | Returns a structured report organized by theme, covering many topics or entities in parallel. | Open-ended questions requiring breadth across multiple subjects. *Example: "State of the European generative AI market in 2026."* |
+
+> [!TIP]
+>
+> Set `mode` explicitly to pin latency, cost, and output shape. Omitting
+> it lets the agent classify the question and pick — convenient but less
+> predictable.
+
+If the `mode` parameter is not provided, the agent automatically classifies the question and selects one of the three modes for the request.
+
+## Reasoning depth
+
+The `reasoningDepth` parameter controls thoroughness. Higher depths have more compute budget: they consult
+more sources, perform more iterations and cross-checking, produce longer
+outputs, and take longer to run.
+
+| Depth | Description | Order-of-magnitude latency | Cost |
+| - | - | - | - |
+| `"S"` | Light coverage. Suitable for short multi-step investigations. | 2–5 minutes | \$0.25 per call |
+| `"M"` | Balanced cost-to-quality ratio. Suitable for routine use. | 3–7 minutes | \$0.50 per call |
+| `"L"` | Thorough investigation. Suitable for high-quality answers under bounded latency. | 5–10 minutes | \$1.50 per call |
+| `"XL"` | Exhaustive coverage. Suitable for deliverables where completeness takes precedence over latency. | 10–20 minutes | \$2.50 per call |
+
+Omitting the parameter defaults to `"L"`.
+
+## Output types
+
+| Value | Description |
+| - | - |
+| `"sourcedAnswer"` | Natural-language answer with inline citations. |
+| `"structured"` | JSON object conforming to the schema provided in `structuredOutputSchema`. |
+
+For `"structured"`, see the
+[structured output tutorial](https://docs.linkup.so/pages/documentation/tutorials/structured-output-guide.md).
+
+## Filtering and date controls
+
+* `includeDomains` / `excludeDomains`: restrict to or exclude specific domains.
+* `fromDate` / `toDate`: restrict to an ISO 8601 date range.
+
+> [!NOTE]
+>
+> Authorized organizations also receive dispatches from Agence France-Presse (AFP) in their results. See [Premium Sources](https://docs.linkup.so/pages/documentation/platform/premium-sources.md).
+
+## Async lifecycle
+
+`POST /v1/research` returns immediately with a job identifier and
+`status` set to `"pending"`. Subsequent calls to `GET /v1/research/:id` return the
+current state until `status` is `"completed"` or `"failed"`. Typical completion
+times range from a couple of minutes for shallow configurations to twenty
+minutes for exhaustive ones.
+
+`GET /v1/research` is also available to list all research tasks for the
+account.
+
+```text theme={"system"}
+POST /research              GET /research/:id             GET /research/:id
+        │                            │                            │
+        ▼                            ▼                            ▼
+   { id, status:           { id, status: "processing" }   { id, status: "completed",
+     "pending" }                    (poll)                     output: { ... } }
+```
+
+> [!WARNING]
+>
+> Poll at 5–10 seconds for long-running tasks. Polling above 1 request
+> per second will be rate-limited.
+
+## Example
+
+> [card] [Get your API key](https://app.linkup.so)
+>
+> Create a Linkup account for free to get your API key.
+
+```python python theme={"system"}
+from linkup import LinkupClient
+import time
+
+client = LinkupClient(api_key="<YOUR_LINKUP_API_KEY>")
+
+task = client.research.create(
+    q="Compare the 2024 cloud revenue growth of Microsoft, Amazon, and Google.",
+    output_type="sourcedAnswer",
+    mode="investigate",
+    reasoning_depth="L",
+)
+
+while True:
+    result = client.research.get(task.id)
+    if result.status in ("completed", "failed"):
+        break
+    time.sleep(2)
+
+print(result.output)
+```
+
+```js js theme={"system"}
+import { LinkupClient } from 'linkup-sdk';
+
+const client = new LinkupClient({ apiKey: '<YOUR_LINKUP_API_KEY>' });
+
+const task = await client.research.create({
+  q: "Compare the 2024 cloud revenue growth of Microsoft, Amazon, and Google.",
+  outputType: 'sourcedAnswer',
+  mode: 'investigate',
+  reasoningDepth: 'L',
+});
+
+let result;
+do {
+  await new Promise(r => setTimeout(r, 2000));
+  result = await client.research.get(task.id);
+} while (result.status !== 'completed' && result.status !== 'failed');
+
+console.log(result.output);
+```
+
+```shell curl theme={"system"}
+# 1. Submit
+curl -X POST "https://api.linkup.so/v1/research" \
+  -H "Authorization: Bearer $LINKUP_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "q": "Compare the 2024 cloud revenue growth of Microsoft, Amazon, and Google.",
+    "outputType": "sourcedAnswer",
+    "mode": "investigate",
+    "reasoningDepth": "L"
+  }'
+# → { "id": "task_..." }
+
+# 2. Poll
+curl "https://api.linkup.so/v1/research/task_..." \
+  -H "Authorization: Bearer $LINKUP_API_KEY"
+```
+
+`POST /v1/research` returns the task envelope immediately, with
+`status` set to `"pending"` and `output` set to `null`. `GET /v1/research/{id}` returns the
+same envelope; once `status` is `"completed"`, `output` is populated:
+
+```json theme={"system"}
+{
+  "id": "01234-abcd-56789",
+  "type": "research",
+  "status": "completed",
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:08:42.000Z",
+  "error": null,
+  "input": {
+    "q": "Compare the 2024 cloud revenue growth of Microsoft, Amazon, and Google.",
+    "outputType": "sourcedAnswer",
+    "mode": "investigate",
+    "reasoningDepth": "L"
+  },
+  "output": {
+    "answer": "Microsoft Cloud revenue rose 23% to $137.4B in FY2024; AWS revenue rose 13% to $107.6B; Google Cloud rose 31% to $39.3B ...",
+    "sources": [
+      {
+        "name": "Microsoft 2024 Annual Report",
+        "url": "https://www.microsoft.com/investor/reports/ar24/index.html",
+        "snippet": "Microsoft Cloud revenue increased 23% to $137.4 billion."
+      }
+      // ... additional sources
+    ]
+  }
+}
+```
+
+When `outputType` is `"structured"`, `output` is the JSON object described by
+`structuredOutputSchema` instead of `{ answer, sources }`.
+
+## Next
+
+> [card] [Best practices](https://docs.linkup.so/pages/documentation/endpoints/research/best-practices.md)
+>
+> Mode and depth selection, question structure, schema design.
+
+> [card] [For AI agents](https://docs.linkup.so/pages/documentation/endpoints/research/for-agents.md)
+>
+> Tool definition and integration prompt.
+
+> [card] [API reference](https://docs.linkup.so/pages/documentation/endpoints/research/post.md)
+>
+> Full parameter spec and response schema.
+
+
+This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.
+- [Rewind on the public API](https://docs.linkup.so/pages/changelog/rewind-endpoint.md): _Released: December 2026_
+- [10 results by default](https://docs.linkup.so/pages/changelog/default-max-results.md): _Effective: December 1, 2026_
+- [Dynamic snippets](https://docs.linkup.so/pages/changelog/dynamic-snippets.md): _Released: November 2026_
+- [Weather answers in Search](https://docs.linkup.so/pages/changelog/weather-answers.md): _Released: November 2026_
+- [AFP Premium Source](https://docs.linkup.so/pages/changelog/afp.md): _Released: November 2026_
+- [Linkup Flash (Alpha)](https://docs.linkup.so/pages/changelog/flash-depth.md): _Released: September 2026_
+- [Fetch structured output](https://docs.linkup.so/pages/changelog/fetch-structured-output.md): _Released: August 2026_
+- [Fetch Pro mode](https://docs.linkup.so/pages/changelog/fetch-pro-mode.md): _Released: August 2026_
+- [Extract Endpoint](https://docs.linkup.so/pages/changelog/extract-endpoint.md): _Released: June 2026 (closed beta)_
+- [Linkup CLI](https://docs.linkup.so/pages/changelog/cli.md): _Released: June 2026_
+- [USD Pricing](https://docs.linkup.so/pages/changelog/usd-pricing.md): _Released: May 2026_
+- [Research Endpoint](https://docs.linkup.so/pages/changelog/research-endpoint.md): _Released: May 2026_
+- [Tasks Endpoint](https://docs.linkup.so/pages/changelog/tasks-endpoint.md): _Released: April 2026_
+- [x402 Payment Protocol](https://docs.linkup.so/pages/changelog/x402.md): _Released: March 2026_
+- [Fast Depth](https://docs.linkup.so/pages/changelog/fast-depth.md): _Released: February 2026_
+- [maxResults parameter](https://docs.linkup.so/pages/changelog/max-results.md): _Released: November 14, 2025_
+- [Fetch Endpoint](https://docs.linkup.so/pages/changelog/fetch-endpoint.md): _Released: September 12, 2025_
+- [URL Filtering](https://docs.linkup.so/pages/changelog/urlfiltering.md): _Released: jun 20, 2025_
+- [Dates Filtering](https://docs.linkup.so/pages/changelog/datefiltering.md): _Released: March 19, 2024_
+- [Adding Images](https://docs.linkup.so/pages/changelog/addingimages.md): _Released: January 07, 2025_
