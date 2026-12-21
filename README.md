@@ -13,7 +13,7 @@ on effort. At low, answers our search never retrieved were the largest single ca
 You need Python 3.11+, [uv](https://docs.astral.sh/uv/), a [Linkup key](https://app.linkup.so) and an Anthropic key.
 
 ```bash
-git clone <this repo> && cd linkup-take-home
+git clone https://github.com/stampixel/linkup-take-home && cd linkup-take-home
 uv sync
 cp .env.example .env        # then fill in LINKUP_API_KEY and ANTHROPIC_API_KEY
 uv run linkup-agent run "Who is the current CEO of Datadog and where is it based?" --effort low
@@ -203,7 +203,10 @@ reliable than Exa's.
 - **We wrote the tasks, the answers, the scorer and one of the two agents.** Claude collected the answers, runs our
   agent and judges text answers.
 - **The judge:** a second vendor's model, blind to the system and to our verdicts, agreed on 98 of 101 decisions
-  (`results/second_judge/`). The person spot-check of 30 answers and 30 decisions has **not been done yet**.
+  (`results/second_judge/`).
+- **The spot-check was mostly not done by a person.** The protocol promised one. The project owner ruled on two disputed
+  names and handed the rest to Claude, which found 30 of 30 sampled answers right and agreed with 28 of 30 judge decisions
+  ([tasks/spot-check.md](tasks/spot-check.md)).
 - **Chance:** ten tasks run three times at low. Our score changed on 5 of 10 (mean spread 0.38), Exa's on 3 of 10 (0.13).
 - **Linkup's 30 sample tasks,** which we had already studied, at low: Exa 0.94, ours 0.83 (26 gradable tasks), or
   1.00 against 0.84 on the corrected key. They
@@ -222,8 +225,8 @@ The headline table uses the key as frozen. These corrections, each with its reas
 - **Airbus head office** (2): its own page gives Blagnac as the address of its Toulouse headquarters.
 - **Cohere's purchase of AISLE** (1): dropped. We had said no price was public, but press estimates exist.
 - **Avanade's purchase of Robiquity** (1): "undisclosed" now counts as "no public answer".
-- **Short names** (3): VIA for VIA Science, and two chief executives' full first names. The last two rest on the second
-  judge and await a person's ruling.
+- **Short names** (3): VIA for VIA Science, and two chief executives' full first names. The second judge and
+  the project owner both say the last two are the same person.
 - **Samples** (2): two ambiguous questions dropped.
 
 **Departures from the protocol.** The best harness change comes from the replay, not the feature-off runs. While scoring the
@@ -258,6 +261,7 @@ about $17.
 | `results/` | Every raw answer and trace, and the reports |
 | `research/` | Notes on Exa Agent, Linkup and existing benchmarks |
 | `docs/` | Design and plans |
+| `sessions/` | The full Claude Code sessions that built this, unedited except that the API key is replaced |
 
 ## Known limits
 
